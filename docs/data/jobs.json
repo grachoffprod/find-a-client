@@ -1,5 +1,254 @@
 [
  {
+  "id": "freelancer:40840605",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/php/Secure-iOS-Fintech-Incident-Command",
+  "title": "Secure iOS Fintech Incident Command App -- 2",
+  "description": "We’re a fintech processing card and ACH payments for mid-market merchants. Our platform team (40+ engineers) currently relies on Datadog, PagerDuty, and Slack to monitor payment flows and respond to incidents. That works well enough at a desk, but our on-call engineers and engineering leads lose a lot of time when they’re away from a laptop. They open alerts on their phones, jump between three apps, and can’t see enough context to decide quickly whether to escalate.\n\nWe want a native iOS app that gives on-call engineers and engineering managers one secure mobile view of payment system health, and lets them act on incidents from their phone.\n\nCore features (MVP)\n\nPayment health dashboard: real-time authorization success rate, latency (p50/p95/p99), and error rates by processor and region, pulled from our existing Datadog metrics API\nIncident inbox: PagerDuty incidents with acknowledge, escalate, and resolve actions, plus the linked runbook and recent deploys for the affected service\nDeploy and change feed: the last 24 hours of production deploys and feature-flag changes (GitHub Actions + LaunchDarkly) so responders can quickly connect an alert to a recent change\nCloud cost snapshot: daily AWS spend by service and team, with anomaly flags, from AWS Cost Explorer through our internal API\nCritical push notifications: using Apple’s critical alert entitlement for Sev-1 payment outages, with quiet hours for everything else\nSecure access: SSO through Okta (OIDC), Face ID re-authentication for any write action, and no sensitive payment data stored on the device\n\nTechnical expectations\n\nSwift and SwiftUI, targeting iOS 17+\nOur backend team will provide a thin BFF (backend-for-frontend) REST API, and you’ll work with them to define the contracts\nMDM-friendly distribution through Apple Business Manager / Intune (this won’t go on the public App Store)\nUnit and UI test coverage on critical flows, plus a CI pipeline (Xcode Cloud or GitHub Actions)\nMust pass our internal security review: certificate pinning, keychain usage, jailbreak detection, and audit logging of every action taken in the app\n\nDeliverables\n\nClickable Figma prototype of the main flows \nTestFlight MVP with the dashboard and incident inbox\nFull MVP with deploy feed, cost snapshot, and critical alerts\nSource code, architecture doc, and a handoff session with our mobile-capable engineers",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "USD",
+  "posted_at": "2026-11-28T21:24:57+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration",
+   "mvp"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 2,
+   "summary_ru": "Нужно нативное iOS-приложение (Swift/SwiftUI) для дежурных инженеров: дашборд здоровья платёжной системы, инбокс инцидентов PagerDuty с действиями, лента деплоев, снимок расходов AWS, критичные push-уведомления, SSO через Okta и Face ID для записи. Бюджет 250 USD явно не покрывает объём работ.",
+   "reply": "You need a secure mobile view over Datadog, PagerDuty, GitHub Actions, LaunchDarkly and AWS Cost Explorer, with incident actions gated by Face ID. Most of the work is API integration and agreeing the BFF contracts, so I'd start there: define endpoints for metrics, incidents, deploys and costs, then build the data layer and the dashboard and inbox first. The full scope (native iOS, MDM distribution, security review, CI) is well beyond 250 USD, so I'd suggest a first phase limited to the incident inbox with acknowledge and resolve actions plus the health dashboard, with the rest later. A first phase would take roughly 2–3 weeks. Two questions: is a native iOS app a must for the first phase, or would a responsive web view for on-call work? Will your backend team have the BFF endpoints ready, or should I build them alongside the app?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен защищённый мобильный обзор поверх Datadog, PagerDuty, GitHub Actions, LaunchDarkly и AWS Cost Explorer, где действия с инцидентами подтверждаются Face ID. Основная часть работы — интеграция по API и согласование контрактов BFF, с них я бы и начал: описал бы эндпоинты для метрик, инцидентов, деплоев и расходов, затем сделал бы слой данных, дашборд и инбокс в первую очередь. Полный объём (нативный iOS, распространение через MDM, проверка безопасности, CI) заметно выходит за 250 USD, поэтому предложил бы первую фазу только с инбоксом инцидентов (подтверждение и закрытие) и дашбордом состояния, остальное — позже. Первая фаза заняла бы примерно 2–3 недели. Два вопроса: обязательно ли нативное iOS-приложение на первом этапе или для дежурств достаточно адаптивной веб-версии? Будут ли у вашей бэкенд-команды готовы эндпоинты BFF, или их нужно делать параллельно с приложением?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Обязательно ли нативное iOS-приложение на первом этапе или для дежурных инженеров достаточно адаптивной веб-версии?",
+    "Будут ли эндпоинты BFF готовы со стороны вашей бэкенд-команды или их нужно разрабатывать параллельно?",
+    "Какой бюджет и сроки вы рассматриваете для первой фазы (инбокс инцидентов и дашборд)?"
+   ]
+  },
+  "found_at": "2026-11-28T21:31:13+00:00"
+ },
+ {
+  "id": "freelancer:40840601",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/lead-generation/Health-Insurance-Lead-Gen-Telecalling",
+  "title": "Health Insurance Lead-Gen Telecalling",
+  "description": "I need a fluent, confident tele-caller who will place outbound calls to generate fresh leads for our health insurance products. The entire focus is on finding new potential customers; there is no policy renewal or cross-sell task involved.\n\nYour job is straightforward: introduce our health-care plans, gauge interest, and—when a prospect signals genuine intent—secure a suitable time for one of my licensed sales agents to call them back. No deep plan explanation is required on your end; accuracy in capturing contact details and firmly booking the callback window is what matters most.\n\nA cloud-based dialer and simple CRM login will be provided so you can record call notes, outcome codes, and scheduled times in real time. Daily voice files and call sheets sync automatically, but I will still expect a brief end-of-shift summary highlighting total dials, contacts, qualified leads, and any issues that need attention.\n\nDeliverables \n• Minimum agreed-upon number of daily dials completed \n• Callback appointments logged correctly in the CRM with time, date, and prospect details \n• End-of-day performance summary sent via email or Slack \n\nIf you already have experience selling or booking appointments for health insurance by phone and can start quickly, this assignment should be smooth sailing.",
+  "budget": 750.0,
+  "budget_min": 400.0,
+  "currency": "INR",
+  "posted_at": "2026-11-28T21:17:38+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "crm",
+   "booking"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "booking",
+   "score": 1,
+   "summary_ru": "Заказчик ищет оператора для исходящих звонков по медицинскому страхованию: нужно представить продукт, выявить интерес и записать время обратного звонка агенту. Это телемаркетинговая работа, а не разработка, поэтому проект не подходит.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли заказчику какая-либо разработка, например систему онлайн-записи на обратный звонок или интеграцию с CRM, или задача полностью ограничивается ручными звонками?",
+    "Планируется ли подключение собственной CRM или облачного диалера через API?"
+   ]
+  },
+  "found_at": "2026-11-28T21:31:13+00:00"
+ },
+ {
+  "id": "freelancer:40840591",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/web-development/Chip-Based-Real-Money-Betting",
+  "title": "Chip-Based Real-Money Betting Clone",
+  "description": "I want to launch a chip-based, real-money betting platform that mirrors the overall look, feel, and flow of ojas777.com. Players must be able to move seamlessly between two pillars: casino-style games (cards, roulette, slots and similar titles) and a fully featured sportsbook with live odds, in-play wagers, and instant match results. The single wallet has to accept real deposits, convert them to chips for table play, and let users cash out again just as easily.\n\nKey expectations \n• Front-end that copies the sleek UI/UX of the reference site while remaining fully responsive on mobile and desktop \n• Casino engine with provably fair cards, roulette, and slots, all chip-denominated \n• Sportsbook module delivering live odds feeds, result settlements, and bet history \n• Secure payment gateway integration for deposits and withdrawals (I will confirm the exact processors and jurisdiction once development starts) \n• Robust admin console for user management, game/odds configuration, KYC, antifraud monitoring, and detailed reporting \n• Clean, well-documented code, deployment on my chosen VPS, and thorough QA so the platform is production-ready\n\nDeliverables will be considered complete when the site is live on my server, the chip wallet, casino games, and sportsbook all function with real transactions, and I can manage everything from the back-office panel without developer intervention.",
+  "budget": 37500.0,
+  "budget_min": 12500.0,
+  "currency": "INR",
+  "posted_at": "2026-11-28T21:01:10+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "api_integration",
+   "score": 1,
+   "summary_ru": "Заказчик хочет создать клон сайта ojas777.com: платформу real-money ставок с казино (карты, рулетка, слоты) и спортивными ставками, с реальными депозитами и выводом средств, копируя внешний вид и UX референсного сайта. Проект связан с азартными играми на деньги и копированием чужого сайта, что создает правовые и репутационные риски.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Есть ли у вас лицензия на организацию азартных игр и букмекерской деятельности в юрисдикции, где будет работать платформа?",
+    "Вы обладаете правами на дизайн и бренд ojas777.com или планируете использовать его оформление без разрешения правообладателя?"
+   ]
+  },
+  "found_at": "2026-11-28T21:31:13+00:00"
+ },
+ {
+  "id": "freelancer:40840575",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/automation/Jasa-Kirim-Promosi-WhatsApp-Bisnis",
+  "title": "Jasa Kirim Promosi WhatsApp Bisnis",
+  "description": "Saya membutuhkan bantuan untuk mengirimkan promosi melalui WhatsApp kepada pemilik bisnis atau pelaku usaha yang sudah ada di database saya. Kontak lengkap beserta izin komunikasi sudah siap; tugas Anda fokus pada eksekusi pengiriman dan pelaporan hasil.\n\nLingkup kerja\n• Siapkan sistem pengiriman (boleh menggunakan WhatsApp Business API, WATI, Twilio, atau platform broadcast lain yang Anda kuasai). \n• Impor daftar kontak dari file CSV yang saya sediakan. \n• Susun template pesan promosi (teks & gambar) sesuai arahan brand; revisi sampai siap kirim. \n• Luncurkan kampanye pada jadwal yang kita sepakati, pastikan pengiriman tidak terblokir dan mematuhi kebijakan WhatsApp. \n• Laporkan metrik utama: jumlah terkirim, terkirim-terbaca, gagal, dan respon yang masuk.\n\nKeberhasilan proyek diukur dari:\n1. Seluruh kontak menerima pesan tanpa pelanggaran kebijakan. \n2. Laporan detail dikirim maksimal 24 jam setelah kampanye selesai. \n3. Tingkat pengiriman (delivery rate) minimal 95 %.\n\nBila Anda berpengalaman dalam bulk messaging resmi, automasi WhatsApp, atau campaign management digital, saya tunggu penawaran lengkap dengan contoh proyek serupa dan estimasi waktu pengerjaan.",
+  "budget": 25.0,
+  "budget_min": 15.0,
+  "currency": "USD",
+  "posted_at": "2026-11-28T20:52:21+00:00",
+  "lang": "id",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "api_integration",
+   "score": 2,
+   "summary_ru": "Клиент ищет исполнителя для массовой рассылки промо-сообщений в WhatsApp по готовой базе контактов: импорт CSV, подготовка шаблонов текста и изображений, запуск кампании и отчётность по доставке. Основная часть работы — маркетинговая кампания и операционная рассылка, а не разработка продукта.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Как вы подтверждаете, что все контакты в базе дали согласие на получение рассылки в WhatsApp?",
+    "Есть ли у вас уже аккаунт WhatsApp Business API или нужно его подключать с нуля?"
+   ]
+  },
+  "found_at": "2026-11-28T21:31:13+00:00"
+ },
+ {
+  "id": "freelancer:40840588",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/SaaS-Partner-Referral-System-fix",
+  "title": "B2B SaaS Partner Referral System",
+  "description": "We are seeking an experienced full-stack developer to create and integrate a referral program into our existing operational B2B SaaS platform.\n\nThe program will allow registered professionals to refer businesses to our subscription-based software solution and earn recurring commissions.\n\nThe objective is to develop a user-friendly, automated and scalable referral program with minimal administrative involvement.\n\nScope of Work\n\nCreate a public-facing referral program landing page.\n\nIntegrate a referral program section within the existing professional dashboard.\n\nDevelop a referral partner registration and agreement acceptance process.\n\nGenerate unique referral links for participating professionals.\n\nEnable manual referral submissions.\n\nDevelop automated referral tracking and attribution.\n\nIntegrate with existing Stripe subscription and payment services.\n\nAutomate recurring commission calculations.\n\nDevelop a referral dashboard displaying referral activity, earnings and payment history.\n\nDevelop an administrative section to manage referrals, commissions and payment approvals.\n\nImplement automated email notifications.\n\nProvide commission reporting and export capabilities.\n\nImplement safeguards against duplicate referrals and program misuse.\n\nComplete testing, documentation and production deployment.\n\nExisting Technology Stack\n\nReact, TypeScript and Vite\n\nNestJS\n\nPostgreSQL and Drizzle ORM\n\nStripe\n\nDigitalOcean\n\nCloudflare\n\nProject Requirements\n\nIntegration with the existing platform and database.\n\nConfigurable commission structure.\n\nAutomated tracking and commission calculations.\n\nManual commission payment approval and processing.\n\nSecure and responsive design.\n\nMinimal ongoing administrative requirements.\n\nNo unnecessary third-party subscription costs.\n\nComplete source code and technical documentation.\n\n30-day post-deployment defect support.\n\nProposal Requirements\n\nInterested developers are requested to provide:\n\nFixed-price quotation.\n\nEstimated development hours.\n\nEstimated completion timeline.\n\nRelevant development experience.\n\nExamples of similar referral or affiliate programs.\n\nDetails of any additional software or recurring costs.\n\nFurther functional and technical requirements will be provided to shortlisted developers.\n\nWe are looking for a cost-effective, reliable solution with the potential for an ongoing development relationship.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "CAD",
+  "posted_at": "2026-11-28T20:48:07+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "landing",
+   "api_integration",
+   "saas"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "saas",
+   "score": 4,
+   "summary_ru": "Клиент хочет добавить в действующую B2B SaaS-платформу (React, TypeScript, NestJS, PostgreSQL, Stripe) реферальную программу с лендингом, регистрацией партнёров, реферальными ссылками, расчётом повторяющихся комиссий и админкой. Объём работ большой, а бюджет 750 CAD для него мал.",
+   "reply": "From your brief, you need a referral layer on top of your running NestJS and React platform: a public landing page, partner registration with agreement acceptance, unique referral links, automatic attribution, recurring commissions tied to your Stripe subscriptions, and an admin area for approving and exporting payouts. I would build it as a separate module inside the existing NestJS API with new Drizzle tables, and reuse your Stripe webhooks for attribution so you don't need extra paid services. The full scope is larger than 750 CAD, so I'd suggest starting with the core: tracking, commission logic, partner dashboard and admin approval. A realistic timeline for that core is about 3–4 weeks after a short scoping call. Do you already have a partner or affiliate role in your user model? Is the commission a flat percentage or set per plan?\n\nYou can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Судя по описанию, вам нужен слой реферальной программы поверх вашей работающей платформы на NestJS и React: публичный лендинг, регистрация партнёров с принятием соглашения, уникальные реферальные ссылки, автоматическая атрибуция, повторяющиеся комиссии, привязанные к подпискам Stripe, и админка для утверждения и экспорта выплат. Я бы реализовал это отдельным модулем внутри существующего NestJS API с новыми таблицами в Drizzle и использовал бы ваши Stripe-вебхуки для атрибуции, чтобы не нужны были дополнительные платные сервисы. Полный объём больше 750 CAD, поэтому предлагаю начать с ядра: трекинг, логика комиссий, дашборд партнёра и утверждение в админке. Реалистичный срок для ядра примерно 3–4 недели после короткого созвона по уточнению задачи. Есть ли у вас в модели пользователя уже роль партнёра или аффилиата? Комиссия фиксированным процентом или задаётся по тарифам?\n\nЖивые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "В модели пользователя уже есть роль партнёра или аффилиата, или её нужно добавить с нуля?",
+    "Комиссия задаётся фиксированным процентом или отдельно для каждого тарифа?"
+   ]
+  },
+  "found_at": "2026-11-28T21:31:13+00:00"
+ },
+ {
+  "id": "freelancer:40840585",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/flutter/Manufacturer-Marketplace-Delivery-App",
+  "title": "Manufacturer Marketplace Delivery App",
+  "description": "I want to launch a shopping-and-delivery platform where customers buy directly from me as the manufacturer. The catalogue will consist of my own finished goods, aimed primarily at wholesalers and larger retailers who need quick, reliable restocking. No other sellers will be allowed on the platform, so the entire flow—from browsing to doorstep delivery—must revolve around a single, verified vendor profile.\n\nCore journey: users sign up, browse SKUs with real-time inventory, add items to a cart, select delivery windows, pay in-app, and track the driver on a live map until goods arrive. Because the order sizes can be substantial, the checkout flow needs multiple payment options (card, bank transfer, and wallet balance) plus automatic invoice generation. I will also need a back-office dashboard to manage products, pricing tiers, promotions, order status, routing, and analytics. Push notifications, email updates, and SMS alerts should keep buyers informed at every stage.\n\nThe app should run natively on iOS and Android, supported by a cloud-based backend and web admin panel. I am open to frameworks such as Flutter, React Native, or Swift/Kotlin, provided the final build is smooth, secure, and easy to maintain. Integration with services like Stripe (or a comparable gateway) for payments and a mapping API for real-time delivery tracking is essential.\n\nDeliverables:\n• Customer mobile apps (iOS & Android) \n• Admin web portal with role-based access \n• Driver interface or module for dispatch and live tracking \n• Source code, documentation, and a brief hand-over session\n\nAcceptance criteria will include successful end-to-end order placement in a staging environment, zero critical bugs during a one-week UAT period, and deployment to both app stores under my developer accounts.\n\nIf this scope aligns with your expertise, let’s discuss timelines, tech stack, and milestone planning so we can get the marketplace into the hands of buyers soon.",
+  "budget": 37500.0,
+  "budget_min": 12500.0,
+  "currency": "INR",
+  "posted_at": "2026-11-28T20:47:03+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "crm",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "crm",
+   "score": 3,
+   "summary_ru": "Заказчик хочет запустить приложение для доставки с единственным производителем-продавцом: оптовые покупатели просматривают товары с остатками в реальном времени, оформляют заказ с выбором окна доставки и отслеживают курьера на карте. Нужны нативные iOS и Android приложения, веб-админка с ролями, модуль для водителя и публикация в сторах. Бюджет очень низкий (37 500 INR) для такого объёма.",
+   "reply": "You want a single-vendor delivery app where wholesale buyers browse your SKUs with live stock, pick a delivery window, place orders, and follow the driver on a map, with a web admin for products, pricing, orders, and routing. I would split it into phases: first a cross-platform customer app (React Native or Flutter, one codebase for iOS and Android), then the cloud backend and admin portal, and finally the driver module with live tracking. Modern tooling and AI-assisted development help keep the timeline short. I can send milestones and estimates once the first release scope is clear. Given the budget, would you consider launching a core MVP (catalogue, cart, ordering, admin) first and adding live tracking later? Do you already have a mapping provider in mind?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы описываете приложение для доставки с одним поставщиком-производителем: оптовые покупатели просматривают товары с остатками в реальном времени, выбирают окно доставки, оформляют заказы и отслеживают курьера на карте, а в веб-админке управляют товарами, ценами, заказами и маршрутами. Я бы разбил работу на этапы: сначала кроссплатформенное приложение для покупателей (React Native или Flutter, одна кодовая база для iOS и Android), затем облачный бэкенд и админ-панель, и в конце модуль для водителя с отслеживанием в реальном времени. Современные инструменты и разработка с ИИ-ассистентами помогают держать сроки короткими. Могу прислать план по этапам и оценку, когда станет понятен объём первого релиза. С учётом бюджета: готовы ли вы сначала запустить базовую версию (каталог, корзина, заказы, админка), а отслеживание добавить позже? И есть ли у вас уже выбранный провайдер карт?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Готовы ли вы запустить сначала базовую версию (каталог, корзина, заказы, админка), а отслеживание курьера добавить позже?",
+    "Есть ли у вас уже выбранный провайдер карт и аккаунты разработчика в App Store и Google Play?",
+    "Какой ориентировочный срок запуска вам нужен и какой бюджет вы закладываете на первый этап?"
+   ]
+  },
+  "found_at": "2026-11-28T21:31:13+00:00"
+ },
+ {
+  "id": "freelancer:40840579",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/flutter/Marketplace-Shopping-Delivery-App",
+  "title": "Marketplace Shopping & Delivery App",
+  "description": "I’m building a mobile marketplace where individual sellers can list physical products and customers can purchase them for local delivery. The flow is similar to a shopping-plus-delivery platform rather than food or service booking: sellers create their own storefronts, shoppers browse, add items to a cart, pay in-app, and track delivery in real time.\n\nCore experience \n• Seller side: product upload with images, price, stock, simple analytics, order notifications, and the ability to mark items as shipped or delivered. \n• Buyer side: searchable catalogue, filters, reviews, secure checkout, multiple payment gateways, address book, and push notifications for order status. \n• Admin side: dashboard to verify sellers, moderate listings, manage disputes, set commissions, and view sales metrics.\n\nTech preferences \nI’m open to either a cross-platform stack (Flutter or React Native paired with Firebase or Node.js/Express) or separate native apps if you can justify the benefit. Clean, well-documented code and modular architecture are essential so the project scales as new sellers join.\n\nDeliverables \n1. iOS and Android builds published to the stores under my accounts \n2. Responsive web admin panel \n3. REST or GraphQL API with basic documentation \n4. Database schema and cloud deployment scripts \n5. Short user guide covering seller onboarding and order fulfilment\n\nAcceptance criteria \n• A new seller can register, list a product, and receive a test order end-to-end within minutes. \n• A buyer can search, pay with a sandbox payment gateway, and see status updates change automatically. \n• Admin can deactivate a seller and the change reflects instantly in the app.\n\nIf you’ve shipped similar multi-vendor commerce apps, share one or two live links and describe the tech stack you used. I’m ready to start as soon as we agree on milestones and timeline.",
+  "budget": 37500.0,
+  "budget_min": 12500.0,
+  "currency": "INR",
+  "posted_at": "2026-11-28T20:42:34+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "crm",
+   "booking",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "crm",
+   "score": 3,
+   "summary_ru": "Заказчик хочет создать мобильный маркетплейс с собственными витринами продавцов, корзиной, оплатой в приложении и отслеживанием доставки в реальном времени. Нужны iOS и Android приложения, веб-админка, API, схема БД и деплой, но бюджет 37 500 INR (около $450) очень мал для такого объёма.",
+   "reply": "You're building a multi-vendor marketplace where sellers run their own storefronts and buyers order with real-time delivery tracking. I'd start with the core flow: seller onboarding and listings, then cart, checkout and order status updates, and finally the admin panel with seller deactivation. I'd use Flutter with Firebase, since one codebase covers iOS and Android and Firebase handles auth, storage and push notifications, which keeps the timeline tight. A realistic first milestone (seller registration, product listing and a test order end-to-end) could take about 3–4 weeks, with the rest split into later milestones.\n\nGiven the budget, would you prefer to start with an MVP covering only the core flow? Also, do you already have a delivery provider or a tracking source in mind?\n\nhttps://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы создаёте многопродавцовый маркетплейс, где продавцы ведут собственные витрины, а покупатели заказывают товары с отслеживанием доставки в реальном времени. Я бы начал с основного сценария: регистрация продавца и публикация товаров, затем корзина, оформление заказа и обновления статуса, а в конце админ-панель с возможностью деактивировать продавца. Я бы использовал Flutter с Firebase: одна кодовая база покрывает iOS и Android, а Firebase берёт на себя авторизацию, хранилище и push-уведомления, что помогает уложиться в сроки. Первый этап (регистрация продавца, публикация товара и тестовый заказ от начала до конца) может занять около 3–4 недель, остальные функции распределим по следующим этапам.\n\nС учётом бюджета, хотели бы вы начать с MVP, который покрывает только основной сценарий? Также, есть ли у вас уже провайдер доставки или источник данных для отслеживания?\n\nhttps://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Согласны ли вы начать с MVP, который покрывает только основной сценарий, а остальное вынести в следующие этапы?",
+    "Есть ли у вас уже провайдер доставки или источник данных для отслеживания заказов в реальном времени?"
+   ]
+  },
+  "found_at": "2026-11-28T21:31:13+00:00"
+ },
+ {
+  "id": "telegram:FreelancehuntProjects/910934",
+  "source": "telegram",
+  "url": "https://t.me/FreelancehuntProjects/910934",
+  "title": "Обработка 6 119 фото автозапчастей через ИИ (замена фона) + готовый Excel-прайс для Хорошоп «под клю",
+  "description": "Обработка 6 119 фото автозапчастей через ИИ (замена фона) + готовый Excel-прайс для Хорошоп «под клю\n💰\n 4000 UAH\n🛠\n#python\n#парсинг_данных\nЗдравствуйте! Нужен специалист, который «под ключ» заменит фон на фотографиях автозапчастей с помощью нейросети и вернет готовый архив с фото и обновленный Excel-файл для импорта на сайт (платформа Хорошоп).Исходные данные: Объем: 6 119 фотографий (для 2 633 товарных позиций). Есть таблица Excel,…",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "2026-11-28T21:17:01+00:00",
+  "lang": "ru",
+  "project_type": null,
+  "direct": true,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "automation",
+   "score": 5,
+   "summary_ru": "Заказчик хочет пакетно заменить фон на 6 119 фото автозапчастей с помощью нейросети и получить архив с фото и обновлённый Excel-файл для импорта на Horoshop (2 633 позиции). Бюджет 4000 UAH, оплата напрямую.",
+   "reply": "Здравствуйте! Правильно понимаю задачу: нужно обработать 6 119 фото автозапчастей, заменить фон нейросетью, сопоставить снимки с 2 633 позициями и собрать архив с готовыми изображениями и Excel-файл для импорта в Horoshop. Сделаю это скриптом на Python: пакетная обработка фона (локальная модель или API), привязка файлов к артикулам из вашей таблицы и формирование Excel в нужном формате импорта. Ориентировочный срок — 5–7 рабочих дней после получения исходников. Оплата возможна в USDT (TRC20 / TON) или другим удобным способом. Подскажите, пожалуйста: имена файлов уже связаны с артикулами и какой фон нужен — однотонный белый или другой? Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\nYakov",
+   "reply_ru": "Здравствуйте! Правильно понимаю задачу: нужно обработать 6 119 фото автозапчастей, заменить фон нейросетью, сопоставить снимки с 2 633 позициями и собрать архив с готовыми изображениями и Excel-файл для импорта в Horoshop. Сделаю это скриптом на Python: пакетная обработка фона (локальная модель или API), привязка файлов к артикулам из вашей таблицы и формирование Excel в нужном формате импорта. Ориентировочный срок — 5–7 рабочих дней после получения исходников. Оплата возможна в USDT (TRC20 / TON) или другим удобным способом. Подскажите, пожалуйста: имена файлов уже связаны с артикулами и какой фон нужен — однотонный белый или другой? Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\nYakov",
+   "questions": [
+    "Имена файлов фото уже связаны с артикулами из Excel или их нужно сопоставлять вручную?",
+    "Какой фон нужен: однотонный белый или другой вариант?"
+   ]
+  },
+  "found_at": "2026-11-28T21:31:13+00:00"
+ },
+ {
   "id": "freelancer:40840563",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/data-annotation/PDF-Survey-Data-CSV",
@@ -14906,250 +15155,6 @@
    "questions": [
     "На каком символе и таймфрейме должен стоять уровень?",
     "Принимает ли AlgoTest входящие вебхуки или работает только со своими встроенными алертами?"
-   ]
-  },
-  "found_at": "2026-11-26T22:22:36+00:00"
- },
- {
-  "id": "freelancer:40837711",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/twilio/Update-Twilio-WhatsApp-Alert-Messages",
-  "title": "Update Twilio WhatsApp Alert Messages",
-  "description": "I am looking for someone who can help me update a few existing WhatsApp alert messages in Twilio today.\n\nThe task involves making some small text and formatting adjustments:\n\n1. Update alert titles and emojis\n\nFor example, I want to change the current alerts titles and add emoji to it.\n\n2. Shorten address information\n\nEach alert currently includes the vehicle's location/address. However, the address is too long because it includes the street, city, country, etc.\n\nI want to shorten the address format to display only the relevant location information.\n\nRequirements:\n\nExperience with Twilio and WhatsApp integrations.\n\nAbility to identify and modify the existing alert templates or message formatting.\n\nMust be available to complete the work today.\n\nAvoid changing anything else in the existing integration.\n\nPlease let me know your availability and estimated cost.",
-  "budget": 250.0,
-  "budget_min": 30.0,
-  "currency": "USD",
-  "posted_at": "2026-11-26T22:13:14+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 6,
-   "summary_ru": "Нужно обновить несколько WhatsApp-уведомлений в Twilio: поменять заголовки и добавить эмодзи, а также сократить адрес местонахождения автомобиля до релевантной части. Задача небольшая, но срочная, и затрагивать другие части интеграции нельзя.",
-   "reply": "You need a few WhatsApp alert messages in Twilio updated today: new titles with emojis, and vehicle addresses trimmed to just the relevant location instead of the full street, city, and country string. I'd start by locating where the templates and address formatting are defined (Twilio Content templates or the sending code), then make the changes in isolation so nothing else in the integration is touched. I can start today, and once I have access I expect it to take a few hours, including a test send to WhatsApp. Could you share where the templates or code live, and which parts of the address should stay (for example, city and district only)?\n\nFull portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Нужно сегодня обновить несколько WhatsApp-уведомлений в Twilio: новые заголовки с эмодзи и сокращение адреса автомобиля до релевантной части вместо полной строки с улицей, городом и страной. Я бы начал с поиска того, где задаются шаблоны и форматирование адреса (Twilio Content templates или код отправки), и внес изменения точечно, не трогая остальную интеграцию. Могу начать сегодня: после получения доступа, думаю, работа займет несколько часов, включая тестовую отправку в WhatsApp. Подскажите, где находятся шаблоны или код и какие части адреса нужно оставить (например, только город и район)?\n\nПолное портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Где сейчас хранятся шаблоны уведомлений: в Twilio Content Editor или в коде приложения?",
-    "Какие именно части адреса нужно оставлять (например, только город и район) и есть ли у вас пример текущего и желаемого вида сообщения?"
-   ]
-  },
-  "found_at": "2026-11-26T22:22:36+00:00"
- },
- {
-  "id": "freelancer:40837710",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/css/Custom-Unifi-Captive-Portal-Integration",
-  "title": "Custom Unifi Captive Portal Integration",
-  "description": "I already have a working Unifi network, a cPanel hosting account, and an HTML landing page with a separate Terms & Conditions file. What I need is the glue that turns these assets into a fully-functional External Portal Server for Unifi.\n\nScenario \n• When a guest joins the WiFi they must see my branded splash page with links/Logos to Instagram/Facebook & Google Reviews. \n• They simply tick “I accept the terms and conditions” (no forms, no vouchers). \n• Once the terms are accepted, the portal should hand authentication back to the Unifi controller and immediately redirect the guest to our chosen social-media page.\n\nYour task \n • Adapt my existing HTML (landing + T&C) so it meets Unifi’s External Captive Portal requirements: proper form fields, required POST/GET variables, redirect handling, and success state. \n• Deploy the finished code on my cPanel space and confirm it communicates correctly with the Unifi controller (USG / UDM firmware current). \n• Provide any controller-side settings I must enter (portal URL, redirect URL, guest control options) so I can reproduce the setup later.\n\nAcceptance \n1. Guests connect, see the splash, accept, and are online in one click. \n2. Browser is redirected to the specified social-media URL. \n3. No certificate warnings or mixed-content errors appear. \n4. Source files and any instructions are delivered in a tidy folder.\n\nHTML, CSS, PHP (or lightweight Python) solutions are fine as long as they run on standard cPanel hosting.",
-  "budget": 250.0,
-  "budget_min": 20.0,
-  "currency": "GBP",
-  "posted_at": "2026-11-26T22:12:00+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "landing",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 7,
-   "summary_ru": "Клиент хочет превратить свой HTML-лендинг и страницу условий в рабочий External Captive Portal для UniFi: гость принимает условия одним кликом, получает доступ к сети и перенаправляется на страницу в соцсетях. Размещение нужно на cPanel с корректной работой с контроллером UniFi.",
-   "reply": "Your splash page and T&C need to become a working UniFi External Portal: guests tick the terms, get authorized by the controller and land on your chosen social page. I'd adapt the HTML to the required POST/GET flow and redirect handling, deploy it on cPanel over HTTPS to avoid certificate or mixed-content warnings, then test it against your current USG/UDM firmware. You'd get the source in an organized folder plus a setup guide with the exact portal URL, redirect URL and guest control settings. Timeline: about 3–4 days. Which UniFi controller model are you running, and is an SSL certificate already active on your cPanel domain?\n\nLive demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вашу страницу-заставку и условия нужно превратить в рабочий External Portal для UniFi: гость ставит галочку, контроллер его авторизует, и он попадает на нужную страницу в соцсетях. Я адаптирую HTML под требуемый обмен POST/GET и обработку редиректов, размещу на cPanel по HTTPS, чтобы не было предупреждений о сертификате и смешанного контента, а затем протестирую с вашей текущей прошивкой USG/UDM. Вы получите исходники в аккуратной папке и инструкцию с точными адресами портала и редиректа, а также настройками гостевого контроля. Срок: около 3–4 дней. Какая модель контроллера UniFi у вас используется и есть ли уже активный SSL-сертификат на домене cPanel?\n\nЖивые демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какая модель контроллера UniFi используется (Cloud Key, UDM, self-hosted)?",
-    "Есть ли уже активный SSL-сертификат на домене, привязанном к cPanel?"
-   ]
-  },
-  "found_at": "2026-11-26T22:22:36+00:00"
- },
- {
-  "id": "freelancer:40837709",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/embedded-systems/Industrial-Data-Diode-Development",
-  "title": "Industrial Data Diode Development",
-  "description": "Needed is a purpose-built data diode that can move live sensor information from operational technology (OT) networks to an IT-side monitoring zone without allowing a single bit of traffic back. The stream will carry data coming simultaneously from factory machines, power-water infrastructure, and building-automation sensors, so the solution has to tolerate mixed industrial protocols and a steady, continuous throughput. Some optical technology or another suitable suggested & approved by us may be used.\n\nCore expectations \n• One-way hardware or hardened appliance that physically enforces the TX-only path \n• Interface options for common field protocols (Ethernet/ip, Profinet-iso tcp, with future pluggable protocol modules anticipated) so we can integrate each equipment class easily \n• Configuration utilities or scripts to map multiple sensor, tags, channels, validate packet integrity, and log transfer status on the receive side \n• Latency low enough for near-real-time dashboards; no backchannel acknowledgments permitted \n• Complete build documentation (KiCad, MS Word): schematic, Gerber files, bill of materials, firmware or , enclosure layout, and an operator guide focusing on installation , user, maintenance editable manuals. A anti-tempering device for the enclosure will be included. 24VDC power in controlled environment.\nThe attachment provides a better visual picture of our needs.\nThe orange section of the attached presentation covers hardware.\nGreen section of the presentation covers OS agnostic software. Embedded webserver for status, diags, configuration desirable with secure log in.\nBlue section is not in your scope and will only be used for testing.\nInitial testing can be performed on a test system from you; final testing will be with our SCADA and PLC systems (blue section).\nAcceptance criteria :\nThe final unit must pass a loop-break test that proves zero reverse connectivity, successfully forward at least 10 Mbps of mixed sensor traffic for eight consecutive hours, and survive a 48-hour temperature-and-vibration soak aligned with standard industrial tolerances. Pentesting tools will be used & provided. Include a single HW unit for you & 1 for us during collateral testing. The unit you will use will be sent to us before the milestone 2 is released. \n\nPlease outline your proposed architecture, any previous experience with unidirectional gateways, technology used with justification or critical-infrastructure security.\nAny software tools used will be included in your bid & will become our sole property (with the rest of the solution) with no encumbrances or strings attached. Use of subscription services is discouraged.\nThe budget given is placeholder only, your bid must be final with amount & delivery time.\nNo upfront. A 1st milestone will be created after a acceptable remote demo is shown. 50% payment for milestone 1 after acceptable solution is delivered. 25% after job done. Final 25% payment will be after system delivery is with us for 2 months evaluation without any issues. Payment made only after all source code & support docs are delivered to us & approved for that milestone.\nRespond only after reading full JD. Submit questions, changes, ideas with 1st response only. No changes allowed to your response till after award acceptance. The person responding will be the person doing the job. Any submissions must be done after full testing by you. Include items not tested & known issues. Only 1 testing session will be done by us before a final test by our team. Do not use any AI or BOT assistance in your communications with us. Those will be treated as fake, go in your disfavor & action taken. Please save yours & our time - do not bid, if you do not like our terms.",
-  "budget": 1500.0,
-  "budget_min": 750.0,
-  "currency": "USD",
-  "posted_at": "2026-11-26T22:11:53+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "automation",
-   "score": 2,
-   "summary_ru": "Заказчик ищет аппаратный однонаправленный шлюз (data diode) для передачи данных с промышленных сетей OT в IT-зону без обратного трафика. Нужны схемотехника, Gerber-файлы, корпус, испытания на вибрацию и температуру, а также ПО для конфигурации и веб-интерфейса.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Рассматривает ли заказчик разработку только программной части (конфигурация, веб-интерфейс, протокольные модули) с готовым сторонним аппаратным шлюзом?",
-    "Какой объём опыта с промышленными протоколами (EtherNet/IP, PROFINET) и сертификацией аппаратуры ожидается от исполнителя?"
-   ]
-  },
-  "found_at": "2026-11-26T22:22:36+00:00"
- },
- {
-  "id": "freelancer:40837694",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/pattern-making/Medium-Soft-Leather-Weekend-Bag",
-  "title": "Medium Soft Leather Weekend Bag Design",
-  "description": "I'm looking for an experienced leather designer and craftsman to create a medium-sized, soft leather weekend travel bag. The bag will be primarily used for casual weekend trips.\n\nKey Requirements:\n- Designed for 2-3 day trips\n- High-quality, durable, and soft leather\n- Stylish and functional design\n- Comfortable carrying options (e.g., handles, shoulder strap)\n\nIdeal Skills and Experience:\n- Expertise in leather goods design and manufacturing\n- Strong portfolio of similar products\n- Attention to detail and craftsmanship\n- Ability to provide prototypes and samples\n\nPlease include your portfolio and relevant experience in your bids.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-11-26T22:03:23+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "mvp"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "mvp",
-   "score": 1,
-   "summary_ru": "Заказчик ищет кожевенного дизайнера и мастера для создания мягкой кожаной дорожной сумки среднего размера для коротких поездок. Это физическое изделие, а не разработка ПО.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли здесь какая-либо программная часть, например онлайн-конфигуратор или сайт для заказа сумок?"
-   ]
-  },
-  "found_at": "2026-11-26T22:22:36+00:00"
- },
- {
-  "id": "freelancer:40837676",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/ai-development/Development-Partner-Wanted-Build-Grow",
-  "title": "AI Development Partner Wanted – Build and Grow New AI Products Together",
-  "description": "AI Development Partner Wanted – Build and Grow New AI Products Together\n\nAbout Us\n\nWe're a growing AI startup called Algility, backed by a small but experienced engineering team of eight. We've already built and deployed production-ready AI models, and now we're looking to take the next step by developing a new range of AI products focused on data analysis, predictive analytics, and intelligent insights.\n\nWe're looking for a talented freelancer or small development team who shares our interest in AI and would be open to building something together.\n\nWhat We're Looking For\n\nThis isn't a typical client-and-freelancer arrangement. We'd like to find someone who is interested in becoming a genuine long-term partner.\n\nThe idea is to work together from the early planning stages, share ideas, decide what to build, and gradually turn those ideas into products that people actually want to use.\n\nOur engineering team already handles much of the core technical work, including:\n\nAI and machine learning research\n\nBackend development and API integration\n\nPython, PyTorch, and TensorFlow\n\nDocker and Kubernetes\n\nAWS and Google Cloud infrastructure\n\nWe're hoping to connect with someone who can bring additional strengths to the table. This could be experience in frontend development, UI/UX design, data science, business strategy, product development, marketing, or another area that could help us build and grow successful AI products.\n\nMost importantly, we're looking for someone who takes their work seriously, communicates openly, and has a track record of following through on commitments.\n\nHow We'd Work Together\n\nWe want to build this as a team, not simply assign tasks and exchange payments.\n\nWe would share ideas, discuss product opportunities, divide responsibilities based on each person's strengths, and work toward regular releases and improvements.\n\nOnce we find the right person, we'll sit down together and work out:\n\nThe first product idea and its overall direction.\n\nThe technical approach and development responsibilities.\n\nMVP features, milestones, and testing.\n\nHow ownership and responsibilities will be shared.\n\nProduct launch, marketing, pricing, and future growth.\n\nWe're open to discussing a fair ownership arrangement based on each partner's contribution and responsibilities.\n\nWho Would Be a Good Fit?\n\nSomeone who enjoys building new things, thinks beyond individual tasks, and is interested in being part of something that can grow over time.\n\nPrevious experience with AI products, SaaS platforms, data analytics, or software startups would be a plus, but we're also interested in people who bring valuable complementary skills and fresh ideas.\n\nLet's Talk\n\nYou don't need to prepare a lengthy proposal or a formal business presentation.\n\nJust tell us a little about yourself, what you've worked on, and what you think you could bring to a project like this.\n\nIf we feel there's a good fit, we can arrange a conversation, exchange ideas, and explore what we could build together.\n\nWe're not looking for a quick one-off project. We'd much rather find someone reliable who shares our vision and is interested in building a lasting partnership.\n\nLet's create something valuable together and share in what we build.",
-  "budget": 25.0,
-  "budget_min": 15.0,
-  "currency": "USD",
-  "posted_at": "2026-11-26T21:38:54+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "api_integration",
-   "saas",
-   "mvp"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "mvp",
-   "score": 2,
-   "summary_ru": "Стартап Algility ищет долгосрочного партнёра для совместной разработки новых AI-продуктов по анализу данных и прогнозной аналитике с возможной долей владения. Конкретного технического задания нет, бюджет указан 25 USD, и это скорее предложение о партнёрстве, а не проект на разработку.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": []
-  },
-  "found_at": "2026-11-26T22:22:36+00:00"
- },
- {
-  "id": "freelancer:40837663",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/website-development/WordPress-Clone-Visual-Refresh",
-  "title": "WordPress Clone & Visual Refresh",
-  "description": "I have an existing WordPress site and need it duplicated onto a new domain. Every page, post, product, plugin, theme setting and piece of content must carry over so the new installation works exactly like the original. \n\nOnce the clone is live, I’d like a light facelift: fresher colours, modern fonts and button styles, plus new high-quality hero images and banners on the homepage. No text or page structure changes—just a cleaner, more professional look.\n\nPlease manage the full migration (files, database, SSL, DNS if needed) and confirm that all plugins, contact forms, e-commerce functions and SEO settings perform exactly as before. The updated design should remain mobile-friendly and fast-loading.\n\nDeliverables \n• Fully functional clone on the new domain, served over HTTPS \n• Site-wide colour, font and button updates applied \n• Replaced homepage hero images and banners (images provided) \n• Post-launch testing report and admin credentials\n\nThe project is complete when the new site mirrors the original in content and functionality while showcasing the refreshed visuals.",
-  "budget": 30.0,
-  "budget_min": 8.0,
-  "currency": "EUR",
-  "posted_at": "2026-11-26T21:29:00+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop",
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "site_template",
-   "score": 3,
-   "summary_ru": "Нужно клонировать существующий сайт на WordPress на новый домен со всем контентом, плагинами и SEO-настройками, а затем обновить визуал: цвета, шрифты, стили кнопок и изображения главной страницы без изменения текста и структуры. Бюджет 30 EUR для такого объёма низкий.",
-   "reply": "You need your WordPress site cloned to a new domain with all pages, products, plugins, settings and SEO carried over, and then a visual refresh with new colours, fonts, button styles and homepage hero images, while the text and page structure stay the same. I would start with the migration (files, database, HTTPS, DNS), then check forms, e-commerce and SEO against the original. The styling would go into a child theme so it's easy to review and revert. The migration and testing should take about 2 days, and the design updates and image swap about 1–2 more. The scope looks larger than the budget, so I'd like to know which part is the priority. Could you share access to the current site and confirm whether the shop runs on WooCommerce?\n\nYou can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Нужно клонировать ваш сайт на WordPress на новый домен со всеми страницами, товарами, плагинами, настройками и SEO, а затем обновить визуал: новые цвета, шрифты, стили кнопок и изображения главной страницы, при этом текст и структура страниц остаются прежними. Я бы начал с миграции (файлы, база данных, HTTPS, DNS), затем проверил бы формы, e-commerce и SEO по сравнению с оригиналом. Стили я вынесу в дочернюю тему, чтобы их было легко проверить и откатить. Миграция и тестирование займут около 2 дней, обновление дизайна и замена изображений ещё 1–2 дня. Объём работ выглядит больше бюджета, поэтому хотелось бы понять, что для вас в приоритете. Можете предоставить доступ к текущему сайту и подтвердить, работает ли магазин на WooCommerce?\n\nЖивые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Можете ли вы предоставить доступ к текущему сайту и хостингу и подтвердить, работает ли магазин на WooCommerce?",
-    "Что важнее, если бюджет не покрывает всю работу: миграция на новый домен или визуальное обновление?"
-   ]
-  },
-  "found_at": "2026-11-26T22:22:36+00:00"
- },
- {
-  "id": "flru:5530696",
-  "source": "flru",
-  "url": "https://www.fl.ru/projects/5530696/telegram-bot-po-gadaniyam-s-platejkoy.html",
-  "title": "Телеграм бот по Гаданиям с платежкой",
-  "description": "Всем привет! Нужно создать бота по гаданиям таро на основе нейросети, прикрепить платежку юмани и добавить оплату за тг звезды, сделать возможность создавать рассылки. Сделать...",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "Thu, 26 Nov 2026 20:06:53 GMT",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "tg_bot"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "tg_bot",
-   "score": 7,
-   "summary_ru": "Нужно создать Telegram-бота для гаданий на таро с трактовками от нейросети и функцией рассылок. В описании также упоминаются оплата и доступ к платным функциям, но детали по ним в объявлении не раскрыты.",
-   "reply": "Правильно понимаю, что нужен Telegram-бот, который по запросу делает расклад таро с трактовкой от нейросети, и есть рассылки для пользователей. Я бы сделал бота на aiogram: сценарии раскладов, генерация трактовок через API языковой модели с промптами под таро, админка для рассылок с сегментацией и очередью отправки. Ориентировочно базовая версия с раскладами и рассылками займёт 2–3 недели, с ИИ-ассистентами в разработке это укладывается в сроки.\n\nУточните, пожалуйста: нейросеть должна быть готовой (через API) или нужна собственная модель с дообучением? И какие типы раскладов планируются, только карты или что-то ещё?\n\nПосмотреть живые демо моих работ можно здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Правильно понимаю, что нужен Telegram-бот, который по запросу делает расклад таро с трактовкой от нейросети, и есть рассылки для пользователей. Я бы сделал бота на aiogram: сценарии раскладов, генерация трактовок через API языковой модели с промптами под таро, админка для рассылок с сегментацией и очередью отправки. Ориентировочно базовая версия с раскладами и рассылками займёт 2–3 недели, с ИИ-ассистентами в разработке это укладывается в сроки.\n\nУточните, пожалуйста: нейросеть должна быть готовой (через API) или нужна собственная модель с дообучением? И какие типы раскладов планируются, только карты или что-то ещё?\n\nПосмотреть живые демо моих работ можно здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Нейросеть должна быть готовой (через API) или нужна собственная модель с дообучением?",
-    "Какие типы раскладов планируются: только карты таро или что-то ещё?",
-    "Какой объём рассылок ожидается и нужна ли сегментация аудитории?"
-   ]
-  },
-  "found_at": "2026-11-26T22:22:36+00:00"
- },
- {
-  "id": "flru:5530698",
-  "source": "flru",
-  "url": "https://www.fl.ru/projects/5530698/dorabotka-sayta-internet-magazina-na-webasyst--shop-script.html",
-  "title": "Доработка сайта интернет-магазина на WebAsyst + Shop-Script",
-  "description": "Условия заказа\n\nПривет! Нужно доработать лендинг, чтобы выросло количество заявок. Сейчас конверсия низкая: люди доходят до формы, но не отправляют.\n\nЧто надо сделать:...",
-  "budget": 10000.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "Thu, 26 Nov 2026 20:04:38 GMT",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "landing",
-   "shop",
-   "fixes"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "fixes",
-   "score": 4,
-   "summary_ru": "Нужно доработать существующий лендинг на WebAsyst + Shop-Script, чтобы повысить конверсию: посетители доходят до формы, но не отправляют её. Бюджет 10 000 ₽, описание обрезано, поэтому задачи пока не до конца ясны.",
-   "reply": "Судя по описанию, нужно поднять конверсию лендинга: люди доходят до формы, но не отправляют её. Обычно причина в самой форме: лишних полях, неясном призыве к действию, отсутствии доверия или ошибках на мобильных. Я бы начал с короткого аудита страницы и формы, затем внёс правки: упростил поля, сделал понятный текст на кнопке, проверил отправку и уведомления. Ориентировочно на аудит и доработку уйдёт 2–4 дня, точнее скажу после согласования объёма. Какой пункт из «Что надо сделать» самый важный и есть ли доступ к админке Shop-Script и аналитике?\n\nПримеры похожих работ с живыми демо смотрите в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Судя по описанию, нужно поднять конверсию лендинга: люди доходят до формы, но не отправляют её. Обычно причина в самой форме: лишних полях, неясном призыве к действию, отсутствии доверия или ошибках на мобильных. Я бы начал с короткого аудита страницы и формы, затем внёс правки: упростил поля, сделал понятный текст на кнопке, проверил отправку и уведомления. Ориентировочно на аудит и доработку уйдёт 2–4 дня, точнее скажу после согласования объёма. Какой пункт из «Что надо сделать» самый важный и есть ли доступ к админке Shop-Script и аналитике?\n\nПримеры похожих работ с живыми демо смотрите в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какой пункт из «Что надо сделать» самый важный и что именно сейчас мешает отправке формы?",
-    "Есть ли доступ к админке Shop-Script и к аналитике (например, Метрика), чтобы увидеть, на каком шаге пользователи уходят?",
-    "Нужно ли сохранить текущий дизайн или можно вносить правки в вёрстку и структуру страницы?"
    ]
   },
   "found_at": "2026-11-26T22:22:36+00:00"
