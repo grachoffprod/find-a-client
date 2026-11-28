@@ -1,5 +1,182 @@
 [
  {
+  "id": "freelancer:40840648",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/ai-audio-to-audio/Tool-for-Live-Action-Short",
+  "title": "AI Tool for Live-Action Short Films",
+  "description": "I want to turn a finished script into a complete, story-based short film at the click of a button. The tool you build should accept my dialogue and scene descriptions, then automatically generate realistic live-action visuals, layer in suitable voices, music, and sound effects, and finally render a ready-to-share video file.\n\nKey expectations \n• Realistic live-action look—not cartoon or stylised fantasy \n• AI handles visual synthesis and all audio elements; I’ll supply the story itself \n• Smooth, automated pipeline I can trigger with a simple prompt or file upload\n\nIf you prefer Python, Node, or another stack, that’s fine as long as the final solution is well-documented and runs on readily available GPUs or a cloud service. Feel free to leverage tools such as Stable Diffusion, Runway, Pika, ElevenLabs, or custom models—whatever achieves credible live-action results and clear, high-quality sound.\n\nDeliverables \n1. Working prototype (CLI, web app, or notebook) that ingests a script and outputs a finished video \n2. Source code with setup instructions \n3. A sample film produced by the system to demonstrate quality \n\nI’m happy to iterate on creative and technical details, but the core goal is a single-step experience that transforms my script into a polished, realistic short film complete with voices, music, and effects.",
+  "budget": 3000.0,
+  "budget_min": 1500.0,
+  "currency": "USD",
+  "posted_at": "2026-11-28T22:23:16+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "saas",
+   "mvp"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "mvp",
+   "score": 4,
+   "summary_ru": "Заказчик хочет получить прототип инструмента, который превращает готовый сценарий в короткий игровой фильм: генерирует реалистичное видео, озвучку, музыку и звуковые эффекты и выдаёт готовый файл одним действием. Бюджет 3000 USD, но объём работ очень большой, а требования к качеству видео могут оказаться сложными.",
+   "reply": "You want a pipeline that takes a finished script and outputs a complete live-action short with voices, music and effects, triggered in a single step. I would build it as a prototype: a parser that splits the dialogue and scene descriptions into shots, a video generation step through a model API (Runway or Pika, or a self-hosted Stable Video Diffusion if you need more control), ElevenLabs for voices, a music and SFX layer, and an ffmpeg render stage. All of it would sit behind a simple web UI or CLI with setup docs. Keeping characters and locations consistent across shots is the hardest part, so I would test that on one scene before building the full chain. Estimated timeline: 3–4 weeks for a working prototype, with the sample film as a separate milestone. You can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен конвейер, который берёт готовый сценарий и за один шаг выдаёт законченный игровой короткометражный фильм с озвучкой, музыкой и звуковыми эффектами. Я бы сделал прототип: парсер, который разбивает диалоги и описания сцен на шоты, этап генерации видео через API моделей (Runway или Pika, либо self-hosted Stable Video Diffusion, если нужен больший контроль), ElevenLabs для голосов, слой музыки и SFX и рендер через ffmpeg. Всё это будет работать через простой веб-интерфейс или CLI с документацией по установке. Самая сложная задача — сохранить персонажей и локации одинаковыми между шотами, поэтому сначала я бы проверил это на одной сцене, а потом собрал полную цепочку. Ориентировочный срок: 3–4 недели на рабочий прототип, пример фильма — отдельным этапом. Живые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nЯков",
+   "questions": [
+    "Какой хронометраж примера фильма вам нужен (например, 1–3 минуты) и сколько сцен в типичном сценарии?",
+    "Есть ли предпочтительные инструменты генерации видео (Runway, Pika, Stable Diffusion) или можно выбрать сам, учитывая стоимость API?"
+   ]
+  },
+  "found_at": "2026-11-28T22:27:40+00:00"
+ },
+ {
+  "id": "freelancer:40840645",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/python/Erase-Watermarks-for-Publication",
+  "title": "Erase AI Watermarks for Publication",
+  "description": "I have a collection of images and accompanying passages that still carry tell-tale AI watermarks, both visual and textual. The material comes from an external source and I need it cleaned up so I can confidently include it in a forthcoming book.\n\nYour task is to remove every AI-generated stamp, signature, hash string or embedded marker—whether it sits in the corner of a JPEG, hides in metadata, or appears as repeating phrases inside the text—while preserving the original look, resolution and stylistic intent. You are free to use the most effective methods: content-aware fill in Photoshop, inpainting in Stable Diffusion, invisible watermark detectors, custom Python scripts or any other proven technique.\n\nAcceptance criteria\n• Images are delivered in the same dimensions and format, free of visible or invisible AI watermarks. \n• Text passages return as clean, fluent prose with no leftover watermark phrases or artefacts, matched to the original formatting. \n• All cleaned assets pass common watermark-detection tools and a manual review.\n\nPlease outline briefly how you would approach both image and text cleaning and provide a small sample of comparable work if possible.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-11-28T22:19:52+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "automation",
+   "score": 1,
+   "summary_ru": "Заказчик хочет удалить метки ИИ-генерации (водяные знаки, метаданные, фразы в тексте) из изображений и текстов, чтобы выдать их за созданные человеком и пройти детекторы для публикации в книге. Это обход систем происхождения контента, поэтому проект не подходит.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": []
+  },
+  "found_at": "2026-11-28T22:27:40+00:00"
+ },
+ {
+  "id": "freelancer:40840608",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/android/Local-Service-Booking-App-Development-40840608",
+  "title": "Local Service Booking App Development - 28/11/2026 16:31 EST",
+  "description": "I’m building a mobile app that lets users quickly find and book trusted local providers. The first vertical I want live is data-recovery specialists who can rescue files from damaged USB drives, hard disks, and other failed storage media. Users should be able to browse nearby technicians, read reviews, view pricing, and lock in an appointment without leaving the app.\n\nHere’s the workflow I have in mind:\n• Geo-location surfaces providers within a chosen radius. \n• In-app chat and push notifications streamline pre-booking questions. \n• Simple booking flow captures preferred time, device type, and problem description, then confirms the slot with up-front pricing. \n• A lightweight dashboard lets providers manage availability and mark jobs complete so customers receive status updates in real time.\n\nCore deliverables:\n• iOS and Android builds (React Native or Flutter are both fine). \n• Basic admin panel (web-based) for provider onboarding and job tracking. \n• Secure payment integration (Stripe preferred). \n• Database schema that cleanly separates service categories so I can expand later into home repair, beauty, tutoring, and other verticals.\n\nAcceptance criteria: an end-to-end demo on TestFlight and an Android test track showing a successful booking from user selection to provider confirmation and Stripe test payment.\n\nIf this scope is clear and you’ve shipped similar service-booking apps before, let’s talk timelines and milestones.",
+  "budget": 50.0,
+  "budget_min": 50.0,
+  "currency": "USD",
+  "posted_at": "2026-11-28T21:44:05+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "crm",
+   "booking",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "booking",
+   "score": 3,
+   "summary_ru": "Заказчик хочет мобильное приложение для поиска и бронирования мастеров по восстановлению данных рядом с пользователем: геопоиск, чат, онлайн-запись с ценой, панель для провайдеров, сборки для iOS и Android и веб-админка. Объём большой, а бюджет всего 50 USD.",
+   "reply": "You're building a booking app for data-recovery technicians: geo-search, in-app chat, a booking flow with upfront pricing, a provider dashboard, iOS and Android builds, and a web admin. That's a lot of scope for 50 USD, so I'd suggest starting with a focused MVP: one vertical, the booking flow end to end, and a basic admin panel. The rest can follow as separate milestones. I work with a modern stack and AI-assisted development, so I can get a TestFlight and Android test track build running quickly once the scope is locked. My rough estimate is about a week for the MVP core and one to two more weeks for the mobile builds and demo.\n\nWhich features must be in the first demo? Is the 50 USD budget for the MVP only or for the full scope?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы создаёте приложение для записи к специалистам по восстановлению данных: геопоиск, чат внутри приложения, запись с предварительной ценой, панель для исполнителей, сборки для iOS и Android и веб-админка. Для 50 USD это большой объём, поэтому я бы начал с сфокусированного MVP: одна категория услуг, сквозной сценарий записи и простая админ-панель. Остальное можно добавить отдельными этапами. Я работаю на современном стеке с использованием ИИ-ассистентов в разработке, поэтому после фиксации объёма смогу быстро поднять сборку для TestFlight и тестовый трек Android. Моя примерная оценка: около недели на ядро MVP и ещё одна-две недели на мобильные сборки и демо.\n\nКакие функции обязательны для первого демо? Бюджет 50 USD предназначен только для MVP или для всего объёма?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какие функции обязательны для первого демо: геопоиск, чат, запись или панель провайдера?",
+    "Бюджет 50 USD относится только к MVP или ко всему объёму работ?"
+   ]
+  },
+  "found_at": "2026-11-28T22:27:40+00:00"
+ },
+ {
+  "id": "freelancer:40840609",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/google-sheets/Pesquisa-Dados-Empresas-BIZ",
+  "title": "Pesquisa de Dados de Empresas no BIZ",
+  "description": "Preciso de um freelancer para pesquisar empresas na plataforma BIZ. Os dados devem ser coletados com precisão e organizados em uma planilha do Excel ou Google Sheets. \n\nRequisitos: \n- Nome da empresa, site e contatos \n- Coletar e organizar e-mail, telefone e WhatsApp \n- Formato final em Excel ou Google Sheets \n\nHabilidades Ideais: \n- Proficiência em Excel e Google Sheets \n- Atenção aos detalhes e precisão \n- Experiência em pesquisa de dados",
+  "budget": 30.0,
+  "budget_min": 10.0,
+  "currency": "USD",
+  "posted_at": "2026-11-28T21:34:46+00:00",
+  "lang": "pt",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "automation",
+   "score": 2,
+   "summary_ru": "Клиент ищет исполнителя, который вручную соберёт контакты компаний (название, сайт, e-mail, телефон, WhatsApp) с платформы BIZ и оформит их в Excel или Google Sheets. Это ручной сбор данных, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": []
+  },
+  "found_at": "2026-11-28T22:27:40+00:00"
+ },
+ {
+  "id": "freelancer:40840606",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/embedded-systems/ESP-Industrial-PCB-Design-Validation-40840606",
+  "title": "ESP32 Industrial PCB Design & Validation",
+  "description": "4-Layer ESP32 Hardware completion & Thermal Simulation (Current: 80% Schematic) ===================================== This is not a simple project it requires high level of expertise ================================ PROJECT BUDGET & BIDDING TERMS: • Budget: Strict Fixed Price between $50.00 USD and $75.00 USD. • Selection Criteria: The best, most technically sound proposal strictly within this budget range ($50 - $75) will be awarded immediately. • NDA Required: A signed NDA is mandatory prior to releasing existing KiCad schematic source files. • Notice: Bids exceeding $75 or generic placeholder bids will be ignored automatically. • Anti-Spam Check: Start your proposal with the exact passphrase: \"TITAN-VALIDATED\". ===================================================================== ### Project Overview: We are seeking a Senior Hardware / Embedded Electronics Engineer to perform an end-to-end design audit, simulation, schematic completion, 4-layer PCB layout, and thermal/reliability validation for an industrial-grade ESP32 controller board. Schematic is currently ~85% complete in KiCad. --- ### Appendix A: Scope of Work and Deliverables #### Milestone 1: Schematic Audit, Peripheral Integration & Electrical Simulation ##### A. Scope of Work (Milestone 1) 1. **Circuit Simulation & Power Integrity (PI/PDN):** - Full audit of current KiCad schematic; fix industrial design flaws. - Simulate and validate critical sub-circuits, transient behavior, and PDN stability in Siemens HyperLynx / LTspice before routing. - PDN/PI analysis: Optimize plane impedance, decoupling capacitor selection/placement, voltage stability, and noise suppression across all rails. - Startup and transient load noise analysis. 2. **Schematic Review & Hardware Integration:** - **BOM Optimization:** Replace high-cost, long lead-time, single-source, or NRND/EOL parts with active, reliable, dual-sourced alternatives (DigiKey/Mouser/LCSC) without compromising performance. - **MCU & Module Interfacing:** - Route 2 spare HLK GPIOs to ESP32 EN & GPIO0; connect HLK UART to ESP32 UART0 (shared GND) for boot mode control/reflashing via HLK (verify pull-ups/debounce prevent accidental bootloader entry on HLK reboot). - Route HLK USB lines to add a MicroSD card slot. - Add 1x PoE RJ45 connector & 12V output DC barrel jack. - Add 1x RS485 connector using THVD1400D transceiver. - Add ES7210 (4-ch differential ADC) for 2x differential analog MIC inputs. - Add 2x MAX98357A (mono I2S Class-D amps on shared I2S bus, split via SD_MODE) for 2x Class-D BTL speaker outputs (verify zero pin conflicts with strapping, flash, or RS485). - **Added I/O & Connectors:** - 1x Illuminated ON/OFF Switch Connector (JST): Low-side N-Channel MOSFET for LED, hardware RC debounce (10kΩ pull-up + 100nF cap), TVS ESD clamping diode. - 4x Dry-Contact Sensor Connectors (2-Pin JST): Hardware RC debounce (10kΩ + 100nF) + bidirectional TVS ESD diodes on each. - 2x Active Sensor Connectors (3-Pin JST: VCC, GND, SIG): Resettable PTC Polyfuse on VCC, 100nF decoupling, TVS ESD diode on signal. - **COTS Peripherals Specification (Dedicated BOM Section):** - Select and specify manufacturer MPNs, datasheets, sourcing links, and mating pre-crimped JST harnesses for: (1) 2x IP65/IP67 enclosed cavity speakers (8Ω 2W) (2) 2x IP67 waterproof analog ECM mic capsules (silicone boots + hydrophobic membrane) (3) 1x IP65/IP67 illuminated metal momentary/latching pushbutton (O-ring sealed) (4) 4x IP67 waterproof door reed switches (5) 2x outdoor weather-sealed active motion sensors (PIR / 24GHz mmWave radar 0-1m). - **Hardware Design Constraints:** - Polarized/keyed connectors (JST-XH 2.54mm or JST-PH 2.0mm) with clear Pin 1 silk screen. - TVS diodes placed immediately adjacent to connector pins ahead of MCU tracks. - **Power Architecture & Sequencing:** - 12V, 5V, and 3.3V rails must fully stabilize before ESP32 EN/Reset is pulled high (brownout prevention). - TPS e-fuse & buck stages: Soft-start and inrush current limiting under high capacitive loads. - Connect TPS PG pin to buck converter EN pins and to ESP32 GPIO. - Verify resistor divider on TPS EN line (UVLO protection, max 7V rating). - Connect TPS LDSTRT to ESP32 GPIO via timer logic for startup handshake. - Connect PG pin of each buck converter to separate ESP32 GPIOs; TPS IMON to ADC-capable GPIO. 3. **Safety & Isolation:** - Establish galvanic isolation strategy, defining creepage and clearance rules between high-power AC/DC tracks and low-voltage logic/RF sections. ##### B. Milestone 1 Deliverables - Fully organized, unencrypted KiCad schematic source files and custom project libraries (symbols/footprints). - Preliminary Production BOM & External COTS Build BOM (Excel/CSV with MPNs, lifecycle status, sourcing links). - ERC Report (zero critical violations). - Native simulation files (.hyp, .asc, or LTspice profile files) and exported waveform/impedance reports. - Preliminary Isolation & Safety Design Note (creepage/clearance). --- #### Milestone 2: 4-Layer PCB Layout, Thermal/Reliability Simulation & Production Package ##### A. Scope of Work (Milestone 2) 1. **PCB Design & Layout (4-Layer):** - Industrial DFM/DFA compliant layout. - Dedicated AGND and DGND separation for ES7210 and MAX98357A, tied at a single star-ground point to eliminate audio hum and switching noise. - Strict galvanic isolation and clearance between high-power tracks and low-voltage logic/RF. - Full compliance with Espressif hardware design guidelines for ESP32 module placement and RF keepout. 2. **Thermal & Reliability Simulation:** - Full FEA/CFD Thermal Simulation (ANSYS Icepak or Siemens Simcenter Flotherm) under continuous 24/7 load across -10°C to +65°C ambient. - Reliability assessment for up to 95% RH humidity and component derating (capacitors ≥105°C, voltage derated by 20-30%) proving 5+ years operational lifetime (Arrhenius / IPC-9592 standards). - Identify hotspots (HLK module, power stages) and apply mitigations (thermal vias, copper pours). 3. **Testing, Programming & Manufacturing Prep:** - Dedicated ICT test points for 3.3V, 12V, GND, and critical signals. - Flashing interface with auto-reset circuit for ESP32. - DFM/DFA checks and panelization support. - Post-manufacturing bring-up support for design-related flaws. ##### B. Milestone 2 Deliverables - Native KiCad PCB layout and schematic files. - PCB Stackup Definition (layer count, copper weight, dielectric specs). - HyperLynx DRC / EMI DRC Report (zero critical errors). - Thermal Simulation Package: Native source files (ANSYS Icepak / Flotherm), high-res simulation video demo, and detailed PDF report with 3D thermal heat maps. - Reliability Package: Component Derating & 5-Year Lifetime Estimation Report. - 3D STEP Assembly Model (.step). - Manufacturing Package: Gerbers (RS-274X/X2), NC Drill, ODB++ or IPC-2581, IPC-D-356 Netlist, Final Verified Netlist, Centroid (Pick & Place), Assembly Drawings (PDF), Fabrication Notes & Specs Sheet (ENIG, copper weights, IPC class). - Solder Paste (Stencil) Files (Top/Bottom). - Production BOM (including 2x KH-FPC2.4G-1.13IPEX-240 Antennas & secondary alternates). - Manufacturing Readiness Reports (DFM/DFA) & Signed Manufacturing Release Checklist. - Test Strategy & Bring-up Package: Test points map, power-up checklist, flashing guide, and Hardware-to-Software GPIO Mapping Sheet. - Panelization Support: Panelized Gerber layout with fiducials and break-away tabs. - Technical Documentation: Creepage/Clearance Isolation Note, Design Revision Log, Controlled Impedance & SI Report (HyperLynx SI / Z-Planner: 90Ω USB, 100Ω RS485/HUB75, 50Ω RF), and Engineering Calculation Package. Note: We require an NDA",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "USD",
+  "posted_at": "2026-11-28T21:31:39+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "api_integration",
+   "score": 1,
+   "summary_ru": "Заказчик ищет инженера-схемотехника для доработки и разводки 4-слойной печатной платы на ESP32 (аудит KiCad-схемы, PDN-анализ, подбор COTS-компонентов, термосимуляция) с фиксированным бюджетом $50–75 и требованием NDA. Это аппаратная электроника, а не разработка ПО, и бюджет несопоставим с объёмом работ.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Вы ожидаете только схемотехнический аудит и симуляцию или полную разводку 4-слойной платы и термоанализ? Бюджет $50–75 покрывает только часть работ.",
+    "Есть ли у вас опыт или планы по программной части (прошивка ESP32, интеграции), или проект полностью аппаратный?"
+   ]
+  },
+  "found_at": "2026-11-28T22:27:40+00:00"
+ },
+ {
+  "id": "flru:5530886",
+  "source": "flru",
+  "url": "https://www.fl.ru/projects/5530886/kontekst-po-saytu-parfyumerii.html",
+  "title": "Контекст по сайту парфюмерии",
+  "description": "Ищу специалиста, который сможет профессионально настроить и вести контекстную рекламу для интернет-магазина парфюмерии.\n\nВажно:\n\nРеальный опыт работы с интернет-магазинами...",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "Sat, 28 Nov 2026 22:06:56 GMT",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "shop"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "shop",
+   "score": 1,
+   "summary_ru": "Нужен специалист по контекстной рекламе для интернет-магазина парфюмерии: настройка и ведение кампаний. Это маркетинговая услуга, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Какие рекламные системы нужны (Яндекс Директ, Google Ads или другие)?",
+    "Есть ли уже сайт магазина и подключённая аналитика?"
+   ]
+  },
+  "found_at": "2026-11-28T22:27:40+00:00"
+ },
+ {
   "id": "freelancer:40840605",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/php/Secure-iOS-Fintech-Incident-Command",
@@ -14975,188 +15152,5 @@
    ]
   },
   "found_at": "2026-11-27T00:15:21+00:00"
- },
- {
-  "id": "freelancer:40837767",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/ai-chatbot/Telegram-FAQ-Chatbot",
-  "title": "AI Telegram FAQ Chatbot",
-  "description": "I need a Telegram chatbot that can field everyday customer questions by pulling answers directly from the PDFs and guides I’ll supply. The workflow is simple: when a user types a question, the bot searches those documents, returns a clear answer, and—if the answer genuinely isn’t there—tells the user it does not know. No hand-off to humans, no ticket creation, just an honest “I’m not sure” when the material is missing.\n\nHere’s what matters to me:\n\n• The knowledge base must be built from the documents I provide, so I can replace or add files later without rewriting code. \n• Response time should feel instant for the user; caching or a lightweight vector store is welcome. \n• The bot must run inside Telegram using the standard Bot API, preferably written in Python with libraries such as python-telegram-bot, LangChain, or similar LLM frameworks—open to your expert suggestion. \n• All answers should be returned in plain text; no rich media needed. \n• You’ll deliver the fully commented source code, a short read-me for deployment, and a brief video or screenshots showing the bot in action so I know it matches the spec.\n\nIf this sounds straightforward to you, let me know how you plan to connect the PDFs, which model you’d choose, and roughly how long you’ll need.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-11-26T23:14:35+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "tg_bot",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "tg_bot",
-   "score": 8,
-   "summary_ru": "Нужен Telegram-бот на Python, который отвечает на частые вопросы клиентов, используя только загруженные PDF и гайды. Если ответа в документах нет, бот честно сообщает, что не знает. База знаний должна обновляться без переписывания кода.",
-   "reply": "You want a Telegram bot that answers customer questions strictly from your own PDFs and guides, and says it doesn't know when the answer isn't there. I'd build it in Python with python-telegram-bot and LangChain: split the documents into chunks, store embeddings in a lightweight vector store like FAISS or Chroma, and have the bot retrieve the best matching passages and answer only from them. Adding or replacing files would mean re-running an ingestion script, with no code changes. Replies stay plain text, and a short cache keeps response times fast. I use modern tooling and AI assistants in development, so I can deliver a working version with commented code, a deployment README, and a demo video in about 5–7 days. Two questions: roughly how many files and pages will be in the knowledge base, and do you have a preferred LLM provider, or should I choose based on cost?\n\nSee live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен Telegram-бот, который отвечает на вопросы клиентов строго по вашим PDF и гайдам и честно говорит, что не знает, если ответа в документах нет. Я бы сделал его на Python с python-telegram-bot и LangChain: разбил бы документы на фрагменты, сохранил эмбеддинги в лёгком векторном хранилище вроде FAISS или Chroma, и бот находил бы наиболее подходящие фрагменты и отвечал только на их основе. Добавление или замена файлов потребовали бы только повторного запуска скрипта индексации, без изменений в коде. Ответы остаются простым текстом, а короткий кэш ускоряет ответы. Я использую современные инструменты и ИИ-ассистенты в разработке, поэтому могу сдать рабочую версию с комментированным кодом, README для деплоя и видео-демо примерно за 5–7 дней. Два вопроса: примерно сколько файлов и страниц будет в базе знаний, и есть ли предпочтение по LLM-провайдеру или выбрать по стоимости?\n\nПосмотреть живые демо можно в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Сколько примерно файлов и страниц будет в базе знаний?",
-    "Есть ли предпочтение по LLM-провайдеру или выбрать исходя из стоимости?",
-    "Нужно ли поддерживать несколько языков в вопросах и ответах?"
-   ]
-  },
-  "found_at": "2026-11-26T23:19:20+00:00"
- },
- {
-  "id": "freelancer:40837754",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/embedded-systems/Finish-working-handheld-spirometer",
-  "title": "Finish a working handheld spirometer prototype (ESP32 + ultrasonic flow): Rev B PCB, firmware, 3 tested units",
-  "description": "We are MSTFA Industries, a Houston medical device startup. We have a handheld spirometer (lung function tester) that is designed, assembled and partly debugged, but it has not taken a flow measurement yet. We need an experienced embedded hardware engineer to take it from here to 3 working, bench-tested units and a complete file package we can hand to a board house. Speed matters more than polish: a better v2 comes later, and the right person is likely to get that work too.\n\nWHAT EXISTS (full files shared after NDA)\n- Small double-sided custom board: ESP32-S3, TI TDC1000 ultrasonic front end + TDC7200 time-to-digital converter, two 40 kHz ultrasonic transducers, OLED, Li-ion charging\n- A pin-by-pin audit found 8 known faults, all in digital control pins or clock choice. The analog receive chain checked correct. TDC1000 SPI communication is verified.\n- MicroPython firmware drivers for both TI chips, flow math, display and Bluetooth (not yet run end to end)\n- 3D-printed flow tube and enclosure (CAD available)\n- A designed backup path using a Sensirion SDP810 differential pressure sensor on the existing I2C port\n\nWHAT WE NEED, BY MILESTONE (fixed price per milestone, paid through platform escrow)\n\nM1. Review and plan (about 1 week)\nReview the files, confirm the fault list, and recommend the fastest reliable path: fix the TI ultrasonic path, switch to a dedicated ultrasonic flow chip, or ship v1 on the pressure sensor. Deliver a written plan with a firm price and dates for M2 to M4.\n\nM2. Rev B hardware\nSchematic and PCB with all faults fixed. Add a temperature/humidity/pressure sensor (for example a BME280) for body-temperature correction. Run design-rule and assembly checks for JLCPCB. Deliver Gerbers, BOM with LCSC/DigiKey part numbers, pick-and-place file, and editable source files. We review before ordering, and we pay for fabrication and parts directly.\n\nM3. Firmware and bring-up\nOn the Rev B boards: flow (L/s) and volume (L) sampled at 100 Hz or faster; FEV1, FVC, FEV1/FVC and PEF from a forced exhalation; body-temperature correction; a calibration routine; results on the OLED and over Bluetooth or serial. Source code in our Git repo with build instructions. MicroPython or C/C++ is fine, but justify a switch.\n\nM4. Integration, testing and hand-off\n3 complete working units in the printed tube and enclosure (update the CAD if needed; deliver STEP + STL). A bench report using a 3-liter calibration syringe: at least 3 speeds x 5 strokes, volume error for every stroke, and zero-flow drift over 10 minutes. Raw data included. Hand-off pack: assembly instructions, test procedure, known-issues list, all source files.\n\nAccuracy: report the real numbers. Our long-term target is the ATS standard (within 2.5% or 0.050 L), but this phase is about a working, measured prototype, not clinical accuracy.\n\nYOU HAVE\n- Shipped at least one ultrasonic time-of-flight, flow or precision timing product (TDC1000/TDC7200, MSP430FR604x, TDC-GP30 or similar)\n- Mixed-signal PCB design experience (EasyEDA, KiCad or Altium)\n- ESP32 firmware experience\n- An oscilloscope and bench supply, and you can receive hardware by mail (US-based preferred)\n- Bonus: medical devices, spirometry, or Sensirion pressure sensors\n\nTERMS\n- Budget: up to $5,000 total, fixed price by milestone. Quote each milestone separately.\n- Target: about 6 to 8 weeks end to end.\n- NDA and IP assignment signed before any files are shared. All work is work-for-hire and belongs to MSTFA on payment.\n- All payments go through the platform's escrow, milestone by milestone. No upfront payments and no payments outside the platform.\n- Weekly 20-minute video check-in.\n\nTO APPLY, answer these (start your proposal with the word \"spirometer\"):\n1. Describe one ultrasonic or flow sensing product you built: which chip, and what accuracy you reached.\n2. A TDC7200 returns 0xFF on every register. What do you check first?\n3. What is the fastest path from today to a first verified volume reading, and how many days would it take you?\n4. Your price and timeline for each milestone.\n5. What bench equipment do you have?",
-  "budget": 1000.0,
-  "budget_min": 50.0,
-  "currency": "USD",
-  "posted_at": "2026-11-26T23:00:41+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration",
-   "mvp"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "mvp",
-   "score": 2,
-   "summary_ru": "Заказчик (стартап из Хьюстона) просит довести до рабочего состояния прототип портативного спирометра на ESP32 с ультразвуковым датчиком потока: разработать Rev B печатной платы, прошивку и протестировать 3 устройства. Основная часть работы — аппаратная разработка PCB и bring-up с осциллографом, что выходит за рамки наших услуг и требует опыта, которого нет в профиле.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли заказчику только прошивка и интеграция (ESP32, Bluetooth, вывод на OLED), или разработка и ревизия самой платы тоже входит в объём?",
-    "Готовы ли они рассмотреть вариант v1 на датчике Sensirion SDP810, если ультразвуковой тракт TI потребует слишком много аппаратной работы?"
-   ]
-  },
-  "found_at": "2026-11-26T23:19:20+00:00"
- },
- {
-  "id": "freelancer:40837747",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/php/Custom-OBS-Livestream-Setup",
-  "title": "Custom OBS Livestream Setup -",
-  "description": "I’d like a single, polished OBS Studio scene collection that I can open, hit “Go Live,” and immediately stream to YouTube. All visual and audio assets will be supplied by me; your job is to wire everything together so it runs smoothly and looks professional.\n\nHere is exactly what I need you to build inside OBS:\n\n• A browser-source window that pulls a live stock chart from the website URL I’ll share. \n• An animated dancing girl overlay (I’ll send the file in the highest-quality format available—GIF, MP4 or MOV). \n• A music playlist that plays my desktop tracks in random order throughout the stream. \n• Two small, looping animated “music box” graphics placed where they complement the layout. \n• My custom background image as the base layer.\n-An Animated Logo\n-Displaying x tweets from 2 selected accounts in the right bottom corner\n\nDeliverables and sign-off criteria \n1. Setup on my streaming server\n2. Clear instructions—or a quick screenshare session—so I can swap out assets later if needed. \n3. A brief test session proving the YouTube integration (chart, leaderboard, and donation alert) works live.\n\nIf you’re comfortable using browser sources, media sources, filters, and typical OBS plug-ins for alerts, this should be straightforward. Previous freelancers struggled to stitch the elements together cleanly, so I’m counting on solid OBS expertise and attention to detail.",
-  "budget": 50.0,
-  "budget_min": 20.0,
-  "currency": "USD",
-  "posted_at": "2026-11-26T22:53:58+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "api_integration",
-   "score": 2,
-   "summary_ru": "Заказчик хочет готовую коллекцию сцен OBS Studio для стрима на YouTube: браузерный источник с биржевым графиком, анимированные оверлеи, плейлист, логотип и вывод твитов из двух аккаунтов, плюс настройка на сервере и тестовый эфир. По сути это настройка готового ПО из его ассетов, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли кастомная разработка, например собственный виджет для твитов или алертов, или достаточно настроить стандартные плагины OBS?",
-    "На каком сервере будет работать стрим и какие у него характеристики и ОС?"
-   ]
-  },
-  "found_at": "2026-11-26T23:19:20+00:00"
- },
- {
-  "id": "freelancer:40837737",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/php/Telegram-Bot-Development-with-Python",
-  "title": "Telegram Bot Development with Python -",
-  "description": "I'm seeking an experienced Python developer to create a Telegram bot for me. The bot should be built using the Telegram Bot API and designed to simulate widget requests.\n\nKey Requirements:\n- Strong Python programming skills\n- Extensive experience with the Telegram Bot API\n- Previous work simulating user interactions or widget requests would be a plus\n- Ability to deliver a bot that does not require user authentication\n\nPlease note that the primary function of the bot has not been specified yet. Therefore, flexibility and experience in building adaptable bots will be a significant advantage.",
-  "budget": 150.0,
-  "budget_min": 50.0,
-  "currency": "USD",
-  "posted_at": "2026-11-26T22:43:27+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "tg_bot",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "tg_bot",
-   "score": 4,
-   "summary_ru": "Заказчик ищет Python-разработчика для Telegram-бота на Bot API, который имитирует запросы виджета и работает без авторизации пользователей. Основная функция бота ещё не определена, бюджет 150 USD.",
-   "reply": "You need a Python bot on the Telegram Bot API that imitates widget requests, works without user login, and whose core function is still open. I'd start by pinning down exactly what the bot should do, then build a modular aiogram-based skeleton so the main logic can be swapped in once it's defined. Expect a first working version about a week after the scope is agreed, plus a few days for testing and fixes. Could you tell me exactly which widget requests need to be simulated, and whether you'll need commands, inline buttons, or an admin panel later on? Live demos of my work are at https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен Python-бот на Telegram Bot API, который имитирует запросы виджета, работает без авторизации пользователей, а его основная функция пока не определена. Я бы сначала уточнил, что именно должен делать бот, а затем собрал модульный каркас на aiogram, чтобы основную логику можно было подключить после согласования. Первую рабочую версию ожидаю примерно через неделю после согласования задачи, плюс несколько дней на тесты и доработки. Подскажите, какие именно запросы виджета нужно имитировать и понадобятся ли потом команды, inline-кнопки или админ-панель? Живые демо моих работ: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какие именно запросы виджета нужно имитировать и с какой целью?",
-    "Понадобятся ли в будущем команды, inline-кнопки или админ-панель?"
-   ]
-  },
-  "found_at": "2026-11-26T23:19:20+00:00"
- },
- {
-  "id": "freelancer:40837730",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/customer-support/Argentina-English-Support-Sales",
-  "title": "Argentina English Support & Sales -- 2",
-  "description": "I’m expanding my customer-facing team and want colleagues who already live in Argentina to take care of our English-speaking customers. Your day will revolve around answering questions, guiding prospects through the buying process, and making sure every interaction ends with a satisfied, loyal customer.\n\nYou’ll be handling customer support and sales activities in English. Most conversations arrive through the usual channels—phone, email, live chat, and occasionally social media—so you should feel comfortable switching between them as needed. A friendly tone, clear written English, and the confidence to nudge a prospect toward purchase are essential.\n\nDeliverables I’ll rely on:\n• Prompt, accurate replies to incoming enquiries \n• Thoughtful follow-ups that convert interested leads into paying customers \n• Clean, up-to-date notes in our CRM so the rest of the team stays in the loop \n\nIf you’re based in Argentina, speak fluent English, and enjoy the mix of support and sales, let’s talk.",
-  "budget": 25.0,
-  "budget_min": 15.0,
-  "currency": "USD",
-  "posted_at": "2026-11-26T22:36:12+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "crm"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "crm",
-   "score": 1,
-   "summary_ru": "Заказчик ищет сотрудника в Аргентине для поддержки и продаж на английском языке (ответы на обращения, follow-up, ведение заметок в CRM). Это вакансия на постоянную работу, а не разработка проекта.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Это вакансия на найм сотрудника, а не проект разработки. Нужна ли заказчику какая-либо техническая доработка CRM или интеграций для этого процесса?"
-   ]
-  },
-  "found_at": "2026-11-26T23:19:20+00:00"
- },
- {
-  "id": "freelancer:40837714",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/pine-script/Pine-Script-Alert-Integration",
-  "title": "Pine Script Alert Integration",
-  "description": "I need a concise Pine Script add-on that lets me set a specific price level inside my current AlgoTest Live Trading setup. Whenever live price touches or crosses that level, the script must trigger an in-platform AlgoTest notification—nothing more. No buy/sell signals and absolutely no automated order placement; the sole purpose is to alert me in real time while my strategy is running.\n\nYou’ll supply a clean, well-commented Pine Script (v5 preferred) and show me the exact steps or API hooks required to connect the alert to AlgoTest’s notification system so it fires reliably during live sessions. A quick screen share or short walkthrough document is enough for hand-off; once I can reproduce the alert on my end, the job is complete.",
-  "budget": 12500.0,
-  "budget_min": 1500.0,
-  "currency": "INR",
-  "posted_at": "2026-11-26T22:13:58+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 5,
-   "summary_ru": "Клиенту нужен простой Pine Script, который отправляет уведомление в AlgoTest, когда живая цена касается или пересекает заданный уровень во время работы стратегии. Торговых сигналов и автоматических ордеров не нужно. Бюджет небольшой (12 500 INR), а способ передачи уведомлений в AlgoTest пока не ясен.",
-   "reply": "You want a lightweight Pine Script that fires a single alert when the live price touches or crosses a set level during your AlgoTest Live Trading session, with no trade signals or order logic. I'd write a clean v5 script with a configurable level and crossing condition, documented inline, and connect it to AlgoTest through the notification route the platform supports. Since AlgoTest's external alert intake is the key unknown, I'd verify that path first, then test the full chain on a live session and record a short walkthrough. Estimated timeline: 2–3 days. Two questions: which symbol and timeframe will the level sit on, and does AlgoTest accept incoming webhooks, or only its own built-in alerts?\nhttps://grachoffprod.github.io/portfolio/\nYakov",
-   "reply_ru": "Вам нужен лёгкий Pine Script, который отправляет одно уведомление, когда живая цена касается или пересекает заданный уровень во время сессии AlgoTest Live Trading. Торговых сигналов и логики ордеров не будет. Я напишу чистый скрипт на v5 с настраиваемым уровнем и условием пересечения, с комментариями в коде, и подключу его к AlgoTest через поддерживаемый платформой канал уведомлений. Поскольку способ приёма внешних уведомлений в AlgoTest пока неясен, сначала проверю этот путь, затем протестирую всю цепочку на живой сессии и запишу короткую инструкцию. Ориентировочный срок: 2–3 дня. Два вопроса: на каком символе и таймфрейме будет стоять уровень и принимает ли AlgoTest входящие вебхуки или только собственные встроенные алерты?\nhttps://grachoffprod.github.io/portfolio/\nYakov",
-   "questions": [
-    "На каком символе и таймфрейме должен стоять уровень?",
-    "Принимает ли AlgoTest входящие вебхуки или работает только со своими встроенными алертами?"
-   ]
-  },
-  "found_at": "2026-11-26T22:22:36+00:00"
  }
 ]
