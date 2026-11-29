@@ -1,5 +1,364 @@
 [
  {
+  "id": "freelancer:40841298",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/web-development/Web-Developer-Designer",
+  "title": "Web Developer & UI/UX Designer",
+  "description": "Looking for a Freelance (Saudi Arabia)\n\nWe are a company based in Saudi Arabia looking for an experienced freelancer, preferably located in Saudi Arabia, to work on two web projects.\n\nProject 1: Redesign and improve our existing company website\n\nReview the current website and improve its design, layout, and overall look\nImprove user experience (navigation, page structure, readability, calls to action)\nMake the site fully responsive on mobile, tablet, and desktop\nImprove loading speed and basic SEO\nThe site is built on WordPress, so experience with WordPress is required\n\nProject 2: Build a new website for the launch of our AI service\n\nDesign and develop a modern, professional landing/marketing website\nPages such as: Home, Service Features, How It Works, Pricing (optional), About, Contact\nContact/demo request forms and integration with email or CRM\nClean, modern design that reflects an innovative technology brand\nFast, secure, and SEO-friendly\n\nRequirements\n\nProven experience in web design and development (please share portfolio links)\nStrong UI/UX skills (Figma or similar)\nExperience with WordPress and modern front-end development (HTML, CSS, JavaScript, React is a plus)\nExperience building websites for tech or AI products is a plus\nArabic and English bilingual website experience (RTL support) is a big plus\nGood communication and ability to meet deadlines\n\nWhat to include in your proposal\n\nExamples of similar work\nEstimated timeline and price for each project (or a combined price)\nYour suggested approach\n\nNotes\n\nOpen to starting with Project 1 and moving to Project 2 afterwards, or working on both together\nOngoing maintenance support after launch is a plus",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-11-29T10:32:04+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "landing",
+   "crm",
+   "api_integration",
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "landing",
+   "score": 5,
+   "summary_ru": "Компания из Саудовской Аравии ищет фрилансера для редизайна существующего сайта на WordPress (UX, адаптивность, скорость, базовое SEO) и создания нового маркетингового лендинга для запуска AI-сервиса с формами заявок, интегрированными с email или CRM. Бюджет 750 USD на оба проекта, желательны опыт с RTL и двуязычными сайтами.",
+   "reply": "You need two things: a refresh of your existing WordPress company site (layout, navigation, mobile responsiveness, speed and basic SEO) and a new marketing site for your AI service launch, with demo request forms connected to email or your CRM. I would start with a quick review of the current site and a layout pass for the key pages, then build the new landing page on a modern front-end stack, optimized for speed and SEO, with forms wired to your CRM or inbox. Rough timeline: about 2 weeks for the redesign and 2–3 weeks for the launch site, with some overlap if we run both together. Two questions: would a custom build for the new site work, or do you want it on WordPress too? Is Arabic RTL needed from the start or as a second phase?\n\nYou can see live demos here: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужны два проекта: обновление существующего корпоративного сайта на WordPress (верстка, навигация, адаптивность, скорость и базовое SEO) и новый маркетинговый сайт для запуска AI-сервиса с формами заявки на демо, подключёнными к email или CRM. Я бы начал с обзора текущего сайта и проработки макетов ключевых страниц, затем собрал бы новый лендинг на современном фронтенд-стеке с оптимизацией скорости и SEO, а формы подключил бы к CRM или почте. Примерные сроки: около 2 недель на редизайн и 2–3 недели на сайт для запуска, при совместной работе некоторые этапы можно вести параллельно. Два вопроса: подойдёт ли для нового сайта индивидуальная разработка или его тоже нужно делать на WordPress? Нужен ли арабский RTL сразу или на втором этапе?\n\nЖивые демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Новый сайт должен работать на WordPress или подойдёт индивидуальная разработка?",
+    "Арабская версция с RTL нужна сразу или может быть добавлена на втором этапе?"
+   ]
+  },
+  "found_at": "2026-11-29T10:37:26+00:00"
+ },
+ {
+  "id": "freelancer:40841297",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/docker/Build-Dockerized-Product-Catalog-Manager",
+  "title": "Build a Dockerized Product Catalog Manager with PostgreSQL, JSON Import Preview and Rollback",
+  "description": "Description: We update our product catalog by importing revised JSON files. I need a small, self-hosted web app where an administrator can upload a new catalog, review price and product changes, and approve the import. Staff should also be able to look up products by SKU without editing the catalog.\n\nScope of work\n- Catalog search. Build a React interface with exact SKU lookup, partial product-name search, paginated results, and a product detail view. Expose SKU lookup through an authenticated REST endpoint so we can connect another internal tool later.\n- Import preview. Let an administrator upload a JSON file and see which products are new, changed, or unchanged. For changed products, show old and new values side by side. Flag missing SKUs, duplicate SKUs within the file, and invalid prices. Show the affected rows and block confirmation until the errors are fixed.\n- Import and recovery. On confirmation, insert new SKUs and update existing ones in a single PostgreSQL transaction. Preserve existing products omitted from the file. Keep an import history with the filename, user, timestamp, and result counts. Allow the administrator to undo the latest successful import, including removing products added by that import.\n- Access and deployment. Provide admin and read-only roles. Package the frontend, Node.js API, and PostgreSQL with Docker Compose and persistent storage. Deploy to one Linux VPS we provide and hand over the source code, sample JSON files, and a short setup and recovery guide.\nHow we’ll verify delivery\n\nStart with a catalog containing SKUs A and B. Upload a revised file that changes A’s price, adds C, and omits B. The preview must show A’s old and new price before anything is saved. After confirmation, A must have the new price, B must still exist, and C must be searchable. Undoing that import must restore A’s original price and remove C. A read-only user must be able to look up all available products but cannot import or undo changes.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-11-29T10:29:45+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration",
+   "saas"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "saas",
+   "score": 6,
+   "summary_ru": "Клиенту нужно самостоятельно развернуть веб-приложение для каталога товаров: импорт JSON с предпросмотром изменений (новые, измененные, ошибочные SKU), транзакционное подтверждение, откат последнего импорта, поиск по SKU через REST API и роли admin/read-only. Развертывание в Docker Compose на VPS клиента.",
+   "reply": "You need a self-hosted catalog tool where an admin uploads revised JSON, reviews new, changed and invalid SKUs with old-vs-new values, and commits everything in one PostgreSQL transaction. Staff get read-only SKU search, and the last import can be undone, including removing the products it added. I'd build it as a React frontend and a Node.js API on PostgreSQL, packaged with Docker Compose. Duplicate SKUs and invalid prices would be blocked both in the preview and at commit. Undo would rely on stored per-import change records, so a rollback restores old values and deletes newly created products. Given the scope and my AI-assisted workflow, I estimate about two weeks for a working version, including VPS deployment and the handover guide.\n\nDo you already have Docker on the VPS, and roughly how many products are in a typical JSON file?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен самостоятельно разворачиваемый инструмент для каталога, где администратор загружает обновленный JSON, проверяет новые, измененные и некорректные SKU с сравнением старых и новых значений и сохраняет все одной транзакцией PostgreSQL. Сотрудники получают поиск по SKU только для чтения, а последний импорт можно откатить, включая удаление добавленных им товаров. Я бы сделал фронтенд на React и API на Node.js с PostgreSQL, упакованные в Docker Compose. Дубликаты SKU и некорректные цены блокировались бы и на этапе предпросмотра, и при сохранении. Откат опирался бы на записи изменений по каждому импорту: он восстанавливал бы старые значения и удалял созданные товары. С учетом объема и того, что я использую ИИ-ассистенты в разработке, рабочая версия займет около двух недель, включая развертывание на VPS и инструкцию для передачи.\n\nDocker на VPS уже установлен, и сколько примерно товаров в типичном JSON-файле?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "На VPS уже установлен Docker, и какая там ОС?",
+    "Сколько примерно товаров в типичном JSON-файле и как часто будут проходить импорты?"
+   ]
+  },
+  "found_at": "2026-11-29T10:37:26+00:00"
+ },
+ {
+  "id": "freelancer:40841295",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/payment-gateway-integration/Self-Service-Cable-Recharge-App",
+  "title": "Self-Service Cable TV Recharge App",
+  "description": "I currently run customer recharges through an internal app handled by my staff. I now need a separate, consumer-facing application that lets subscribers top up their own cable TV accounts quickly and securely.\n\nCore flow \n• Sign-in: the customer enters a mobile number and receives a one-time code (OTP) to complete login—no passwords to remember. \n• Payment: at checkout they can pay by UPI or any debit / credit card. \n• Success screen: once payment clears, the app must instantly refresh the account balance, show the new package expiry date, and trigger an SMS confirmation so the user feels reassured the recharge worked.\n\nScope highlights \nThe design should be lean and intuitive: enter mobile, pick or type the amount, choose UPI or card, confirm, done. If you recommend adding wallet payments later, build the codebase so that gateway can slide in without a redesign.\n\nDeliverables \n1. Production-ready Android (and optionally iOS) build with source code. \n2. Clean, documented API calls or SDK integration notes so the app can talk to my existing recharge system. \n3. Brief admin test credentials and a walkthrough video or screenshots proving the OTP flow, both payment options, the updated balance / expiry display, and the outgoing SMS. \n4. Post-launch support window to squash any critical bugs discovered by early users.\n\nAcceptance criteria \n• OTP arrives in under 30 seconds on mainstream Indian carriers. \n• UPI and card payments succeed on standard test credentials and at least one live transaction. \n• Balance and expiry date reflect the server response without additional refresh. \n• SMS confirmation reaches the same login number on every successful recharge.\n\nI’m happy to clarify current backend endpoints, brand colors, or sandbox payment keys once we connect.\nThe actually in app charges 155 rs to me ..but now we are going to create app in that I need to choose how much amount should I select for each customer.. because some of them are reacharge with normal sd recharge and some doing HD recharge and also I need internet recharge in other app ...so I need both apps in newly designed app",
+  "budget": 12500.0,
+  "budget_min": 1500.0,
+  "currency": "INR",
+  "posted_at": "2026-11-29T10:28:05+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 5,
+   "summary_ru": "Нужно создать отдельное мобильное приложение для абонентов кабельного ТВ: вход по OTP, выбор суммы пополнения, обновление баланса и срока пакета, SMS-подтверждение. Приложение должно работать с существующей системой пополнений через API.",
+   "reply": "You want a separate customer-facing app where subscribers log in with an OTP, pick a recharge amount, and see their balance and expiry update instantly, with an SMS confirmation after each successful recharge. The core of the work is the integration with your existing recharge system for login, balance, recharge, and expiry data. I would build the Android app first with a lean flow (mobile number, OTP, amount, confirm, success screen), keep the API layer isolated so a future internet-recharge module or wallet can be added without a redesign, and document every endpoint. For the core flow I estimate about 2–3 weeks, depending on how well documented your backend is.\n\nCould you share API docs or sample requests and responses for OTP, balance, and recharge? And how do the SD and HD plans map to amounts in your system?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужно отдельное приложение для абонентов, где они входят по OTP, выбирают сумму пополнения и сразу видят обновлённый баланс и срок действия пакета, а после каждого успешного пополнения получают SMS-подтверждение. Основная работа — интеграция с вашей существующей системой пополнений для входа, баланса, пополнения и данных о сроке действия. Я бы сначала сделал Android-приложение с простым сценарием (номер телефона, OTP, сумма, подтверждение, экран успеха), изолировал слой API, чтобы позже можно было добавить модуль интернет-пополнения или кошелёк без переделки, и задокументировал все эндпоинты. Для основного сценария оцениваю срок примерно в 2–3 недели, в зависимости от качества документации вашего бэкенда.\n\nНе могли бы вы поделиться документацией API или примерами запросов и ответов для OTP, баланса и пополнения? И как тарифы SD и HD соотносятся с суммами в вашей системе?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Есть ли документация API или примеры запросов и ответов для OTP, баланса и пополнения?",
+    "Как тарифы SD и HD соотносятся с суммами пополнения в вашей системе?",
+    "Нужны ли сразу Android и iOS, или достаточно Android для первой версии?"
+   ]
+  },
+  "found_at": "2026-11-29T10:37:26+00:00"
+ },
+ {
+  "id": "freelancer:40841279",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/google-ads/Digital-Marketing-SEO-Performance",
+  "title": "Digital Marketing, SEO & Performance Marketing Specialist",
+  "description": "Company: MYLEARNINGSTEP\nWebsite: https://mylearningstep.com\nPosition: Digital Marketing & SEO Specialist\nJob Type: Freelancer\nWork Mode: Remote\nMonthly Stipend: ₹5,000\nExperience Required: Minimum 1 Year\nAbout MYLEARNINGSTEP\nMYLEARNINGSTEP is a personalized study plan and learning platform dedicated to helping competitive exam aspirants prepare for government examinations through structured study plans, study materials and mock tests.\nWe are looking for a skilled and result-oriented Digital Marketing Freelancer who can manage our SEO activities, run paid advertising campaigns and increase website traffic, student registrations and brand awareness.\nKey Responsibilities\n1. Search Engine Optimization (SEO)\nDevelop and implement SEO strategies.\nConduct keyword research and competitor analysis.\nManage On-Page, Off-Page and Technical SEO.\nOptimize website pages, blogs and content.\nImprove Google indexing, organic traffic and search rankings.\nBuild quality backlinks and monitor SEO performance.\nAi search optimization \n2. Google Ads Management\nCreate and manage Google Ads campaigns.\nRun Search and Display advertising campaigns.\nPerform keyword targeting and audience research.\nOptimize ad performance, CPC and conversions.\nMonitor campaign budgets and prepare performance reports.\n3. Meta Ads Management\nCreate and manage Facebook and Instagram Ads.\nSet up targeted advertising campaigns.\nManage audience targeting and retargeting.\nOptimize campaigns for website traffic, leads and registrations.\nAnalyze campaign performance and improve ROI.\n4. Analytics & Reporting\nWork with Google Analytics and Google Search Console.\nMonitor website traffic, conversions and campaign performance.\nPrepare weekly and monthly performance reports.\nRequired Skills & Qualifications\nMinimum 1 year of practical experience in Digital Marketing and SEO.\nHands-on experience with Google Ads and Meta Ads Manager.\nGood knowledge of On-Page, Off-Page and Technical SEO.\nExperience with keyword research and competitor analysis.\nKnowledge of Google Analytics and Google Search Console.\nUnderstanding of WordPress and website optimization.\nAbility to manage advertising budgets effectively.\nGood analytical, communication and problem-solving skills.\nCompensation\n₹5,000 per month (Fixed Monthly Freelancer Stipend).\nAdvertising budget will be provided separately by the company.\nHow to Apply?\nInterested candidates can share their updated resume along with previous SEO projects, Google Ads or Meta Ads campaign results and portfolio.",
+  "budget": 5000.0,
+  "budget_min": 4000.0,
+  "currency": "INR",
+  "posted_at": "2026-11-29T09:59:52+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "site_template",
+   "score": 1,
+   "summary_ru": "Вакансия на фриланс-позицию digital-маркетолога и SEO-специалиста для платформы подготовки к госэкзаменам: SEO, Google Ads, Meta Ads и аналитика, оплата 5000 INR в месяц. Это маркетинговая работа, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли разработка или доработка сайта, или только ведение SEO и рекламы?",
+    "Какой объём работ по сайту на WordPress ожидается, если он входит в задачу?"
+   ]
+  },
+  "found_at": "2026-11-29T10:37:26+00:00"
+ },
+ {
+  "id": "freelancer:40841273",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/customer-service/Sewa-Nomor-WhatsApp-Siap-Pakai",
+  "title": "Sewa Nomor WhatsApp Siap Pakai",
+  "description": "Saya mencari penyedia yang dapat menyewakan satu nomor WhatsApp Business siap pakai khusus untuk tim customer service saya. Fokus utama saya adalah:\n\n• Nomor WhatsApp aktif dan stabil yang dapat langsung digunakan. \n• Fitur pesan otomatis serta balasan cepat agar staf bisa merespons dengan template tanpa harus mengetik ulang. \n• Balasan otomatis di luar jam kerja sehingga pelanggan tetap mendapat respons meski tim sedang offline.\n\nSaya memakai WhatsApp sebagai kanal utama dukungan pelanggan, jadi keandalan dan kemudahan pengaturan sangat krusial. Jika Anda sudah terbiasa mengelola WhatsApp Business API atau panel serupa, jelaskan cara Anda menyiapkan nomor, mengaktifkan auto-reply, dan menjaga kepatuhan pada kebijakan WhatsApp.\n\nHarapan saya:\n– Akses dashboard atau aplikasi web untuk mengedit pesan otomatis dan memonitor statistik dasar (jumlah chat, waktu respons, dsb.). \n– Panduan singkat bagi staf agar mereka bisa langsung menggunakan fitur balasan cepat. \n– Dukungan teknis minimal pada minggu pertama untuk memastikan semuanya berjalan lancar.\n\nSertakan pengalaman relevan, contoh proyek serupa, serta perkiraan waktu penyiapan.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-11-29T09:54:08+00:00",
+  "lang": "id",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 4,
+   "summary_ru": "Клиент ищет готовый номер WhatsApp Business для службы поддержки с быстрыми ответами по шаблонам, автоответом вне рабочего времени, веб-панелью для редактирования сообщений и базовой статистикой. Сам номер он предоставлять не просит, но ожидает готовое решение под ключ.",
+   "reply": "Halo, saya sudah membaca brief Anda. Yang Anda butuhkan adalah layanan WhatsApp untuk tim customer service dengan balasan cepat berbasis template, auto-reply di luar jam kerja, serta dashboard web untuk mengedit pesan dan melihat statistik dasar seperti jumlah chat dan waktu respons. Perlu saya perjelas: saya tidak menyewakan nomor, tetapi bisa membangun dan mengonfigurasi layanan ini di atas WhatsApp Business Cloud API. Nomor didaftarkan atas nama Anda di Meta, lalu saya menghubungkannya ke dashboard, menyiapkan balasan cepat, jadwal auto-reply, dan panduan singkat untuk staf. Saya juga akan mendampingi minggu pertama. Perkiraan pengerjaan sekitar 2–3 minggu.\n\nApakah nomor WhatsApp sudah terdaftar di Meta Business Manager? Dan apakah Anda perlu integrasi dengan CRM atau spreadsheet yang sudah dipakai?\n\nContoh demo bisa dilihat di https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Здравствуйте, я изучил ваше описание. Вам нужен сервис WhatsApp для службы поддержки с быстрыми ответами по шаблонам, автоответом вне рабочего времени и веб-панелью для редактирования сообщений и просмотра базовой статистики, например количества чатов и времени ответа. Уточню: номера я не сдаю в аренду, но могу построить и настроить это решение на основе WhatsApp Business Cloud API. Номер регистрируется на ваше имя в Meta, а я подключаю его к панели, настраиваю быстрые ответы, расписание автоответов и делаю короткую инструкцию для сотрудников. В первую неделю также помогу с запуском. Ориентировочный срок работ — 2–3 недели.\n\nНомер WhatsApp уже зарегистрирован в Meta Business Manager? И нужна ли интеграция с CRM или таблицами, которые вы уже используете?\n\nПримеры демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Номер WhatsApp уже зарегистрирован в Meta Business Manager или его нужно подключать с нуля?",
+    "Нужна ли интеграция с CRM или таблицами, которые вы уже используете для поддержки?"
+   ]
+  },
+  "found_at": "2026-11-29T10:37:26+00:00"
+ },
+ {
+  "id": "freelancer:40841268",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/data-analysis/Clean-Organize-Financial-Spreadsheet",
+  "title": "Clean & Organize Financial Spreadsheet",
+  "description": "I will send you a raw Excel file that lists my expenses, payments, and other financial records. Your job is to enter any missing data, rearrange everything into clear, logical columns, and format the sheet so it is easy to scan at a glance. Please group the transactions by category—rent, supplies, travel, and so on—rather than by date or vendor.\n\nAccuracy is critical. As you work, watch for duplicate entries that share the same date and amount, the same payee or vendor name, or the same invoice/reference number. Remove true duplicates and flag anything that looks suspicious so I can double-check it.\n\nWhen the cleanup is done, apply consistent number, date, and text formatting, add simple filters, and make sure the file opens without warnings in recent versions of Excel and Google Sheets.\n\nDeliverables:\n• Final, fully formatted XLSX file, sorted by category \n• A short note (or separate tab) summarizing any duplicates you removed or questions that need my review\n\nI need the finished spreadsheet returned on time and free of errors, ready for immediate use.",
+  "budget": 30.0,
+  "budget_min": 10.0,
+  "currency": "USD",
+  "posted_at": "2026-11-29T09:50:11+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "automation",
+   "score": 2,
+   "summary_ru": "Клиент просит вручную очистить Excel-файл с финансовыми записями: дополнить недостающие данные, найти и удалить дубликаты, разложить по категориям и отформатировать таблицу. Бюджет 30 USD. Это ручная обработка данных, а не разработка, поэтому проект не подходит под услуги.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Есть ли у вас источники, по которым можно восстановить недостающие данные, или их нужно будет уточнять у вас лично?",
+    "Нужна ли только разовая очистка файла, или вам важно, чтобы процесс повторялся на новых выгрузках (тогда это уже может быть скрипт)?"
+   ]
+  },
+  "found_at": "2026-11-29T10:37:26+00:00"
+ },
+ {
+  "id": "freelancer:40841258",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/audio-engineering/Loud-Modern-Song-Mixing",
+  "title": "Loud Modern Song Mixing",
+  "description": "I’ll be sending over the full multitrack session of my latest song and want it shaped into a loud, powerful, radio-ready mix. The goal is a modern sound that hits hard yet stays musical, with every element—vocals, drums, bass, guitars, synths—sitting in its own space so the track feels big but still balanced.\n\nAll raw tracks are clean and well-recorded; what’s left is the creative blend, tonal sculpting, tasteful compression, and the final polish that lets the song compete on today’s streaming services. Feel free to use your preferred DAW and processing chain (Pro Tools, Logic, Cubase, Ableton, Studio One, outboard gear, or high-end plug-ins like FabFilter, Waves, UAD, etc.). Automation for energy lifts, parallel processing for thickness, and smart use of saturation to add attitude are encouraged as long as the mix stays clear.\n\nDeliverable:\n• One stereo master (24-bit / 44.1 kHz WAV plus a high-resolution MP3) ready for distribution.\n\nLoudness should land in the modern range—roughly ‑9 LUFS integrated with clean peaks—while avoiding obvious clipping or pumping. I’ll provide reference tracks when the project starts and expect up to two quick revisions to lock everything in. Looking forward to hearing the song come to life under your hands.",
+  "budget": 250.0,
+  "budget_min": 20.0,
+  "currency": "GBP",
+  "posted_at": "2026-11-29T09:43:32+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "automation",
+   "score": 1,
+   "summary_ru": "Заказчик просит сделать профессиональный мастеринг/микс его песни: громкий, современный звук под стриминговые сервисы, с обработкой вокала, барабанов, баса, гитар и синтов. Это работа со звуком, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Есть ли в этом проекте какая-либо часть разработки, например сервис или инструмент для обработки аудио, или это только работа со звуком?"
+   ]
+  },
+  "found_at": "2026-11-29T10:37:26+00:00"
+ },
+ {
+  "id": "pph:4532719",
+  "source": "pph",
+  "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/software-testing/tester-for-ai-web-app-with-voice-features-4532719",
+  "title": "Tester for AI Web App with Voice Features",
+  "description": "We’re looking for someone to test an AI-powered web app and find any bugs or issues from a normal user’s perspective. No previous testing experience is required, and we’ll provide simple instructions.\n\nYou’ll be asked to:\n- Complete sessions lasting 15–30 minutes, including speaking English and listening through the app.\n- Point out anything confusing, slow or difficult to use.\n- Report errors or anything that doesn’t work as expected.\n- Provide short notes and screenshots where helpful, explaining what happened.\nYou’ll need a computer, reliable internet, a working microphone and a quiet place to use the voice features.\n\nWe’re looking for someone reliable, observant and comfortable explaining their experience in plain English.",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": null,
+  "lang": "en",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "saas"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "saas",
+   "score": 1,
+   "summary_ru": "Заказчик ищет тестировщика-пользователя для AI-веб-приложения с голосовыми функциями: 15–30-минутные сессии с озвучиванием ошибок, неудобств и скорости работы. Это ручное юзабилити-тестирование без разработки, а не программный проект.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": []
+  },
+  "found_at": "2026-11-29T10:37:26+00:00"
+ },
+ {
+  "id": "pph:4532684",
+  "source": "pph",
+  "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/website-development/migrate-one-and-consolidate-all-ionos-websites-as-wordpress-4532684",
+  "title": "Migrate one  and consolidate all IONOS websites as Wordpress",
+  "description": "Subject: Website Migration and Consolidation onto IONOS WordPress\n\nHi,\n\nI’m looking for someone to help me consolidate my business websites onto WordPress, with all hosting managed through IONOS.\n\nI currently have four business websites:\n\n* Test My Build – testmybuild.co.uk\n* The Gardening Guys – gardeningguys.com\n* TriMorzine Coaching – trimorzine.com\n* The Prep School Online – theprepschoolonline.com\n\nThe first two are already hosted with IONOS, while TriMorzine Coaching and The Prep School Online are currently on Squarespace.\n\nMy objectives are to:\n\n* Migrate or replicate the existing websites in WordPress.\n* Retain their existing branding, content and functionality.\n* Improve the design, consistency and mobile responsiveness where appropriate.\n* Preserve existing SEO rankings and implement appropriate redirects.\n* Ensure existing domains and email services remain unaffected.\n* Consolidate hosting into the most cost-effective IONOS package.\n* Make all four websites easy for me to maintain and update independently.\n* Avoid unnecessary subscriptions and expensive WordPress plugins.\n\nUltimately, I want a professional, reliable and manageable setup across all four businesses, with the flexibility to develop each website as the business grows.\n\nCould you review the existing websites and provide recommendations, an estimated cost and a timeframe for completing the work?\n\nKind regards,\nScott Wiseman",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": null,
+  "lang": "en",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "site_template",
+   "score": 6,
+   "summary_ru": "Клиент хочет перенести четыре бизнес-сайта на WordPress с единым недорогим тарифом IONOS, сохранив контент, брендинг, SEO и почту, с настройкой редиректов. Два сайта уже на IONOS, два переезжают с Squarespace. Бюджет не указан.",
+   "reply": "Hi Scott,\n\nYou want four sites (two already on IONOS, two moving off Squarespace) rebuilt or migrated onto WordPress under one cost-effective IONOS plan, keeping content, branding, SEO and email intact, with clean 301 redirects. My approach: audit each site first (pages, forms, URLs, DNS and mail records), then set up the hosting and a WordPress install per site, migrate the content, use a lightweight theme without paid plugins, and check the mail records before switching DNS. I'd also leave you a short guide so you can update pages yourself. Rough timeline: 2–3 weeks for the two IONOS sites and about a week more for the Squarespace migrations, depending on scope.\n\nTwo quick questions: do the Squarespace sites use forms, shop or booking features that need replacing? And do you have Google Search Console access for all four domains?\n\nYou can see live demos of similar work here: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Здравствуйте, Скотт,\n\nВы хотите перенести или пересобрать четыре сайта (два уже на IONOS, два переезжают с Squarespace) на WordPress в рамках одного экономичного тарифа IONOS, сохранив контент, брендинг, SEO и почту, с корректными редиректами 301. Мой подход: сначала аудит каждого сайта (страницы, формы, URL, DNS и почтовые записи), затем настройка хостинга и отдельной установки WordPress для каждого сайта, перенос контента, облегчённая тема без платных плагинов и проверка почтовых записей перед переключением DNS. Также передам короткую инструкцию, чтобы вы могли сами обновлять страницы. Ориентировочные сроки: 2–3 недели на два сайта на IONOS и примерно неделя дополнительно на миграцию с Squarespace, в зависимости от объёма.\n\nДва быстрых вопроса: используют ли сайты на Squarespace формы, магазин или онлайн-запись, которые нужно перенести? И есть ли у вас доступ к Google Search Console для всех четырёх доменов?\n\nПримеры похожих работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Используют ли сайты на Squarespace формы, магазин или онлайн-запись, которые нужно перенести?",
+    "Есть ли у вас доступ к Google Search Console и аналитике для всех четырёх доменов?"
+   ]
+  },
+  "found_at": "2026-11-29T10:37:26+00:00"
+ },
+ {
+  "id": "pph:4532677",
+  "source": "pph",
+  "url": "https://www.peopleperhour.com/freelance-jobs/business/legal-services/uk-solicitor-needed-transfer-training-business-to-a-new-com-4532677",
+  "title": "UK solicitor needed: transfer training business to a new company",
+  "description": "I’m looking for an experienced UK solicitor to help separate my training consultancy business from the rental properties held in my Scottish limited company, Trainingcrest Ltd.\nThe proposed arrangement is to leave an Edinburgh house and a mortgaged Liverpool flat in Trainingcrest, move the training business into a new company, and use Trainingcrest solely as a property holding company or Special Purpose Vehicle (SPV).\nThe aim is to separate the activities and improve buy to let mortgage options. I understand that mortgage lenders must confirm whether they will accept Trainingcrest as an SPV given its previous trading history.\nI need help reviewing the structure and preparing the necessary legal documents, including:\n• A business transfer agreement covering the agreed assets, contracts and liabilities.\n• Board resolutions, shareholder approvals and conflict disclosures where required.\n• Client contract transfers and any necessary consents.\n• Allocation of existing invoices, bookings and liabilities between the companies.\n• Review of any mortgage restrictions and changes to company documents needed for the proposed SPV structure.\nMy accountant, Anu, is based in India and can assist with accounts and bookkeeping. Please explain whether you can also provide UK tax advice on goodwill, asset transfers, VAT and intercompany balances, or whether a separate tax specialist is needed.\nNo property title transfer is currently proposed. I can prepare asset lists, contracts and background information to keep costs down.\nPlease provide your qualifications and regulatory details, experience with Scottish companies and property SPVs, a fixed fee with VAT and exclusions clearly stated, and an estimated timescale.\nA separately priced initial review before committing to the full work would be welcome.",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": null,
+  "lang": "en",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "booking"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "booking",
+   "score": 1,
+   "summary_ru": "Клиент ищет британского солиситора для реструктуризации: перенос торгового бизнеса из Trainingcrest Ltd в новую компанию, подготовка юридических документов и консультация по SPV для ипотеки. Это юридическая работа, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": []
+  },
+  "found_at": "2026-11-29T10:37:26+00:00"
+ },
+ {
+  "id": "kwork:3276208",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3276208",
+  "title": "Помочь привязать канал (соц сеть) к амо срм",
+  "description": "Требуется помощь по привязке одной из соц сетей к нашему амо срм. Для получения сообщений непосредственно в амо",
+  "budget": 500.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-11-29 12:48:49",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "crm"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "crm",
+   "score": 3,
+   "summary_ru": "Нужно подключить одну из соцсетей к amoCRM, чтобы входящие сообщения поступали прямо в CRM. Конкретная соцсеть не указана, бюджет 500 ₽.",
+   "reply": "Добрый день! Вам нужно подключить одну из соцсетей к amoCRM, чтобы входящие сообщения из неё попадали прямо в сделки или чаты CRM. Сначала уточню, какая именно сеть и есть ли у вас доступ к её API или бизнес-аккаунту: от этого зависит, получится ли интеграция напрямую или понадобится промежуточный сервис. Дальше я настрою канал и проверю приём и отправку сообщений в amoCRM. На задачу такого объёма обычно уходит 1–2 дня. Какую соцсеть нужно подключить и есть ли уже бизнес-аккаунт? Примеры работ с живыми демо смотрите здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Добрый день! Вам нужно подключить одну из соцсетей к amoCRM, чтобы входящие сообщения из неё попадали прямо в сделки или чаты CRM. Сначала уточню, какая именно сеть и есть ли у вас доступ к её API или бизнес-аккаунту: от этого зависит, получится ли интеграция напрямую или понадобится промежуточный сервис. Дальше я настрою канал и проверю приём и отправку сообщений в amoCRM. На задачу такого объёма обычно уходит 1–2 дня. Какую соцсеть нужно подключить и есть ли уже бизнес-аккаунт? Примеры работ с живыми демо смотрите здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какую именно соцсеть нужно подключить к amoCRM?",
+    "Есть ли у вас уже бизнес-аккаунт в этой соцсети и доступ к её API?"
+   ]
+  },
+  "found_at": "2026-11-29T10:37:26+00:00"
+ },
+ {
+  "id": "freelance_ru:16732",
+  "source": "freelance_ru",
+  "url": "https://freelance.ru/task/view/16732",
+  "title": "Telegram-бот на Python: поиск трека по названию и выдача 3 файлов (трек, вокал, инструментал)",
+  "description": "Нужен бот на aiogram 3. Пользователь пишет название песни, выбирает результат кнопкой, и бот присылает три аудиофайла: полный трек, вокал и инструментал.Задачи1.\tПоиск по названию и исполнителю.2.\tСкачивание трека с VK или других источников. Аналог ТГ-бота Buddy.3....",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "29.11.2026 12:40",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "tg_bot"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "tg_bot",
+   "score": 5,
+   "summary_ru": "Нужен Telegram-бот на aiogram 3: пользователь ищет трек по названию и исполнителю, выбирает результат кнопкой, и бот присылает три аудиофайла (полный трек, вокал и инструментал). Описание обрезано, поэтому часть требований пока неясна.",
+   "reply": "Нужно сделать бота на aiogram 3: пользователь вводит название песни и исполнителя, выбирает нужный результат кнопкой, а бот присылает три файла: полный трек, вокал и инструментал. Основные сложности — получение аудио из внешних источников и разделение на вокал и инструментал. Я бы разделил работу на три части: поиск с inline-кнопками, загрузка и обработка файлов (для разделения подойдёт модель вроде Demucs), и отправка результатов через очередь, чтобы бот не зависал на тяжёлых задачах. Базовая версия с поиском и отправкой займёт примерно 3–5 дней, разделение добавит время. Живые демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nКакие источники вы планируете использовать и есть ли уже готовые файлы для разделения? Какие сроки вам нужны?\n\nYakov",
+   "reply_ru": "Нужно сделать бота на aiogram 3: пользователь вводит название песни и исполнителя, выбирает нужный результат кнопкой, а бот присылает три файла: полный трек, вокал и инструментал. Основные сложности — получение аудио из внешних источников и разделение на вокал и инструментал. Я бы разделил работу на три части: поиск с inline-кнопками, загрузка и обработка файлов (для разделения подойдёт модель вроде Demucs), и отправка результатов через очередь, чтобы бот не зависал на тяжёлых задачах. Базовая версия с поиском и отправкой займёт примерно 3–5 дней, разделение добавит время. Живые демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nКакие источники вы планируете использовать и есть ли уже готовые файлы для разделения? Какие сроки вам нужны?\n\nYakov",
+   "questions": [
+    "Из каких источников планируется получать треки и есть ли у вас права на их использование?",
+    "Нужно ли разделение на вокал и инструментал делать автоматически или вы уже имеете стемы?",
+    "Какой объём запросов ожидается и нужна ли администраторская панель или статистика?"
+   ]
+  },
+  "found_at": "2026-11-29T10:37:26+00:00"
+ },
+ {
   "id": "freelancer:40841250",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/laravel/Business-Website-Build-Full-Stack",
@@ -14793,366 +15152,5 @@
    ]
   },
   "found_at": "2026-11-27T08:44:35+00:00"
- },
- {
-  "id": "freelancer:40838364",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/voip/Provide-Microsoft-tenant-with-Microsoft",
-  "title": "Provide Microsoft 365 tenant with Microsoft Teams and Microsoft Teams Direct Routing Setup",
-  "description": "Job Description\n\nWe are looking for an experienced Microsoft Teams Voice Engineer to configure Microsoft Teams Direct Routing for our organization.\n\nScope of Work\nConfigure Microsoft Teams Phone with Direct Routing.\nConnect Microsoft Teams to an existing SIP trunk or telephony provider using a Session Border Controller (SBC).\nConfigure PSTN calling for inbound and outbound calls.\nSetup and test call routing, dial plans, voice routes, and normalization rules.\nConfigure emergency calling settings where applicable.\nValidate call quality and troubleshoot voice issues.\nDocument the entire setup and provide handover guidance.\nProvide Microsoft 365 tenant with Microsoft Teams.\nProvide Teams Phone licenses available (or advise on licensing requirements).\nSIP trunk/PBX provider: [Specify provider if known, e.g., MTN, Airtel, Zamtel, Liquid Intelligent Technologies, etc.]\nRequired Skills\nMicrosoft Teams Phone\nMicrosoft Teams Direct Routing\nMicrosoft 365 Administration\nPowerShell for Teams Voice Configuration\nSIP Trunk Configuration\nSession Border Controllers \nMicrosoft Entra ID (Azure AD)\nVoIP and PSTN Integration\nDeliverables\nFully functioning Teams Direct Routing environment.\nInbound and outbound PSTN calling operational.\nTested call flows and failover scenarios.\nConfiguration documentation.\nKnowledge transfer session.\nPreferred Qualifications\nMicrosoft Teams Voice Engineer experience.\nMicrosoft certifications such as:\nMicrosoft 365 Certified: Teams Administrator Associate\nMicrosoft 365 Certified: Enterprise Administrator Expert\nPrevious Direct Routing deployments with 50+ users.",
-  "budget": 25.0,
-  "budget_min": 15.0,
-  "currency": "USD",
-  "posted_at": "2026-11-27T08:09:11+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "api_integration",
-   "score": 1,
-   "summary_ru": "Настройка Microsoft Teams Direct Routing с SBC, подключением SIP-транка, маршрутизацией PSTN-звонков и обучением команды. Это инфраструктурная телефония, а не разработка по нашим услугам, и бюджет в 25 USD не соответствует объёму работ.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли разработка или интеграция по API, или требуется только настройка телефонии Teams и SBC?",
-    "Какой бюджет и срок реалистичны для работ такого объёма, включая SBC и обучение?"
-   ]
-  },
-  "found_at": "2026-11-27T08:44:35+00:00"
- },
- {
-  "id": "freelancer:40838358",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/flutter/Android-Dispatch-App-Development",
-  "title": "Android Dispatch App Development",
-  "description": "Project Title\n\nDevelopment of an Android-Based Goods Dispatch & Barcode Tracking Application (APK Only – No Play Store Publishing Required)\n\n1. Project Overview\n\nWe are a wholesale and manufacturing business dealing in kitchen utensils. We require an Android application to manage and monitor the dispatch of goods from our factory to customers.\n\nCurrently, goods dispatch involves manually counting bags and verifying loaded quantities. We want to digitise this process using individual barcodes assigned to every bag/package.\n\nThe application should allow factory operators to scan barcodes while loading goods into vehicles. The system must automatically track loaded quantities, identify duplicate scans, display pending bags and provide the owner with a live dispatch dashboard on a separate Android device.\n\nImportant: We do not require the application to be published on Google Play Store. A fully functional, installable Android APK is sufficient.\n\nWe are open to AI-assisted development, Flutter, React Native or native Android development, provided the final application is stable, reliable and maintainable.\n\n2. Platform & Technical Requirements\n\n- Android application (APK).\n- Cloud-based database with real-time synchronisation.\n- Two-device operation:\n - Factory operator's Android device.\n - Owner/Admin's Android device.\n- Only one factory operator will be scanning at a time.\n- Internet connectivity will generally be available.\n- Offline scanning support is preferred, with automatic synchronisation when internet connectivity returns.\n- Complete source code must be handed over.\n- Database and backend accounts must be under the client's ownership.\n- No dependency on the developer's personal account or subscription for normal application operation.\n\n3. User Authentication & Access\n\nA. Factory Operator Login\n\n- Login using username and PIN.\n- Operator should have access only to dispatch-related operations.\n- Simple and easy-to-use interface suitable for factory workers.\n\nB. Owner/Admin Login\n\n- Login using email and password.\n- Full access to dispatch records, customer details, reports and dashboard.\n- Ability to monitor loading activities remotely.\n\n4. Customer & Dispatch Management\n\nThe application should allow the operator/admin to:\n\n- Create and manage customer records.\n- Enter customer name and relevant details.\n- Create a dispatch entry for each customer.\n- Enter the total number of bags/packages to be dispatched.\n- Assign individual barcodes to each bag.\n- Associate each dispatch with a vehicle registration number.\n- View all customers included in the current vehicle loading session.\n\nA single vehicle may carry goods belonging to multiple customers.\n\n5. Barcode Generation & Printing\n\nEvery individual bag must have a unique barcode.\n\nRequirements:\n\n- Automatically generate individual barcodes for all bags.\n- Support Code 128 barcode format (EAN-13 support is optional).\n- Generate printable barcode labels.\n- Support thermal barcode printers.\n- Each barcode must be uniquely associated with a customer, dispatch entry and bag number.\n- Barcodes must remain valid and traceable after dispatch.\n\nExample:\n\nCustomer A – 10 bags:\n\n- A001\n- A002\n- A003 ... A010\n\nCustomer B – 5 bags:\n\n- B001\n- B002 ... B005\n\nThe application should allow barcode printing before the loading process begins.\n\n6. Goods Scanning & Loading Process\n\nThis is the most important feature of the application.\n\nWhen a bag is loaded into a vehicle, the operator scans its barcode using either:\n\n- Mobile phone camera.\n- External handheld barcode scanner.\n\nThe application should immediately:\n\n1. Identify the barcode.\n2. Identify the corresponding customer.\n3. Verify whether the barcode is valid.\n4. Mark the bag as loaded.\n5. Record the exact date and time of scanning.\n6. Update the customer's loaded quantity.\n7. Update the overall vehicle loading progress.\n\nDuplicate Scan Prevention\n\nIf an already-scanned barcode is scanned again, the application must reject the duplicate entry and display a clear warning.\n\nMixed Customer Loading\n\nThe operator should be able to scan bags belonging to different customers in any sequence without manually switching between customers.\n\nPartial Loading\n\nIf a customer has 10 bags but only 7 are loaded, the application should record:\n\n- Total bags: 10\n- Loaded: 7\n- Pending: 3\n\nThe remaining 3 bags must be available for manual carry-forward into a future dispatch session.\n\nUnable to Load Option\n\nThe operator should be able to mark a particular bag as \"Unable to Load\" with an optional reason. Such bags must not be counted as successfully loaded.\n\n7. Live Loading Dashboard\n\nThe application must provide a real-time dashboard showing the status of the current vehicle loading session.\n\nExample:\n\nCustomer| Total Bags| Loaded| Pending\nCustomer A| 10| 10| 0\nCustomer B| 15| 8| 7\nCustomer C| 20| 12| 8\nCustomer D| 5| 5| 0\nTotal| 50| 35| 15\n\nThe dashboard should also display:\n\n- Vehicle registration number.\n- Total customers in the vehicle.\n- Total bags to be loaded.\n- Total bags successfully scanned.\n- Total pending bags.\n- Customer-wise loading completion status.\n- Percentage of loading completed.\n\nLoading Completion Notification\n\nWhen all bags have been successfully scanned (for example, 10/10), the application should display a clear completion message.\n\nThe owner should be able to monitor this dashboard live from a separate Android device.\n\n8. Vehicle Loading Session Management\n\n- Only one active vehicle loading session at a time.\n- Each session must have a unique identification number.\n- Vehicle registration number must be recorded.\n- All customers and their respective bags must be linked to that session.\n- The operator should be able to close a session after loading is completed.\n- Incomplete bags should remain identifiable and available for future dispatch.\n- Completed dispatch records must be preserved and accessible.\n\n9. Reports & History\n\nThe owner should be able to view previous dispatch records.\n\nReports should include:\n\n- Dispatch date.\n- Vehicle registration number.\n- Customer-wise total bags.\n- Total loaded bags.\n- Pending bags.\n- Bags marked unable to load.\n- Individual barcode scanning timestamps.\n- Operator details.\n\nThere should be an option to view previous loading sessions and export reports in Excel or CSV format.\n\n10. User Interface Requirements\n\nThe application should have a clean, simple and practical interface.\n\nThe factory operator's interface should prioritise:\n\n- Large scanning button.\n- Clear success and error notifications.\n- Easily readable loading counts.\n- Customer-wise pending quantities.\n- Minimal unnecessary navigation.\n\nThe owner's interface should prioritise:\n\n- Live dashboard.\n- Customer-wise loading progress.\n- Vehicle-wise dispatch history.\n- Reports and records.\n\n11. Deliverables\n\nThe selected freelancer must provide:\n\n1. Fully functional Android APK.\n2. Complete application source code.\n3. Backend and database setup.\n4. Admin and operator login functionality.\n5. Barcode generation and scanning.\n6. Thermal printer integration.\n7. Real-time synchronisation between devices.\n8. Basic technical documentation.\n9. Deployment and installation assistance.\n10. Testing and bug fixing before final handover.\n\nThe application must be tested on actual Android devices and an actual thermal barcode printer before final acceptance.\n\n12. Ownership & Payment Conditions\n\n- The client must own the complete source code and application developed under this project.\n- All backend, database and hosting accounts must be transferable to the client.\n- No compulsory long-term developer subscription should be required to operate the application.\n- No hidden recurring charges.\n- Final payment will be released after successful testing and delivery of the APK, source code and backend access.\n\n13. Freelancer Qualifications\n\nWe are looking for a developer experienced in:\n\n- Android application development.\n- Flutter / React Native / Kotlin.\n- Barcode generation and scanning.\n- Thermal Bluetooth printer integration.\n- Firebase / Supabase or equivalent cloud databases.\n- Real-time data synchronisation.\n- Offline data storage and synchronisation.\n\nExperience in inventory, warehouse management or goods dispatch applications will be an advantage.\n\n14. Questions for Interested Freelancers\n\nPlease answer the following in your proposal:\n\n1. Which technology would you recommend for this application and why?\n2. Can you deliver a fully functional Android APK without Play Store publishing?\n3. Have you previously developed applications involving barcode scanning?\n4. Can you integrate Bluetooth thermal barcode printers?\n5. How will you implement duplicate scan prevention?\n6. How will you ensure reliable real-time synchronisation between two Android devices?\n7. Can the application support offline scanning and later synchronisation?\n8. Will you provide complete source code and backend ownership?\n9. What will be the total development cost, including testing and deployment?\n10. What is your estimated delivery timeline?\n\nPlease quote a fixed price for the complete project. Clearly mention any recurring database, hosting, licensing or maintenance expenses separately.\n\nWe are looking for a cost-effective but reliable solution and are open to AI-assisted development if it can deliver the required functionality without compromising reliability.",
-  "budget": 37500.0,
-  "budget_min": 12500.0,
-  "currency": "INR",
-  "posted_at": "2026-11-27T08:07:01+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration",
-   "fixes"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 4,
-   "summary_ru": "Нужно Android-приложение (APK) для учёта погрузки товаров по штрихкодам Code 128: сканирование каждого мешка при погрузке в машину, проверка дубликатов, облачная синхронизация в реальном времени и дашборд для владельца на втором устройстве. Бюджет низкий для такого объёма.",
-   "reply": "You need a barcode tool for loading goods: operators scan each bag as it goes onto a vehicle, the app links it to the right customer, rejects duplicate scans, and the owner sees live progress on a second Android device. I would build it as an installable APK backed by a cloud database with real-time sync, where the database and accounts sit under your ownership. Per-customer Code 128 barcodes would be generated and printed in batches before loading starts. I can deliver a working first version in about 3 weeks, with offline queuing added once the core scanning flow is tested. Before quoting, could you tell me whether you have a preferred cloud database (Firebase, Supabase, or other), and whether the rest of the spec (reports, label layout, printer model) is complete? You can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен инструмент для учёта погрузки по штрихкодам: оператор сканирует каждый мешок при погрузке в машину, приложение привязывает его к нужному клиенту, отклоняет повторные сканы, а владелец видит прогресс погрузки в реальном времени на втором Android-устройстве. Я бы сделал APK, который устанавливается напрямую, с облачной базой данных и синхронизацией в реальном времени; база и аккаунты будут принадлежать вам. Штрихкоды Code 128 для каждого клиента генерируются и печатаются пачками до начала погрузки. Рабочую первую версию могу сдать примерно за 3 недели, а офлайн-очередь добавлю после тестирования основного сценария сканирования. Прежде чем назвать точную стоимость, уточню: есть ли предпочтительная облачная база (Firebase, Supabase или другая) и полное ли остальное ТЗ (отчёты, макет этикеток, модель принтера)? Живые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nЯков",
-   "questions": [
-    "Есть ли предпочтительная облачная база данных (Firebase, Supabase или другая) и хотите ли вы хостинг под своим аккаунтом?",
-    "Описание обрывается на правиле дубликатов: остальные требования (отчёты, дашборд, макет этикеток, модель термопринтера) уже полностью описаны?",
-    "Нужна ли работа без интернета на этапе первой версии или её можно добавить позже, после основного сценария сканирования?"
-   ]
-  },
-  "found_at": "2026-11-27T08:44:35+00:00"
- },
- {
-  "id": "freelancer:40838360",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/php/Drag-Drop-Website-Builder-Development-40838360",
-  "title": "Drag-and-Drop Website Builder Development -- 3",
-  "description": "I need a full-featured, browser-based website builder with a genuine drag-and-drop canvas. End-users—ranging from solo creators and agencies to in-house business teams—must be able to open the tool, choose a template (from our preset library), and visually assemble pages without touching code.\n\nCore editor experience \n• Drag elements such as text blocks, images, buttons, contact forms, product listings, shopping carts, payment sections, custom code embeds, maps, videos, and social media feeds straight onto the page. \n• Inline resizing, style panels, section re-ordering and real-time preview are essential. \n• Pages should publish as clean, responsive HTML/CSS/JS.\n\nPlatform requirements \n• Multi-site and multi-user architecture with roles/permissions. \n• Template and asset manager so agencies can duplicate sites for multiple clients. \n• Simple e-commerce layer (products, variants, basic checkout) that can be toggled on or off per project. \n• Dashboard for site analytics, SEO meta settings, and form submission storage.\n\n**** Please find attached file for more details requirements and please do read before we discuss ****",
-  "budget": 20000.0,
-  "budget_min": 15000.0,
-  "currency": "USD",
-  "posted_at": "2026-11-27T08:06:21+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "shop",
-   "score": 6,
-   "summary_ru": "Заказчик хочет разработать браузерный конструктор сайтов с drag-and-drop редактором, шаблонами, мультисайтовостью, ролями пользователей и опциональным модулем интернет-магазина с аналитикой, SEO-настройками и хранением заявок. Проект крупный, бюджет 20 000 USD.",
-   "reply": "You're looking for a multi-tenant, browser-based site builder: a drag-and-drop canvas with blocks like forms, product listings and carts, plus templates, user roles, a per-project e-commerce toggle, and a dashboard for analytics, SEO and form submissions. I'd split it into phases. First, the core editor (canvas, real-time preview, style panels, section reordering) with clean HTML/CSS/JS export. Second, multi-user roles and template duplication for agencies. Third, the e-commerce layer and dashboard. With a modern stack and AI-assisted development, I can deliver a working editor MVP in about 4–6 weeks, with the remaining modules following in staged milestones. I'll go through the attached requirements carefully before we talk. Which modules must be in the first release, and do you have a preferred frontend framework or hosting setup?\n\nFor live demos of my work, see https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вы ищете мультисайтовый браузерный конструктор сайтов: drag-and-drop холст с блоками вроде форм, списков товаров и корзин, а также шаблоны, роли пользователей, включаемый для каждого проекта модуль интернет-магазина и дашборд с аналитикой, SEO и заявками из форм. Я бы разбил работу на этапы. Сначала базовый редактор (холст, предпросмотр в реальном времени, панели стилей, перестановка секций) с экспортом чистого HTML/CSS/JS. Затем мультипользовательские роли и дублирование шаблонов для агентств. Потом модуль магазина и дашборд. Используя современный стек и разработку с ИИ-ассистентами, я могу за 4–6 недель выпустить рабочий MVP редактора, а остальные модули добавить следующими этапами. Я внимательно изучу прикреплённые требования до нашего разговора. Какие модули обязательны для первого релиза и есть ли у вас предпочтения по фронтенд-фреймворку или хостингу?\n\nЖивые демо моих работ: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какие модули обязательны для первого релиза, а какие можно вынести на следующие этапы?",
-    "Есть ли предпочтения по фронтенд-фреймворку, бэкенду или хостингу?"
-   ]
-  },
-  "found_at": "2026-11-27T08:44:35+00:00"
- },
- {
-  "id": "freelancer:40838327",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/web-development/Build-Modern-Responsive-Business-Website",
-  "title": "Build a Modern, Responsive Business Website with Digital Product Sales",
-  "description": "Project Overview\n\nI’m looking for an experienced web developer to design and develop a modern, professional, and fully responsive website for my business.\n\nThe website should showcase my business, explain our services, and allow visitors to purchase digital products directly from the site, including downloadable files, digital resources, and online courses.\n\nI want a clean, user-friendly website that looks professional, performs well, and makes managing content and digital products easy without requiring coding knowledge.\n\n Key Requirements\n\n1. Modern Website Design\n- Clean, professional, and visually appealing design.\n- Consistent branding that highlights the business and its services.\n- Fully responsive layout for desktop, tablet, and mobile devices.\n- Easy navigation and user-friendly experience.\n\n2. Digital Product E-Commerce Functionality\n- Dedicated product pages with descriptions, images, and pricing.\n- Shopping cart and secure checkout functionality.\n- Support for selling downloadable digital files and online courses.\n- Automatic delivery of purchased files or course access.\n- Basic license management or restricted access to purchased products.\n- Integration with reliable payment gateways.\n\n**3. Content Management System (CMS)\n- Easy-to-use admin dashboard.\n- Ability to add, edit, and remove website pages and content.\n- Ability to upload and manage digital products.\n- No coding required for routine website updates.\n\n4. Performance and SEO\n- Fast-loading and performance-optimized pages.\n- Mobile-first development.\n- SEO-friendly website structure and basic on-page SEO.\n- Google Analytics and Google Search Console integration.\n\n5. Website Launch and Support\n- Domain connection and website deployment.\n- Basic testing across desktop and mobile devices.\n- Testing of the complete purchase and digital delivery process.\n- Admin login credentials.\n- A short video tutorial or walkthrough explaining how to manage the website and add new products.\n\nPreferred Technologies\n\nI’m flexible with the technology stack, but I prefer established platforms such as:\n\n- WordPress + WooCommerce\n- Shopify\n- Other suitable platforms for digital product sales.\n\nFeel free to recommend an alternative solution if it provides the required functionality, security, performance, and ease of management.\n\nProject Deliverables\n\nThe completed project should include:\n\n1. A fully functional, modern, responsive business website.\n2. Digital product listings with working shopping cart and checkout.\n3. Secure payment processing and automatic digital product delivery.\n4. A user-friendly CMS and admin dashboard.\n5. Basic SEO configuration and Google Analytics/Search Console setup.\n6. Domain connection and live website deployment.\n7. Admin credentials and a short management tutorial.\n\nAcceptance Criteria\n\nThe project will be considered complete when:\n- The website passes a usability review on desktop and mobile.\n- A test purchase of a digital product works successfully.\n- Purchased digital products are delivered automatically or course access is granted immediately.\n- All major website features work as expected.\n- I receive administrator access and instructions for managing the website independently.\n\nWhat I’m Looking For\n\nI’m looking for a reliable developer with experience in website design, WordPress, WooCommerce, and digital product e-commerce.\n\nPlease include the following in your proposal:\n\n- Examples of similar websites you have developed.\n- Your recommended platform and why you recommend it.\n- Your estimated delivery time.\n- A brief explanation of how you would approach this project.\n\nMy goal is to build a professional, scalable website that showcases my business and provides a smooth experience for customers purchasing digital products.\n\nI look forward to reviewing your proposals!",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-11-27T07:53:11+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop",
-   "api_integration",
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "shop",
-   "score": 5,
-   "summary_ru": "Клиент хочет сайт-визитку с магазином цифровых товаров: загрузки файлов и онлайн-курсы, автоматическая выдача после покупки, простая админка без программирования, адаптивный дизайн и базовое SEO с аналитикой. Бюджет 750 USD, объём довольно широкий для такой суммы.",
-   "reply": "You need a clean business site that also sells downloadable files and online courses, with automatic delivery after purchase and an admin panel so you can update content without coding. I'd lean toward a custom build on a modern stack, or WooCommerce if you prefer staying on WordPress, depending on how much course functionality you need. My plan is about one week for the design and page structure, one week for the shop, cart, file delivery and course access, and a few days for testing, deployment, SEO setup, and a short walkthrough video. Realistic delivery is 2–3 weeks. Two questions: do you have existing branding or a logo, and roughly how many products and courses will you launch with? You can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен аккуратный сайт для бизнеса, который также продаёт файлы для скачивания и онлайн-курсы, с автоматической выдачей после покупки и админкой, чтобы обновлять контент без программирования. Я бы склонился к собственной разработке на современном стеке или к WooCommerce, если хотите остаться на WordPress, в зависимости от того, насколько сложный функционал нужен для курсов. План такой: около недели на дизайн и структуру страниц, неделя на магазин, корзину, выдачу файлов и доступ к курсам, и несколько дней на тестирование, публикацию, настройку SEO и короткое видео-руководство. Реалистичный срок — 2–3 недели. Два вопроса: есть ли у вас готовый брендинг или логотип, и примерно сколько товаров и курсов планируете запустить? Живые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Есть ли у вас готовый брендинг, логотип и фирменные цвета, или дизайн нужно разрабатывать с нуля?",
-    "Примерно сколько цифровых товаров и курсов планируете запустить на старте?"
-   ]
-  },
-  "found_at": "2026-11-27T08:44:35+00:00"
- },
- {
-  "id": "kwork:3275906",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3275906",
-  "title": "Парсинг информацию с сайта",
-  "description": "Добрый день нужно собрать информацию с сайта из 6 разделов порядка 16000 объектов, 50-60% будут дубли их нужно удалить или не собирать. Информацию нужно собрать вместе с фото, я ее планирую залить к себе на сайт в 1с битрикс.",
-  "budget": 2000.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-11-27 11:37:01",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "automation",
-   "score": 5,
-   "summary_ru": "Нужно собрать около 16 000 объектов с фото из 6 разделов сайта, удалить или не собирать дубли (50–60%) и подготовить данные для загрузки в 1С-Битрикс. Бюджет 2000 ₽ довольно низкий для такого объёма.",
-   "reply": "Здравствуйте! Нужно обойти 6 разделов сайта, собрать около 16 000 объектов вместе с фото, отсечь дубли (их примерно половина) и подготовить данные к загрузке в 1С-Битрикс. Я бы написал парсер, который проходит по разделам, нормализует записи и определяет дубли по ключевым полям (артикул, название или URL). Фото скачиваются и раскладываются по структуре, удобной для импорта. На выходе CSV или XML в формате, который принимает модуль импорта Битрикса. Ориентировочно 2–3 рабочих дня на парсер и проверку, при большом объёме фото сроки могут немного вырасти. Примеры живых демо: https://grachoffprod.github.io/portfolio/\n\nПодскажите, пожалуйста: сайт открытый или нужна авторизация, и есть ли у объектов уникальный идентификатор для поиска дублей?\n\nYakov",
-   "reply_ru": "Здравствуйте! Нужно обойти 6 разделов сайта, собрать около 16 000 объектов вместе с фото, отсечь дубли (их примерно половина) и подготовить данные к загрузке в 1С-Битрикс. Я бы написал парсер, который проходит по разделам, нормализует записи и определяет дубли по ключевым полям (артикул, название или URL). Фото скачиваются и раскладываются по структуре, удобной для импорта. На выходе CSV или XML в формате, который принимает модуль импорта Битрикса. Ориентировочно 2–3 рабочих дня на парсер и проверку, при большом объёме фото сроки могут немного вырасти. Примеры живых демо: https://grachoffprod.github.io/portfolio/\n\nПодскажите, пожалуйста: сайт открытый или нужна авторизация, и есть ли у объектов уникальный идентификатор для поиска дублей?\n\nYakov",
-   "questions": [
-    "Сайт открытый или для доступа к разделам нужна авторизация?",
-    "Есть ли у объектов уникальный идентификатор (артикул, ID), по которому можно определять дубли?"
-   ]
-  },
-  "found_at": "2026-11-27T08:44:35+00:00"
- },
- {
-  "id": "kwork:3275899",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3275899",
-  "title": "Доработка интеграции 1С с интернет-магазином",
-  "description": "Необходима доработка интеграции 1С с интернет-магазином на 1С Битрикс Управление Сайтом, редакция \"Малый Бизнес\". ТЗ во вложении. Интересует срок и стоимость.",
-  "budget": 5000.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-11-27 11:05:05",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "shop",
-   "api_integration",
-   "fixes"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 4,
-   "summary_ru": "Нужно доработать существующую интеграцию 1С с интернет-магазином на 1С-Битрикс «Управление сайтом» (редакция «Малый бизнес»). Техническое задание прикреплено, заказчик просит оценить срок и стоимость. Бюджет 5000 ₽ невысокий для такой задачи.",
-   "reply": "Правильно понимаю, что нужно доработать уже работающий обмен между 1С и магазином на Битрикс, а не строить его с нуля? Сначала я разберу ТЗ и текущий обмен: какие данные синхронизируются (товары, остатки, цены, заказы) и где возникают сбои. Затем внесу правки, проверю их на копии базы и передам с короткой инструкцией. Ориентировочный срок — 3–5 рабочих дней после изучения ТЗ и получения доступа. Есть ли у вас тестовая копия сайта и файлы обмена, и какие пункты ТЗ приоритетны?\n\nПримеры интеграций и рабочие демо смотрите в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Правильно понимаю, что нужно доработать уже работающий обмен между 1С и магазином на Битрикс, а не строить его с нуля? Сначала я разберу ТЗ и текущий обмен: какие данные синхронизируются (товары, остатки, цены, заказы) и где возникают сбои. Затем внесу правки, проверю их на копии базы и передам с короткой инструкцией. Ориентировочный срок — 3–5 рабочих дней после изучения ТЗ и получения доступа. Есть ли у вас тестовая копия сайта и файлы обмена, и какие пункты ТЗ приоритетны?\n\nПримеры интеграций и рабочие демо смотрите в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Есть ли у вас тестовая копия сайта и доступ к файлам обмена с 1С, чтобы проверять правки без риска для рабочего магазина?",
-    "Какие пункты ТЗ для вас приоритетны и что сейчас работает некорректно: остатки, цены, статусы заказов или что-то другое?"
-   ]
-  },
-  "found_at": "2026-11-27T08:44:35+00:00"
- },
- {
-  "id": "kwork:3275898",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3275898",
-  "title": "Сео продвижение сайта на тильде",
-  "description": "Добрый день. Нужно сделать первичное сео и сео оптимизацию сайта на тильде. Город Москва,очень конкурентная услуга. Нужен специалист с опытом и портфолио. Цена вопроса, сроки? Новичкам не отвечаю",
-  "budget": 5000.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-11-27 10:51:26",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "landing"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "landing",
-   "score": 2,
-   "summary_ru": "Клиент ищет специалиста по первичному SEO и SEO-оптимизации сайта на Tilda в Москве в конкурентной нише. Задача больше маркетинговая, чем разработочная, и клиент просит опыт и портфолио.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужны ли только технические правки на сайте (мета-теги, структура, скорость), или также подготовка семантики и контента?",
-    "Есть ли у сайта текущая аналитика и доступы к Tilda и Яндекс.Метрике/Google Analytics?"
-   ]
-  },
-  "found_at": "2026-11-27T08:44:35+00:00"
- },
- {
-  "id": "freelancer:40834891",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/3d-design/Adult-Action-Toy-Design",
-  "title": "Adult Action Toy Design -- 2",
-  "description": "I'm seeking an experienced toy designer to create a detailed robot model aimed at adult collectors. \n\nKey Requirements:\n- Design a plastic or action toy\n- Target audience: adults (9+)\n- Focus on vehicles or robot models\n\nIdeal Skills & Experience:\n- Expertise in toy design, particularly for adults\n- Strong background in modeling and detailing\n- Knowledge of market trends in adult collectibles\n- Ability to create engaging, high-quality prototypes\n\nPlease share your portfolio and relevant experience with your bids.",
-  "budget": 12500.0,
-  "budget_min": 1500.0,
-  "currency": "INR",
-  "posted_at": "2026-11-27T07:36:40+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "mvp"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "mvp",
-   "score": 1,
-   "summary_ru": "Заказчик ищет дизайнера игрушек для создания детализированной модели робота-трансформера или экшн-фигурки для взрослых коллекционеров. Это физический дизайн и моделирование, а не разработка ПО.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": []
-  },
-  "found_at": "2026-11-27T07:46:46+00:00"
- },
- {
-  "id": "freelancer:40838313",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/image-processing/Photo-Person-Addition",
-  "title": "Photo Person Addition",
-  "description": "I need a real person added to a picture.\n\nRequirements:\n- Use a provided photo of the person.\n- Place them next to someone already in the photo.\n- Position should be standing naturally beside the person.\n\nIdeal Skills:\n- Proficient in photo editing software (e.g., Photoshop).\n- Experience in realistic photo manipulation.\n- Attention to detail for natural integration.",
-  "budget": 100.0,
-  "budget_min": 25.0,
-  "currency": "USD",
-  "posted_at": "2026-11-27T07:36:16+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "api_integration",
-   "score": 1,
-   "summary_ru": "Клиент хочет добавить реального человека на существующее фото рядом с другим персонажем с реалистичной интеграцией. Это ручная работа в фоторедакторе, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": []
-  },
-  "found_at": "2026-11-27T07:46:46+00:00"
- },
- {
-  "id": "freelancer:40838311",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/web-design/WordPress-Website-Redesign-with-Mockup",
-  "title": "WordPress Website Redesign with Mockup",
-  "description": "I need a WordPress website redesigned. Please note that this is a migration of an existing site so most of the content is already there. \nOnly bids that submit a mockup design will be considered.",
-  "budget": 350.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-11-27T07:33:29+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "site_template",
-   "score": 2,
-   "summary_ru": "Нужен редизайн существующего сайта на WordPress с переносом контента и обязательным макетом дизайна. Бюджет 350 USD. Основная часть работы — дизайн, поэтому проект не подходит под услуги разработки.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Требуется ли только дизайн-макет или также полная вёрстка и перенос сайта на новую тему?",
-    "Какой объём контента и страниц нужно перенести?"
-   ]
-  },
-  "found_at": "2026-11-27T07:46:46+00:00"
- },
- {
-  "id": "freelancer:40838308",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/php/Drag-Drop-Website-Builder-Development",
-  "title": "Drag-and-Drop Website Builder Development -- 2",
-  "description": "I need a full-featured, browser-based website builder with a genuine drag-and-drop canvas. End-users—ranging from solo creators and agencies to in-house business teams—must be able to open the tool, choose a template (from our preset library), and visually assemble pages without touching code.\n\nCore editor experience \n• Drag elements such as text blocks, images, buttons, contact forms, product listings, shopping carts, payment sections, custom code embeds, maps, videos, and social media feeds straight onto the page. \n• Inline resizing, style panels, section re-ordering and real-time preview are essential. \n• Pages should publish as clean, responsive HTML/CSS/JS.\n\nPlatform requirements \n• Multi-site and multi-user architecture with roles/permissions. \n• Template and asset manager so agencies can duplicate sites for multiple clients. \n• Simple e-commerce layer (products, variants, basic checkout) that can be toggled on or off per project. \n• Dashboard for site analytics, SEO meta settings, and form submission storage.\n\n**** Please find attached file for more details requirements and please do read before we discuss ****",
-  "budget": 20000.0,
-  "budget_min": 15000.0,
-  "currency": "USD",
-  "posted_at": "2026-11-27T07:30:42+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "shop",
-   "score": 7,
-   "summary_ru": "Заказчик хочет браузерный конструктор сайтов с drag-and-drop редактором, шаблонами, мульти-сайтами и ролями пользователей, опциональным простым магазином и дашбордом с аналитикой, SEO и заявками. Бюджет 20 000 USD, крупный проект, требования в прикреплённом файле.",
-   "reply": "You're looking for a browser-based site builder with a real drag-and-drop canvas: users pick a template, assemble pages visually, and publish clean responsive HTML/CSS/JS. It also needs multi-site and role-based access, a toggleable simple shop, and a dashboard for analytics, SEO and form submissions. I'd build the editor around a block schema, so each element (text, forms, products, cart, maps, embeds) is a self-contained component with its own style panel, and publishing compiles the page tree into static output. I'd split the work into phases: editor core and publishing first, then users and roles, the shop layer, and the dashboard. Using a modern stack and AI-assisted development, the first working milestone could be ready in about 4–6 weeks, with the full estimate after I review the attached spec. Which features must be in the first phase, and should published sites be hosted by you or exported as files?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен браузерный конструктор сайтов с настоящим drag-and-drop полотном: пользователь выбирает шаблон, визуально собирает страницы и публикует чистый адаптивный HTML/CSS/JS. Также нужны мульти-сайты с ролевым доступом, простой магазин, который можно включать и выключать, и дашборд с аналитикой, SEO и заявками с форм. Я бы построил редактор на схеме блоков: каждый элемент (текст, формы, товары, корзина, карты, встраивания) — самостоятельный компонент со своей панелью стилей, а публикация собирает дерево страницы в статичный вывод. Работу я бы разбил на этапы: сначала ядро редактора и публикация, затем пользователи и роли, слой магазина и дашборд. При современном стеке и разработке с ИИ-ассистентами первый рабочий этап может быть готов примерно за 4–6 недель, а полную оценку я дам после изучения прикреплённого ТЗ. Какие функции должны войти в первый этап, и нужно ли вам, чтобы опубликованные сайты хостились у нас или выгружались файлами?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какие функции должны войти в первый этап, а какие можно отложить?",
-    "Опубликованные сайты должны хоститься на вашей инфраструктуре или выгружаться как файлы?"
-   ]
-  },
-  "found_at": "2026-11-27T07:46:46+00:00"
- },
- {
-  "id": "freelancer:40838295",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/lead-generation/Good-Credit-Loan-Leads",
-  "title": "US Good-Credit Loan Leads",
-  "description": "I need a steady flow of B2C personal-loan leads from borrowers who already have good credit and live in the United States. Each lead must come with full contact details—name, phone, email, city/state—delivered in a clean, well-formatted spreadsheet that I can import directly into my CRM.\n\nQuality matters more than volume. I will verify creditworthiness and contact accuracy, so please source only consumers who genuinely meet prime-credit criteria and have expressed recent interest in a personal loan. Duplicate, incomplete, or unverifiable entries will not be accepted.\n\nIf you have a proven method for generating or scraping compliant, opt-in data and can start quickly, let’s talk about quantities, cadence, and any additional data points you’re able to include.",
-  "budget": 30.0,
-  "budget_min": 10.0,
-  "currency": "USD",
-  "posted_at": "2026-11-27T07:24:21+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "crm",
-   "automation"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "automation",
-   "score": 1,
-   "summary_ru": "Заказчик ищет регулярный поток лидов для персональных кредитов: контакты американских заёмщиков с хорошей кредитной историей, которые недавно интересовались кредитом. Это поиск и продажа персональных данных, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Как именно собираются данные о кредитной истории и интересе к кредиту, и на каком основании получены согласия на обработку персональных данных?",
-    "Соблюдаются ли требования FCRA, GLBA и TCPA, и кто отвечает за законность источника контактов?"
-   ]
-  },
-  "found_at": "2026-11-27T07:46:46+00:00"
  }
 ]
