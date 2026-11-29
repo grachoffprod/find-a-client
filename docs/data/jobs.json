@@ -1,5 +1,249 @@
 [
  {
+  "id": "freelancer:40841691",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/web-development/One-Page-Ticketing-Site-with",
+  "title": "One-Page Ticketing Site with Checkout",
+  "description": "I need a streamlined, single-page website that mirrors the flow of the Six Flags Canada’s Wonderland “Daily Tickets” screen. Visitors must be able to:\n\nduplicate page basically . Clo.ne page\n\n• browse ticket choices that always carry the same price, \n• pick their exact visit date from an inline calendar, \n• add extras—parking passes, meal deals, or any other upsell items I list, and \n• complete their purchase through an integrated checkout and payment form.\n\nThe page has to look clean on mobile and desktop, load quickly, and hand off a clear order summary to the payment gateway (Stripe or a comparable option you recommend). After payment, the customer should receive an email confirmation with the tickets and selected add-ons listed.\n\nPlease build the page so I can easily update dates, ticket inventory, and add-on text myself later—WordPress with a lightweight builder, a React/Vue micro-app, or another approach you’re comfortable with is fine as long as editing stays straightforward.\n\nWhen you reply, let me know:\n• which stack you’d use, \n• the estimated turnaround time, and \n• any similar checkout pages you’ve built.",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "CAD",
+  "posted_at": "2026-11-29T16:13:33+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "landing",
+   "api_integration",
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 4,
+   "summary_ru": "Нужна одностраничная страница продажи билетов с фиксированными ценами, встроенным календарём дат, допродажами (парковка, питание) и чекаутом, после которого клиент получает письмо с подтверждением. Владелец хочет, чтобы даты, инвентарь и тексты легко редактировались без разработчика. Бюджет 250 CAD для такого объёма ограничен, а просьба «клонировать» чужую страницу требует уточнения.",
+   "reply": "You want a single-page ticket flow: fixed-price tiers, an inline date picker, add-on upsells like parking and meal deals, and a checkout that ends with a confirmation email listing the tickets and extras. I'd build it as a lightweight React micro-app, with dates, ticket inventory, and add-on copy kept in one simple config file so you can edit them yourself. I'd use an original layout and copy rather than replicating Six Flags' page, so the brand stays yours. The plan is a mobile-first layout, then the order summary and the confirmation email. Estimated timeline for the first version is about 5–7 days. Which ticket types and add-ons do you need at launch, and where should the inventory data live: a spreadsheet or a config file? See live demos in the portfolio: https://grachoffprod.github.io/portfolio/ Yakov",
+   "reply_ru": "Вам нужен одностраничный сценарий продажи билетов: тарифы с фиксированной ценой, встроенный календарь дат, допродажи вроде парковки и комбо с едой, а в конце чекаута клиент получает письмо с билетами и дополнениями. Я бы сделал это как лёгкое React-приложение, где даты, инвентарь билетов и тексты допродаж хранятся в одном простом конфиг-файле, чтобы вы могли редактировать их сами. Я бы использовал собственный дизайн и тексты, а не копировал страницу Six Flags, чтобы бренд остался вашим. План: сначала адаптивная вёрстка для мобильных, затем сводка заказа и письмо с подтверждением. Ориентировочный срок первой версии — около 5–7 дней. Какие типы билетов и допродажи нужны к запуску и где должны храниться данные об инвентаре: в таблице или в конфиг-файле? Живые демо смотрите в портфолио: https://grachoffprod.github.io/portfolio/ Yakov",
+   "questions": [
+    "Какие типы билетов и допродажи нужны к запуску?",
+    "Где должны храниться данные об инвентаре и датах: в таблице или в конфиг-файле?",
+    "Вы владеете брендом и ценами, которые будут на странице, или их нужно будет согласовать?"
+   ]
+  },
+  "found_at": "2026-11-29T16:17:12+00:00"
+ },
+ {
+  "id": "freelancer:40841686",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/image-processing/Add-Person-Photo",
+  "title": "Add Person to Photo",
+  "description": "I need an experienced photo editor to add a real person to an existing photo. The person will be standing next to someone already in the photo. \n\nRequirements:\n- Use a photo of a real person that I will provide.\n- The added person must match lighting, shadows, and image quality to look completely natural.\n\nIdeal Skills and Experience:\n- Proficient in photo editing software (e.g., Photoshop)\n- Experience in realistic photo manipulation\n- Attention to detail to ensure natural integration",
+  "budget": 25.0,
+  "budget_min": 15.0,
+  "currency": "USD",
+  "posted_at": "2026-11-29T16:07:50+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "api_integration",
+   "score": 1,
+   "summary_ru": "Заказчику нужно вручную добавить реального человека на существующее фото с реалистичным освещением и тенями. Это работа по фоторедактированию в Photoshop, а не разработка, поэтому проект не подходит под услуги.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": []
+  },
+  "found_at": "2026-11-29T16:17:12+00:00"
+ },
+ {
+  "id": "freelancer:40841662",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/android-app-development/Android-Kiosk-WebView-APK",
+  "title": "Android Kiosk WebView APK",
+  "description": "I need a lightweight APK that I can sideload onto any Android tablet so the device boots straight into a single website and stays there. When the user launches the app it should immediately present the fixed URL in full-screen WebView—no browser chrome, no address bar, nothing to distract or allow navigation away.\n\nTo keep the tablet locked down, all system keys and the recent-apps view must be suppressed. The only escape route I want is a hidden gesture: five quick taps anywhere on the screen followed by a PIN prompt. Entering the correct PIN should gracefully exit kiosk mode (or close the app) so administrators can access the device again.\n\nOur web app already handles offline caching, so if the tablet drops its connection just leave the last page displayed; no error dialog or reload spinner is needed.\n\nPlease deliver:\n• A signed, install-ready APK that meets Google’s current API/permissions requirements. \n• Clear setup instructions (including how to change the hard-coded URL and PIN in the code). \n• Source code so we can adjust the URL or PIN in future.\n\nKeep the implementation simple—no unnecessary libraries—just solid Android Studio / Kotlin or Java code that delivers a reliable kiosk experience.",
+  "budget": 20.0,
+  "budget_min": 10.0,
+  "currency": "GBP",
+  "posted_at": "2026-11-29T15:42:36+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration",
+   "saas"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "saas",
+   "score": 2,
+   "summary_ru": "Заказчик хочет получить простое Android-приложение (APK) для планшетов: оно должно открывать один сайт в полноэкранном WebView и блокировать выход из режима киоска, с выходом по скрытому жесту и PIN-коду. Бюджет 20 GBP, нативная разработка под Android не входит в список услуг.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Сколько планшетов будет использовать киоск и какие версии Android на них установлены?",
+    "Нужна ли поддержка удалённого обновления URL и PIN без переустановки APK?"
+   ]
+  },
+  "found_at": "2026-11-29T16:17:12+00:00"
+ },
+ {
+  "id": "freelancer:40841661",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/business-consultant/Business-Launch-Guidance-Needed",
+  "title": "Business Launch Guidance Needed",
+  "description": "I’m in the early stages of building a product-based business that I want to sell both online and face-to-face. I have the concept, the enthusiasm, and some initial capital, but I need structured, practical guidance to turn the idea into a functioning operation.\n\nHere’s what I’m looking for:\n\n• A concise, actionable business plan that covers positioning, target market, pricing, and realistic first-year projections. \n• Step-by-step advice on setting up an online store—platform selection, payment gateways, basic SEO, and social media integration—so I can start selling quickly. \n• A complementary strategy for local, in-person sales, including tips on pop-up stalls, craft markets, or small retail spaces, plus inventory and point-of-sale recommendations. \n• A simple launch roadmap tying the two sales channels together, with milestones I can tick off and metrics I should track from day one.\n\nI don’t need a 200-page thesis—just clear, experience-based directions, templates, and checklists I can follow. If you’ve successfully launched or coached similar product ventures and can translate that know-how into a focused starter guide and a couple of mentoring sessions, I’d love to collaborate.",
+  "budget": 1250.0,
+  "budget_min": 750.0,
+  "currency": "INR",
+  "posted_at": "2026-11-29T15:41:26+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "shop",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "shop",
+   "score": 2,
+   "summary_ru": "Клиент запускает продуктовый бизнес и просит бизнес-план, стратегию офлайн- и онлайн-продаж, дорожную карту запуска и менторство. Это консультационная работа, а не разработка, и бюджет очень низкий (1250 INR).",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли вам только консультация и бизнес-план, или также создание интернет-магазина?",
+    "Есть ли у вас уже готовый продукт и нужен ли сайт или магазин с конкретным набором функций?"
+   ]
+  },
+  "found_at": "2026-11-29T16:17:12+00:00"
+ },
+ {
+  "id": "freelancer:40841660",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/project-management/Virtual-Assistant-for-Development-Task",
+  "title": "Virtual Assistant for Development Task Management",
+  "description": "I’m looking for a reliable virtual assistant who can step into an engineering-heavy environment and keep our day-to-day software, automation, and data tasks running smoothly. Your primary focus will be helping me manage the backlog: organising tickets, following up on pull-requests, documenting quick automation wins, and making sure each tiny detail gets the attention it needs so the developers can stay heads-down on code.\n\nIf you have hands-on experience coordinating software development work—think updating Jira or Trello boards, creating lightweight scripts, wrangling GitHub issues, or clarifying requirements with engineers—you’re exactly who I need. Show me examples of where you’ve kept similar projects on track and explain the specific responsibilities you handled; your experience is what will set your proposal apart.\n\nDay to day you’ll collaborate with me over Slack, keep progress visible, and step in wherever repetitive coordination threatens to slow the team. If that mix of technical awareness and organisational drive sounds like your sweet spot, let’s talk.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-11-29T15:39:04+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "automation",
+   "score": 2,
+   "summary_ru": "Заказчик ищет виртуального ассистента для ежедневного ведения бэклога разработки: организация тикетов в Jira/Trello, отслеживание pull-request'ов, документирование мелких автоматизаций и коммуникация с командой через Slack. По сути это постоянная координационная роль, а не конкретный проект разработки. Бюджет 750 USD.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Это разовый проект или постоянная роль на длительный срок? Сколько часов в неделю требуется?",
+    "Нужно ли писать скрипты и автоматизации в рамках этой работы, или основная задача — координация и管理 задач?"
+   ]
+  },
+  "found_at": "2026-11-29T16:17:12+00:00"
+ },
+ {
+  "id": "kwork:3276259",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3276259",
+  "title": "Упаковать готовое веб-приложение",
+  "description": "Упаковать готовое веб-приложение (интерфейс GPS-мониторинга с картой и историей поездок) в мобильные приложения для iOS и Android с помощью Ionic Capacitor (или Flutter). \nЧто уже есть: Рабочий фронтенд (веб-интерфейс карты), готовый бэкенд с API. \nЧто нужно сделать: \n1. Реализовать экраны регистрации, авторизации, восстановления пароля и кнопку удаления аккаунта (интеграция с нашим API). \n2. Адаптировать мобильную вёрстку (учёт Safe Area на iOS/Android). \n3. Собрать нативные билды для iOS и Android, добавить splash-screen и иконки. \n4. Помочь с публикацией в App Store и Google Play (аккаунты разработчика предоставим).",
+  "budget": 30000.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-11-29 19:11:18",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "api_integration",
+   "saas",
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 6,
+   "summary_ru": "Нужно упаковать готовое веб-приложение GPS-мониторинга в iOS и Android приложения через Ionic Capacitor (или Flutter). Задачи: экраны авторизации с интеграцией по API, адаптация вёрстки под Safe Area, сборка билдов, splash и иконки, помощь с публикацией в сторах. Бюджет 30 000 ₽.",
+   "reply": "Правильно понимаю: у вас уже есть веб-интерфейс GPS-мониторинга с картой и бэкенд с API, и нужно обернуть это в нативные приложения для iOS и Android через Ionic Capacitor, добавить регистрацию, вход, восстановление пароля и удаление аккаунта, поправить вёрстку под Safe Area, сделать splash и иконки и помочь с публикацией в сторах.\n\nПодход такой: подключаю Capacitor к существующему фронтенду, пишу экраны авторизации поверх вашего API, адаптирую отступы под вырезы и нижнюю панель, затем собираю билды и проверяю на реальных устройствах. Ориентировочный срок: 7–10 рабочих дней. На модерацию Apple и Google может уйти дополнительное время.\n\nПодскажите, пожалуйста: на каком фреймворке написан фронтенд и есть ли документация по эндпоинтам авторизации? И карта должна работать только онлайн или нужен офлайн-режим?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Правильно понимаю: у вас уже есть веб-интерфейс GPS-мониторинга с картой и бэкенд с API, и нужно обернуть это в нативные приложения для iOS и Android через Ionic Capacitor, добавить регистрацию, вход, восстановление пароля и удаление аккаунта, поправить вёрстку под Safe Area, сделать splash и иконки и помочь с публикацией в сторах.\n\nПодход такой: подключаю Capacitor к существующему фронтенду, пишу экраны авторизации поверх вашего API, адаптирую отступы под вырезы и нижнюю панель, затем собираю билды и проверяю на реальных устройствах. Ориентировочный срок: 7–10 рабочих дней. На модерацию Apple и Google может уйти дополнительное время.\n\nПодскажите, пожалуйста: на каком фреймворке написан фронтенд и есть ли документация по эндпоинтам авторизации? И карта должна работать только онлайн или нужен офлайн-режим?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "На каком фреймворке написан текущий фронтенд и есть ли документация по эндпоинтам авторизации?",
+    "Карта и история поездок должны работать только онлайн или нужен офлайн-режим?"
+   ]
+  },
+  "found_at": "2026-11-29T16:17:12+00:00"
+ },
+ {
+  "id": "kwork:3276260",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3276260",
+  "title": "GEO/AEO-оптимизация сайта под нейросети",
+  "description": "нужна GEO/AEO-оптимизация сайта под нейросети. \nнесколько сайтов небольших. \nинтернет магазин и обычные сайты",
+  "budget": 500.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-11-29 18:36:48",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "shop"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "shop",
+   "score": 2,
+   "summary_ru": "Заказчик просит GEO/AEO-оптимизацию нескольких небольших сайтов (включая интернет-магазин) для выдачи нейросетей. Задача больше относится к SEO и маркетингу, а бюджет в 500 ₽ на несколько сайтов очень мал.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": []
+  },
+  "found_at": "2026-11-29T16:17:12+00:00"
+ },
+ {
+  "id": "telegram:FreelanceBay/16881",
+  "source": "telegram",
+  "url": "https://t.me/FreelanceBay/16881",
+  "title": "Технический специалист",
+  "description": "💬\nТехнический специалист\nИщем технических специалистов на регулярные задачи.\n В работе сайты на Tilda и конструкторах, вёрстка, WordPress и Битрикс, Telegram-боты и автоворонки, техничка онлайн-школ на GetCourse, интеграции через API, n8n и amoCRM, иногда приложения.\nБерите своё направление, за всё браться не нужно. Стек любой, смотрим на готовый результат. Из требований только опыт в своём направлении и ссылка на работы или проекты.\nУдалённо, проектная занятость, оплата за задачу, обсуждаем по объёму. Нагрузку выбираете сами, заказы идут постоянно.\nОткликнуться можно через короткую анкету:\nhttps://forms.gle/8urvz8KSiDTtZjQF8\n➖\n➖\n➖\n➖\n➖\n➖\n➖\n➖\n➖\n➖\n📣\nРазместить вакансию\n / \nрекламу\n⚡️\n Получать больше вакансий быстрее: \n«Работодром PRO»",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "2026-11-29T16:01:02+00:00",
+  "lang": "ru",
+  "project_type": null,
+  "direct": true,
+  "topics": [
+   "landing",
+   "crm",
+   "automation",
+   "api_integration",
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "api_integration",
+   "score": 2,
+   "summary_ru": "Агентство ищет фриланс-специалистов на регулярную проектную работу: сайты на Tilda и WordPress, Telegram-боты, автоворонки, интеграции через API, n8n и amoCRM. Оплата за задачу, отклик через анкету. Это набор исполнителей на постоянной основе, а не разовый проект.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Какой объём и периодичность задач ожидаются, и есть ли гарантированный минимум оплаты за месяц?"
+   ]
+  },
+  "found_at": "2026-11-29T16:17:12+00:00"
+ },
+ {
   "id": "freelancer:40841619",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/ai-content-creation/Caption-TikTok-YouTube",
@@ -14907,245 +15151,5 @@
    ]
   },
   "found_at": "2026-11-27T12:32:50+00:00"
- },
- {
-  "id": "freelancer:40838672",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/ecommerce/project-40838672",
-  "title": "Онлайн-магазин физических товаров",
-  "description": "Я запускаю новый магазин физических товаров с доставкой по стране и ищу специалиста, который возьмётся за полный цикл создания сайта: от выбора и установки подходящей CMS до финального вывода проекта в продакшн. В приоритете удобный каталог, быстрый поиск, корзина и простой чек-аут, где покупатель может оформить заказ с оплатой при получении — это пока единственный обязательный способ оплаты. \n\nГотов обсудить, на какой платформе работать: WooCommerce, Shopify, OpenCart или другая система, если вы сможете доказать её преимущества для моих задач. Важны адаптивный дизайн, понятная админ-панель и корректная интеграция со службой доставки. \n\nВ отклике опишите свой релевантный опыт: примеры запущенных магазинов, технические сложности, которые вы решали, и сроки реализации. Чем нагляднее покажете, что уже создавали подобные проекты, тем выше шанс на успешное сотрудничество.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-11-27T12:00:20+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop",
-   "crm",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "shop",
-   "score": 6,
-   "summary_ru": "Нужно запустить интернет-магазин физических товаров с доставкой по стране: выбрать подходящую платформу, сделать адаптивный каталог с быстрым поиском, корзину, простой чек-аут, понятную админ-панель и интеграцию со службой доставки, затем вывести проект в продакшн. Бюджет 750 USD.",
-   "reply": "You're launching a physical-goods store with nationwide delivery and need someone to handle the full build, from choosing the platform to going live. The key pieces are a mobile-friendly catalog, fast search, a simple cart and checkout, an admin panel the owner can actually manage, and a working link to the delivery service. I'd start by comparing WooCommerce, Shopify and OpenCart against your catalog size, delivery requirements and budget, then recommend one with clear reasons. After that I'd set up the store, build the catalog and search, integrate the delivery API, test the full order flow on phone and desktop, and deploy. For this scope I'd estimate about 3 to 4 weeks. Which delivery service do you plan to use, and roughly how many products will you start with?\n\nYou can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вы запускаете магазин физических товаров с доставкой по стране и ищете исполнителя для полного цикла: от выбора платформы до запуска. Ключевые задачи: адаптивный каталог, быстрый поиск, простая корзина и чек-аут, понятная админ-панель для владельца и связка со службой доставки. Я бы начал с сравнения WooCommerce, Shopify и OpenCart с учётом размера каталога, требований к доставке и бюджета, затем рекомендовал бы одну платформу с понятным обоснованием. Дальше: настройка магазина, каталог и поиск, интеграция с API доставки, тестирование всего сценария заказа на телефоне и на десктопе, и деплой. Для такого объёма ориентировочный срок — 3–4 недели. Какую службу доставки вы планируете использовать и примерно сколько товаров будет на старте?\n\nПосмотреть рабочие демо можно в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какую службу доставки вы планируете использовать?",
-    "Сколько товаров будет на старте и нужны ли варианты (размеры, цвета)?"
-   ]
-  },
-  "found_at": "2026-11-27T12:32:50+00:00"
- },
- {
-  "id": "freelancer:40828067",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/shopify-site/Launch-Shopify-Amazon-Dropshipping-Store",
-  "title": "Comprehensive E-commerce Management and Expansion",
-  "description": "I need a professional who can take ownership of managing my e-commerce operations for both Shopify and Amazon while ensuring high-quality execution. My preference is someone who excels in organization, consistent communication, and quality output. Tasks include: - Adding products and making edits promptly based on my instructions, maintaining the store's efficiency while I work. - Organizing and setting up an optimized Amazon store with all necessary documents. - Finalizing Shopify setup with adjustments to enhance functionality and sales performance. - Implementing AI-provided product examples and custom label designs to shape my branding approach efficiently. - Setting up supplier dropshipping with my own brand logo for a self-named cosmetics line, ensuring smooth product sourcing and logistics. - Executing marketing strategies for both Shopify and Amazon platforms (SEO, social media engagement, content creation, ad campaigns) to drive traffic and boost sales consistently. An ideal candidate must maintain excellent communication whenever needed to keep the project aligned with the requirements. Deliverables include improved sales results, high-quality designs for cosmetics, an organized product catalog, updated stores with robust systems for conversions, branding consistency, streamlined operational logistics, and effective supplier coordination for branded dropshipping.",
-  "budget": 250.0,
-  "budget_min": 30.0,
-  "currency": "USD",
-  "posted_at": "2026-11-27T11:58:12+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 2,
-   "summary_ru": "Ведение магазинов на Shopify и Amazon: добавление и правка товаров, маркетинг (SEO, соцсети, реклама), дизайн этикеток и координация поставщиков для дропшиппинга собственной косметической линейки. Основная часть работы — операционное управление и маркетинг, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Есть ли в задаче разработка или доработка самого сайта Shopify (кастомные функции, интеграции), или нужно только вести магазины и маркетинг?",
-    "Нужен ли постоянный ведущий менеджер на длительный срок или разовая настройка и запуск?"
-   ]
-  },
-  "found_at": "2026-11-27T12:32:50+00:00"
- },
- {
-  "id": "freelancer:40838668",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/adobe-illustrator/Shoe-Brand-Mockup-Brochure",
-  "title": "Shoe Brand Mockup & Brochure",
-  "description": "For my college product-packaging assignment I’m developing a new shoe brand and now need polished visuals that can stand up to classroom critique. The project has two connected pieces: \n\n• A photorealistic product mock-up that shows the shoes from several angles. A layered PSD or AI file will let me adjust colours later if my professor asks for tweaks. \n• A one-page (or tri-fold) brochure introducing the brand story, key features and specs. It must be press-ready (300 dpi, CMYK PDF) and still look crisp when exported for a slide deck. \n\nBoth pieces should share a cohesive style, modern typography and a palette that feels energetic and fashion-forward. Feel free to suggest textures, taglines or secondary graphics as long as the shoe remains the hero. \n\nAcceptance criteria \n– Mock-up at least 4000 px wide, fully editable layers \n– Brochure sized A4 or US Letter with 3 mm bleed, print-ready PDF plus source file \n– Fonts either free for academic use or supplied with licence \n\nI’ll send over my logo sketches and rough copy as soon as we kick off; royalty-free stock imagery is fine if it’s cleared for classroom use. With a one-week turnaround I’ll have everything ready for submission, so a smooth hand-off of the finished mock-up and brochure is all I need to ace this project.",
-  "budget": 1500.0,
-  "budget_min": 600.0,
-  "currency": "INR",
-  "posted_at": "2026-11-27T11:56:14+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "landing"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "landing",
-   "score": 1,
-   "summary_ru": "Заказчик просит создать фотореалистичный мокап кроссовок в редактируемом PSD/AI и брошюру A4 или US Letter для печати (CMYK, 300 dpi, с вылетами) для учебного проекта. Это дизайн и подготовка печатных материалов, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": []
-  },
-  "found_at": "2026-11-27T12:32:50+00:00"
- },
- {
-  "id": "freelancer:40838660",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/web-development/Sports-Institute-Website-Redesign",
-  "title": "Sports Institute Website Redesign.",
-  "description": "Title: Freelance Website Developer: Redesign & Development for a Sports Business Education Institute (GISB, Mumbai)\n\nAbout us\nThe Global Institute of Sports Business (GISB), Mumbai, is a sports management education institute. We offer postgraduate and professional programmes in sports business, marketing, operations and athlete management. Our website is the main way prospective students find us, learn about our programmes and apply, so we want it to look and work at the level of a top sports organisation.\n\nWhat we need\nWe're looking for an experienced freelance website developer to [redesign our existing website / build a new website] at [current site URL]. The site should be modern, fast, mobile-first and built to turn visitors into applicants.\n\nScope of work\nDesign and develop roughly [X] pages: Home, About, Programmes (individual course pages), Admissions/Apply, Faculty, Placements/Alumni, Events & News/Blog, Contact\nFully responsive design (mobile, tablet, desktop)\nEnquiry and application forms connected to [email / CRM / Google Sheets]\nBasic on-page SEO: meta tags, page speed, clean URLs, Google Analytics and Search Console setup\nIntegrate social media (Instagram, LinkedIn, YouTube) and WhatsApp/chat\nA CMS so our marketing team can update content, blogs and events without coding\nBrand-consistent UI using our existing brand guidelines (logo, colours, fonts)\nHandover: admin access, a short walkthrough/training, and basic documentation\n\nRequired skills\nProven experience building websites in [WordPress / Webflow / Shopify / custom (React/Next.js) — confirm with manager]\nStrong UI/UX sense; Figma experience is a plus\nHTML, CSS, JavaScript; responsive design\nSEO basics and site-speed optimisation\nExperience with education, sports or institutional websites is a big plus.",
-  "budget": 37500.0,
-  "budget_min": 12500.0,
-  "currency": "INR",
-  "posted_at": "2026-11-27T11:49:30+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop",
-   "crm",
-   "automation",
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "site_template",
-   "score": 5,
-   "summary_ru": "Редизайн и разработка сайта для института спортивного бизнес-образования в Мумбаи: адаптивные страницы программ, формы заявок, CMS для маркетинговой команды, базовое SEO и интеграции с соцсетями и WhatsApp. Бюджет 37 500 INR, в ТЗ остались незаполненные шаблонные поля.",
-   "reply": "You want the GISB website rebuilt as the main place where prospective students learn about your programmes and apply. The core pieces are a mobile-first layout across about eight pages, enquiry and application forms connected to your CRM or sheets, a CMS your marketing team can edit without code, and basic SEO with analytics, social links and WhatsApp chat. I'd build it on a modern stack with AI-assisted development, which keeps the timeline short: first a design pass for the home and programme pages within a few days, then the CMS, forms and SEO setup, and finally handover with admin access and a short walkthrough. The whole project should take roughly 2–3 weeks, depending on how quickly content and brand assets are ready. Which platform do you prefer (WordPress, Webflow or custom React/Next.js), and are your brand guidelines and page copy ready? You can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен редизайн сайта GISB, который станет основным местом, где будущие студенты узнают о программах и подают заявку. Основные задачи: адаптивная верстка примерно на восемь страниц, формы заявок и обращений, подключенные к вашей CRM или таблицам, CMS, с которой маркетинговая команда сможет работать без кода, а также базовое SEO с аналитикой, ссылками на соцсети и чатом WhatsApp. Я бы делал сайт на современном стеке с использованием ИИ-ассистентов в разработке, что позволяет уложиться в короткие сроки: сначала дизайн главной и страниц программ за несколько дней, затем CMS, формы и настройка SEO, и в конце передача с административным доступом и коротким обучением. Весь проект займет примерно 2–3 недели, в зависимости от того, как быстро будут готовы контент и брендинг. Какую платформу вы предпочитаете (WordPress, Webflow или custom React/Next.js), и готовы ли брендбук и тексты для страниц? Живые демо можно посмотреть в моем портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какую платформу вы предпочитаете: WordPress, Webflow или custom React/Next.js?",
-    "Готовы ли брендбук и тексты для страниц, и куда отправлять заявки: на email, в CRM или в Google Sheets?"
-   ]
-  },
-  "found_at": "2026-11-27T12:32:50+00:00"
- },
- {
-  "id": "telegram:FreelancehuntProjects/910885",
-  "source": "telegram",
-  "url": "https://t.me/FreelancehuntProjects/910885",
-  "title": "Редизайн посадочной страницы сайта студии лазерной эпиляции",
-  "description": "Редизайн посадочной страницы сайта студии лазерной эпиляции\n🛠\n#дизайн_интерфейсов_ui_ux\n#дизайн_сайтов\nИщем UX/UI-дизайнера для доработки существующей посадочной страницы сайта студии эстетики Glase.\nВ ближайшее время планируем запуск рекламы на новостном портале, которая будет направлять потенциальных клиентов на наш сайт.\nГлавная задача — повысить конверсию в запись на процедуру и максимально…",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "2026-11-27T12:17:08+00:00",
-  "lang": "ru",
-  "project_type": null,
-  "direct": true,
-  "topics": [
-   "landing",
-   "fixes"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "landing",
-   "score": 2,
-   "summary_ru": "Клиент ищет UX/UI-дизайнера для редизайна посадочной страницы студии лазерной эпиляции Glase, чтобы повысить конверсию в запись после запуска рекламы на новостном портале. Это задача по дизайну, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": []
-  },
-  "found_at": "2026-11-27T12:32:50+00:00"
- },
- {
-  "id": "telegram:FreelanceBay/16865",
-  "source": "telegram",
-  "url": "https://t.me/FreelanceBay/16865",
-  "title": "Верстальщик",
-  "description": "💬\nВерстальщик\nИщу верстальщика на Wordpress, пишите в лс с портфолио, расскажу подробности \n✨\n🙏🏻\n➖\n➖\n➖\n➖\n➖\n➖\n➖\n➖\n➖\n➖\n📣\nРазместить вакансию\n / \nрекламу\n⚡️\n Получать больше вакансий быстрее: \n«Работодром PRO»",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "2026-11-27T11:58:06+00:00",
-  "lang": "ru",
-  "project_type": null,
-  "direct": true,
-  "topics": [
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "site_template",
-   "score": 1,
-   "summary_ru": "Вакансия из Telegram: ищут верстальщика на WordPress, кандидатам предлагают написать в личные сообщения с портфолио. Это поиск исполнителя на работу, а не конкретный проект с описанием задачи и бюджетом.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Это постоянная вакансия или разовый проект по верстке? Какие сроки и какой объём работ?"
-   ]
-  },
-  "found_at": "2026-11-27T12:32:50+00:00"
- },
- {
-  "id": "freelancer:40838640",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/buddypress/Stock-Trading-Forum-Customization",
-  "title": "Stock Trading Forum Customization",
-  "description": "I’m using the KLEO Collective demo (https://kleo-new.seventhqueen.com/collective/) as the base for a dedicated stock-trading community and need a WordPress specialist to shape it into a fully functional forum.\n\nHere is what I need:\n\n• Three core discussion areas must be built out of the box: “Stock picks and trade ideas,” “Market news and company analysis,” and a “Beginner learning and trading help” section, each with clear sub-forums and intuitive navigation.\n\n• Members should arrive, register, and jump straight into the conversation—no approval gate. Once inside, they must be able to create threads, reply, upload charts or screenshots (image/file support), and click to follow favourite traders so they automatically receive update notifications.\n\n• The visual style should stay close to the KLEO aesthetic but adopt a clean, market-focused colour scheme, include candlestick-friendly code highlighting for charts, and display profile badges for top contributors.\n\n• Mobile responsiveness and page-load optimisation are crucial; many users will check trades on the go.\n\n• Final hand-off includes a short screencast or written guide showing how to add new forums, manage member roles, and moderate content.\n\nIf you have solid experience with KLEO, BuddyPress/bbPress (or comparable tools), and can complete the setup quickly, let’s talk.",
-  "budget": 250.0,
-  "budget_min": 30.0,
-  "currency": "USD",
-  "posted_at": "2026-11-27T11:35:38+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "site_template",
-   "score": 4,
-   "summary_ru": "Нужно превратить демо-тему KLEO Collective на WordPress в форум для сообщества трейдеров: три раздела с подфорумами, открытая регистрация, загрузка графиков, подписка на трейдеров с уведомлениями, бейджи и адаптивный дизайн. Бюджет 250 USD для такого объёма низкий.",
-   "reply": "You want the KLEO Collective demo turned into a working stock-trading community: three discussion areas with sub-forums, open registration, threads with chart uploads, follow-a-trader notifications, top-contributor badges, a market-focused colour scheme, and fast mobile pages. I would start with the forum structure and member roles, then add the follow and notification logic and badges, and finish with the styling and performance pass plus a short written guide for moderation. Since the base design already exists, I estimate about 2 to 3 weeks for the full scope, with a first working version of the forums in the first week for your review. Two questions: do you already have a KLEO license and bbPress/BuddyPress installed, and should followed-trader alerts go by email, on-site, or both?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вы хотите превратить демо KLEO Collective в рабочее сообщество трейдеров: три раздела обсуждений с подфорумами, открытая регистрация, темы с загрузкой графиков, подписка на трейдеров с уведомлениями, бейджи для лучших участников, рыночная цветовая схема и быстрые страницы на мобильных. Я бы начал со структуры форумов и ролей участников, затем добавил логику подписок, уведомлений и бейджей, а в конце сделал доработку стилей и производительности и короткое письменное руководство по модерации. Так как базовый дизайн уже есть, оцениваю весь объём примерно в 2–3 недели, с первой рабочей версией форумов на первой неделе для вашей проверки. Два вопроса: есть ли у вас лицензия KLEO и установлены ли bbPress/BuddyPress, и должны ли уведомления о трейдерах приходить по email, на сайте или и так, и так?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Есть ли у вас лицензия KLEO и установлены ли уже bbPress/BuddyPress на сайте?",
-    "Уведомления о новых публикациях отслеживаемых трейдеров должны приходить по email, на сайте или и так, и так?"
-   ]
-  },
-  "found_at": "2026-11-27T11:36:04+00:00"
- },
- {
-  "id": "freelancer:40838624",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/django/Global-Dev-Talent-Marketplace-Build",
-  "title": "Global Dev Talent Marketplace Build",
-  "description": "I’m creating an online marketplace that lets clients connect with digital and tech professionals for long-term website and online-store development projects. The concept must comfortably span everything from modest $10 tasks all the way to multi-million-dollar engagements, so scalability, flexible pricing logic, and rock-solid security are essential. \n\nHere’s what I need from you: \n\n• A responsive web application (frontend + backend) that supports account creation for both clients and experts, profile management, advanced search and filtering, real-time messaging, milestone-based payments/escrow, and a review system. \n• An intuitive project workspace where long-term website or e-commerce builds can be planned, tracked, and delivered over months—not just quick gigs. \n• Admin dashboards for user, payment, and dispute management, plus analytics to monitor transaction volume across every budget tier. \n• Clean documentation, deployment scripts, and hand-over support so the platform can be launched smoothly on cloud infrastructure. \n\nAcceptance criteria \n1. Performance: marketplace loads sub-2 s globally under typical traffic. \n2. Security: OWASP top-10 protections, encrypted payments, and GDPR-ready data handling. \n3. Extensibility: modular codebase making it easy to add future categories beyond website and store development. \n\nIf you’ve built similar multi-sided platforms or large-scale e-commerce sites using stacks like React, Next.js, Node, Django, or Laravel, let’s talk details and timelines.",
-  "budget": 25.0,
-  "budget_min": 15.0,
-  "currency": "CAD",
-  "posted_at": "2026-11-27T11:32:16+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "shop",
-   "saas"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "saas",
-   "score": 3,
-   "summary_ru": "Клиент хочет создать мультисторонний маркетплейс для поиска и найма digital-специалистов с профилями, поиском, чатом в реальном времени, эскроу-платежами по этапам, отзывами, админ-панелями и рабочим пространством для долгосрочных проектов. Бюджет указан 25 CAD, что не соответствует объёму работ.",
-   "reply": "You're describing a multi-sided marketplace with accounts for clients and experts, advanced search, real-time messaging, milestone-based escrow, reviews, admin dashboards and a long-term project workspace. Given the scope, I'd build it in phases: first an MVP with profiles, listings, search, the project workspace and messaging on Next.js with a Node backend, then escrow, reviews and admin tools. AI-assisted development lets me ship the MVP in roughly 3–4 weeks, and I'd estimate each later phase separately. I'd keep the code modular so new categories can be added later. Which features must be in the first release, and do you have a target launch date? Live demos are in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вы описываете многосторонний маркетплейс с аккаунтами для клиентов и экспертов, расширенным поиском, чатом в реальном времени, эскроу-оплатой по этапам, отзывами, админ-панелями и рабочим пространством для долгосрочных проектов. Учитывая объём, я бы делал проект поэтапно: сначала MVP с профилями, объявлениями, поиском, рабочим пространством проекта и мессенджером на Next.js с бэкендом на Node, затем эскроу, отзывы и админ-инструменты. Разработка с помощью ИИ позволяет выпустить MVP примерно за 3–4 недели, а каждый следующий этап я бы оценивал отдельно. Код будет модульным, чтобы в будущем легко добавлять новые категории. Какие функции должны быть в первом релизе и есть ли целевая дата запуска? Живые демо есть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какие функции обязательны для первого релиза, а какие можно вынести в следующие этапы?",
-    "Есть ли целевая дата запуска и ожидаемый объём первой версии в часах или неделях?"
-   ]
-  },
-  "found_at": "2026-11-27T11:36:04+00:00"
  }
 ]
