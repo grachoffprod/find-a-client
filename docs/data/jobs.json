@@ -1,5 +1,271 @@
 [
  {
+  "id": "freelancer:40841109",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/sales/Business-Software-Sales-Agent",
+  "title": "Business Software Sales Agent",
+  "description": "I’m rolling out a new business management software suite and need a proactive sales partner who can take ownership of the full sales cycle. Your focus will be three-fold: uncover fresh leads that fit our ideal customer profile, deliver engaging online demos that highlight real-world value, and keep the conversation alive until deals are signed. \n\nI’m less concerned about lengthy portfolios and more interested in your ability to put in the work, hit the phones or inbox, and convert interest into revenue. If you thrive on prospecting, presenting, and closing—and can prove it through measurable activity—I want to hear how quickly you can start and what support you’ll need from me.\n\nKey deliverables I will use to gauge success:\n• A growing pipeline of qualified prospects \n• Scheduled demo sessions with decision-makers \n• Signed subscription or license agreements, complete with follow-up notes and CRM updates \n\nLet me know your availability to begin, the sales tools you prefer (CRM, dialer, video-demo platforms), and any quick questions you have about the product so we can get moving right away.",
+  "budget": 250000.0,
+  "budget_min": 150000.0,
+  "currency": "INR",
+  "posted_at": "2026-11-29T07:27:57+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "crm"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "crm",
+   "score": 2,
+   "summary_ru": "Клиент ищет фрилансера-продавца на полный цикл B2B-продаж своего ПО для управления бизнесом: поиск лидов, онлайн-демо и закрытие сделок. Это работа по продажам, а не разработка, поэтому под услуги Якова она не подходит.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": []
+  },
+  "found_at": "2026-11-29T07:48:27+00:00"
+ },
+ {
+  "id": "freelancer:40841106",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/natural-language-processing/Telegram-Order-Account-Support-Bot",
+  "title": "Telegram Order & Account Support Bot",
+  "description": "I want to give customers instant, 24/7 help inside Telegram for anything related to their orders, bookings, or account details. The idea is an AI-driven chatbot that greets the user, understands natural-language questions, pulls the right information from my system, and completes simple transactions without human intervention. When a request goes beyond the bot’s scope, it should recognise this and hand the chat to a live agent or open a ticket automatically.\n\nHere is what I picture as a minimum outcome: the bot is built with the official Telegram Bot API, wired to an NLP layer (OpenAI, Dialogflow, or a comparable engine) and connected to my order database or a lightweight middleware that you set up. It must store conversation logs so I can refine answers later, and it needs a straightforward way for me to update intents or responses on my own.\n\nThere is no hard deadline, so you can focus on writing clean, well-documented code. I’ll provide API keys, sample order data, and any access you need once we start. When you hand it over, I expect the running bot, source code in a private repo, and concise deployment notes so I can re-deploy on a fresh server without you.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-11-29T07:27:41+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "tg_bot",
+   "booking",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "tg_bot",
+   "score": 7,
+   "summary_ru": "Нужен Telegram-бот поддержки 24/7 по заказам, бронированиям и данным аккаунта. Бот должен понимать вопросы на естественном языке через NLP (OpenAI или Dialogflow), получать данные из базы заказов через middleware, передавать сложные случаи живому оператору или создавать тикет, сохранять логи диалогов и давать владельцу возможность самому редактировать интенты и ответы. Бюджет 750 USD, сроков жёсткого дедлайна нет.",
+   "reply": "You want a Telegram bot that answers order, booking and account questions around the clock, understands free-form messages through an NLP layer, pulls the real data from your order system, and hands off to a human or opens a ticket when a request is out of scope. I'd build it on the official Bot API with OpenAI or Dialogflow for intent detection, a small middleware layer in front of your order database, conversation logging, and an editable intents/responses config so you can tune answers without touching code. Deliverables would be the running bot, a private repo, and deployment notes for a fresh server. With modern tooling and AI-assisted development, I estimate about 2–3 weeks for a working version, with handoff and logging built in parallel. Two questions: which order system or database do you use, and is there an API or direct DB access? Also, where should handed-off chats go, such as a helpdesk or a team Telegram group?\n\nhttps://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен Telegram-бот, который круглосуточно отвечает на вопросы по заказам, бронированиям и данным аккаунта, понимает свободный текст через NLP-слой, получает реальные данные из вашей системы заказов и передаёт задачу человеку или создаёт тикет, если запрос выходит за рамки бота. Я бы сделал его на официальном Bot API с OpenAI или Dialogflow для определения намерений, небольшим middleware-слоем перед вашей базой заказов, логированием диалогов и редактируемым конфигом интентов и ответов, чтобы вы могли их менять без правки кода. В результате вы получаете работающего бота, приватный репозиторий и инструкцию по развёртыванию на новом сервере. С современными инструментами и разработкой с помощью ИИ-ассистентов оценка составляет около 2–3 недель до рабочей версии, передача диалогов и логирование делаются параллельно. Два вопроса: какую систему заказов или базу данных вы используете и есть ли API или прямой доступ к БД? И куда передавать чаты при эскалации: в helpdesk или в командную Telegram-группу?\n\nhttps://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какую систему заказов или базу данных вы используете и есть ли к ней API или прямой доступ?",
+    "Куда передавать диалоги при эскалации: в helpdesk, CRM или командную Telegram-группу?"
+   ]
+  },
+  "found_at": "2026-11-29T07:48:27+00:00"
+ },
+ {
+  "id": "freelancer:40841097",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/customer-service/Admin-WhatsApp-Balas-Pelanggan",
+  "title": "Admin WhatsApp Balas Pelanggan",
+  "description": "Saya membutuhkan bantuan jarak jauh untuk peran admin media sosial—fokus utama Anda adalah membalas pesan dan komentar pelanggan melalui WhatsApp bisnis saya. Setiap hari masuk puluhan pertanyaan seputar stok, harga, dan pengiriman, dan saya ingin semuanya terjawab secara cepat, ramah, dan konsisten dengan panduan brand.\n\nLingkup kerja\n• Memantau akun WhatsApp bisnis pada jam 09.00–17.00 WIB dan merespons maksimal 10 menit setelah tiap pesan masuk. \n• Menggunakan template jawaban dan FAQ yang sudah tersedia serta memperbaruinya bila muncul pertanyaan berulang baru. \n• Mencatat detail penting—keluhan, pesanan, permintaan khusus—ke Google Sheets sederhana agar tim penjualan bisa menindaklanjuti. \n• Merapikan riwayat chat, menandai percakapan selesai, dan membuat laporan harian singkat tentang jumlah chat terjawab serta isu yang perlu eskalasi.\n\nKriteria keberhasilan\n• Tingkat respons minimal 95 % di WhatsApp Business Manager. \n• Nada komunikasi selalu sopan, jelas, dan selaras dengan suara brand. \n• Rekapan data rapi dan mudah dipahami.\n\nSaya akan menyiapkan akses WhatsApp Business, template jawaban, serta panduan brand lengkap. Jika Anda terbiasa memakai WhatsApp Web, cepat mengetik, teliti dalam mencatat data, dan nyaman bekerja dari rumah, silakan ajukan penawaran. Pengalaman customer service online menjadi nilai tambah.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-11-29T07:23:12+00:00",
+  "lang": "id",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "automation",
+   "score": 2,
+   "summary_ru": "Нужен удалённый админ для ручных ответов клиентам в бизнес-WhatsApp: ежедневно отвечать на вопросы о наличии, ценах и доставке в течение 10 минут, вести записи в Google Sheets и делать ежедневные отчёты. Это операторская работа, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли вам только ручная работа оператора или вы также рассматриваете автоматизацию ответов через чат-бот или интеграцию WhatsApp API с Google Sheets?",
+    "Есть ли у вас уже CRM или таблица заказов, с которой нужно связать записи из переписки?"
+   ]
+  },
+  "found_at": "2026-11-29T07:48:27+00:00"
+ },
+ {
+  "id": "freelancer:40841091",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/flutter/Flutter-Fitness-Rewards-Tracking-App",
+  "title": "Flutter Fitness Rewards Tracking App",
+  "description": "I’m building a cross-platform app, inspired by Sweatcoin, that rewards people for their fitness activities rather than just counting steps. The entire front-end and back-end should be delivered in Flutter so we can ship simultaneously to Android (Google Play) and iOS (App Store).\n\nLike 100% this Apps: https://play.google.com/store/apps/details?id=in.sweatco.app\n\nDeliverables \n1. Full Flutter source code (structured for CI/CD). \n2. Simple Firebase or Supabase backend with authentication, user profile storage and reward ledger. \n3. Admin panel web page to configure challenges, coin rates and marketplace inventory. \n4. Release-ready builds for both stores plus setup documentation.",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "USD",
+  "posted_at": "2026-11-29T07:20:11+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "crm"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "crm",
+   "score": 3,
+   "summary_ru": "Заказчик хочет создать кроссплатформенное приложение в стиле Sweatcoin, которое вознаграждает за фитнес-активности, на Flutter с бэкендом на Firebase или Supabase, админ-панелью для челленджей, курсов монет и инвентаря, и релизами в Google Play и App Store. Бюджет 250 USD явно не покрывает такой объём.",
+   "reply": "You want a Sweatcoin-style app where rewards depend on the quality of activity, not just step counts, with Flutter on both platforms, a Firebase or Supabase backend with a reward ledger, and an admin panel for challenges, coin rates and inventory. I'd start with the backend and admin panel: authentication, profile storage, an append-only ledger so balances stay auditable, and a web admin for changing rates and challenges without a new release. The mobile client and store submissions would follow on top of that. At $250, I can realistically deliver the backend, admin panel and setup documentation. The full Flutter app with store releases would need a bigger budget or a phased plan, which I can outline. Backend and admin panel would take roughly 2–3 weeks. Do you already have a data model for activities and coins, and do you prefer Firebase or Supabase?\n\nYou can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужно приложение в стиле Sweatcoin, где награды зависят от качества активности, а не только от количества шагов, на Flutter для обеих платформ, с бэкендом на Firebase или Supabase с журналом начислений и админ-панелью для челленджей, курсов монет и инвентаря. Я бы начал с бэкенда и админ-панели: аутентификация, хранение профилей, журнал начислений только на добавление, чтобы балансы можно было проверить, и веб-админка для изменения курсов и челленджей без нового релиза. Мобильный клиент и публикация в сторах шли бы поверх этого. При бюджете 250 USD я реально могу сделать бэкенд, админ-панель и документацию по настройке. Полное Flutter-приложение с релизами в сторах потребует большего бюджета или поэтапного плана, который я могу расписать. Бэкенд и админ-панель займут примерно 2–3 недели. Есть ли у вас уже модель данных для активностей и монет, и что вы предпочитаете: Firebase или Supabase?\n\nЖивые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какой бюджет и сроки вы закладываете на полный проект, включая мобильное приложение и публикацию в сторах, или готовы ли вы разбить работу на этапы?",
+    "Есть ли у вас уже описание механики начисления монет (какие активности, как считаются баллы) и модель данных?",
+    "Какой бэкенд вы предпочитаете: Firebase или Supabase?"
+   ]
+  },
+  "found_at": "2026-11-29T07:48:27+00:00"
+ },
+ {
+  "id": "freelancer:40841086",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/data-collection/Minute-Level-Sensex-Options-Dataset",
+  "title": "Minute-Level Sensex Options Dataset",
+  "description": "I need complete minute-by-minute price, volume and Open Interest (OI) data for every listed BSE Sensex option strike, from Jan 2025 - Nov 2026. This is strictly historical data—no live feed is required.\n\nThe dataset has to include every strike, both calls and puts, for the full trading session of each exchange day in the range. Each record should carry a precise exchange time-stamp, last traded price, volume, and—if available from your source—open interest. A clean, gap-free file matters more to me than ultra-fast delivery, so please allow for basic validation before hand-over.\n\nDeliverables\n- Files should be arranged in this way : Sensex (expiry date) ( Call/Put) (Strike). E.g. SENSEX011226C84000. Date in DDMMYY format.\n- If you plan to download data from brokers like Dhan, Zerodha etc then please note that they may not give all strikes. I also have access to DHAN & Zerodha API but can download only ATM+/-10. Here I am asking for all the strikes.\n\nIMPORTANT: I need data and not help in organizing or managing data.\n\nDM me if you have any questions.\n\nThank you",
+  "budget": 12500.0,
+  "budget_min": 1500.0,
+  "currency": "INR",
+  "posted_at": "2026-11-29T07:14:33+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "api_integration",
+   "score": 2,
+   "summary_ru": "Заказчик хочет получить готовый исторический датасет минутных цен, объёма и открытого интереса по всем страйкам опционов Sensex (BSE) за январь 2025 – ноябрь 2026, без разработки ПО. Это поставка данных, а не разработка продукта, поэтому проект не соответствует услугам.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли только выгрузка готовых файлов, или вы хотите получить скрипт для повторного сбора данных?",
+    "Есть ли у вас источник, который отдаёт все страйки, или сбор предполагается через API брокеров с ограничением ATM±10?"
+   ]
+  },
+  "found_at": "2026-11-29T07:48:27+00:00"
+ },
+ {
+  "id": "freelancer:40841080",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/architecture/Rustic-Log-Home-Deck",
+  "title": "Rustic Log Home Deck",
+  "description": "I'm looking to build a second-story deck on our square log home. The primary purpose of this deck is for dining and entertaining guests. Ive attached a current and an AI future image.\n\nKey Requirements:\n- Rustic wood aesthetic that complements the log structure\n- Space for a grill or outdoor kitchen\n- Stairs down to the ground\n\nIdeal Skills and Experience:\n- Experience with log homes and rustic design\n- Proficiency in deck construction\n- Knowledge of outdoor kitchen integration",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "USD",
+  "posted_at": "2026-11-29T07:05:18+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "api_integration",
+   "score": 1,
+   "summary_ru": "Заказчик ищет подрядчика для строительства террасы на втором этаже деревянного дома из бревен с местом для гриля или летней кухни и лестницей вниз. Это строительные и столярные работы, а не разработка ПО.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": []
+  },
+  "found_at": "2026-11-29T07:48:27+00:00"
+ },
+ {
+  "id": "freelancer:40841035",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/article-writing/Lifestyle-Commerce-Copywriter-Needed",
+  "title": "Lifestyle E-Commerce Copywriter Needed",
+  "description": "I’m launching a new online store and need a copywriter who can turn browsers into buyers with words alone. Every page has to guide visitors smoothly toward the checkout while immersing them in the lifestyle our brand represents. \n\nThe priority is clear: sales come first. To make that happen, each product page should do more than list features—it must weave our brand story into an aspirational narrative that speaks directly to people already searching for this lifestyle or hobby. Think tone that sparks a “that’s me” reaction and language that nudges them to hit “Add to Cart.” \n\nI’ll supply product photos, rough bullet-point facts, and background on the brand ethos. You’ll transform that raw material into: \n• Home-page hero copy and micro-copy that sets the emotional hook \n• Category intros that frame the collection in lifestyle terms \n• Punchy, benefit-driven product descriptions anchored in our story and customers’ desired identity \n• A concise About-Us page that builds trust and reinforces the lifestyle appeal \n\nPlease share links to similar e-commerce pages you’ve written, especially where narrative and lifestyle positioning drove conversions. Familiarity with SEO fundamentals, Shopify or WooCommerce content blocks, and split-test-friendly formatting is a plus, but voice and persuasive flow are paramount. \n\nIf you can deliver copy that sells the feeling as much as the product, let’s chat.",
+  "budget": 750.0,
+  "budget_min": 400.0,
+  "currency": "INR",
+  "posted_at": "2026-11-29T06:57:54+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "shop"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "shop",
+   "score": 2,
+   "summary_ru": "Заказчик запускает интернет-магазин и ищет копирайтера для продающих текстов: hero-блок, описания категорий и товаров, страницу «О нас» в lifestyle-стиле. Это написание текстов, а не разработка, поэтому проект не подходит.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли вам также техническая реализация магазина на Shopify или WooCommerce, или только тексты?",
+    "Есть ли у вас уже готовый сайт или магазин, в который нужно будет вставлять тексты?"
+   ]
+  },
+  "found_at": "2026-11-29T07:48:27+00:00"
+ },
+ {
+  "id": "freelancer:40841062",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/affiliate-marketing/Affiliate-Funnel-Page-Ads",
+  "title": "Affiliate Funnel Page + Ads",
+  "description": "I’m gearing up to promote Warriplus digital software products—starting with their Business and Marketing Tools—and I need a conversion-focused funnel that does one thing brilliantly: move visitors from the ad to a landing page and then straight on to the Warriplus product page via my affiliate link.\n\nHere’s what I’m looking for: a clean, persuasive landing page (desktop and mobile) with sharp copy, compelling visuals, and transparent compliance wording so people feel confident clicking through. The page will not capture emails; its sole purpose is to pre-frame the offer and send qualified traffic onward.\n\nOnce the page is in place, I’d like matching ad creatives and campaign setup. Feel free to draw on Facebook Ads, Google Ads, or any traffic source you’re comfortable with—as long as the targeting is tight and the messaging is consistent with the landing experience. I’ll provide the affiliate link and product details; you handle layout, graphics, tracking pixels, basic A/B testing, and the initial ad push so we can see data rolling in quickly.\n\nDeliverables\n• Responsive landing page files (or share link if built in a SaaS tool) \n• Ad creatives in the correct formats for the chosen platform(s) \n• Campaign setup screenshots or access so I can monitor performance \n• Pixel or tag implementation instructions \n\nAcceptance criteria: the page must load in under three seconds, display correctly on major browsers, and pass Facebook’s ad review guidelines. Ads must be approved and delivering impressions before we wrap up.\n\nIf this sounds like your thing, let’s get started today.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-11-29T06:54:22+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "landing",
+   "saas"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "landing",
+   "score": 4,
+   "summary_ru": "Нужна адаптивная посадочная страница для партнёрской воронки продуктов Warriplus с переходом по аффилиат-ссылке на страницу продукта, а также рекламные креативы и запуск кампаний. Основной техническая часть — лендинг с пикселями и быстрой загрузкой, остальное касается маркетинга.",
+   "reply": "You need a fast, compliant landing page that moves ad traffic to the Warriplus product page through your affiliate link, working on desktop and mobile and loading in under three seconds. I'd build it as a lightweight static page, optimize images and scripts for speed, add the pixel and tracking hooks, and set up simple A/B variants for the headline and CTA. The page itself would take about 3 to 5 days, including mobile testing and a speed check. I'd leave ad creative design and campaign management out of my part, though I can give you clear pixel implementation instructions. Do you already have the copy and compliance wording, or should I draft it? Which tracking tools will you use for the pixel?\n\nYou can see live demos of similar pages in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужна быстрая и корректная посадочная страница, которая отправляет трафик из рекламы на страницу продукта Warriplus по вашей аффилиат-ссылке, работает на десктопе и мобильных и загружается менее чем за три секунды. Я бы сделал лёгкую статическую страницу, оптимизировал изображения и скрипты под скорость, добавил пиксели и трекинг, а также простые A/B-варианты заголовка и кнопки. Сама страница займёт примерно 3–5 дней, включая тестирование на мобильных и проверку скорости. Дизайн рекламных креативов и управление кампаниями я бы оставил вне своей части, но могу дать понятные инструкции по установке пикселя. У вас уже есть текст и формулировки о соответствии правилам или их нужно написать? Какие инструменты трекинга вы планируете использовать для пикселя?\n\nЖивые демо похожих страниц можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "У вас уже есть текст и формулировки о соответствии правилам или их нужно написать?",
+    "Какие инструменты трекинга и пиксели вы планируете использовать?"
+   ]
+  },
+  "found_at": "2026-11-29T07:48:27+00:00"
+ },
+ {
+  "id": "kwork:3276197",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3276197",
+  "title": "Комплексный пентест CMS, API и системы лицензирования",
+  "description": "Необходимо провести комплексное тестирование безопасности CMS Mega Digital Space перед внедрением в образовательные учреждения США. \n**Объекты тестирования:** \n- edu.mydigital.works — тестовая образовательная платформа. \n- megadigital.space — материнский сайт (API и механизмы лицензирования). \n**Объём работ:** \n- Пентест публичной части и административной панели. \n- Проверка аутентификации, авторизации, сессий и прав доступа. \n- Тестирование API с авторизацией и без неё. \n- Выявление SQL Injection, XSS, CSRF, IDOR, RCE, LFI, SSRF и других уязвимостей. \n- Проверка бизнес-логики и защиты данных. \n- Проверка конфигурации сервера и механизмов защиты. \n- Проверка API лицензирования и защиты от обхода лицензионных ограничений. \n- Ручное и инструментальное тестирование по OWASP Top 10 и OWASP API Security. \n**Требования к результатам:** \n- Подробный технический отчёт в формате PDF. \n- Классификация всех выявленных уязвимостей по CVSS. \n- Воспроизводимые доказательства (PoC), скриншоты, HTTP-запросы и ответы с маскировкой секретов. \n- Видеодоказательства уязвимостей высокой и критической степени. \n- Описание последствий и рекомендации по устранению первопричин. \n- Перечень выполненных проверок, их результатов и непроверенных областей. \nРаботы выполняются строго в рамках подписанного договора и согласованной области тестирования с соблюдением конфиденциальности. Результаты должны быть доступны для независимой проверки нашими разработчиками. \nСрок выполнения: 7 дней.",
+  "budget": 20000.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-11-29 10:34:15",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "api_integration",
+   "mvp"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "api_integration",
+   "score": 1,
+   "summary_ru": "Заказчик ищет комплексный пентест безопасности CMS Mega Digital Space: проверку веб-приложения, API и механизмов лицензирования по OWASP Top 10 и OWASP API Security с отчётом в PDF и видеодоказательствами. Срок 7 дней, бюджет 20 000 ₽. Это услуга по информационной безопасности, а не разработка из моего списка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": []
+  },
+  "found_at": "2026-11-29T07:48:27+00:00"
+ },
+ {
   "id": "freelancer:40841060",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/flutter/Service-Selling-Mobile-App-Development",
@@ -14893,274 +15159,5 @@
    ]
   },
   "found_at": "2026-11-27T07:46:46+00:00"
- },
- {
-  "id": "freelance_ru:16542",
-  "source": "freelance_ru",
-  "url": "https://freelance.ru/task/view/16542",
-  "title": "Оценка интеграции WhatsApp Business Platform с CRM",
-  "description": "Компания в сфере карнизов, штор, жалюзи и автоматизации оконных систем планирует реактивацию прежних покупателей через официальную WhatsApp Business Platform. В исторической базе — до 20 000 записей.Ищем специалиста для оплачиваемой предпроектной технической оценки. Работа выполняетс...",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "27.11.2026 10:21",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "crm",
-   "automation",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 7,
-   "summary_ru": "Компания из сферы карнизов и штор хочет вернуть прежних покупателей через официальную WhatsApp Business Platform. Нужна оплачиваемая предпроектная техническая оценка интеграции с CRM и исторической базой до 20 000 записей.",
-   "reply": "Вы хотите вернуть прежних покупателей через WhatsApp Business Platform, и нужно понять, как связать официальный API с базой до 20 000 записей без потери данных и с соблюдением правил WhatsApp. Я бы начал с аудита базы и CRM: структура данных, дубли, согласия на рассылку и шаблоны сообщений, которые WhatsApp требует одобрять. Потом описал бы схему интеграции, выбрал подход (провайдер или прямое подключение к Cloud API) и оценил сроки и трудозатраты по этапам. Такую оценку можно подготовить за 3–5 рабочих дней, включая короткий документ с рисками и вариантами.\n\nУточните, пожалуйста: какая CRM сейчас используется и есть ли у неё API? И есть ли уже аккаунт WhatsApp Business и номер для рассылок?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вы хотите вернуть прежних покупателей через WhatsApp Business Platform, и нужно понять, как связать официальный API с базой до 20 000 записей без потери данных и с соблюдением правил WhatsApp. Я бы начал с аудита базы и CRM: структура данных, дубли, согласия на рассылку и шаблоны сообщений, которые WhatsApp требует одобрять. Потом описал бы схему интеграции, выбрал подход (провайдер или прямое подключение к Cloud API) и оценил сроки и трудозатраты по этапам. Такую оценку можно подготовить за 3–5 рабочих дней, включая короткий документ с рисками и вариантами.\n\nУточните, пожалуйста: какая CRM сейчас используется и есть ли у неё API? И есть ли уже аккаунт WhatsApp Business и номер для рассылок?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какая CRM сейчас используется и есть ли у неё открытый API?",
-    "Есть ли уже аккаунт WhatsApp Business и номер для рассылок, и есть ли у клиентов согласие на сообщения?",
-    "Описание проекта в источнике обрывается: какой полный объём работ и формат результата оценки ожидается?"
-   ]
-  },
-  "found_at": "2026-11-27T07:46:46+00:00"
- },
- {
-  "id": "freelance_ru:16540",
-  "source": "freelance_ru",
-  "url": "https://freelance.ru/task/view/16540",
-  "title": "Техническая оценка и демонстрация веб-парсинга открытого источника",
-  "description": "Ищем сильного специалиста по веб-парсингу и автоматизации сбора данных для возможных будущих проектных задач. Интересуют сбор информации с публичных сайтов компаний, открытых каталогов и товарных страниц. Задачи могут различаться по источникам и структуре данных, поэтому сейчас не задаём фиксированн...",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "27.11.2026 10:13",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "automation",
-   "score": 6,
-   "summary_ru": "Заказчик ищет специалиста по веб-парсингу для технической оценки и демонстрации сбора данных с публичных сайтов компаний, открытых каталогов и товарных страниц. Конкретные источники и структура данных пока не определены, возможны будущие проекты.",
-   "reply": "Вы ищете специалиста, который оценит задачу по сбору данных с публичных сайтов компаний, открытых каталогов и товарных страниц и покажет рабочую демонстрацию. Я бы начал с разбора одного-двух источников: проверил, как отдаётся контент (HTML, встроенный JSON или API), нужен ли рендеринг в браузере и какие ограничения по частоте запросов есть у сайтов. Затем написал бы небольшой парсер с нормализацией данных в понятный формат (CSV, JSON или таблица) и короткое описание подхода. Ориентировочный срок демонстрации на один-два источника: 2–3 дня. Живые примеры можно посмотреть в портфолио: https://grachoffprod.github.io/portfolio/\n\nКакие источники и поля данных важнее всего на первом этапе? Нужна ли регулярная выгрузка по расписанию или разовый сбор?\n\nYakov",
-   "reply_ru": "Вы ищете специалиста, который оценит задачу по сбору данных с публичных сайтов компаний, открытых каталогов и товарных страниц и покажет рабочую демонстрацию. Я бы начал с разбора одного-двух источников: проверил, как отдаётся контент (HTML, встроенный JSON или API), нужен ли рендеринг в браузере и какие ограничения по частоте запросов есть у сайтов. Затем написал бы небольшой парсер с нормализацией данных в понятный формат (CSV, JSON или таблица) и короткое описание подхода. Ориентировочный срок демонстрации на один-два источника: 2–3 дня. Живые примеры можно посмотреть в портфолио: https://grachoffprod.github.io/portfolio/\n\nКакие источники и поля данных важнее всего на первом этапе? Нужна ли регулярная выгрузка по расписанию или разовый сбор?\n\nYakov",
-   "questions": [
-    "Какие конкретные источники и поля данных важнее всего на первом этапе?",
-    "Нужна ли регулярная выгрузка по расписанию или разовый сбор?",
-    "В каком формате вы хотели бы получать результат: таблица, JSON, база данных или API?"
-   ]
-  },
-  "found_at": "2026-11-27T07:46:46+00:00"
- },
- {
-  "id": "freelance_ru:16539",
-  "source": "freelance_ru",
-  "url": "https://freelance.ru/task/view/16539",
-  "title": "Улучшить поведенческий фактор",
-  "description": "Улучшить поведенческий факторПользовательская активность на сайте интернет магазина.Желательно внутренняя и внешняя.Поскольку это не временный проект, мы нацелены на долгосрочное сотрудничество.В дальнейшем количество сайтов планируем увеличить.",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "27.11.2026 10:10",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 2,
-   "summary_ru": "Заказчик хочет повысить пользовательскую активность на сайте интернет-магазина (внутренние и внешние поведенческие факторы) и рассчитывает на долгосрочное сотрудничество с возможным расширением числа сайтов. Задача больше похожа на SEO и маркетинг, чем на разработку, и бюджет не указан.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Какие конкретно поведенческие метрики вы хотите улучшить: время на сайте, глубину просмотра, отказы или что-то другое?",
-    "Есть ли у сайта проблемы в коде или функциональности, которые нужно исправить, или задача целиком про контент и продвижение?",
-    "Какой у вас бюджет и сроки на первый этап?"
-   ]
-  },
-  "found_at": "2026-11-27T07:46:46+00:00"
- },
- {
-  "id": "freelancer:40838249",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/digital-marketing/Looking-for-Expert-SEO-Link",
-  "title": "Looking for an Expert SEO Link Builder – 10,000 High-Quality Backlinks for Indian E-commerce Website",
-  "description": "I am looking for an experienced SEO specialist or link-building agency to build **10,000 high-quality, relevant DoFollow backlinks** for my e-commerce website.\n\n**Website Niche:** Adult Products / Sex Toys E-commerce Store \n**Target Country:** India \n\n### Project Requirements\n\n- Build 10,000 high-quality DoFollow backlinks.\n- Target Indian websites and audiences wherever possible.\n- Focus on websites with genuine organic traffic and good domain authority.\n- Relevant backlinks from adult lifestyle, relationship, sexual wellness, health, lifestyle, and other relevant niches.\n- Use targeted keywords and anchor texts that I will provide.\n- Prefer contextual backlinks placed naturally within relevant articles.\n- Focus on white-hat SEO and sustainable link-building strategies.\n- Provide a complete report with live backlink URLs after completion.\n\n### Strict Quality Requirements\n\n- No automated or bot-generated backlinks.\n- No spammy links or link farms.\n- No PBNs or hacked websites.\n- No irrelevant profile, comment, or forum spam links.\n- No fake traffic or manipulated SEO metrics.\n- No duplicate domains.\n\n### What You Should Provide\n\n1. Your link-building strategy.\n2. Sample backlink URLs from previous projects.\n3. List of websites you plan to target.\n4. Estimated delivery timeline.\n5. Pricing for 10,000 backlinks.\n6. Details about your quality control process.\n\n**Important:** I will provide the target keywords and anchor texts.\n\nI am looking for someone who prioritizes backlink quality, website relevance, and genuine SEO value rather than simply delivering a large number of links.\n\nPlease share your proposal and previous work before starting.\n\n**Only experienced SEO link-building professionals should apply.**",
-  "budget": 1500.0,
-  "budget_min": 600.0,
-  "currency": "INR",
-  "posted_at": "2026-11-27T06:49:00+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 1,
-   "summary_ru": "Клиент ищет SEO-специалиста для покупки и размещения 10 000 внешних DoFollow-ссылок для интернет-магазина интимных товаров в Индии. Бюджет 1500 INR не соответствует объёму, и это линкбилдинг, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Есть ли в задаче какие-либо технические работы на сайте, кроме линкбилдинга?"
-   ]
-  },
-  "found_at": "2026-11-27T06:49:17+00:00"
- },
- {
-  "id": "freelancer:40838244",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/php/Packages-Delivery-Web-App",
-  "title": "Packages Delivery Web App",
-  "description": "I’m setting up a same-day courier service for small packages and documents and need a straightforward digital ordering tool. Customers must be able to open a web page or mobile app, type the pickup and drop-off addresses, add contact details, hit “Send,” and instantly create a delivery request. \n\nOn my side, the request should land in a simple dashboard (or even an email feed at first) where I can view job details, assign a driver, and mark each stage as accepted, picked up, and delivered. Any modern stack you’re comfortable with is fine—React, Flutter, Laravel, Node, or similar—as long as the code is clean and the form loads quickly on both desktop and phone screens.\n\nDeliverables \n• Customer-facing form that captures pickup & delivery addresses plus phone/email \n• Basic admin view for incoming orders with status toggles \n• Installation instructions (or a quick screen share) so I can deploy it on my hosting plan\n\nIf you’ve built something similar, please mention the tech you used and how long it took—reusing proven modules is a bonus. Let me know your timeline and I’ll get you the branding assets right away.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-11-27T06:46:23+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "saas"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "saas",
-   "score": 7,
-   "summary_ru": "Клиент запускает службу курьерской доставки в тот же день и хочет простое веб-приложение: форма заказа с адресами забора и доставки и контактами, а также админ-панель для назначения водителя и смены статусов (принят, забран, доставлен). Бюджет 750 USD.",
-   "reply": "You need a simple same-day courier ordering flow: a customer form for pickup and drop-off addresses with contact details, and an admin view where you can see incoming orders, assign a driver, and move each job through accepted, picked up, and delivered. I'd build this as a lightweight React front end with a Node backend and a small database, so the form loads fast on both desktop and phone, with the admin dashboard behind a login. I'd start with the order form and the status flow, add email notifications for new orders, and include deployment instructions for your hosting. Realistic timeline: about a week for a first working demo and 2–3 weeks for the full core version. Two quick questions: will drivers need their own logins, or will you manage assignments only from the admin panel? And is manual address entry enough, or do you want address autocomplete?\n\nLive demos of my work: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен простой процесс заказа курьерской доставки в тот же день: форма для клиента с адресами забора и доставки и контактными данными, а также админ-панель, где вы видите новые заказы, назначаете водителя и переводите каждый заказ по статусам: принят, забран, доставлен. Я бы сделал лёгкий фронтенд на React с бэкендом на Node и небольшой базой данных, чтобы форма быстро открывалась и на компьютере, и на телефоне, а админ-панель была за логином. Начну с формы заказа и цепочки статусов, добавлю email-уведомления о новых заказах и инструкцию по развёртыванию на вашем хостинге. Реалистичные сроки: около недели до первой рабочей демоверсии и 2–3 недели на полную базовую версию. Два вопроса: водителям нужны собственные логины или назначения будете делать только вы из админ-панели? И достаточно ли ручного ввода адресов или нужна автоподсказка адресов?\n\nЖивые демо моих работ: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Водителям нужны собственные логины в системе или назначения будете делать только вы из админ-панели?",
-    "Достаточно ли ручного ввода адресов или нужна автоподсказка адресов?"
-   ]
-  },
-  "found_at": "2026-11-27T06:49:17+00:00"
- },
- {
-  "id": "freelancer:40838229",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/cryptocurrency/Automated-Cryptocurrency-Trading-Bot",
-  "title": "Automated Cryptocurrency Trading Bot Development",
-  "description": "I’m looking to have a cryptocurrency trading bot built that can connect to leading exchanges (Binance, Kraken, Coinbase Pro, KuCoin or similar) through their REST / WebSocket APIs, monitor live market data, and place buy or sell orders automatically whenever the predefined strategy’s entry or exit conditions are met. The core of the work is the automation: once parameters are set, the bot should run unattended, handling position sizing, risk limits, and basic error recovery so it can trade 24/7 without intervention.\n\nHere’s the flow I have in mind:\n\n• Strategy engine – accept simple rule sets (indicators, price action, time filters) that I can edit myself, preferably in a human-readable config or via a small GUI. \n• Execution layer – handle order placement, cancellation, and position tracking with proper rate-limit management. \n• Backtesting & live-paper mode – allow me to validate strategies on historical data before switching to real funds. \n• Reporting – real-time PnL, trade logs, and daily summaries saved locally and optionally pushed to Google Sheets or a lightweight web dashboard. \n• Security – encrypted API-key storage and two-factor prompt on sensitive actions such as withdrawals.\n\nPlease send a detailed project proposal outlining:\n\n1. The tech stack you would use (Python + CCXT, Node.js, Go, etc.). \n2. How you plan to structure the strategy module and make it extensible. \n3. Timeline, milestones, and any past examples that prove you’ve delivered similar crypto bots. \n\nOptional features such as push notifications or future copy-trading add-ons are welcome but secondary to getting a solid auto-trader running first.\n\nI’ll review proposals that clearly address these points and demonstrate an understanding of exchange API quirks, latency considerations, and risk controls. Looking forward to seeing how you’d approach this build.",
-  "budget": 37500.0,
-  "budget_min": 12500.0,
-  "currency": "INR",
-  "posted_at": "2026-11-27T06:34:05+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "automation",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "automation",
-   "score": 4,
-   "summary_ru": "Заказчик хочет создать торгового бота для криптобирж (Binance, Kraken, Coinbase Pro, KuCoin и др.) через REST/WebSocket API. Бот должен автоматически открывать и закрывать позиции по заданной стратегии, управлять риском, поддерживать бэктестинг и paper-режим, а также вести отчётность. Бюджет низкий для такого объёма работ, а проект связан с торговлей реальными средствами.",
-   "reply": "You want a bot that connects to exchange APIs, runs a rule-based strategy unattended, and handles position sizing, risk limits and reconnects, with backtesting and paper mode before any real funds are used. I'd build the core in Python with CCXT and WebSocket feeds, keep strategies as editable YAML rules behind a plugin interface, and isolate the execution layer so rate limits and order state are tracked in one place. Reporting would go to SQLite with daily summaries pushed to Google Sheets, and API keys would be stored encrypted. A realistic first milestone with backtesting and paper mode is about 2–3 weeks, with live-trading hardening after that. Portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nWhich exchange should we start with, and do you already have a specific strategy to implement first?\n\nYakov",
-   "reply_ru": "Вам нужен бот, который подключается к API бирж, работает по стратегии на основе правил без участия человека и управляет размером позиций, лимитами риска и переподключениями, с бэктестингом и paper-режимом до использования реальных средств. Я бы написал ядро на Python с CCXT и WebSocket-потоками, сделал стратегии редактируемыми YAML-правилами за плагинным интерфейсом и изолировал слой исполнения, чтобы лимиты запросов и состояние ордеров контролировались в одном месте. Отчётность велась бы в SQLite с ежедневными сводками в Google Sheets, а API-ключи хранились бы в зашифрованном виде. Реалистичный первый этап с бэктестингом и paper-режимом занимает около 2–3 недель, а усиление для live-торговли делается после этого. Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nС какой биржи лучше начать и есть ли у вас конкретная стратегия, которую нужно реализовать в первую очередь?\n\nЯков",
-   "questions": [
-    "С какой биржи лучше начать и есть ли у вас конкретная стратегия, которую нужно реализовать первой?",
-    "Нужна торговля только на споте или также фьючерсы и маржа?"
-   ]
-  },
-  "found_at": "2026-11-27T06:49:17+00:00"
- },
- {
-  "id": "freelancer:40838225",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/seo-writing/Word-SEO-Fitness-Article-low",
-  "title": "1,200-Word SEO Fitness Article low kd research and high search volume",
-  "description": "I need a 1,200-word blog post that inspires absolute beginners to build healthy, sustainable fitness habits. The primary keyword is “fitness,” and I want the piece to be fully SEO-optimised while reading as if it were written by a friendly coach—not a robot. \n\nTarget reader \nSomeone who has just decided to get active and is looking for simple, practical guidance they can start using today. Your tone should be encouraging, clear, and jargon-free so newcomers feel confident rather than intimidated.\n\nScope of the article \n• Craft an engaging introduction that hooks the reader quickly. \n• Lay out habit-building fundamentals—goal-setting, consistency tips, and mindset shifts—supported by reputable sources. \n• Include straightforward workout suggestions and daily-life movement ideas suited to true beginners. \n• Close with a motivating call-to-action that makes the next steps feel achievable.\n\nSEO & formatting requirements \n• Main keyword in the title, first 100 words, one sub-heading, and the conclusion. \n• Natural integration of 3–5 long-tail variations you research (please list them when you deliver). \n• Scannable H2/H3 structure, short paragraphs, and a compelling meta title and meta description. \n• Provide an optimised URL slug plus two internal link suggestions and two authoritative external links.\n\nAcceptance criteria \n• 1,200 ± 50 words in a Google Doc. \n• Grammarly score 95+ and Flesch Reading Ease ≥60. \n• 0 % plagiarism on Copyscape and passes Originality.ai. \n• On-page SEO checklist met (headline variations, keyword placement, links, meta data).\n\nPlease include your proposed turnaround time and any questions you have so we can get started right away.",
-  "budget": 1500.0,
-  "budget_min": 600.0,
-  "currency": "INR",
-  "posted_at": "2026-11-27T06:30:25+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "api_integration",
-   "score": 1,
-   "summary_ru": "Заказчик ищет копирайтера для SEO-статьи на 1200 слов о фитнесе для новичков с требованиями к ключевым словам, метаданным и проверке на уникальность. Это написание текста, а не разработка, поэтому проект не подходит под услуги Якова.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": []
-  },
-  "found_at": "2026-11-27T06:49:17+00:00"
- },
- {
-  "id": "freelancer:40838222",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/unreal-engine/MetaHuman-Pipeline-Specialist",
-  "title": "UE5 MetaHuman Pipeline Specialist",
-  "description": "I’m building a proof-of-concept inside Unreal Engine 5.4+ that relies on MetaHuman characters. For the initial POC I only need medium-fidelity results that play smoothly in-editor; once approved, the same assets must be pushed to full cinematic quality for a final showcase render.\n\nI need a technical artist who understands the entire MetaHuman pipeline—customising the digital humans, bringing them into Unreal with hair, clothing and materials intact, then setting up facial and body animation so everything survives the jump to movie-ready output. You’ll be troubleshooting groom and cloth physics, refining shaders, lighting and Lumen settings, and keeping performance in check before switching the project to a high-end, ray-traced pass for sequencer.\n\nRelevant tools you should already be comfortable with include Control Rig, Live Link Face / ARKit blend-shapes, groom asset workflows, and Unreal’s Sequencer and Movie Render Queue.\n\nDeliverables\n• A working POC (.uproject) featuring the MetaHuman at medium fidelity, running in real time with correct materials, hair and wardrobe \n• A final sequencer scene that renders a 4 K, 24 fps cinematic of the same character(s) with animated facial and body performance \n• A concise hand-off document explaining each pipeline step and any custom Blueprints or tools used \n\nAcceptance criteria \n• No shader, groom or physics errors on load \n• Facial motion aligns to supplied reference within 1–2 frames \n• Final render shows no clipping, light leaks or texture pops \n\nIf you’ve delivered similar MetaHuman or virtual-production shots before, let me know what you tackled and how long it took—then we can lock in dates and get started.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-11-27T06:26:33+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "mvp"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "mvp",
-   "score": 1,
-   "summary_ru": "Заказчик ищет технического художника для пайплайна MetaHuman в Unreal Engine 5.4+: кастомизация персонажей, анимация лица и тела, настройка волос, одежды и шейдеров, а также финальный рендер в 4K через Sequencer. Это 3D-продакшн и технарт, а не разработка веб-проектов или приложений из списка услуг.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": []
-  },
-  "found_at": "2026-11-27T06:49:17+00:00"
- },
- {
-  "id": "freelancer:40838215",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/web-development/Web-Based-Client-Resume-Tracker",
-  "title": "Web-Based Client Resume Tracker",
-  "description": "I’m looking for a straightforward web app I can open in any modern browser that lets my team register every new client and instantly attach their résumé or supporting files. The moment a record is created, all contact details, notes, and the uploaded document should be stored together so we can retrieve or update them with a quick search or filter—no more scattered folders or spreadsheets.\n\nThe interface can be simple: a secure login, a clean form for adding or editing clients, drag-and-drop or standard upload for PDF/DOC files, and a search view that lists everyone with key information at a glance. A lightweight database on the back-end (MySQL, PostgreSQL, Firebase, or something equally easy to maintain) will be fine as long as it keeps files organized and makes nightly backups possible.\n\nDeliverables \n• Browser-based system (desktop & mobile responsive) \n• Client table with searchable fields (name, email, phone, status, tags) \n• File upload tied to each client record (multiple resumes per person if needed) \n• Admin login plus at least one additional user role \n• Basic reporting/export to CSV or Excel\n\nAcceptance criteria \n• I can add a client, upload a resume, log out, log back in, and see the same data intact. \n• Search by name or tag returns correct records in under two seconds on a sample data set of 1,000 clients. \n• All uploads are stored securely on the server and can be downloaded without corruption.\n\nIf you already have a lightweight framework or template that speeds things up (Laravel, Django, Node/Express, etc.), let me know; I’m open to whatever stack you work fastest in, provided it remains easy for me to host and maintain.",
-  "budget": 7500.0,
-  "budget_min": 650.0,
-  "currency": "INR",
-  "posted_at": "2026-11-27T06:19:32+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "saas"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "saas",
-   "score": 5,
-   "summary_ru": "Нужно веб-приложение для команды, где хранятся данные клиентов и прикреплённые резюме (PDF/DOC), с поиском по имени и тегам, входом с ролями, адаптивным интерфейсом, экспортом в CSV и ежедневными бэкапами. Бюджет небольшой, но задача понятная.",
-   "reply": "You need a browser-based client records tool where each contact carries its résumé files, searchable by name or tag, with secure login, at least two user roles, and CSV export. I'd build it with Node/Express and PostgreSQL, store uploads securely on the server, and use a simple responsive UI that works on desktop and phone. The order would be: auth and roles first, then the client table with indexed search (I'd test it against a 1,000-client seed set to confirm the two-second target), then multi-file drag-and-drop upload, and finally CSV export and a nightly backup script. With AI-assisted development, a working first version should take about 7–10 days, with time left for your feedback.\n\nTwo questions: Will everyone work in one shared workspace, or do you need separate workspaces? And roughly how many résumé files per client, and what's the maximum file size?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен браузерный инструмент для учёта клиентов, где к каждому контакту прикреплены файлы резюме, с поиском по имени и тегам, безопасным входом, минимум двумя ролями пользователей и экспортом в CSV. Я бы сделал это на Node/Express и PostgreSQL, хранил загрузки на сервере с защитой и использовал простой адаптивный интерфейс для компьютера и телефона. Порядок работ: сначала авторизация и роли, затем таблица клиентов с индексированным поиском (проверю на наборе из 1000 клиентов, чтобы уложиться в две секунды), потом загрузка нескольких файлов через drag-and-drop, и в конце экспорт в CSV и скрипт ежедневного бэкапа. При разработке с помощью ИИ-ассистентов рабочая первая версия займёт примерно 7–10 дней, с запасом времени на ваши правки.\n\nДва вопроса: будет ли вся команда работать в одном общем пространстве или нужны отдельные рабочие пространства? И сколько примерно резюме на одного клиента и каков максимальный размер файла?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Команда будет работать в одном общем пространстве или нужны отдельные рабочие пространства?",
-    "Сколько примерно резюме приходится на одного клиента и какой максимальный размер файла?"
-   ]
-  },
-  "found_at": "2026-11-27T06:49:17+00:00"
  }
 ]
