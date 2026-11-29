@@ -1,5 +1,127 @@
 [
  {
+  "id": "freelancer:40840748",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/ios/iOS-Racing-Challenge-Leaderboard-App",
+  "title": "iOS Racing Challenge Leaderboard App",
+  "description": "I need a native Swift / SwiftUI app for iPhone and iPad that lets me run a private “jockey & driver” points contest each Australian race day. Once I select a meeting the app should pull the fields, fixed-odds prices and live results from PuntersEdge, then keep refreshing automatically after every race. \n\nCore flow \n• I pick the meeting in a simple admin screen. \n• The app scores every jockey or driver: 3 points win, 2 for second, 1 for third, half points on a dead-heat. \n• After each result the on-screen leaderboard re-orders instantly so I can see who is ahead. \n• A summary screen declares the overall winner at the end of the card. \n\nBookmaker comparison \nFor every race runner I also want to see the latest price from TAB, Ladbrokes, Sportsbet, TABtouch, PointsBet and Bet Right side-by-side. The feed must refresh quickly without freezing the UI. \n\nPrivacy & access \nThe build is strictly for my own use, so no public sign-up or social features are necessary; an optional passcode gate is plenty. \n\nWhat I expect you to deliver \n1. Universal iOS/iPadOS app written in modern Swift / SwiftUI. \n2. Clean, lightweight interface that is easy to read on a hectic race day. \n3. Reliable integration with PuntersEdge and the six bookmaker feeds, including graceful error handling. \n4. Simple in-app admin panel to choose the meeting, start/stop scoring and clear data. \n5. Xcode project, build instructions and brief hand-off notes so I can archive and install through TestFlight. \n\nIf you have shipped racing, sports-data or real-time leaderboard apps before, please mention the relevant links or TestFlight builds when you reply.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "AUD",
+  "posted_at": "2026-11-29T01:14:52+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "crm",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 4,
+   "summary_ru": "Приватное iOS/iPadOS-приложение (Swift/SwiftUI) для турнира очков по жокеям и водителям в дни скачек: загрузка данных скачек и результатов с PuntersEdge, автоматический пересчёт таблицы после каждого заезда и сравнение цен шести букмекеров. Бюджет 750 AUD, сборка через TestFlight.",
+   "reply": "You want a private iPhone and iPad app that pulls race fields and live results from PuntersEdge, re-scores a jockey and driver points contest after each race, and shows six bookmaker prices side by side without freezing the UI. The main risk is the data sources. I would first confirm which feeds have stable, permitted endpoints, then build a service layer that polls them, caches results and handles failures gracefully. The scoring and leaderboard logic would stay separate so it can be tested against past meetings. The passcode gate and admin screen are straightforward. For a first version covering the core flow, I estimate about 2–3 weeks, plus Apple developer setup for TestFlight. Which of the six bookmakers do you need from day one, and do you already have access to PuntersEdge data? Portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы хотите приватное приложение для iPhone и iPad, которое загружает составы заездов и живые результаты с PuntersEdge, после каждого заезда пересчитывает турнир очков по жокеям и водителям и показывает цены шести букмекеров рядом, не замедляя интерфейс. Главный риск — источники данных. Сначала я бы уточнил, какие фиды имеют стабильные и разрешённые эндпоинты, затем сделал бы сервисный слой, который опрашивает их, кэширует результаты и корректно обрабатывает сбои. Логику подсчёта и таблицы я бы держал отдельно, чтобы её можно было проверить на прошлых турнирах. Пароль-шлюз и админ-экран не сложны. Для первой версии с основным сценарием оцениваю 2–3 недели, плюс настройка Apple developer для TestFlight. Какие из шести букмекеров нужны с самого начала и есть ли у вас уже доступ к данным PuntersEdge? Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какие из шести букмекеров нужны с самого начала, а какие можно добавить позже?",
+    "Есть ли у вас уже доступ к данным PuntersEdge (API-ключ или подписка)?"
+   ]
+  },
+  "found_at": "2026-11-29T01:16:09+00:00"
+ },
+ {
+  "id": "freelancer:40840724",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/workflow-automation/Senior-Functional-Consultant-Talent",
+  "title": "Senior Functional Consultant (Talent, Learning, Recruiting) - Workday Success Plans",
+  "description": "I need an experienced Workday functional consultant to overhaul the candidate-facing parts of our Recruiting module and introduce new workflows in Talent & Performance. \n\nTop priority is the Recruiting process and overall candidate experience. I want the full flow—applications, interviews, and offers—rebuilt so it is intuitive for candidates, efficient for hiring managers, and fully aligned with Workday best practices. That means revisiting business process definitions, notifications, security roles, integrations to background-check vendors, and all candidate communications.\n\nIn parallel, I would like several fresh features activated in Talent & Performance Management. The focus here is on configuring new workflows (e.g., growth plans, calibration sessions, goal alignment) rather than simply tweaking what we already have.\n\nDeliverables \n• Configuration of the Candidate Application → Offer workflow, fully tested in sandbox and migrated to production \n• Redesigned email templates, dashboards, and reports that give recruiters real-time insight into pipeline health \n• Activation and documentation of at least two new Talent & Performance workflows, including security, routing steps, and user guides \n• Knowledge-transfer session with my HRIS and recruiting teams, plus a concise runbook so we can maintain everything after go-live\n\nAcceptance criteria: end-to-end hiring scenarios run in Workday without manual workarounds, recruiters can generate core pipeline reports on demand, and managers can launch the new performance workflows with zero configuration calls to IT.\n\nIf you have deep Workday Recruiting and Talent experience, let’s connect so we can move quickly into design workshops and configuration.",
+  "budget": 8.0,
+  "budget_min": 2.0,
+  "currency": "USD",
+  "posted_at": "2026-11-29T00:23:26+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "api_integration",
+   "score": 1,
+   "summary_ru": "Нужен функциональный консультант по Workday для перестройки модуля рекрутинга (заявки, интервью, офферы) и настройки новых процессов Talent & Performance. Это конфигурация готовой платформы, а не разработка, и бюджет 8 USD не соответствует объёму работ.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Бюджет 8 USD указан за весь проект или это ошибка? Какой объём работ и сроки вы рассматриваете?",
+    "Нужна ли кастомная разработка или интеграции по API помимо стандартной конфигурации Workday?"
+   ]
+  },
+  "found_at": "2026-11-29T01:16:09+00:00"
+ },
+ {
+  "id": "kwork:2923776",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/2923776",
+  "title": "Отправка писем через Google Script",
+  "description": "1) Нужно брать из файлов email, заголовки писем, тело письма, и прикреплять презентацию и/или изображения (нужна чтобы эта функция была отключаемой - когда то надо прикреплять файлы, когда то нет) \n2) нужна статистика по отправкам писем \n3) надо менять текст писем (выставлять каждые 5, 10, 15, 20) \n4) нужна включаемая функция - чтобы можно было когда клиент ответил на письмо - отсылать ему тоже заготовленное письмо - брать из файла. Но такая функция нужна не везде поэтому нужно сделать так чтобы где то её включить где то отключить \nЕсли клиент ответил на письмо нужно из базы текстов брать один текст и отправлять ему. \nИ ещё такой момент надо в таблице логово прописать чтобы скрипт подтягивал данные когда пришло входящее письмо и с какой почты. \n4-й пункт - такая функция - чтобы когда писали на одну из моих почт скрипт подтягивал эти данные - что пришёл ответ - в идеале сам текст входящего письма. \nИ есть два варианта первый вариант когда скрипт просто ничего не делает а я по логам вижу что пришёл ответ на мою почту и второй вариант, что скрипт отправляет сообщение \nНужна инструкция и подробные логи \nНужно чтобы скрипт управлял минимум 10 аккаунтами gmail через один главный скрипт",
+  "budget": 1000.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-11-29 03:56:44",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "automation",
+   "score": 4,
+   "summary_ru": "Нужен Google Apps Script для рассылки писем из файлов с включаемыми вложениями, статистикой, ротацией текстов, автоответами на входящие с логированием и управлением минимум 10 Gmail-аккаунтами из одного главного скрипта. Бюджет 1000 ₽ при широком объёме задач.",
+   "reply": "Вы описываете рассылку через Google Apps Script: получатели и тексты берутся из файлов, вложения можно включать и отключать, нужны статистика, смена текста каждые 5–20 писем, автоответы на входящие с логированием и управление несколькими аккаунтами из одного главного скрипта. Сделаю это в одной таблице с листом настроек, очередью отправки по триггерам, листом логов и статистикой, а также напишу инструкцию. Базовая версия займёт примерно 3–5 дней. Важно: Apps Script работает только в аккаунте, где развёрнут, поэтому для 10 почт нужен либо Google Workspace с делегированием, либо отдельное развёртывание в каждом аккаунте. Какие у вас аккаунты, обычные Gmail или Workspace? И сколько писем в день планируете отправлять? Примеры похожих решений с живыми демо есть в портфолио: https://grachoffprod.github.io/portfolio/\n\nЯков",
+   "reply_ru": "Вы описываете рассылку через Google Apps Script: получатели и тексты берутся из файлов, вложения можно включать и отключать, нужны статистика, смена текста каждые 5–20 писем, автоответы на входящие с логированием и управление несколькими аккаунтами из одного главного скрипта. Сделаю это в одной таблице с листом настроек, очередью отправки по триггерам, листом логов и статистикой, а также напишу инструкцию. Базовая версия займёт примерно 3–5 дней. Важно: Apps Script работает только в аккаунте, где развёрнут, поэтому для 10 почт нужен либо Google Workspace с делегированием, либо отдельное развёртывание в каждом аккаунте. Какие у вас аккаунты, обычные Gmail или Workspace? И сколько писем в день планируете отправлять? Примеры похожих решений с живыми демо есть в портфолио: https://grachoffprod.github.io/portfolio/\n\nЯков",
+   "questions": [
+    "Какие у вас аккаунты: обычные Gmail или Google Workspace с одним доменом?",
+    "Сколько писем в день планируете отправлять и в каком формате хранятся базы адресов и текстов (Google Таблицы, CSV, другое)?"
+   ]
+  },
+  "found_at": "2026-11-29T01:16:09+00:00"
+ },
+ {
+  "id": "kwork:3008333",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3008333",
+  "title": "Написать небольшой скрипт",
+  "description": "Надо создать гугл.таблицу прописать название, вкладки инфу в столбцах, создать гугл скрипт (он уже есть надо просто его вставить), добавить 3 скрина и скопировать презентацию (она уже готова) - взять эти id и вставить в таблицу. \nВообщем простейшая автоматизация. \nНапишите на каком языке программирования сможете это сделать и как это будет выглядеть. \nЯП - любой, главное результат!",
+  "budget": 500.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-11-29 03:56:27",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "automation",
+   "score": 3,
+   "summary_ru": "Нужно создать Google-таблицу с названием и вкладками, вставить в неё готовый Google Apps Script, добавить три скриншота и записать ID готовой презентации. Задача простая, но бюджет низкий, а часть работы ручная.",
+   "reply": "Вы хотите собрать Google-таблицу с названием и вкладками, вставить в неё готовый Apps Script, добавить три скриншота и записать в ячейки ID скопированной презентации. Сделаю это через Google Apps Script: он будет создавать структуру таблицы и заполнять нужные ячейки, а ID презентации и изображения подставятся автоматически. Вставлю ваш скрипт, проверю его работу на тестовой копии и передам готовую таблицу с короткой инструкцией. Ориентировочно это займёт 1–2 часа. Уточните, пожалуйста: скрипт уже есть в виде текста или файла, и какие данные должны стоять в каждом столбце? Больше примеров готовых работ с живыми демо смотрите в портфолио: https://grachoffprod.github.io/portfolio/\n\nЯков",
+   "reply_ru": "Вы хотите собрать Google-таблицу с названием и вкладками, вставить в неё готовый Apps Script, добавить три скриншота и записать в ячейки ID скопированной презентации. Сделаю это через Google Apps Script: он будет создавать структуру таблицы и заполнять нужные ячейки, а ID презентации и изображения подставятся автоматически. Вставлю ваш скрипт, проверю его работу на тестовой копии и передам готовую таблицу с короткой инструкцией. Ориентировочно это займёт 1–2 часа. Уточните, пожалуйста: скрипт уже есть в виде текста или файла, и какие данные должны стоять в каждом столбце? Больше примеров готовых работ с живыми демо смотрите в портфолио: https://grachoffprod.github.io/portfolio/\n\nЯков",
+   "questions": [
+    "Скрипт уже есть в виде текста или файла, и можно ли его увидеть до начала работы?",
+    "Какие данные должны стоять в каждом столбце и на каких вкладках?",
+    "Скриншоты уже готовы, и есть ли доступ к презентации по ссылке?"
+   ]
+  },
+  "found_at": "2026-11-29T01:16:09+00:00"
+ },
+ {
   "id": "freelancer:40838428",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/web-development/Random-Photo-Gallery-Website",
@@ -15019,126 +15141,5 @@
    ]
   },
   "found_at": "2026-11-27T02:08:06+00:00"
- },
- {
-  "id": "freelancer:40837902",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/pcb-layout/Hardware-design-review-layer-ESP",
-  "title": "Hardware design review of a 2-layer ESP32 board before JLCPCB assembly (KiCad 9)",
-  "description": "We need an experienced hardware engineer to review a small ESP32 controller board before we order 5 assembled prototypes from JLCPCB. The design is complete (KiCad 9, DRC 0 errors, ERC 0/0). We want a second pair of eyes, not a redesign.\n\nBoard: ESP32-WROOM-32E controller for HUB75/HUB12 LED clock panels, 2 layers, 110 x 85 mm, 1.6 mm, about 100 parts, all SMD on top plus a few THT connectors. Files provided after award: schematic PDF, full KiCad project, Gerbers, JLC BOM and CPL, DRC/ERC reports, renders.\n\nPlease check and report each finding with designator/net, severity (critical / should fix / nice to have) and a concrete fix:\n1) Power path: 5 V input -> PTC -> TVS -> TPS259470A eFuse (UVLO/OVLO divider, ILM, dV/dt) -> +5V; USB VBUS OR-ing diode; 3.3 V LDO thermal margin.\n2) ESP32 antenna keep-out and board-edge placement.\n3) HUB75/HUB12 level shifting: 74HCT245 at 5 V driven from 3.3 V GPIO, pull-downs, series resistors, return path.\n4) USB auto-program circuit: CH340C, EN/IO0 transistors, USBLC6 ESD, USB-C CC resistors.\n5) DS3231 RTC: CR2032 VBAT, I2C pull-ups, decoupling, layout.\n6) JLC assembly sanity: rotation/polarity of polarized parts in the CPL, footprint/LCSC part matches in the BOM.\n\nDeliverable: a short written report (PDF or markdown) within 2-3 days. Only reviewers who have shipped ESP32 / mixed 5 V-3.3 V boards please; in your bid, mention one similar board you reviewed or designed.",
-  "budget": 100.0,
-  "budget_min": 50.0,
-  "currency": "USD",
-  "posted_at": "2026-11-27T01:46:04+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "mvp"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "mvp",
-   "score": 2,
-   "summary_ru": "Нужен ревью дизайна 2-слойной платы на ESP32-WROOM-32E (KiCad 9) перед заказом 5 собранных прототипов у JLCPCB: питание 5 В/3.3 В, антенна, согласование уровней HUB75, USB-автопрошивка, RTC DS3231, проверка CPL и BOM. Требуется аппаратный инженер с опытом выпуска плат на ESP32.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли также разработка прошивки для панелей HUB75/HUB12 или только аппаратный ревью платы?",
-    "Нужны ли правки в самой схеме и топологии после замечаний или только письменный отчёт?"
-   ]
-  },
-  "found_at": "2026-11-27T02:08:06+00:00"
- },
- {
-  "id": "freelancer:40837890",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/database-management/READ-FULLY-Migrate-WordPress-Site",
-  "title": "(READ FULLY****) Migrate WordPress Site to Hostinger Google Ares Physical Therapy",
-  "description": "I have a complete WordPress package—theme, plugins, uploads ZIP, plus the matching SQL database—and I simply need it running on my Hostinger account under the live domain. Nothing about the design, content, or structure should change; I want an exact clone of what visitors see today on the marketing company’s server.\n\nHere’s the flow I expect:\n\n• Upload the ZIP, import the database, adjust wp-config and any URL references so the site loads from my Hostinger server on the current domain.\n• Test every page, plugin, and form to confirm they behave exactly as they do now.\n• Hand over working WordPress admin credentials and a short note on what you changed (paths, DNS, etc.).\n\nPlease BEGIN your reply with the number of people shown at the bottom of my homepage photo so I know you read this. I only work with individual freelancers who will handle the migration themselves—no agencies or auto-bids. A straight copy-and-move job; quick, clean, and done. DO NOT APPLY IF YOU HAVE NOT SEEN OUR WEBSITE***",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-11-27T01:28:53+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "site_template",
-   "score": 6,
-   "summary_ru": "Клиент просит перенести готовый WordPress-сайт физиотерапевтической компании (тема, плагины, загрузки и SQL-база) на его хостинг Hostinger под действующим доменом без изменений дизайна, контента и структуры, затем проверить все страницы, плагины и формы и передать доступы к админке.",
-   "reply": "[Число людей с фото главной страницы]\n\nYou need the finished WordPress site (theme, plugins, uploads and SQL database) moved to your Hostinger account under the live domain, with the design, content and structure unchanged, and every page, plugin and form tested afterwards. I would import the database, update wp-config and URL references, check file permissions and DNS, then compare each page and form against the current site before handing over admin access and a short change log. I estimate 2–3 days for this scope. Could you confirm whether the domain already points to Hostinger or needs DNS changes, and whether I can get a full backup from the current server before I start? You can see my recent work with live demos here: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "[Число людей с фото главной страницы]\n\nНужно перенести готовый сайт на WordPress (тема, плагины, загрузки и SQL-база) на ваш аккаунт Hostinger под действующим доменом, сохранив дизайн, контент и структуру, а затем протестировать все страницы, плагины и формы. Я импортирую базу, обновлю wp-config и ссылки на URL, проверю права доступа и DNS, затем сравню каждую страницу и форму с текущим сайтом, прежде чем передать доступы к админке и короткий список изменений. По такому объёму оцениваю срок в 2–3 дня. Подскажите, направлен ли домен уже на Hostinger или нужны изменения DNS, и можно ли получить полную резервную копию с текущего сервера до начала работ? Мои последние работы с живыми демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nЯков",
-   "questions": [
-    "Нужно ли изменить DNS-записи или домен уже направлен на Hostinger?",
-    "Есть ли доступ к текущему серверу для полного бэкапа файлов и базы перед переносом?",
-    "Укажите число людей с фото главной страницы в начале отклика: я не могу его увидеть, поэтому вставьте его вручную, и сначала посмотрите сайт, как просит клиент."
-   ]
-  },
-  "found_at": "2026-11-27T02:08:06+00:00"
- },
- {
-  "id": "freelancer:40837862",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/cicd/Centralized-Asset-Tracking-Platform",
-  "title": "Centralized AI Asset Tracking Platform",
-  "description": "I want to streamline how my AI engineering team handles data sets, prompts, model versions, and any change that touches them. Right now these assets live in scattered notebooks, cloud buckets, and ad-hoc spreadsheets, which makes collaboration and auditing painful. \n\nThe job is to design and set up a single, intuitive workspace where every model, prompt, data sample, and code change can be logged, related, and searched. Whether you build on an existing MLOps solution (like MLflow, Weights & Biases, or a comparable open-source stack) or propose a lightweight custom dashboard, the end result should let any engineer on my team: \n• Push a model or prompt and automatically capture its metadata, version, and lineage \n• View a consolidated history of changes and roll back when needed \n• Tag and filter assets by project, owner, or release \n• Export or query the full audit trail for compliance reviews \n\nI’m open to the specific tooling as long as it supports our Python-based workflow and can be integrated with Git and our CI/CD pipeline. A short discovery call to map the existing process, followed by staged milestones (design, prototype, production roll-out) will keep us aligned. \n\nIf you have hands-on experience setting up asset management or MLOps tracking in live environments, I’d love to see a concise example or demo link when you reply.",
-  "budget": 25.0,
-  "budget_min": 15.0,
-  "currency": "USD",
-  "posted_at": "2026-11-27T01:08:34+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "mvp"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "mvp",
-   "score": 2,
-   "summary_ru": "Заказчику нужно единое рабочее пространство для учёта моделей, промптов, датасетов и изменений кода с версионированием, связями, поиском, откатом и выгрузкой аудит-трейла, с интеграцией в Git и CI/CD. Бюджет 25 USD явно не соответствует объёму работ.",
-   "reply": "You want one place where models, prompts, datasets and code changes are logged, linked and searchable, with a clear audit trail and rollback. I'd start small: use MLflow or a similar open-source tracking server for runs and model versions, then add a thin Python SDK that captures metadata and lineage automatically, plus a Git/CI hook that records commits and releases. Tags for project, owner and release would live in the same store, with a simple search view and an export endpoint for audits. I'd deliver it in stages: a short discovery call, a working prototype of the push-and-search flow, then rollout to your team. Which tracking tools does your team use today, and which part of the audit trail matters most for compliance? Live demos are at https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вы хотите одно место, где модели, промпты, датасеты и изменения кода логируются, связываются и ищутся, с понятным аудит-трейлом и откатом. Я бы начал с малого: использовал MLflow или похожий open-source трекинг-сервер для запусков и версий моделей, затем добавил бы тонкий Python SDK, который автоматически собирает метаданные и lineage, и хук Git/CI для записи коммитов и релизов. Теги по проекту, владельцу и релизу хранились бы в том же хранилище, с простым поиском и эндпоинтом для выгрузки аудита. Работу я бы вёл поэтапно: короткий discovery-звонок, рабочий прототип потока push-and-search, затем внедрение в команде. Какими трекинг-инструментами команда пользуется сейчас и какая часть аудит-трейла важнее всего для комплаенса? Живые демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какими инструментами для учёта ML-активов команда пользуется сейчас (MLflow, W&B, самописные таблицы и бакеты)?",
-    "Какой объём нужен в первую очередь: только прототип с базовым поиском и версионированием или сразу продакшен-внедрение с аудитом?"
-   ]
-  },
-  "found_at": "2026-11-27T01:11:28+00:00"
- },
- {
-  "id": "freelancer:40837867",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/financial-consulting/Investor-Needed-for-Sports-Prediction",
-  "title": "Investor Needed for Sports Prediction App",
-  "description": "Prelaunch social media capital required US$50,000 loan/equity fully developed and working Sports Prediction App; 4 websites; Admin and CRM ready to roll. Anticipated returns end Feb 2027. Projected profits: interest @ 15% US$7,500; equity return year one projected US$300,000. Full DD available upon the signing of NDA. USA company registered May 2023 Sheridan, Wyomina. Markets India and UK. This is a non gambling/gaming App and is compliant with present legislation in India and the UK.",
-  "budget": 50000.0,
-  "budget_min": 20000.0,
-  "currency": "USD",
-  "posted_at": "2026-11-27T00:59:36+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "crm"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "crm",
-   "score": 1,
-   "summary_ru": "Клиент ищет инвестора на $50 000 (займ или доля) для уже готовой спортивной прогностической платформы с 4 сайтами, админкой и CRM, обещая 15% годовых и доход в $300 000. Это предложение инвестиций, а не заказ на разработку.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Вам нужна разработка или поиск инвестиций? В описании упоминается только финансирование.",
-    "Если нужна доработка или интеграция CRM и админки, какие функции и что уже готово в проекте?"
-   ]
-  },
-  "found_at": "2026-11-27T01:11:28+00:00"
  }
 ]
