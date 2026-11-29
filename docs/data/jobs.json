@@ -1,5 +1,251 @@
 [
  {
+  "id": "freelancer:40841902",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/api-integration/Real-Time-Cricket-Scores-App",
+  "title": "Real-Time Cricket Scores App",
+  "description": "I need an app that delivers live cricket scores with true ball-by-ball commentary so fans never miss a moment. The feed has to refresh instantly and display runs, wickets, overs, and key text updates in real time, whether the user is on Wi-Fi or mobile data. \n\nA clean, lightweight interface is essential—scoreboard, recent overs, and a simple commentary stream are the core screens. I am open to building the data layer on top of an existing cricket API if you have a favorite; otherwise, suggest one with good coverage and low latency. While the first release focuses on live scores, I would like the architecture to leave room for future additions such as full player statistics or fixture alerts, so please keep the codebase modular.\n\nPlease outline:\n• Your recommended tech stack (mobile framework, backend, and real-time update method). \n• How you will handle high-frequency polling or push updates without draining battery. \n• A brief plan for testing match simulations to prove the speed and accuracy of updates.\n\nSource code, build instructions, and a short hand-off document will complete the project.",
+  "budget": 37500.0,
+  "budget_min": 12500.0,
+  "currency": "INR",
+  "posted_at": "2026-11-29T19:45:43+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 6,
+   "summary_ru": "Нужно мобильное приложение с живыми результатами крикета и пошаговой текстовой трансляцией (ball-by-ball), которое мгновенно обновляется по Wi-Fi и мобильной сети. Заказчик хочет модульную архитектуру под будущие функции, а также план тестирования скорости и точности обновлений на симуляциях матчей.",
+   "reply": "You want a cross-platform cricket app with a live, ball-by-ball feed that updates instantly on Wi-Fi and mobile data, plus a clean scoreboard, recent overs, and a commentary stream, built modular so stats and fixture alerts can be added later. I would use React Native (Expo) for the app and a small Node.js backend that consumes a cricket data API and pushes changes over WebSockets, with SSE or polling as a fallback and automatic reconnection. For battery, the client subscribes only while a match screen is open, and the server sends incremental updates instead of full snapshots. For testing, I will build a simulator that replays recorded matches at accelerated speed and logs end-to-end latency and event ordering. A working first version with the core screens should take about 3 weeks. Which formats matter most (T20, ODI, Test), and do you have an API provider in mind?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужно кроссплатформенное приложение для крикета с живой лентой ball-by-ball, которая мгновенно обновляется по Wi-Fi и мобильной сети, а также с понятным табло, последними оверами и потоком комментариев. Архитектуру сделаю модульной, чтобы позже можно было добавить статистику и уведомления о матчах. Для приложения я бы использовал React Native (Expo), а для бэкенда небольшой сервис на Node.js, который получает данные из cricket API и отправляет изменения через WebSockets, с SSE или polling в качестве запасного варианта и автоматическим переподключением. Чтобы не расходовать батарею, клиент подписывается только пока открыт экран матча, а сервер отправляет только изменения, а не полные снимки данных. Для тестирования я сделаю симулятор, который воспроизводит записанные матчи с ускорением и фиксирует задержку от источника до экрана и порядок событий. Рабочая первая версия с основными экранами займёт примерно 3 недели. Какие форматы матчей важнее всего (T20, ODI, Test) и есть ли у вас предпочтительный провайдер API?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какие форматы матчей нужны в первую очередь: T20, ODI или Test?",
+    "Есть ли у вас предпочтительный провайдер cricket API или выбирать источник данных нужно самостоятельно?"
+   ]
+  },
+  "found_at": "2026-11-29T20:02:45+00:00"
+ },
+ {
+  "id": "freelancer:40841890",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/api-integration/Meta-WhatsApp-Embedded-Signup-Setup",
+  "title": "Meta WhatsApp Embedded Signup Setup",
+  "description": "Meta WhatsApp Business Platform setup for a multi-product SaaS company (Tech Provider + Embedded Signup)\n\nAbout us\nWe are a SaaS company . We build business software for many industries, and all our products run under one company and one Meta Business account:\n\nSalon, software (bookings, POS, clients)\nRestaurant software (POS, captain app, kitchen display)\nRetail and e-commerce software (shops, supermarkets, distributors, online stores)\nMore products are coming. The setup must work for all of them, not just one.\n\nWhat we want\nEach of our customers (a salon, restaurant, shop and so on) should be able to click \"Connect WhatsApp\" inside our software, go through Meta's Embedded Signup, and connect their own WhatsApp Business number in minutes. Our software then sends official messages for them: booking confirmations, reminders, invoices and receipts, order status, feedback requests, and opt-in marketing. Each customer pays Meta directly with their own card. \n\nScope (end to end)\n\nBusiness verification: guide us through verifying our company in Meta Business Manager. We upload the documents ourselves.\nOne Meta Developer App under our Business Manager, built to serve all our products. Set up the WhatsApp product, webhooks, and the required permissions (whatsapp_business_management, whatsapp_business_messaging, and business_management if needed).\nTech Provider onboarding so that Embedded Signup works for our customers.\nEmbedded Signup configuration: the config ID, and a clear technical handover for our developers:\nthe Facebook JS SDK snippet\nthe code-to-token exchange\nsubscribing each customer's WABA to our app\nphone number registration\nwebhook verification and the signature check\nWebhook design advice: one webhook endpoint that routes events to the right product and customer. Advise us how to handle many products under one app.\nApp Review: write the use-case and permission justifications and the screencast script, submit, and handle any rejections until approved. Our developers build the in-app flow; you tell us exactly what the reviewer must see.\nMessage templates: draft about 15 utility templates in English and Arabic that pass Meta approval:\nSalon: booking confirmation, reminder, receipt, feedback\nRestaurant: order confirmation, order ready, reservation reminder\nRetail: order placed, shipped or out for delivery, invoice, payment reminder\nService jobs: job received, job ready for pickup, quote or estimate\nAlso a few marketing templates (offers, birthday) with correct opt-in wording.\n\nNot included\n\nCoding. Our own team writes all the code.\nAccess to our servers or source code. It's not needed.\n\nRequirements\n\nProven experience: at least one app approved for Embedded Signup / Tech Provider. Please share examples.\nStrong knowledge of the WhatsApp Cloud API.\n\nHow we work\n\nEverything is created under our Meta Business account. We stay the owner.\nYou get limited partner or employee access only, never our personal login.\nFixed price with milestones:\n(1) verification, app and config done\n(2) App Review approved\n(3) templates approved and handover document delivered\n\nIn your bid, please include: your past Tech Provider or Embedded Signup work, a fixed price, a timeline, and what you need from us.",
+  "budget": 12500.0,
+  "budget_min": 1500.0,
+  "currency": "INR",
+  "posted_at": "2026-11-29T19:29:19+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop",
+   "booking",
+   "api_integration",
+   "saas"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "api_integration",
+   "score": 2,
+   "summary_ru": "Заказчик ищет консультанта для настройки Meta WhatsApp Business Platform: верификация бизнеса, Embedded Signup / Tech Provider, проверка App Review и подготовка шаблонов сообщений. Код пишет их команда, а бюджет составляет около 12 500 INR, что мало для такого объёма.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли вам разработка или только консультация и документация? В описании указано, что код пишет ваша команда.",
+    "Есть ли у исполнителя подтверждённый опыт Tech Provider / Embedded Signup, который требуется в заявке?"
+   ]
+  },
+  "found_at": "2026-11-29T20:02:45+00:00"
+ },
+ {
+  "id": "freelancer:40841887",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/ebook-design/Ebook-Layout-Sales-Page",
+  "title": "Ebook Layout & Sales Page",
+  "description": "I have the complete manuscript ready in a Word document and now need it transformed into a polished, reader-friendly ebook along with a high-converting sales page. \n\nFor the ebook itself, I want clean, modern formatting, consistent typography, a professional front cover, and a layout that reads smoothly on desktop, tablet, and mobile. A linked table of contents, styled pull-quotes, and subtle graphic touches that match the book’s theme will be appreciated. I will supply the raw text and any brand colours or images you need; you bring the design expertise and deliver the finished PDF (and an EPUB version if possible).\n\nOnce the ebook looks great, I’ll need a persuasive sales page. The copy should highlight the key benefits, handle objections, and close with a clear call-to-action that connects to my payment link. Visually, the page should echo the ebook’s style so the whole funnel feels seamless. I plan to drive Facebook ads traffic to this page, so please keep load speed and mobile responsiveness in mind.\n\nDeliverables \n• Final formatted ebook (PDF + EPUB) with cover \n• Editable source files (InDesign or Canva) \n• Sales page copy in a Google Doc \n• Page design mock-up (Figma, XD, or direct HTML/CSS) ready for my developer to publish \n\nI’ll provide prompt feedback on drafts and am happy to jump on a quick call if you need brand details or audience insights. If you have samples of previous ebook layouts or high-converting landing pages, feel free to share them so I can see your style. Looking forward to seeing how you can bring both the book and the page to life.",
+  "budget": 1500.0,
+  "budget_min": 600.0,
+  "currency": "INR",
+  "posted_at": "2026-11-29T19:22:46+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "landing"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "landing",
+   "score": 2,
+   "summary_ru": "Заказчик просит сверстать готовый текст электронной книги в PDF и EPUB с обложкой, а также написать продающий текст и сделать макет страницы для рекламы в Facebook. Основная часть работы — дизайн и копирайтинг, разработка занимает небольшую долю.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли только верстка и макет страницы, или вам также требуется полноценная HTML/CSS-реализация лендинга с адаптивом и оптимизацией скорости?",
+    "Будете ли вы сами писать продающие тексты, или они должны быть написаны исполнителем?"
+   ]
+  },
+  "found_at": "2026-11-29T20:02:45+00:00"
+ },
+ {
+  "id": "freelancer:40841884",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/php/PHP-Portal-Updates-Revenue-Sharing",
+  "title": "PHP Portal Updates & Revenue Sharing",
+  "description": "PHP Website Maintenance, Minor Updates & Payment Integration – SVCSM\n\nProject Type: Existing Website Maintenance, Minor Updates & Integration\nWebsite: SVCSM – Swami Vivekananda Computer Saksharta Mission\nBudget: ₹4,000 Fixed (Maximum)\nPlatform: Existing PHP Website, Admin Panel, State Coordinator Panel & District Coordinator Panel\n\nProject Overview\n\nWe are looking for an experienced PHP developer to complete a list of pending minor updates, corrections, referral mapping and payment/revenue-sharing integrations on our existing website.\n\nThe website, Admin Panel, State Coordinator Panel and District Coordinator Panel are already developed. This project primarily involves updating, integrating, synchronizing and fixing existing functionalities. No major redevelopment or new panel development is required.\n\nScope of Work\n\n1. CAPTCHA & Form Number Integration\n\n- Integrate CAPTCHA on relevant forms.\n- Generate automatic unique Form Numbers after successful payment.\n- Display Form Numbers in the existing portal and Admin Panel.\n\n2. Admin & Franchise Updates\n\n- Franchise Category View/Edit functionality.\n- Dummy data cleanup without affecting genuine records.\n- Franchise scheme updates.\n- Course/category mapping and Admin-side course management.\n\n3. Website Updates\n\n- Restore Profile/Organization Profile functionality.\n- Restore Profile Document functionality.\n- Minor homepage improvements.\n- Update Skill India/NSDC/accreditation logos.\n- Update Director/CEO photos.\n- Update University certificate template.\n- Remove unnecessary Digital Seva Portal display.\n- Fix Photo Gallery functionality.\n\n4. State Coordinator Panel Integration\n\n- Refine existing district allocation and mapping.\n- DC, Franchise and Student mapping.\n- Registration and payment data synchronization.\n- Reports and hierarchy-based access restrictions.\n\n5. District Coordinator Panel Integration\n\n- District-wise Franchise Centre mapping.\n- Student registration synchronization.\n- Payment and form purchase records.\n- Royalty and revenue-sharing records.\n\n6. Referral Mapping\n\n- DC applications should map to the respective State Coordinator referral code or Head Office code if no SC is available.\n- Franchise applications should map according to the applicable DC referral code and SC/DC hierarchy.\n- Ensure proper hierarchy and referral synchronization.\n\n7. Revenue Sharing & Payment Integration\n\nIntegrate the following predefined sharing rules:\n\n- DC Joining Fee: ₹15,000 + GST – SC sharing 25% on the base fee, excluding GST.\n- Franchise Fee: SC 25% if no DC is appointed; otherwise DC 15% + SC 10%.\n- If SC is not appointed: DC 25% on applicable Franchise Fee.\n- Student Registration: SC 5% and DC 10% on the applicable sharing/royalty calculation base.\n- Form Purchase: SC 10% and DC 15%.\n\n8. Sharing Records & Synchronization\n\n- Automatic sharing calculation.\n- Transaction-wise and monthly sharing records.\n- Pending/Approved/Paid sharing status.\n- Correct hierarchy-based mapping.\n- Prevention of duplicate sharing entries.\n- Basic testing and final corrections.\n\nWork-wise Budget Allocation\n\nWork Section| Budget\nCAPTCHA & Form Number Integration| ₹400\nAdmin & Franchise Updates| ₹450\nCourse/Category Mapping| ₹400\nProfile, Organization Profile, Documents & Homepage| ₹500\nLogos, Photos, University Template & Digital Seva Removal| ₹400\nPhoto Gallery & Minor Corrections| ₹250\nState Coordinator Panel Integration| ₹450\nDistrict Coordinator Panel Integration| ₹350\nReferral Mapping Integration| ₹300\nRevenue Sharing & Payment Integration| ₹350\nSharing Ledger, Testing & Final Corrections| ₹150\nTotal Maximum Fixed Budget| ₹4,000\n\nImportant Conditions\n\n- The existing website, code, database and panels must be utilized wherever possible.\n- No major redevelopment or new panel development is required.\n- The developer must review the existing system before implementation.\n- Basic testing of the implemented functionalities is mandatory.\n- All listed work must be completed within the agreed fixed budget.\n- No additional charges for the above-listed scope without prior approval.\n- The developer must provide a completion timeline before starting.\n\nPlease apply only if you can complete the above scope within the maximum fixed budget of ₹4,000.\n\nPlease share your relevant PHP experience, estimated completion time and confirmation of the fixed-budget scope before starting.",
+  "budget": 12500.0,
+  "budget_min": 1500.0,
+  "currency": "INR",
+  "posted_at": "2026-11-29T19:20:29+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "crm",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "crm",
+   "score": 3,
+   "summary_ru": "Доработка существующего PHP-сайта и трёх панелей (админ, координатора штата, координатора округа): генерация номеров форм после оплаты, восстановление профилей, реферальная привязка по иерархии SC/DC и правила распределения выручки с журналом статусов. Бюджет указан как 12 500 INR, но в описании фиксированная сумма до ₹4 000, а объём работ большой.",
+   "reply": "You need the existing PHP site and its three panels (admin, state coordinator, district coordinator) fixed and synced: form numbers after payment, restored profile and document pages, referral mapping up the SC/DC hierarchy, and revenue-sharing rules with a ledger showing pending, approved and paid status. I would start by reviewing the current code and database so genuine records aren't touched, then work through the sections in priority order, and test the sharing logic and duplicate prevention before handover. For this scope I estimate about 2–3 weeks. Could you confirm whether the ₹4,000 fixed figure or the 12,500 INR listed budget is the real one, and which sections are most urgent? You can see my work with live demos at https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужно доработать существующий PHP-сайт и три его панели (админ, координатор штата, координатор округа): генерацию номеров форм после оплаты, восстановление страниц профиля и документов, реферальную привязку по иерархии SC/DC и правила распределения выручки с журналом статусов (ожидает, одобрено, выплачено). Я бы начал с изучения текущего кода и базы, чтобы не затронуть реальные записи, затем выполнял разделы по приоритету и перед сдачей проверил бы логику распределения и защиту от дублей. Для такого объёма я оцениваю срок примерно в 2–3 недели. Подскажите, какая сумма актуальна: фиксированные ₹4 000 из описания или 12 500 INR из поля бюджета, и какие разделы наиболее срочные? Мои работы с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какая сумма актуальна: фиксированные ₹4 000 из описания или 12 500 INR из поля бюджета?",
+    "Какие разделы работ наиболее срочные и с чего начать?"
+   ]
+  },
+  "found_at": "2026-11-29T20:02:45+00:00"
+ },
+ {
+  "id": "freelancer:40841882",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/sales/Freelance-Sat-Dan-man-Aran",
+  "title": "Freelance Satış Danışmanı Aranıyor",
+  "description": "CNR E-Commerce olarak e-ticarete yeni adım atacak firmalara da, mevcut mağazasını büyütmek isteyen işletmelere de 360 derece çözümler sunuyorum. Yeni kurulan bu danışmanlık yapısında bana dışarıdan destek verecek deneyimli bir satış danışmanına ihtiyacım var. \n\nGörev Tanımı \n• Mevcutta mağazası bulunan ya da henüz yolun başındaki tüm firmalarla doğrudan iletişime geçerek ihtiyaçlarını analiz etmek. \n• Aşağıdaki hizmet paketlerimizi uçtan uca anlatarak satış sürecini bağımsız biçimde sonuçlandırmak: \n – E-ticaret mağazası kurulum ve yönetimi \n – Pazaryeri satış ve reklam yönetimi \n – Marka, içerik ve sosyal medya çalışmaları \n – Web sitesi tasarımı \n – Depolama ve fulfillment \n• Sözleşme imzalanan müşterileri operasyon ekibine eksiksiz devretmek ve CRM kaydını güncel tutmak. \n\nBeklentiler \n• Aktif sahada ya da dijital kanallarda müşteri bulma, ilk temastan kapanışa kadar süreci yönetme becerisi. \n• E-ticaret altyapıları, pazaryeri dinamikleri, dijital reklam ve lojistik terimlerine hâkimiyet. \n• Hedef odaklı çalışma, düzenli raporlama ve sonuç üretme isteği. \n\nTeslimat Kriterleri \n• Her ay belirlenen yeni anlaşma hedeflerine ulaşılması. \n• Potansiyel müşteri listesi, görüşme notları ve kapanan satışların düzenli raporlanması. \n• Müşteriden alınan geri bildirimlerin en geç bir hafta içinde paylaşılması. \n\nEğer e-ticaret ekosistemini yakından tanıyor ve satış konusundaki ikna gücünü sergilemek istiyorsan, başvurunu bekliyorum.",
+  "budget": 2000.0,
+  "budget_min": 10.0,
+  "currency": "USD",
+  "posted_at": "2026-11-29T19:18:46+00:00",
+  "lang": "tr",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop",
+   "crm"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "shop",
+   "score": 1,
+   "summary_ru": "Заказчик ищет фрилансера-продажника, который будет находить клиентов для e-commerce услуг агентства (магазины, маркетплейсы, реклама, сайты, фулфилмент) и вести сделки до закрытия. Это работа в продажах, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли здесь разработка, или это только роль менеджера по продажам с выплатой за результат?"
+   ]
+  },
+  "found_at": "2026-11-29T20:02:45+00:00"
+ },
+ {
+  "id": "freelancer:40841877",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/web-development/Build-Gym-Website-CRM",
+  "title": "Build Gym Website and CRM",
+  "description": "Project Overview\nI will design and build a modern, mobile-friendly website for your gym, with a built-in CRM that lets you sell memberships online and manage every lead and member from one dashboard, for a fixed price of $500.\n• Prepared for: [Client Name]\n• Prepared by: [Your Name]\n• Project: Gym / sports services website + CRM\n• Estimated delivery: 4 to 5 weeks from kickoff\nUnderstanding Your Needs\nA gym grows when it turns visitors into trial members, trial members into paying members, and paying members into long-term ones. Most gyms lose revenue in the gaps: leads tracked in WhatsApp chats, memberships tracked in spreadsheets, and renewals nobody remembers to follow up.\nThis project closes those gaps with two connected parts:\n• A high-converting public website that presents your gym, classes, trainers and prices, and captures leads and sign-ups around the clock.\n• A CRM and admin dashboard that keeps every lead, member, membership, payment and attendance record in one place, with automatic reminders.\nScope of Work: Public Website\nA fully responsive website (mobile, tablet, desktop) with these pages and features:\n• Home: hero section, key offers, social proof, clear call-to-action buttons.\n• About / Facilities: gym story, equipment, photo gallery.\n• Classes and Schedule: weekly timetable with filters by class type, trainer and day.\n• Trainers: profile cards with specialties and bios.\n• Memberships and Pricing: plan comparison with a sign-up button on each plan.\n• Online Registration: member sign-up form and free-trial booking form, feeding straight into the CRM.\n• Contact: form, map, opening hours, WhatsApp / phone quick-contact buttons.\n• Blog / News (basic): a simple page type for tips and announcements.\n• SEO foundation: clean page structure, meta tags, sitemap, fast loading, Google Analytics setup.\nScope of Work: CRM and Admin Dashboard\nA secure, role-based admin area (owner, manager, front-desk staff) with these modules:\n• Lead management: every website form lands here automatically. Track leads by stage (New, Contacted, Trial Booked, Joined, Lost) with notes and follow-up dates.\n• Member profiles: contact details, plan, start and end dates, payment history, attendance history, notes.\n• Membership and plan management: create plans, assign and renew them, freeze or cancel, and see who is about to expire.\n• Attendance / check-in: simple manual or QR check-in, with visit history per member.\n• Payments tracking: record payments, outstanding balances and invoices per member.\n• Class and trainer scheduling: manage the timetable shown on the website from one place.\n• Automated reminders: SMS or email for expiring memberships, missed visits, trial follow-ups and birthdays (provider fees paid by the client).\n• Reports dashboard: new leads, conversion rate, active members, monthly revenue, expiring memberships, and a CSV export.\nDesign and Technology\nThe site will look like a fitness brand, not a template: bold typography, strong photography, and a layout built to push visitors toward booking a trial or joining.\n• Design: custom UI matched to your logo and colors, mobile-first, with RTL and multi-language support if needed.\n• Performance: optimized images and code, targeting a 90+ Google PageSpeed score on mobile.\n• Security: HTTPS, hashed passwords, role-based access, input validation and regular backups.\n• Stack: a modern, maintainable stack (React / Next.js front end, Node.js or Django back end, PostgreSQL database), deployed on reliable hosting. I will confirm the final choice with you before development starts.\n• Ownership: you receive the full source code and all credentials. No lock-in.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-11-29T19:11:01+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "crm",
+   "booking"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "crm",
+   "score": 5,
+   "summary_ru": "Нужно сделать адаптивный сайт для спортзала с онлайн-записью на пробную тренировку и регистрацией, а также CRM-панель с лидами, абонементами, платежами, посещаемостью, расписанием и автоматическими напоминаниями. Срок 4–5 недель, бюджет 750 USD, но в описании указана фиксированная цена 500 USD, а объём работ большой.",
+   "reply": "You want a gym website that turns visitors into trial and paying members, with a CRM that keeps leads, memberships, attendance and reminders in one dashboard. I would build the public site in Next.js with a mobile-first design matched to your brand, and the admin area on Node.js or Django with PostgreSQL and role-based access. I would start with the data model for leads, members and plans, since the website forms feed directly into it, then add the timetable, check-in, reports and reminders. Given the scope, I expect about 4–5 weeks, with a staging version for review at the midpoint. Could you confirm how many staff roles you need and which SMS or email provider you plan to use for reminders? You can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен сайт для спортзала, который превращает посетителей в участников пробных занятий и платных клиентов, и CRM, где лиды, абонементы, посещаемость и напоминания хранятся в одной панели. Я бы сделал публичную часть на Next.js с адаптивным дизайном под ваш бренд, а админку на Node.js или Django с PostgreSQL и разграничением ролей. Начал бы с модели данных для лидов, участников и тарифов, так как формы сайта пишут прямо в неё, затем добавил бы расписание, check-in, отчёты и напоминания. С учётом объёма ожидаю около 4–5 недель, с промежуточной тестовой версией для проверки в середине работ. Подтвердите, сколько ролей персонала нужно и каким SMS- или email-сервисом вы планируете пользоваться для напоминаний? Живые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Сколько ролей персонала нужно в админке и требуется ли QR-чек-ин или достаточно ручного?",
+    "Какой SMS- или email-сервис вы планируете использовать для напоминаний?",
+    "Нужны ли несколько языков или RTL на сайте, и входит ли в 750 USD весь перечисленный объём работ?"
+   ]
+  },
+  "found_at": "2026-11-29T20:02:45+00:00"
+ },
+ {
+  "id": "kwork:3276248",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3276248",
+  "title": "Сбор и пересылка постов из Tg-каналов",
+  "description": "Нужно с нуля сделать отдельный сервис, который работает на сервере, отслеживает новые посты в Telegram-каналах из моего списка (около 100 источников) и отправляет их в мой закрытый канал «Постинг Потеряшки». В посте должны быть исходный текст, фото или альбом и ссылка на оригинал. Список источников должен редактироваться без правок кода \n только пересылаем посты закрытый канал. \nнадо через вэб скрипт или иное решение чтоб собирать посты",
+  "budget": 500.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-11-29 22:21:17",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "automation",
+   "score": 4,
+   "summary_ru": "Нужен серверный сервис, который отслеживает новые посты примерно в 100 Telegram-каналах и пересылает их в закрытый канал «Постинг Потеряшки» с текстом, фото или альбомом и ссылкой на оригинал. Список источников должен редактироваться без правок кода. Бюджет 500 ₽ заметно ниже объёма работы.",
+   "reply": "Вы хотите сервис на сервере, который следит за новыми постами примерно в 100 Telegram-каналах и переносит их в закрытый канал с текстом, фото или альбомом и ссылкой на оригинал, причём список источников меняется без правки кода. Я бы сделал это на Python с Telethon: он читает каналы, группирует альбомы по grouped_id и публикует их с добавлением ссылки на источник. Список каналов хранится в базе или в простой веб-странице с добавлением и удалением, так что код трогать не придётся. Базовая версия с запуском на сервере займёт около 3–5 дней. Какие каналы публичные, а какие закрытые? Достаточно ли для списка Google-таблицы или нужен полноценный веб-интерфейс? Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы хотите сервис на сервере, который следит за новыми постами примерно в 100 Telegram-каналах и переносит их в закрытый канал с текстом, фото или альбомом и ссылкой на оригинал, причём список источников меняется без правки кода. Я бы сделал это на Python с Telethon: он читает каналы, группирует альбомы по grouped_id и публикует их с добавлением ссылки на источник. Список каналов хранится в базе или в простой веб-странице с добавлением и удалением, так что код трогать не придётся. Базовая версия с запуском на сервере займёт около 3–5 дней. Какие каналы публичные, а какие закрытые? Достаточно ли для списка Google-таблицы или нужен полноценный веб-интерфейс? Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Все ли 100 каналов публичные, или есть закрытые, доступ к которым нужно получить отдельно?",
+    "Достаточно ли для управления списком источников Google-таблицы, или нужна веб-страница с кнопками?"
+   ]
+  },
+  "found_at": "2026-11-29T20:02:45+00:00"
+ },
+ {
+  "id": "freelance_ru:16762",
+  "source": "freelance_ru",
+  "url": "https://freelance.ru/task/view/16762",
+  "title": "Партнёр по продажам AI-сервиса | До 30% со сделок + регулярный доход с подписок",
+  "description": "Ищу амбициозных партнёров, которые умеют продавать и хотят зарабатывать на растущем рынке искусственного интеллекта.О продуктеTimecode Calls — готовая AI-платформа для автоматизации контроля качества отделов продаж. Искусственный интеллект анализирует переговоры менед...",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "29.11.2026 22:16",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "automation",
+   "score": 2,
+   "summary_ru": "Ищут партнёра по продажам для AI-платформы Timecode Calls, которая анализирует переговоры менеджеров для контроля качества продаж. Оплата за продажи: до 30% со сделок плюс доход с подписок. Это поиск агента по продажам, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли разработка или доработка интеграций в рамках партнёрства?",
+    "Есть ли фиксированный бюджет на проект помимо процента от продаж?"
+   ]
+  },
+  "found_at": "2026-11-29T20:02:45+00:00"
+ },
+ {
   "id": "freelancer:40841844",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/article-writing/Adult-Video-Metadata-Entry",
@@ -14916,246 +15162,5 @@
    ]
   },
   "found_at": "2026-11-27T15:22:32+00:00"
- },
- {
-  "id": "flru:5530786",
-  "source": "flru",
-  "url": "https://www.fl.ru/projects/5530786/razrabotat-telegram-mini-app--afisha-meropriyatiy-goroda.html",
-  "title": "Разработать Telegram Mini App — афиша мероприятий города",
-  "description": "Ищу разработчика с опытом запуска Telegram Mini Apps для проекта. Это городская афиша Самарканда на русском и узбекском языках. Посетители смогут выбирать, куда пойти, а организаторы - самостоятельно размещать и обновлять мероприятия. Есть подробное ТЗ и визуальный пример интерфейса.\n\nЧто нужно разработать\n- Мини-приложение для посетителей. Лента мероприятий, календарь, подборки «Сегодня», «Завтра» и «Выходные», поиск, фильтры «С детьми» и «Бесплатно», избранное. В карточке - фото, время, место, цена в сумах, карта и ссылка для записи или покупки билета у организатора.\n- Бот для организаторов. Создание мероприятия, предпросмотр, отправка на проверку, редактирование, перенос и отмена. Для регулярных занятий нужна функция «Повторить на другую дату».\n- Модерация и публикация. Администратор проверяет заявку в закрытом Telegram-чате. После одобрения событие появляется в приложении и публичном канале. Если мероприятие перенесли, новое время должно отображаться и в приложении, и в исходном посте канала. Ссылка на событие сохраняется.\n- Интерфейс. Русский и узбекский на латинице, светлая и тёмная темы, возможность использовать тему Telegram. Приложение должно удобно работать на iPhone и Android.\nПервый этап - кликабельный прототип, который можно открыть на телефоне в Telegram. После согласования интерфейса - разработка и запуск рабочей версии. Отдельно прошу оценить ИИ-перевод названий мероприятий с узбекского на русский с возможностью ручной правки перед публикацией.\n\nБот, исходный код и хостинг должны находиться на аккаунтах заказчика. При сдаче потребуется короткая инструкция для администратора.\n\nВ отклике, пожалуйста, укажите:\n1. Ссылки на 1-3 работающих Telegram Mini Apps, которые можно открыть с телефона. Кратко напишите, какую часть каждого проекта вы сделали лично.\n2. Стоимость и срок прототипа, а также полную стоимость и срок запуска первой версии. Уточните, входит ли прототип в общую сумму.\n3. Когда готовы начать, сколько будет стоить хостинг в месяц и какие условия поддержки предлагаете после запуска.\n4. Отдельную оценку стоимости и срока подключения ИИ-перевода.\nПодробное ТЗ и примеры экранов предоставлю для оценки.",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "Fri, 27 Nov 2026 14:48:13 GMT",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "tg_bot",
-   "mini_app",
-   "mvp"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "mini_app",
-   "score": 7,
-   "summary_ru": "Заказчик ищет разработчика для городской афиши Самарканда в формате Telegram Mini App: лента, календарь, фильтры, избранное, бот для организаторов с модерацией и публикацией в канал, русский и узбекский языки. Сначала нужен кликабельный прототип, затем рабочая версия.",
-   "reply": "Вы описали городскую афишу в формате Telegram Mini App с ботом для организаторов, модерацией в закрытом чате и публикацией в канал, где перенос мероприятия обновляется и в приложении, и в посте. Сначала я бы сделал кликабельный прототип на современном стеке, чтобы согласовать интерфейс, тёмную и светлую темы и два языка. После согласования добавлю бэкенд, бота, модерацию и синхронизацию с каналом. Точные сроки и стоимость прототипа и запуска назову после изучения ТЗ и примеров экранов, ИИ-перевод оценю отдельно. Уточните, пожалуйста: при переносе нужно редактировать существующий пост в канале или публиковать новый? И на каком хостинге и в какой базе данных планируется работать?\n\nМои работающие демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вы описали городскую афишу в формате Telegram Mini App с ботом для организаторов, модерацией в закрытом чате и публикацией в канал, где перенос мероприятия обновляется и в приложении, и в посте. Сначала я бы сделал кликабельный прототип на современном стеке, чтобы согласовать интерфейс, тёмную и светлую темы и два языка. После согласования добавлю бэкенд, бота, модерацию и синхронизацию с каналом. Точные сроки и стоимость прототипа и запуска назову после изучения ТЗ и примеров экранов, ИИ-перевод оценю отдельно. Уточните, пожалуйста: при переносе нужно редактировать существующий пост в канале или публиковать новый? И на каком хостинге и в какой базе данных планируется работать?\n\nМои работающие демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "При переносе мероприятия нужно редактировать существующий пост в канале или публиковать новый?",
-    "На каком хостинге и в какой базе данных планируется работать проект?"
-   ]
-  },
-  "found_at": "2026-11-27T15:22:32+00:00"
- },
- {
-  "id": "kwork:3275767",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3275767",
-  "title": "Поиск стратегических партнёров для IT-проекта",
-  "description": "Развиваем международный технологический проект, объединяющий мобильное приложение, социальную платформу, AI-инструменты и собственные API-сервисы\nИщем специалиста, который поможет находить потенциальных бизнес-партнёров для развития проекта\nОсновные задачи: исследование компаний и технологического рынка, поиск организаций для сотрудничества, анализ возможностей интеграции наших продуктов, совместных разработок, дистрибуции и коммерческого использования API\nВажно уметь оценивать перспективность сотрудничества и находить взаимную выгоду для обеих сторон",
-  "budget": 500.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-11-27 17:48:52",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "api_integration",
-   "score": 1,
-   "summary_ru": "Заказчик ищет специалиста для поиска стратегических бизнес-партнёров, исследования рынка и оценки перспектив сотрудничества и интеграции API. Это бизнес-развитие и исследовательская работа, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли разработка каких-либо технических решений, например интеграций или документации по API, или задача только в поиске и оценке партнёров?",
-    "Какой результат ожидается: готовый список компаний с анализом или сопровождение переговоров?"
-   ]
-  },
-  "found_at": "2026-11-27T15:22:32+00:00"
- },
- {
-  "id": "freelance_ru:16591",
-  "source": "freelance_ru",
-  "url": "https://freelance.ru/task/view/16591",
-  "title": "Требуется опытный директолог для продвижения интернет магазина с техникой (Apple, Samsung, Xiaomi и подобное), наш сайт - https://gostore163.ru/",
-  "description": "Требуется опытный директолог для продвижения интернет магазина с техникой (Apple, Samsung, Xiaomi и подобное), наш сайт - https://gostore163.ru/. Организация имеет 2 физичесие торговые точки в городе Самара, отличную репутацию (более 5000 отзывов с рейтингом 5.0 на разных площадках), более 10 лет ра...",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "27.11.2026 18:18",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 1,
-   "summary_ru": "Нужен опытный специалист по контекстной рекламе (Яндекс Директ) для продвижения интернет-магазина техники Apple, Samsung, Xiaomi в Самаре. Задача относится к маркетингу, а не к разработке.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли также доработка или техническая поддержка самого сайта магазина, или требуется только настройка и ведение рекламы?"
-   ]
-  },
-  "found_at": "2026-11-27T15:22:32+00:00"
- },
- {
-  "id": "freelance_ru:16589",
-  "source": "freelance_ru",
-  "url": "https://freelance.ru/task/view/16589",
-  "title": "Разработка простого сайта-каталога",
-  "description": "Требуется разработка сайта (включая дизайн и верстку) для компании производителя дезинфекционной химии, скорее всего на Wordpress. Текущий сайт k-dez.ru. Пожалуйста скидывайте в отклик максимально близкое решение.Есть минимальное ТЗ, чуть позже будет постраничное.https://www....",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "27.11.2026 18:02",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "site_template",
-   "score": 6,
-   "summary_ru": "Нужен сайт-каталог для производителя дезинфекционной химии с дизайном и версткой, предположительно на WordPress. Текущий сайт k-dez.ru, минимальное ТЗ уже есть, постраничное будет позже.",
-   "reply": "Вам нужен сайт-каталог для производителя дезинфекционной химии: с дизайном, версткой и переездом с текущего k-dez.ru. Основа здесь — понятная структура каталога, карточки продукции с характеристиками и формы заявок в фирменном стиле компании. Сначала согласую структуру и макет по минимальному ТЗ, затем перейду к верстке и наполнению. Могу сделать на WordPress или предложить решение на современном стеке, если так будет удобнее для задачи. Ориентировочный срок — 2–3 недели после получения постраничного ТЗ.\n\nСколько примерно позиций в каталоге и нужны ли категории с фильтрами? Есть ли у вас брендбук или логотип, или дизайн делаем с нуля?\n\nПримеры рабочих демо смотрите в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен сайт-каталог для производителя дезинфекционной химии: с дизайном, версткой и переездом с текущего k-dez.ru. Основа здесь — понятная структура каталога, карточки продукции с характеристиками и формы заявок в фирменном стиле компании. Сначала согласую структуру и макет по минимальному ТЗ, затем перейду к верстке и наполнению. Могу сделать на WordPress или предложить решение на современном стеке, если так будет удобнее для задачи. Ориентировочный срок — 2–3 недели после получения постраничного ТЗ.\n\nСколько примерно позиций в каталоге и нужны ли категории с фильтрами? Есть ли у вас брендбук или логотип, или дизайн делаем с нуля?\n\nПримеры рабочих демо смотрите в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Сколько примерно позиций в каталоге и нужны ли категории с фильтрами?",
-    "Есть ли у вас брендбук или логотип, или дизайн делаем с нуля?"
-   ]
-  },
-  "found_at": "2026-11-27T15:22:32+00:00"
- },
- {
-  "id": "freelancer:40838803",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/contract-management/Sales-Job-Search-Assistant",
-  "title": "Sales Job Search Assistant",
-  "description": "I need a detail-oriented assistant who can scan the web each day and hand me a shortlist of open positions that truly match my background in sales, retail, delivery, and other general customer-facing work. The focus is squarely on finding suitable jobs to apply for; I’ll take care of the applications themselves once I have your curated list.\n\nScope of search \n• Remote or work-from-home roles \n• Office or on-site positions within commuting distance (I’ll share my postcode) \n• Freelance or contract opportunities that still fall within the same sales/retail field \n\nWhat I expect from you \n1. Systematic research across major job boards, company career pages, LinkedIn, and niche marketplaces. \n2. A shared spreadsheet (Google Sheets or Excel) updated daily that captures: \n – Job title & company \n – Location / remote status \n – Employment type (full-time, part-time, contract) \n – Date posted & application deadline \n – Direct application link \n – Salary range if listed \n3. Clear tagging or filtering so I can sort by remote, on-site, or freelance at a glance. \n4. A brief end-of-week summary highlighting any expiring deadlines or standout roles you think I should prioritise.\n\nIf you’re organised, comfortable with keyword Boolean searches, and can think like a recruiter while keeping my preferences front and centre, let’s start right away—I’m eager to see what opportunities are out there.",
-  "budget": 8.0,
-  "budget_min": 2.0,
-  "currency": "USD",
-  "posted_at": "2026-11-27T14:21:59+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "automation",
-   "score": 1,
-   "summary_ru": "Заказчик ищет ассистента, который будет ежедневно вручную просматривать сайты вакансий и вести таблицу подходящих позиций в сфере продаж и клиентского сервиса. Это ручная исследовательская работа, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужен ли заказчику только ручной поиск вакансий или он был бы заинтересован в скрипте, который автоматически собирает вакансии и обновляет таблицу?"
-   ]
-  },
-  "found_at": "2026-11-27T14:25:19+00:00"
- },
- {
-  "id": "freelancer:40838826",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/ios/iOS-Android-Payment-App",
-  "title": "iOS & Android Payment App",
-  "description": "I am building a business-facing mobile application that lets users send monies cross border, purchases and transactions. The scope covers the entire stack for both iOS and Android, from database schema to App Store / Play Store submission.\n\nCore workflow \n• A customer chooses “Pay” on an invoice. \n• They can settle instantly by credit or debit card, bank transfer, mobile wallet, mobile money, or a blockchain-based remittance option. \n• The app confirms the transaction, updates the ledger, and sends the payer a receipt.\n\nYour job \nDesign and code the mobile front-end, a secure payments API layer, and an admin console where I can track every transaction. You are free to use native (Swift, Kotlin) or cross-platform tools such as Flutter or React Native—whichever gets us a smooth UI, fast load times, and easy maintenance.\n\nHigh-level deliverables \n1. Polished iOS and Android apps with in-app invoice generation and multi-rail payment checkout. \n2. PCI-compliant gateway integrations for cards, bank transfers, mobile wallets, mobile money, and blockchain remittances. \n3. Admin dashboard to view invoices, payment status, and export reports. \n4. Deployment scripts, test suites, and clear developer documentation.\n\nAcceptance criteria \n• Every listed payment method completes a sandbox transaction without error. \n• Invoices generate a PDF and update the backend instantly. \n• Both apps pass App Store and Play Store review on first submission.\n\nIf you have shipped fintech or payment apps before, let’s talk timelines and milestones so we can launch quickly and compliantly.",
-  "budget": 250.0,
-  "budget_min": 30.0,
-  "currency": "USD",
-  "posted_at": "2026-11-27T14:18:58+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 3,
-   "summary_ru": "Заказчик хочет создать кроссбордерное платёжное мобильное приложение для iOS и Android с выставлением счетов, несколькими способами оплаты, защищённым платёжным API и админ-панелью, включая публикацию в сторах. Бюджет 250 USD явно не покрывает такой объём работ.",
-   "reply": "You're looking for a cross-border payment app with in-app invoicing, several payment rails, a secure payments API layer and an admin console, released on both stores. That's a large scope for the budget, so I'd suggest starting with a focused MVP: invoice creation, one card gateway in sandbox, ledger updates, PDF receipts and a basic admin view. I'd build it cross-platform with Flutter or React Native and use AI-assisted development to keep the pace up. The other rails, store submission and compliance work would follow as separate milestones. For the MVP, I estimate about 3–4 weeks. Which payment rails must be included at launch, and do you already have gateway accounts for sandbox testing?\n\nFor live demos, see https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужно кроссбордерное платёжное приложение с выставлением счетов в приложении, несколькими способами оплаты, защищённым платёжным API и админ-панелью, которое выходит в оба стора. Это большой объём для такого бюджета, поэтому я бы предложил начать с сфокусированного MVP: создание счетов, один карточный шлюз в песочнице, обновление леджера, PDF-квитанции и базовый просмотр в админке. Я бы сделал его кроссплатформенным на Flutter или React Native и использовал ИИ-ассистенты в разработке, чтобы держать темп. Остальные способы оплаты, публикация в сторах и работа по комплаенсу пойдут отдельными этапами. По MVP оцениваю срок примерно в 3–4 недели. Какие способы оплаты обязательны к запуску и есть ли у вас аккаунты в платёжных шлюзах для тестов в песочнице?\n\nЖивые демо-примеры: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какие способы оплаты обязательны к запуску, а какие можно вынести в следующие этапы?",
-    "Есть ли у вас аккаунты в платёжных шлюзах для тестирования в песочнице и готовы ли вы предоставить доступ?"
-   ]
-  },
-  "found_at": "2026-11-27T14:25:19+00:00"
- },
- {
-  "id": "freelancer:40838820",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/wordpress-design/Increase-WordPress-com-Upload-Limit",
-  "title": "Increase WordPress.com Upload Limit",
-  "description": "My WordPress.com-hosted site refuses to accept the full set of HTML, CSS and image files I need to move over. The current PHP upload cap stops the transfer halfway, so I’m looking for someone who already knows the quirks of WordPress.com plans, their media size rules and any php.ini or alternative settings the platform allows.\n\nWhat I need you to do:\n• Lift or work around the upload size restriction so I can push the entire site in one go. \n• Show me, step-by-step, how you did it (or how I keep it that way) so I’m not blocked the next time I add large assets.\n\nPlease bid only if you have tackled WordPress.com limits before and can demonstrate the fix quickly without compromising the site’s stability.",
-  "budget": 20.0,
-  "budget_min": 10.0,
-  "currency": "GBP",
-  "posted_at": "2026-11-27T14:12:36+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "site_template",
-   "score": 3,
-   "summary_ru": "Клиент не может загрузить полный набор HTML, CSS и изображений на сайт на WordPress.com из-за ограничения размера загрузки и просит обойти его и показать, как не упираться в это ограничение в будущем. Бюджет 20 GBP, задача завязана на тарифный план WordPress.com.",
-   "reply": "You need the full HTML, CSS and image set on your WordPress.com site without the upload cap cutting the transfer short. On WordPress.com, PHP settings can't be edited directly, so the realistic fix depends on your plan: higher tiers allow custom theme and plugin uploads, and media can be moved in smaller batches or through the import tools. I'd first check your current plan and which files are failing, then choose the route that keeps the site stable, and document each step so you can repeat it when adding assets. Estimated time is 1–2 days once the plan and file details are clear. Which WordPress.com plan are you on, and roughly how large are your biggest files?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужно перенести на сайт WordPress.com полный набор HTML, CSS и изображений, чтобы ограничение на размер загрузки не обрывало передачу. В WordPress.com PHP-настройки напрямую не редактируются, поэтому реальное решение зависит от тарифа: на более высоких планах разрешена загрузка своих тем и плагинов, а медиафайлы можно переносить небольшими партиями или через инструменты импорта. Сначала я бы проверил ваш текущий тариф и то, какие файлы не проходят, затем выбрал бы способ, который сохраняет стабильность сайта, и задокументировал каждый шаг, чтобы вы могли повторить его при добавлении новых ресурсов. Оценка по времени: 1–2 дня, когда станут ясны тариф и детали файлов. На каком тарифе WordPress.com вы сейчас находитесь и примерно какого размера ваши самые большие файлы?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "На каком тарифе WordPress.com сейчас находится сайт?",
-    "Какого примерно размера самые большие файлы и сколько их всего?"
-   ]
-  },
-  "found_at": "2026-11-27T14:25:19+00:00"
- },
- {
-  "id": "freelancer:40838813",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/facebook-developer/Interactive-Facebook-Site-for-Business",
-  "title": "Interactive Facebook Site for Business Club",
-  "description": "I need an experienced developer to create an interactive Facebook site for our professional business club. The main purpose of this page is to share club news and upcoming events.\n\nKey requirements include:\n- A user-friendly interface\n- Regular updates on club news and events\n- Integration with our existing systems\n\nIdeal skills and experience:\n- Proven track record in developing interactive Facebook sites\n- Strong communication skills\n- Experience in managing professional or business club pages\n\nPlease include relevant experience in your application.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-11-27T14:11:31+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "api_integration",
-   "score": 2,
-   "summary_ru": "Заказчик хочет интерактивную страницу в Facebook для бизнес-клуба с новостями и мероприятиями, которую нужно интегрировать с существующими системами, бюджет 750 USD. Описание размыто, а требование вести страницы клуба и регулярно публиковать новости больше похоже на SMM-работу, чем на разработку.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Что именно должно быть интерактивным: отдельное приложение внутри Facebook, или страница, которая подтягивает новости и события с внешнего сайта?",
-    "Какие существующие системы нужно интегрировать (CRM, таблицы, база участников, система регистрации на события) и есть ли к ним доступ по API?",
-    "Кто будет публиковать новости и события после запуска: команда клуба или разработчик?"
-   ]
-  },
-  "found_at": "2026-11-27T14:25:19+00:00"
  }
 ]
