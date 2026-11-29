@@ -1,5 +1,340 @@
 [
  {
+  "id": "freelancer:40842121",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/seo/Resolve-Google-Merchant-Center-Landing",
+  "title": "Resolve Google Merchant Center Landing Pages Errors, GMC Expert",
+  "description": "Google Merchant Center is flagging all of my products with the “Page not working or cannot be accessed” warning, so they are currently not eligible to appear on Google Shopping. When I open the exact product URLs in a normal browser everything loads perfectly and anyone can view the pages without logging in, entering a postcode, or accepting cookies. That tells me the problem is specific to how Google’s crawler is reaching—or being blocked from—those URLs. \n\nThe only clue I have so far is that my proxy's / VPN blocker might be interfering with Google’s request, but I need a definitive diagnosis and a clean fix. Your job is to trace whatever is preventing Googlebot-Merchant from seeing the same storefront that human visitors see, correct it, and resubmit so the items can show on Google.\n\nDeliverables \n• Detailed explanation of the root cause (server rule, firewall, robots.txt, redirect, feed mismatch, etc.) \n• All code, setting, or feed changes applied to resolve it \n• Final confirmation that the affected listings pass the “Landing page” check in Google Merchant Center and are showing Active \n\nIf you have solid experience with Google Merchant Center troubleshooting, server logs, and crawler accessibility, I’m ready to get this sorted right away.",
+  "budget": 40.0,
+  "budget_min": 25.0,
+  "currency": "USD",
+  "posted_at": "2026-11-29T23:42:16+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "landing"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "landing",
+   "score": 4,
+   "summary_ru": "Google Merchant Center отмечает все товары интернет-магазина предупреждением «Страница не работает или недоступна», из-за чего они не показываются в Google Shopping. Нужно найти, что мешает Googlebot увидеть страницы, исправить это и добиться статуса «Активно». Бюджет низкий (40 USD), а задача требует доступа к серверу и логам.",
+   "reply": "Your symptoms suggest something is treating Googlebot differently from regular browsers: a firewall or bot-protection rule, an IP or geo block, a redirect or robots.txt rule on the product URLs, or a mismatch between the feed links and the live pages. I would start by pulling server and CDN logs for Googlebot-Merchant requests to see which status codes it actually receives, then test the URLs with Google's URL Inspection tool and the Merchant Center landing page check. Once the cause is confirmed, I would adjust the rule or configuration, resubmit the feed, and verify the listings move to Active. For this scope I estimate 1–2 days. Which platform is the store built on, and do you have access to the hosting panel or the firewall/proxy settings?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Судя по симптомам, что-то обрабатывает Googlebot иначе, чем обычные браузеры: правило файрвола или защиты от ботов, блокировка по IP или геолокации, редирект или правило в robots.txt для страниц товаров, либо расхождение между ссылками в фиде и живыми страницами. Я бы начал с серверных и CDN-логов запросов Googlebot-Merchant, чтобы увидеть, какие коды ответа он реально получает, затем проверил URL инструментом URL Inspection от Google и проверкой landing page в Merchant Center. Когда причина подтверждена, я бы изменил правило или конфигурацию, повторно отправил фид и проверил, что товары перешли в статус «Активно». На такой объём работы я оцениваю 1–2 дня. На какой платформе построен магазин и есть ли у вас доступ к панели хостинга или настройкам файрвола/прокси?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "На какой платформе или CMS построен магазин?",
+    "Есть ли у вас доступ к панели хостинга, файрволу или настройкам прокси/VPN-блокировщика и к серверным логам?"
+   ]
+  },
+  "found_at": "2026-11-29T23:46:56+00:00"
+ },
+ {
+  "id": "freelancer:40842114",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/web-scraping/Australia-Design-Firm-Leads",
+  "title": "UK & Australia Design Firm Leads",
+  "description": "I need a clean, well-structured spreadsheet that lists architecture AND interior design firms, split into two clear sections: United Kingdom first, Australia second. \n\nFor every firm please capture exactly these four fields, each in its own column: \n• Firm name \n• Website URL \n• Generic or publicly listed email address \n• Full postal address (street, city, postcode, country) \n\nStart with the directories I’ve linked below and feel free to tap other reputable sources if they help you fill gaps or verify data accuracy: \nhttps://www.riba.org/explore/find-an-architect/chartered-practices/ \nhttps://architectdb.uk/ \nhttps://raic.org/community-and-events/member-directory/ \nhttps://biid.org.uk/ \nhttps://www.e-architect.com/english-architects \nhttps://architectdirectory.co.uk/practice/clarke-butterfield-architects/ \nhttps://www.construction.co.uk/d_c/243/architects \nhttps://members.architecture.com.au/faa/faasearch?tab=location \n\nDeliver the final file in either Excel or Google Sheets format. I’ll review by spot-checking emails and addresses, so accuracy and proper formatting matter more than sheer volume. If a record is incomplete (for instance, no email found) please leave that row blank and highlight it so I can decide whether to keep or discard it.",
+  "budget": 1500.0,
+  "budget_min": 600.0,
+  "currency": "INR",
+  "posted_at": "2026-11-29T23:33:57+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "automation",
+   "score": 2,
+   "summary_ru": "Заказчику нужна таблица с архитектурными и дизайнерскими бюро в Великобритании и Австралии (название, сайт, email, адрес), собранная из каталогов и проверенная вручную. По сути это ручной сбор лидов, а не разработка продукта, поэтому проект не подходит под услуги.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужен ли вам скрипт для автоматического сбора данных или достаточно ручного заполнения таблицы?",
+    "Какой объём записей нужен и есть ли минимальное количество фирм на каждую страну?"
+   ]
+  },
+  "found_at": "2026-11-29T23:46:56+00:00"
+ },
+ {
+  "id": "freelancer:40842108",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/data-scraping/Pune-eGram-Data-Consolidation",
+  "title": "Pune eGram Data Consolidation ₹600-1500",
+  "description": "I need a clean, single-source spreadsheet that brings together every publicly available record from the Pune Panchayat eGram portals. The current information is scattered across multiple pages and PDFs; my goal is to have it in one structured file that I can sort, filter, and update easily.\n\nScope of work \n• Visit the official Pune Panchayat eGram sites, sub-pages, and any linked documents. \n• Capture every data point provided—contact details, location identifiers, scheme information, beneficiary lists, meeting minutes, financial reports, and any additional tables you find. \n• Standardise headings, remove duplicates, and keep the original spellings for names and places. \n• Deliver the final dataset as a single spreadsheet (Excel, Google Sheet, or CSV—use whichever lets you preserve formatting and formulas; I can convert if needed).\n\nAcceptance criteria \n• 100 % of the records that appear online at the time of extraction are present in the sheet. \n• No blank rows or orphan columns. \n• Each field aligned consistently across all rows. \n• Source URLs noted in an extra column so I can trace any entry back to its origin.\n\nIf you already have experience scraping government portals in Maharashtra and can turn this around quickly, let me know your timeline and any tools you plan to use (Python, BeautifulSoup, Excel Power Query, etc.). Accuracy is far more important than speed, but I would like an initial sample within the first milestone so we can confirm formatting before you complete the full pull.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-11-29T23:31:59+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "automation",
+   "score": 6,
+   "summary_ru": "Нужно собрать все публично доступные записи с порталов Pune Panchayat eGram (страницы, подстраницы и PDF-документы) в одну структурированную таблицу с колонкой источника для каждой строки. Бюджет 750 USD.",
+   "reply": "You need every public record from the Pune Panchayat eGram sites, including sub-pages and linked PDFs, merged into one clean spreadsheet with a source URL on each row. I would build a Python crawler (requests and BeautifulSoup for HTML, pdfplumber for PDF tables) that follows the links, standardises headings, removes duplicates, and keeps the original spellings of names and places. Each row would get its source URL and extraction date, and I would check the output against your criteria: no blank rows, aligned fields, and a row count reconciled with what is live on the site. For the first milestone I would deliver a sample sheet from one panchayat and one document type so you can confirm the format. Which portals and document types should be included, and do the beneficiary lists contain personal names and contact details that need special handling?\n\nhttps://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужны все публично доступные записи с сайтов Pune Panchayat eGram, включая подстраницы и связанные PDF-документы, объединённые в одну аккуратную таблицу с URL источника в каждой строке. Я бы написал на Python краулер (requests и BeautifulSoup для HTML, pdfplumber для таблиц в PDF), который переходит по ссылкам, приводит заголовки к единому виду, удаляет дубликаты и сохраняет исходное написание имён и названий мест. В каждой строке будут URL источника и дата извлечения, а результат я проверю по вашим критериям: без пустых строк, с выровненными полями и с количеством записей, сверенным с тем, что сейчас опубликовано на сайте. Для первого этапа я подготовлю образец таблицы по одному панчаяту и одному типу документов, чтобы вы могли подтвердить формат. Какие порталы и типы документов нужно включить, и содержатся ли в списках бенефициаров персональные имена и контакты, требующие особой обработки?\n\nhttps://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какие именно порталы и типы документов нужно включить в выборку?",
+    "Содержат ли списки бенефициаров персональные данные (имена, телефоны), и нужна ли их анонимизация или особая обработка?"
+   ]
+  },
+  "found_at": "2026-11-29T23:46:56+00:00"
+ },
+ {
+  "id": "freelancer:40842104",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/marketing/Marketing-Support-for-Consultancy-Book",
+  "title": "Marketing Support for Consultancy and Book",
+  "description": "Full marketing and advertising support for support of new a new business management consultancy and a book. Responsibilities will depend upon the need but will be centered around marketing and advertising. Automation, posting, etc. 1 person for long term assignment",
+  "budget": 15.0,
+  "budget_min": 8.0,
+  "currency": "USD",
+  "posted_at": "2026-11-29T23:24:48+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "automation",
+   "score": 2,
+   "summary_ru": "Долгосрочный заказ на маркетинговую и рекламную поддержку нового консалтингового бизнеса и книги, включая публикации и автоматизацию. Основной фокус на маркетинге и рекламе, а не на разработке.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Есть ли в задаче конкретные технические работы, например настройка автоматизации публикаций, интеграции или разработка лендинга?",
+    "Какой объём работ предполагается помимо маркетинга и рекламы, и как распределяется бюджет на такие задачи?"
+   ]
+  },
+  "found_at": "2026-11-29T23:46:56+00:00"
+ },
+ {
+  "id": "freelancer:40842090",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/ecommerce/Complete-Luxury-Skincare-Shopify-Store",
+  "title": "Complete Luxury Skincare Shopify Store Setup",
+  "description": "I need an experienced Shopify expert to complete my luxury women's skincare store. The tasks include:\n- Customizing a premium Shopify theme with ivory, champagne gold, and warm nude colors, using elegant serif fonts for a high-end look.\n- Creating and optimizing pages: Home, Product (single jar $39, 2-jar set $70), Our Story, FAQ, Contact, and policy pages.\n- Setting up waitlist/pre-order signup (for January shipping), payments, taxes, shipping, and basic SEO.\n- Ensuring the site is mobile-friendly and ready to connect to a fulfillment warehouse later.\n- Providing a short recorded walkthrough for me to manage the store independently.\n\nI will provide the logo, photos, and copy. The project must be completed in 3–4 days with work done directly in my Shopify account (no subcontracting).",
+  "budget": 750.0,
+  "budget_min": 375.0,
+  "currency": "USD",
+  "posted_at": "2026-11-29T23:10:54+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "shop",
+   "score": 6,
+   "summary_ru": "Нужно настроить премиальный Shopify-магазин женской косметики: тема в фирменных цветах, страницы товара и контентные страницы, предзаказ/лист ожидания на январскую отправку, налоги, доставка, базовое SEO и короткая видеоинструкция. Срок 3–4 дня, бюджет 750 USD.",
+   "reply": "You need a premium-looking Shopify store for a skincare line: a theme styled in ivory, champagne gold and nude tones with serif headings, the core pages plus policies, a waitlist for January shipping, taxes and shipping set up, basic SEO, a mobile-first layout, and a recorded walkthrough so you can run it yourself. I would work directly in your Shopify account. Day one goes to the theme and brand styling, day two to the product and content pages built from your copy and photos, along with the waitlist, shipping and tax settings. Day three is QA on mobile and desktop, SEO fields and a fulfillment-ready setup, and the walkthrough is recorded on day four. That fits your 3–4 day window. Do you already have a theme in mind? And will the January waitlist be the only pre-order window?\n\nSee live demos in the portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен премиально выглядящий Shopify-магазин для линейки косметики: тема в оттенках слоновой кости, шампанского золота и нюдовых тонов с засечковыми заголовками, основные страницы и политики, лист ожидания на январскую отправку, настроенные налоги и доставка, базовое SEO, мобильная версия и записанная видеоинструкция, чтобы вы могли управлять магазином самостоятельно. Я бы работал прямо в вашем аккаунте Shopify. В первый день займусь темой и стилем бренда, во второй — страницами товаров и контента по вашим текстам и фото, а также настройками листа ожидания, доставки и налогов. В третий день — проверка на мобильных и десктопе, SEO-поля и подготовка к подключению склада. Видеоинструкцию запишу на четвертый день. Это укладывается в ваши 3–4 дня. Есть ли у вас уже выбранная тема? И будет ли январский лист ожидания единственным периодом предзаказа?\n\nЖивые демо смотрите в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Есть ли уже выбранная премиум-тема Shopify или её нужно подобрать?",
+    "Январский лист ожидания — единственный период предзаказа или планируются и другие?"
+   ]
+  },
+  "found_at": "2026-11-29T23:46:56+00:00"
+ },
+ {
+  "id": "freelancer:40842087",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/api/Betfair-Auto-Betting-Bot-Development",
+  "title": "Betfair Auto-Betting Bot Development",
+  "description": "I'm seeking a skilled developer to create a betting bot for Betfair, specifically for horse racing. The bot should automatically place bets based on signals from a pre-made betting strategy.\n\nKey Requirements:\n- Integrate with Betfair API\n- Automate bets based on pre-defined strategies\n- Focus on horse racing markets\n\nIdeal Skills & Experience:\n- Experience with betting APIs, especially Betfair\n- Strong programming skills (Python, Java, etc.)\n- Knowledge of betting strategies and horse racing markets\n- Ability to develop reliable and efficient automation tools\n\nPlease provide examples of similar projects and your approach to this task.\n\nLondon based only",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "GBP",
+  "posted_at": "2026-11-29T23:08:38+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "automation",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 5,
+   "summary_ru": "Клиент ищет разработчика, который создаст бота для Betfair: бот должен подключаться к API, автоматически ставить ставки на скачки по готовой стратегии и работать с рынками скачек. Бюджет 750 GBP, требуется, чтобы исполнитель был из Лондона.",
+   "reply": "You need a Python bot that connects to the Betfair Exchange API, takes signals from your existing strategy, and places horse racing bets automatically. My plan is to start with the API layer: login, market discovery for UK and Irish racing, and the streaming feed for live prices. On top of that I'd add a clear interface where your strategy outputs a bet signal, with stake limits, a dry-run mode for paper testing, and a log of every order. I'd expect a first working version in about 2–3 weeks, followed by a short test period before going live. Could you share the strategy's inputs and the signal format? Also, is the London requirement about location or about in-person meetings?\n\nFull portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен бот на Python, который подключается к API биржи Betfair, получает сигналы из вашей существующей стратегии и автоматически ставит ставки на скачки. Я бы начал с слоя работы с API: авторизация, поиск рынков британских и ирландских скачек и поток живых котировок. Поверх этого сделал бы понятный интерфейс, через который стратегия передает сигнал на ставку, с лимитами на сумму ставки, режимом тестирования без реальных денег и журналом каждого ордера. Ожидаю первую рабочую версию примерно за 2–3 недели, после чего будет короткий период тестирования перед запуском на реальных деньгах. Не могли бы вы рассказать о входных данных стратегии и формате сигнала? И еще: требование находиться в Лондоне касается места работы или личных встреч?\n\nПолное портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Что именно входит в готовую стратегию: какие данные она использует и в каком формате выдает сигнал на ставку?",
+    "Требование «только Лондон» касается места проживания исполнителя или личных встреч?",
+    "Планируете ли вы сначала тестировать бота без реальных денег или сразу запускать на реальных ставках?"
+   ]
+  },
+  "found_at": "2026-11-29T23:46:56+00:00"
+ },
+ {
+  "id": "freelancer:40842086",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/graphic-design/Designer-Grafico-Video-Editor",
+  "title": "Designer Grafico e Video Editor",
+  "description": "Sto cercando un professionista creativo che mi affianchi nella produzione continua di materiali visivi per i miei progetti e-commerce e le relative campagne pubblicitarie. \n\nPriorità iniziali \n• Grafiche per e-commerce (loghi, banner, immagini prodotto ottimizzate). \n• Video promozionali brevi destinati a campagne pubblicitarie. \n\nCanali principali \n– Sito e schede prodotto dello store. \n– Social media: Instagram, Facebook e TikTok. \n– Adv online su Meta Ads e simili. \n\nCosa mi aspetto da te \n• Ideazione di identità visiva completa quando necessario. \n• Creazione di grafiche accattivanti e conversion-oriented per ogni touchpoint. \n• Montaggio video dinamico adattato ai diversi formati social e advertising. \n• Adattamento dello stile visivo al brand, al prodotto e al pubblico di riferimento. \n• Collaborazione a distanza con il mio Media Buyer e lo Store Builder per allineare creatività e performance. \n\nFlusso di lavoro \nTi assegnerò i task di volta in volta, concordando prezzo e tempistiche per singolo contenuto o pacchetto di contenuti, senza vincoli di orario né minimo garantito. \n\nPer candidarti inviami: \n1. Portfolio con esempi di grafiche e video simili a quelli descritti. \n2. Tariffario indicativo (per singolo asset o per bundle). \n\nCerco affidabilità, rispetto delle scadenze e voglia di far brillare i brand con cui lavoriamo. Se ti riconosci, scrivimi: non vedo l’ora di valutare le tue proposte!",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "EUR",
+  "posted_at": "2026-11-29T23:08:30+00:00",
+  "lang": "it",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "shop",
+   "score": 2,
+   "summary_ru": "Клиент ищет дизайнера и видеомонтажера для постоянного создания графики и коротких promo-видео под e-commerce и рекламные кампании (Meta Ads, Instagram, TikTok), с оплатой за каждый asset. Это дизайн и видеомонтаж, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли вам также разработка или доработка самого интернет-магазина (сайт, карточки товаров, интеграции)?",
+    "Есть ли у вас задачи по автоматизации генерации или публикации креативов, например скрипты или интеграции с рекламным кабинетом?"
+   ]
+  },
+  "found_at": "2026-11-29T23:46:56+00:00"
+ },
+ {
+  "id": "freelancer:40842081",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/facebook-ads/Media-Buyer-Ecommerce-Ads",
+  "title": "Media Buyer Ecommerce Ads",
+  "description": "Sto cercando un professionista che gestisca le campagne pubblicitarie per il lancio del mio nuovo e-commerce, partendo da Meta Ads (Facebook e Instagram). L’obiettivo è chiaro: generare vendite dirette sul sito fin dal day-one.\n\nChe cosa mi aspetto da te\n• Analisi di mercato e del pubblico per individuare le leve d’acquisto più efficaci. \n• Proposta di una strategia media completa, con budget consigliato e suddivisione per fasi. \n• Set-up degli account pubblicitari, pixel e conversion API, con controllo del tracciamento. \n• Ideazione, scrittura copy e lancio delle campagne su Facebook e Instagram; in un secondo momento potremo valutare anche TikTok Ads o Google Ads se utili alla scalabilità. \n• Monitoraggio quotidiano, ottimizzazioni (creatives, audience, bid), A/B test continui. \n• Reportistica periodica chiara: KPI principali, insight e azioni correttive. \n• Allineamento costante con il reparto creativo per asset statici e video.\n\nCondizioni di collaborazione\n• Lavoro 100 % da remoto e su base progetto. \n• Il budget ads è finanziato direttamente dal cliente; nessuna anticipazione richiesta. \n• Compenso da concordare in base a complessità e volume di spesa. \n• Non garantisco un numero minimo di incarichi né uno stipendio fisso: la collaborazione si rinnova sulle performance.\n\nCome candidarti\nScrivimi in privato allegando:\n— portfolio o case study con ROAS e budget gestiti; \n— riferimenti verificabili; \n— tariffario (fisso, % sulla spesa o ibrido); \n— eventuali certificazioni Meta o Google.\n\nSono pronto a partire appena trovo il professionista giusto.",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "EUR",
+  "posted_at": "2026-11-29T23:04:51+00:00",
+  "lang": "it",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "shop",
+   "score": 2,
+   "summary_ru": "Клиент ищет фрилансера для ведения рекламных кампаний в Meta Ads (Facebook и Instagram) под запуск нового интернет-магазина, с оплатой по проекту или проценту от рекламного бюджета. Это маркетинговая услуга (media buying), а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли какая-либо техническая работа на сайте, например настройка пикселя, Conversion API или интеграция с аналитикой?",
+    "Планируется ли доработка самого интернет-магазина или он уже готов?"
+   ]
+  },
+  "found_at": "2026-11-29T23:46:56+00:00"
+ },
+ {
+  "id": "freelancer:40842074",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/shopify-site/Elevate-Luxury-Skincare-Shopify-Store",
+  "title": "Elevate Luxury Skincare Shopify Store E'lore LLC",
+  "description": "I have an almost-finished Shopify store for E’LORE, my premium, fragrance-free face & hand cream aimed at women 45–60. The final push is to give it the refined, high-end European look and feel that matches our message, “Still You. Always Beautiful.”\n\nPriority pages \n• Homepage and brand-story sections must instantly convey luxury through typography, photography, and subtle motion. \n• The product page needs an elegant waitlist module so visitors can join the waitlist and receive launch updates. Seamless integration with email (Klaviyo or similar) is essential.\n\nI’ve already loaded basic copy, images, and an airless-pump product mock-up; you’ll refine layout, adjust Liquid/HTML/CSS, optimise for mobile, and ensure the store flows beautifully from first scroll to waitlist signup.\n\nDeliverables \n• Fully styled, responsive homepage, brand story, and product page ready for launch waitlist \n• Connected waitlist form that captures email + first name to my email platform and triggers a confirmation message \n• Final QA to make sure fonts, colours, and spacing are consistent across desktop and mobile\n\nShow me your relevant experience with luxury or beauty Shopify builds—screenshots or live links are perfect. Strong work here will lead to two additional product launches slated for 2027.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-11-29T23:04:08+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "shop",
+   "score": 6,
+   "summary_ru": "Доработка почти готового Shopify-магазина премиального безароматного крема для женщин 45–60 лет: стильная адаптивная вёрстка главной страницы, истории бренда и страницы товара, а также форма листа ожидания с email и именем, подключённая к Klaviyo с письмом-подтверждением.",
+   "reply": "You want the existing Shopify store to feel like a premium European brand, with a waitlist on the product page that captures email and first name into Klaviyo and sends a confirmation. I'd work in three steps: tighten the typography, spacing and colour system so it stays consistent on desktop and mobile, rebuild the homepage and brand-story sections with restrained motion, then build the waitlist module with a Klaviyo list subscription and a confirmation email flow. I use modern front-end tooling and AI-assisted development, so I can keep the timeline tight: roughly 7–10 days for the full scope, including a QA pass at the end. Two questions: do you already have a Klaviyo list set up for the waitlist, and do you have the brand font files and colour palette I should use? You can see my live demos here: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы хотите, чтобы существующий магазин на Shopify выглядел как премиальный европейский бренд, а на странице товара был лист ожидания, который собирает email и имя в Klaviyo и отправляет письмо-подтверждение. Я бы работал в три этапа: выровнял типографику, отступы и цветовую систему, чтобы они были одинаковыми на десктопе и мобильных, переработал главную страницу и раздел с историей бренда со сдержанной анимацией, а затем сделал модуль листа ожидания с подпиской на список в Klaviyo и цепочкой писем-подтверждений. Я использую современные инструменты фронтенда и разработку с помощью ИИ-ассистентов, поэтому могу уложиться в сроки: примерно 7–10 дней на весь объём, включая финальную проверку качества. Два вопроса: есть ли у вас уже настроенный список в Klaviyo для листа ожидания и есть ли файлы шрифтов и палитра бренда, которые мне нужно использовать? Мои живые демо здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Есть ли уже настроенный список в Klaviyo для листа ожидания?",
+    "Есть ли файлы шрифтов и палитра бренда, которые нужно использовать в дизайне?"
+   ]
+  },
+  "found_at": "2026-11-29T23:46:56+00:00"
+ },
+ {
+  "id": "freelancer:40842078",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/product-research/Specialista-Ricerca-Prodotti-Sourcing",
+  "title": "Specialista Ricerca Prodotti e Sourcing",
+  "description": "Gestisco diversi store in dropshipping e desidero collaborare con un esperto capace di individuare nuove opportunità di vendita sul mercato Europa. Mi serve un supporto end-to-end: dalla ricerca del prodotto all’elaborazione di proposte commerciali complete, pronte per essere mostrate ai miei clienti B2C e B2B.\n\nCosa farai\n• Analizzare trend e domanda, monitorando concorrenza e pricing.\n• Cercare fornitori affidabili in Europa, negoziando costi, tempi di spedizione e condizioni di pagamento.\n• Valutare margini e break-even per ogni articolo.\n• Preparare proposte commerciali dettagliate che includano scheda prodotto, dati di mercato, stima dei costi logistici e suggerimenti di positioning.\n\nAmbito categorie\nSono aperto a casa & cucina, bellezza & benessere, accessori tech ed elettronica: la priorità verrà stabilita di volta in volta in base alle richieste del cliente.\n\nModalità e compenso\nLavoro 100 % da remoto. Concordiamo il pagamento per singolo progetto; non sono previsti anticipi né stipendi fissi.\n\nCandidatura\nSe hai esperienza in product research per e-commerce europei, inviami:\n• breve presentazione personale\n• case study rilevanti o referenze\n• tempistiche tipiche e tariffa per progetto\n\nCerco una collaborazione continuativa, orientata ai risultati e alla massima trasparenza nei dati forniti.",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "EUR",
+  "posted_at": "2026-11-29T23:03:29+00:00",
+  "lang": "it",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "shop",
+   "score": 2,
+   "summary_ru": "Заказчик ищет специалиста по поиску товаров и сорсингу для дропшиппинг-магазинов в Европе: анализ трендов, поиск поставщиков, расчёт маржи и подготовка коммерческих предложений. Это консалтинг и исследовательская работа, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужны ли вам какие-либо технические работы, например, интеграция поставщиков или парсинг каталогов для ваших магазинов?",
+    "Какой объём исследований требуется на один проект и как часто?"
+   ]
+  },
+  "found_at": "2026-11-29T23:46:56+00:00"
+ },
+ {
+  "id": "freelancer:40842075",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/shopify-development/Esperto-Shopify-Store-Personalizzati",
+  "title": "Esperto Shopify Store Personalizzati",
+  "description": "Sto cercando un partner esperto nello sviluppo di store Shopify che possa affiancarmi sia nella creazione di nuovi negozi da zero sia nel miglioramento di store già online. \n\nCosa mi serve di solito \n• Realizzazione completa dello shop: grafica, inserimento prodotti con descrizioni mirate, configurazione pagamenti, domini e spedizioni. \n• Implementazione di automazioni marketing e ottimizzazione SEO di base, con un occhio attento alle conversioni. \n• Design sempre personalizzato in base all’identità del marchio del cliente, evitando soluzioni “taglia-e-incolla”. \n• Supporto tecnico e piccole manutenzioni post-lancio quando necessario. \n\nCome lavoriamo \nTutto il lavoro è da remoto. Definiamo insieme tempistiche e compenso per ogni progetto; non c’è uno stipendio fisso né un numero minimo di incarichi garantito. \n\nCosa inviare in candidatura \n– Portfolio dei migliori store Shopify realizzati o ottimizzati. \n– Indicazione della tua disponibilità (ore/settimana o progetti al mese). \n– Fascia di tariffa preferita per uno store completo e per eventuali interventi di upgrade. \n\nSe sei un professionista proattivo, capace di unire design, funzionalità e conversione in un’unica esperienza e-commerce, sono felice di collaborare a lungo termine.",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "EUR",
+  "posted_at": "2026-11-29T23:00:48+00:00",
+  "lang": "it",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "shop",
+   "score": 4,
+   "summary_ru": "Клиент ищет долгосрочного партнёра для создания интернет-магазина на Shopify с нуля или доработки действующего: дизайн под бренд, наполнение каталога, базовое SEO, маркетинговые автоматизации и поддержка после запуска. Бюджет 250 EUR на весь проект, а поиск партнёра на постоянной основе без гарантированного объёма работы.",
+   "reply": "Ho letto il brief: cerchi un partner per creare uno store da zero o migliorare uno shop già online, con design su misura per il brand, catalogo, SEO di base e supporto dopo il lancio. Sviluppo e-commerce personalizzati con stack moderni e assistenti IA, quindi posso rispettare tempistiche strette. Il mio approccio: partire da identità del marchio e obiettivi di conversione, poi struttura delle pagine e design, sviluppo, test su mobile e lancio. Per uno store completo stimo 2–3 settimane, a seconda del numero di prodotti e delle integrazioni. Il mio lavoro è su e-commerce custom, non su Shopify in modo specifico, quindi va chiarito se la piattaforma è vincolante.\n\nDue domande: lo store deve essere obbligatoriamente su Shopify? Quanti prodotti e quali integrazioni (marketing, spedizioni) sono previsti?\n\nPer vedere i lavori con demo dal vivo: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Я прочитал бриф: вы ищете партнёра, чтобы создать магазин с нуля или улучшить уже работающий, с дизайном под бренд, каталогом, базовым SEO и поддержкой после запуска. Разрабатываю индивидуальные интернет-магазины на современном стеке с использованием ИИ-ассистентов, поэтому могу уложиться в сжатые сроки. Мой подход: начать с идентичности бренда и целей по конверсии, затем структура страниц и дизайн, разработка, тестирование на мобильных и запуск. Для полноценного магазина оцениваю 2–3 недели, в зависимости от количества товаров и интеграций. Моя работа связана с индивидуальными интернет-магазинами, а не с Shopify как таковым, поэтому нужно уточнить, обязательна ли эта платформа.\n\nДва вопроса: магазин обязательно должен быть на Shopify? Сколько товаров и какие интеграции (маркетинг, доставка) предусмотрены?\n\nПосмотреть работы с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Магазин обязательно должен быть на Shopify или допустимо индивидуальное решение?",
+    "Сколько товаров нужно загрузить и какие интеграции (маркетинг, доставка, CRM) требуются?",
+    "Вы планируете разовый запуск или регулярные доработки после него?"
+   ]
+  },
+  "found_at": "2026-11-29T23:46:56+00:00"
+ },
+ {
   "id": "freelancer:40842058",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/seo-writing/Conversion-Focused-Booking-Copy",
@@ -14813,341 +15148,5 @@
    ]
   },
   "found_at": "2026-11-27T17:16:33+00:00"
- },
- {
-  "id": "pph:4532550",
-  "source": "pph",
-  "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/website-development/need-modification-on-wordpress-plugin-4532550",
-  "title": "Need Modification on Wordpress Plugin",
-  "description": "I have a wordpress web application, and I have already installed the Job Board plugin, unfortunately it is not working perfectly and getting me necessary to enter the complete details manually on both Plugin and Theme page.\n\nI need somebody to fix the Plugin, so that I will add the Job details in plugin and it should automatically visible in list/grid page and job details page. I also need an option to upload the xls or csv file of jobs from plugin admin and those should be visible in Admin and frontend.\n\nPlugin:https://wordpress.org/plugins/wp-job-openings/ (HireZoot (formerly WP Job Openings) is a WordPress recruitment and hiring plugin)\n\t\t\nDocumentation: https://docs.wpjobopenings.com/\nTheme: https://demo.kallyas.net/cargo\n\nRegards,\nAnil. Ch",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": null,
-  "lang": "en",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "saas",
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "site_template",
-   "score": 6,
-   "summary_ru": "Нужно исправить WordPress-плагин для вакансий (WP Job Openings / HireZoot): новые вакансии не выводятся автоматически в списке и на странице деталей, а также добавить импорт вакансий из CSV/XLS в админке с отображением на сайте.",
-   "reply": "You have a WordPress job board where the WP Job Openings plugin doesn't show new listings automatically on the grid and detail pages, so you're entering everything twice. You also want a bulk CSV/XLS import from the admin panel that displays on both the backend and the frontend. I'd start by reproducing the display issue on a staging copy with the Kallyas theme to find out whether it's a template override, a missing hook, or caching, then fix it so jobs appear without manual theme edits. For the import, I'd add an admin upload page that parses the file, maps columns to the plugin's job fields, validates rows and shows a preview before saving. Rough estimate is 3–5 days, depending on what the audit shows. Could you give me staging access or a copy of the site, and is the job template customized in the theme? You can also see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "У вас WordPress-сайт с job board, где плагин WP Job Openings не показывает новые вакансии автоматически в списке и на странице деталей, поэтому приходится вносить всё дважды. Также нужен массовый импорт вакансий из CSV/XLS через админку с отображением в бэкенде и на фронтенде. Я бы начал с воспроизведения проблемы на тестовой копии сайта с темой Kallyas, чтобы понять, связано ли это с переопределением шаблонов, отсутствующим хуком или кешем, а затем исправил бы так, чтобы вакансии появлялись без ручных правок темы. Для импорта я бы добавил страницу загрузки в админке, которая парсит файл, сопоставляет колонки с полями вакансий, валидирует строки и показывает предпросмотр перед сохранением. Примерная оценка — 3–5 дней, в зависимости от результатов аудита. Могли бы вы предоставить доступ к тестовой копии сайта и сказать, кастомизирован ли шаблон вакансий в теме? Живые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Можете ли вы предоставить доступ к тестовой копии сайта или админке?",
-    "Шаблон вакансий в теме Kallyas кастомизирован или используется стандартный вывод плагина?",
-    "Какие поля должны быть в файле импорта и есть ли пример CSV/XLS?"
-   ]
-  },
-  "found_at": "2026-11-27T17:16:33+00:00"
- },
- {
-  "id": "pph:4532513",
-  "source": "pph",
-  "url": "https://www.peopleperhour.com/freelance-jobs/digital-marketing/seo/improve-google-rankings-generate-more-leads-4532513",
-  "title": "Improve Google Rankings & Generate More Leads",
-  "description": "We are seeking an experienced and results-driven SEO specialist to improve the Google organic rankings, local search visibility and customer enquiries for Didcot Windows and Doors.\n\nWebsite: https://didcotwindowsanddoors.co.uk/\n\nGoogle Business Profile: https://share.google/jjCriClcWPJUmZqYI\n\nThis is an existing, ongoing SEO project that was awarded to a freelancer through PeoplePerHour approximately 90 days ago. Unfortunately, despite previous SEO efforts, the expected results have not been achieved.\n\nWe have therefore decided to reopen the project and appoint a more experienced and capable SEO professional who can take over immediately.\n\nScope of Work\n\nConduct a comprehensive website and technical SEO audit.\n\nReview previous SEO work and identify weaknesses.\n\nIdentify and analyse the strongest local competitors.\n\nResearch high-quality, commercially valuable keywords.\n\nImprove Google organic search rankings.\n\nImprove Google Business Profile, Google Maps and Local 3-Pack rankings.\n\nOptimise website content, headings, metadata, images and internal links.\n\nAudit existing backlinks and address harmful or low-quality links.\n\nBuild relevant, authoritative and high-quality backlinks.\n\nImprove website performance and conversion rates.\n\nDevelop an effective local SEO strategy targeting Didcot and surrounding areas.\n\nGenerate more genuine customer enquiries and quotation requests.\n\nProvide transparent weekly SEO performance and keyword ranking reports.\n\nTarget Services\n\nWindows and Doors\n\nDouble Glazing\n\nReplacement Windows\n\nuPVC Windows\n\nComposite Doors\n\nAluminium Windows and Doors\n\nBi-Fold Doors\n\nPatio Doors\n\nFreelancer Requirements\n\nProven experience in UK local SEO.\n\nStrong competitor analysis and keyword research skills.\n\nExperience with WordPress, Google Search Console, Google Analytics and Google Business Profile.\n\nDemonstrable evidence of successful SEO campaigns.\n\nStrictly ethical, white-hat SEO practices.\n\nNo spam backlinks, PBNs, artificial traffic or automated link-building.\n\nAbility to take ownership of an existing SEO campaign.\n\nAvailable to start immediately.\n\nProposal Requirements\n\nBefore submitting your bid, please review our website and Google Business Profile and provide:\n\nYour initial assessment of our existing SEO performance.\n\nIdentification of our strongest local competitors.\n\nRecommended high-value keywords.\n\nYour proposed SEO strategy.\n\nExpected timeframe for measurable improvements.\n\nExamples of previous successful SEO projects.\n\nYour proposed pricing.\n\nOur Expectations\n\nWe are looking for genuine expertise, accountability and measurable results rather than generic SEO packages, unrealistic promises or automated reports.\n\nOur primary objective is to improve local Google rankings, outperform our competitors and generate more genuine business leads.\n\nThe successful bidder will be selected based on their expertise, proposed strategy, proven track record and value for money.\n\nThis is an ongoing project, and the successful candidate can start immediately.\n\nIf you have the necessary experience and confidence to deliver meaningful results, please do not hesitate to submit your proposal.\n\nThank you. We look forward to receiving your bids.",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": null,
-  "lang": "en",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "site_template",
-   "score": 1,
-   "summary_ru": "Заказчик ищет SEO-специалиста для улучшения позиций сайта в Google, локальной выдачи и Google Business Profile для компании по установке окон и дверей в Дидкоте (Великобритания). Задачи включают аудит, работу со ссылками, контент и отчётность, то есть это SEO-продвижение, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Входит ли в задачу техническая доработка самого сайта (скорость загрузки, структура, исправление ошибок), или нужно только продвижение?",
-    "Какие ограничения есть по платформе: сайт работает на WordPress, и нужно ли менять его шаблон или структуру?"
-   ]
-  },
-  "found_at": "2026-11-27T17:16:33+00:00"
- },
- {
-  "id": "kwork:2798882",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/2798882",
-  "title": "Оформление разделов на сайте wordpress",
-  "description": "Продвинутый пользователь wordpress, дизаин \nТребуется оформление разделов на сайте wordpress. \nНавыки дизаина, вырезать-встроить. \nОзнакомиться с админ-частью wordpress(опыт наполнения других сайтов приветсвуется). \n1 Раздел 500р. Суммарный объем 50+ разделов \nНа постоянную основу",
-  "budget": 500.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-11-27 20:14:14",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "site_template",
-   "score": 4,
-   "summary_ru": "Нужно оформить разделы на сайте WordPress: перенести элементы из дизайна (вёрстка по макету, «вырезать-встроить») и добавить в админке. Объём 50+ разделов, оплата 500 ₽ за раздел, работа на постоянной основе.",
-   "reply": "Вы просите оформить разделы WordPress по макетам: вырезать элементы из дизайна и встроить их в страницы, всего 50+ разделов. Предлагаю начать с одного пробного раздела, чтобы вы оценили качество вёрстки и работу с админкой, а потом перейти к остальным. Каждый раздел сделаю адаптивным и проверю на мобильных. Пробный раздел могу сдать в течение дня, дальше темп будет зависеть от сложности макетов. Есть ли готовые макеты для всех разделов (Figma или PSD) и какой редактор используется на сайте: Gutenberg, Elementor или классический? Примеры работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вы просите оформить разделы WordPress по макетам: вырезать элементы из дизайна и встроить их в страницы, всего 50+ разделов. Предлагаю начать с одного пробного раздела, чтобы вы оценили качество вёрстки и работу с админкой, а потом перейти к остальным. Каждый раздел сделаю адаптивным и проверю на мобильных. Пробный раздел могу сдать в течение дня, дальше темп будет зависеть от сложности макетов. Есть ли готовые макеты для всех разделов (Figma или PSD) и какой редактор используется на сайте: Gutenberg, Elementor или классический? Примеры работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Есть ли готовые макеты для всех разделов (Figma или PSD)?",
-    "Какой редактор используется на сайте: Gutenberg, Elementor или классический?"
-   ]
-  },
-  "found_at": "2026-11-27T17:16:33+00:00"
- },
- {
-  "id": "kwork:3276009",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3276009",
-  "title": "Техзадание на разработку ПО терминала оплаты",
-  "description": "Нужно подготовить полноценное техническое задание (ТЗ) на разработку ПО для терминала оплаты бесконтактной робот-мойки.ПО для ПК оператора и мобильное приложение робот мойки. Разработка ПО — следующий этап, сейчас нужно только ТЗ. \nУ нас роботизированная мойка Pacific Everlasting PE WASH 360 Premium, управление — промышленный ПЛК, Delta.Сейчас на терминале есть программа но она нас не устраивает и продавец ее не может улучшить. Мы уже нашли исполнителя который сделает новое ПО, но нам нужно правильное ТЗ чтоб все было учтено. \nВ данный момент наши пожелания это удобный и стильный интерфейс, описание программ без ограничения длинны, баннеры и акции, ролики с музыкой, возможность блокировки экрана когда не работаем, оплата наличными и картой (сейчас есть), нормальная очередь( оплата при занятом боксе, отсчет времени, автозапуск после освобождения бокса, понятные сообщения, красивая кнопка вызов оператора, журнал всех операций:программа, способ оплаты, сумма,время.Интеграция с нашими способами оплаты ( у нас виндиста и касса Атол удаленная) \nВторой этам разработку ПО для админской части (ПК оператора). \nНаши пожелания : удобрые и крассивые отчеты, диаграммы, выгрузка в эксель.Возможность нажать у себя на ПК тех перерыв и это окно выйдет на терминале для клиентов.Програмирование всего терминала оплаты должно быть только через админскую часть. \nТретий этап мобильное приложение робот мойки. \nНаши пожелания : базовые функции современных клиентских приложений с программой лояльности.",
-  "budget": 1000.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-11-27 20:14:09",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 3,
-   "summary_ru": "Заказчику нужно полноценное техническое задание (без разработки) на три части: ПО терминала для робот-мойки Pacific Everlasting PE WASH 360 с ПЛК Delta, админка для ПК оператора с отчетами и мобильное приложение с программой лояльности. Бюджет 1000 RUB за ТЗ на весь комплекс выглядит низким.",
-   "reply": "Вам нужно ТЗ на три части: ПО терминала для робот-мойки (интерфейс, очередь, журнал операций, интеграция с кассой Атол и ПЛК Delta), админку для ПК оператора с отчетами и выгрузкой в Excel, и мобильное приложение с программой лояльности. Я бы разбил документ на модули, описал сценарии клиента и оператора, требования к интеграциям и критерии приемки для каждого этапа, чтобы исполнитель ничего не додумывал. На подготовку ТЗ по первому этапу уйдет 3–4 дня, остальные части можно оформить отдельно после согласования структуры. Примеры моих работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nЕсть ли у вас документация по протоколу обмена с ПЛК Delta и API кассы Атол? И нужно ли ТЗ на все три этапа сразу или сначала только на терминал?\n\nYakov",
-   "reply_ru": "Вам нужно ТЗ на три части: ПО терминала для робот-мойки (интерфейс, очередь, журнал операций, интеграция с кассой Атол и ПЛК Delta), админку для ПК оператора с отчетами и выгрузкой в Excel, и мобильное приложение с программой лояльности. Я бы разбил документ на модули, описал сценарии клиента и оператора, требования к интеграциям и критерии приемки для каждого этапа, чтобы исполнитель ничего не додумывал. На подготовку ТЗ по первому этапу уйдет 3–4 дня, остальные части можно оформить отдельно после согласования структуры. Примеры моих работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nЕсть ли у вас документация по протоколу обмена с ПЛК Delta и API кассы Атол? И нужно ли ТЗ на все три этапа сразу или сначала только на терминал?\n\nYakov",
-   "questions": [
-    "Есть ли у вас документация по протоколу обмена с ПЛК Delta и API кассы Атол?",
-    "Нужно ли ТЗ на все три этапа сразу или сначала только на терминал?",
-    "Какой результат вы ожидаете: готовый документ для передачи исполнителю или также проверку и доработку вашего текущего черновика?"
-   ]
-  },
-  "found_at": "2026-11-27T17:16:33+00:00"
- },
- {
-  "id": "kwork:3276008",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3276008",
-  "title": "Парсинг отзывов",
-  "description": "Здравствуйте! \nНеобходимо проанализировать данные из открытого доступа, -отзывы \nИнформацию предоставить в текстовом файле: наименование услуги, итоговая стоимость и дата, сбор за 1 год",
-  "budget": 2000.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-11-27 20:10:52",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "automation",
-   "score": 5,
-   "summary_ru": "Нужно собрать из открытых отзывов данные за последний год: название услуги, итоговую стоимость и дату. Результат — текстовый файл. Бюджет низкий, поэтому объём и источник важно уточнить.",
-   "reply": "Здравствуйте! Нужно собрать из открытых отзывов данные за последний год: название услуги, итоговую стоимость и дату, и выгрузить всё в текстовый файл. Сначала проверю структуру страниц с отзывами, затем напишу скрипт, который обходит все страницы за нужный период, извлекает поля и сохраняет результат в txt без дублей. Для простого источника с пагинацией рассчитываю около 2–3 дней. Если стоимость указана не отдельным полем, а внутри текста отзыва, понадобится дополнительный разбор, и сроки могут немного вырасти. Подскажите, пожалуйста: какая именно площадка или сайт с отзывами? Сколько примерно отзывов приходится на год? Демо-работы смотрите здесь: https://grachoffprod.github.io/portfolio/\n\nЯков",
-   "reply_ru": "Здравствуйте! Нужно собрать из открытых отзывов данные за последний год: название услуги, итоговую стоимость и дату, и выгрузить всё в текстовый файл. Сначала проверю структуру страниц с отзывами, затем напишу скрипт, который обходит все страницы за нужный период, извлекает поля и сохраняет результат в txt без дублей. Для простого источника с пагинацией рассчитываю около 2–3 дней. Если стоимость указана не отдельным полем, а внутри текста отзыва, понадобится дополнительный разбор, и сроки могут немного вырасти. Подскажите, пожалуйста: какая именно площадка или сайт с отзывами? Сколько примерно отзывов приходится на год? Демо-работы смотрите здесь: https://grachoffprod.github.io/portfolio/\n\nЯков",
-   "questions": [
-    "Какая именно площадка или сайт с отзывами нужен?",
-    "Сколько примерно отзывов приходится на год?",
-    "Стоимость указана в отдельном поле отзыва или её нужно вытаскивать из текста?"
-   ]
-  },
-  "found_at": "2026-11-27T17:16:33+00:00"
- },
- {
-  "id": "freelancer:40838971",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/desktop-application/Desktop-Thermometer-App-Field-Trial",
-  "title": "Desktop Thermometer App Field Trial",
-  "description": "Join CoolRater’s winter 2026–27 field trial of a Windows app that measures the Heat-Transfer Coefficient of your home, a statistic used to support heat-pump sizing. Participants will install the app, connect an Octopus Energy account, provide half-hourly smart-meter data, and collect overnight temperatures using four Elitech RC-5+ loggers, which will be provided. Applicants must heat their home with a gas boiler and avoid using energy outside the home during trial sessions. Basic computer skills are sufficient; CSV editing and installing unsigned trial software are required. Five participants are sought each month from November 2026 to February 2027.\n\nCoolRater is a desktop app which will measure the heat transfer coefficient HTC for a building, a function that has become increasingly important in recent years for use in sizing heat pumps. A field trial is being run this winter with these objectives:\n\n1. To obtain temperature and energy data for a range of properties. Currently CoolRater has only been used for the author’s own property.\n\n2. to obtain data from properties where the temperature varies between locations due to variations in insulation or heat distribution. For example close to a solid floor with no insulation, or in rooms which do not have double glazing.\n\n3. To find out if users have any problems in using the app, or have any dislikes or need for additional features or improvements.\n\nThere are some specific requirements for participants:\n\n1. The app only supports Windows (10 or 11);\n2. heating must be with a gas boiler;\n3. your energy supplier must be Octopus Energy, and you must be able to connect to the Octopus API, which means that you will have to live in the UK.\n4. you must have a smart meter, configured to record energy use every 30 minutes. As a quick check that the smart meter and API is working correctly, there is a feature on the Octopus website where you can download smart meter data. Log in to your Octopus account, click your name top right, click My Energy, scroll down to \"Get your energy geek on\" you can download files of energy usage. Please download two days of energy data and attach it to your proposal, so that I can see that you have a working smart meter.\n5. during the trial, which is only active at night, you will not be able to use energy for anything outside the house, like charging EVs.\n\nTo collect the temperature data you will be provided with four Elitech RC-5+ logging thermometers. To send you these, I will need your address. Exchanging contact details is discouraged by PPH rules, but is allowed after a proposal has been accepted if it is necessary to mail equipment. Note that a similar project is also posted which differs only in that participants buy their own thermometers, receive a higher amount as a result, and do not therefore need to provide their address.\n\nA high level of computer expertise is not required but you will need to copy your API key from your Octopus account to the app, you may need to edit CSV files with Excel or LibraOffice, and install the app. As trial software it has not been possible to digitally sign it and it has had few downloads. Therefore the operating system will treat it with suspicion and advise you not to run it. You can run it against this advice by clicking “More Information” and “Run Anyway”.\n\nThe video https://youtu.be/HryknL9LGqQ gives instructions on using the app and shows what you will need to do as a participant in the field trial.\n\nCriteria for Job Completion\n\nAs trial software its difficult to be certain of how well it will work. The app calculates the HTC for each inside thermometer by three different methods. If for any one of the thermometers the results agree to within 10%, then jobs a good’un. If they don’t, then this often indicates a problem with the thermometer being close to a heating source. So I would like you to repeat the test one or two times to get a better result. Return either one project file with the results agreeing to within 10%, or three project files from three separate attempts.\n\nIt is intended that there will be five participants in each of the months November 2026 to February 2027.",
-  "budget": 15.0,
-  "budget_min": 8.0,
-  "currency": "USD",
-  "posted_at": "2026-11-27T16:14:14+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "api_integration",
-   "score": 1,
-   "summary_ru": "Приглашение к участию в зимнем полевом испытании Windows-приложения CoolRater для измерения коэффициента теплопередачи дома. Нужно быть владельцем дома в Великобритании с газовым котлом, Octopus Energy и умным счётчиком, а также устанавливать ПО и собирать данные с термометров. Это участие в исследовании, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Требуется ли от исполнителя какая-либо разработка или доработка кода, или это только участие в испытании как владельца дома?",
-    "Есть ли в проекте задачи, связанные с интеграцией по API, для которых нужен программист?"
-   ]
-  },
-  "found_at": "2026-11-27T16:19:14+00:00"
- },
- {
-  "id": "freelancer:40838970",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/ui-design/Informational-App-Concept-Development",
-  "title": "Informational App Concept Development",
-  "description": "I’m working on “Welcome Tomorrow,” a fresh digital concept meant purely to help visitors understand a new service—no e-commerce or account dashboards, just clear, engaging information. I already have the core idea; what I need now is an experienced product thinker who can translate it into a lean website or mobile-app experience.\n\nHere’s what I’m aiming for:\n• A simple user flow that lets people land, grasp the value proposition in seconds, and dive deeper through well-structured sections or screens. \n• Modern, accessible design that feels optimistic and forward-looking, aligned with the “tomorrow” theme. \n• Low-fidelity wireframes evolving into high-fidelity mock-ups and, ideally, an interactive prototype (Figma or Adobe XD preferred). \n• A concise style guide covering colours, typography, and iconography so future devs can build fast. \n\nAcceptance criteria \n1. Wireframes cover all agreed screens and user pathways. \n2. High-fidelity designs reflect the approved visual direction and follow WCAG accessibility basics. \n3. Prototype links are shareable for stakeholder testing and feedback. \n4. Final hand-off includes editable design files and a brief documentation PDF.\n\nIf you’re comfortable shaping an informative experience from the ground up—and can iterate quickly on feedback—I’d love to see a short note with one relevant sample.",
-  "budget": 1250.0,
-  "budget_min": 750.0,
-  "currency": "INR",
-  "posted_at": "2026-11-27T16:13:08+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "shop",
-   "mvp"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "mvp",
-   "score": 2,
-   "summary_ru": "Заказчик ищет специалиста, который разработает UX-концепцию информационного сайта или мобильного приложения «Welcome Tomorrow»: пользовательские сценарии, wireframes, high-fidelity макеты, интерактивный прототип в Figma/Adobe XD и гайд по стилю. Это дизайн-работа без разработки, бюджет 1250 INR.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли в итоге реализация в коде, или заказчику достаточно дизайн-макетов и прототипа для передачи другим разработчикам?",
-    "Сколько экранов и пользовательских сценариев планируется и какой срок на весь объём работ при бюджете 1250 INR?"
-   ]
-  },
-  "found_at": "2026-11-27T16:19:14+00:00"
- },
- {
-  "id": "freelancer:40838964",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/go-high-level/GoHighLevel-expert-wanted-automate-lead",
-  "title": "GoHighLevel expert wanted to automate lead flow for a home-service company",
-  "description": "My home-service business already runs on GoHighLevel, but we're barely using what it can do. I'm looking for a GoHighLevel specialist to set up our leads, pipelines and follow-ups so every new inquiry is routed, tracked and nurtured automatically, without anyone on my team chasing it by hand.\n\nHere's what I need help with:\n\n- Building a complete pipeline that follows each customer from first contact to a finished job\n- Setting up triggers, tags and smart lists that move prospects through the stages on their own\n- Creating follow-up sequences across email, SMS and voicemail drops, timed to keep homeowners engaged until they book\n- Providing snapshot backups and simple documentation so we can adjust things as our services or seasons change\n\nI see this as an ongoing working relationship rather than a one-off build. That means short sprints for new campaigns, refinements after testing and regular check-ins on the analytics dashboard to find where leads are slipping through.\n\nIf you know GoHighLevel inside out and can turn real home-service workflows into clean, reliable automations, I'd like to hear from you. Tell me briefly how you'd approach the build and share any similar setups you've done.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-11-27T16:07:30+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "automation",
-   "score": 6,
-   "summary_ru": "Клиент из сферы домашних услуг хочет настроить в GoHighLevel воронку продаж, триггеры, теги и последовательности follow-up (email, SMS, голосовая почта), чтобы каждый лид обрабатывался автоматически до записи на работу. Нужен также бэкап, документация и долгосрочная поддержка спринтами.",
-   "reply": "You want every inquiry routed, tracked and nurtured automatically, from first contact through to a finished job, without anyone chasing leads by hand. My approach: first map your current lead sources and stages, then build the pipeline, tags and smart lists so prospects move between stages on triggers. On top of that I'd set up the email, SMS and voicemail sequences with timing that keeps homeowners engaged until they book. I'd test each sequence on a small batch, then deliver a snapshot and short documentation so your team can adjust things when services or seasons change. A first version of the pipeline and one follow-up sequence could be ready in about 1–2 weeks, with refinements in sprints after that.\n\nWhich lead sources feed into GoHighLevel today (website forms, calls, ads, referrals)? And do you use an external calendar or job-management tool that needs to connect?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вы хотите, чтобы каждая заявка автоматически маршрутизировалась, отслеживалась и подогревалась, от первого контакта до завершённой работы, и чтобы никому в команде не приходилось обзванивать лиды вручную. Мой подход: сначала разобраться, откуда приходят лиды и какие у вас этапы, затем построить воронку, теги и смарт-списки, чтобы клиенты переходили между этапами по триггерам. Поверх этого настроил бы последовательности email, SMS и голосовых сообщений с таймингом, который удерживает владельцев домов до записи. Каждую последовательность я бы сначала проверил на небольшой группе, затем передал бы снапшот и короткую документацию, чтобы команда могла менять настройки при смене услуг или сезона. Первую версию воронки и одну последовательность follow-up можно подготовить примерно за 1–2 недели, дальше доработки спринтами.\n\nКакие источники лидов сейчас подключены к GoHighLevel (формы на сайте, звонки, реклама, рекомендации)? И используете ли вы внешний календарь или систему управления заказами, которую нужно подключить?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какие источники лидов сейчас подключены к GoHighLevel (формы на сайте, звонки, реклама, рекомендации)?",
-    "Используете ли вы внешний календарь или систему управления заказами, которую нужно подключить к автоматизации?"
-   ]
-  },
-  "found_at": "2026-11-27T16:19:14+00:00"
- },
- {
-  "id": "freelancer:40838954",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/facebook-ads/Senior-Paid-Ads-Growth-Specialist",
-  "title": "Senior Paid Ads Growth Specialist",
-  "description": "Are you a seasoned paid ads expert who knows how to turn budget into predictable, scalable revenue? We're looking for a Senior Paid Ads Specialist to take ownership of our paid acquisition channels and drive growth to the next level.\n\nAbout the Role\nYou will lead the strategy and execution of our Facebook and Google advertising, from campaign structure and testing to optimization and scaling. This is a hands-on senior position with real ownership of budget, performance, and results.\n\nKey Responsibilities\nOwn and manage Facebook Ads and Google Ads campaigns (Search, Display, YouTube, Performance Max, Shopping)\nBuild and execute paid media strategies aligned with revenue and growth targets\nOptimize daily performance across CPM, CTR, CPC, CPL/CPA, and ROAS, and scale winning campaigns profitably\nDesign structured testing frameworks for audiences, creatives, copy, and landing pages\nOversee conversion tracking and attribution: Meta Pixel, Conversions API, Google Tag Manager, GA4\nWork closely with Content, Design, and Sales teams to improve creative quality and funnel conversion\nDeliver clear performance reports with insights and actionable recommendations to management\nMentor junior team members and share best practices\n\nRequirements\nAt least 3 years of hands-on experience running Facebook Ads and Google Ads\nProven track record managing large monthly ad budgets with measurable, data-backed results\nStrong command of Meta Ads Manager, Google Ads, GA4, and Google Tag Manager\nExperience with Looker Studio, Excel, or Google Sheets for reporting and analysis\nDeep understanding of marketing funnels, retargeting, lookalike audiences, and A/B testing\nStrong analytical mindset, strategic thinking, and ability to work independently under KPI pressure\nNice to have: experience with TikTok Ads, team leadership experience, or Google Ads and Meta Blueprint certifications\n\nWhat We Offer\nCompetitive salary plus performance-based bonuses\n13th-month salary, holiday bonuses, and salary reviews every 6 months\nFull autonomy to test ideas with a clear and transparent budget\nTraining and certification support\nFull insurance benefits, annual company trip, and team-building activities\nClear career path to Team Lead or Head of Performance",
-  "budget": 25.0,
-  "budget_min": 15.0,
-  "currency": "USD",
-  "posted_at": "2026-11-27T15:56:14+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "landing",
-   "automation",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "automation",
-   "score": 1,
-   "summary_ru": "Штатная вакансия Senior Paid Ads Specialist: управление рекламой в Facebook и Google Ads, оптимизация ROAS и отчётность. Это работа по таргетированной рекламе и маркетингу, а не разработка, и предполагает трудоустройство.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Это разовый проект на разработку или штатная позиция по управлению рекламой?"
-   ]
-  },
-  "found_at": "2026-11-27T16:19:14+00:00"
- },
- {
-  "id": "freelancer:40838944",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/web-api/Build-Staff-Appraisal-Dashboard-Portal",
-  "title": "Build Staff Appraisal Dashboard Portal",
-  "description": "Project Title: Full-Stack .NET 8 + MSSQL Developer — Annual Performance Appraisal Dashboard Portal\n\nWe need an experienced Full-Stack .NET 8 and MS SQL Server Developer to complete, test, and deploy a production-ready Annual Staff Performance Appraisal Dashboard for our school. We already have an initial .NET 8 Web API + MSSQL baseline and a full 4-page technical specification. \n\nKey Requirements:\n\nTech Stack: C# / ASP.NET Core (.NET 8.0), EF Core, MSSQL Server, responsive dashboard UI (MVC/Razor, React, or Bootstrap/Tailwind + Chart.js/ApexCharts), QuestPDF, and ClosedXML/OpenXML.\n\n7 Role-Based Dashboards: Admin, Teacher, HoD, Coordinator, AVP, VP, and Principal with BCrypt auth, audit logging, and live KPI/chart analytics.\n\nInteractive Controls: UI checkboxes to toggle participating evaluator roles per cycle/department (dynamically updating rubric columns, routing, and averages) plus multi-select staff actions.\n\nUniversal File Upload & Bulk Import: Support manual entry and .xlsx/.csv/.docx/image/PDF uploads across all modules (branding, staff master, dynamic rubric statements, evidence attachments, offline ratings, and signatures).\n\nDynamic 4-Page Rubric & Strict Security: Section A (60%) & Section B (40%) auto-scaling engine, strict backend API-level confidentiality per role, Principal one-click score release, and dual-stage 4-page PDF exports (Self-Appraisal & Final Released).\n\nDeliverables: Complete Visual Studio solution (.sln), MSSQL scripts/migrations, sample import templates, deployment guide (IIS or Linux Nginx/systemd), and full QA sign-off.",
-  "budget": 4500.0,
-  "budget_min": 3000.0,
-  "currency": "INR",
-  "posted_at": "2026-11-27T15:43:44+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 2,
-   "summary_ru": "Заказчик ищет фуллстек-разработчика на .NET 8 и MS SQL Server, чтобы довести до продакшена портал ежегодной оценки сотрудников: роли и дашборды, импорт Excel/CSV/DOCX, динамическая рубрика и выгрузка 4-страничных PDF. Бюджет 4500 INR заметно ниже объёма работ.",
-   "reply": "You want an existing .NET 8 and MS SQL baseline turned into a production-ready appraisal portal: seven role-based dashboards with strict API-level access, a rubric engine with Section A/B auto-scaling, bulk imports from Excel, CSV and Word, and dual-stage 4-page PDF exports. I would start by reviewing the baseline and the 4-page spec, then work in milestones: data model and auth first, then the rubric engine and imports, then PDF exports, deployment and QA. A first milestone covering auth, staff master and rubric scoring would take about 2–3 weeks. The full scope is larger than the budget, so we should agree on a priority phase.\n\nWhich module should be delivered first? Can you share the baseline repository and the specification?\n\nFor similar work with live demos, see https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вы хотите довести существующую основу на .NET 8 и MS SQL до продакшен-портала оценки сотрудников: семь ролевых дашбордов с жёстким доступом на уровне API, движок рубрики с автомасштабированием разделов A/B, массовый импорт из Excel, CSV и Word и выгрузку 4-страничных PDF в двух стадиях. Я бы начал с изучения основы и 4-страничной спецификации, а затем работал бы по этапам: сначала модель данных и авторизация, затем движок рубрики и импорт, потом PDF-экспорт, деплой и QA. Первый этап, охватывающий авторизацию, мастер-данные сотрудников и подсчёт рубрики, займёт около 2–3 недель. Полный объём больше бюджета, поэтому нужно согласовать приоритетный этап.\n\nКакой модуль нужно сдать первым? Можете поделиться репозиторием основы и спецификацией?\n\nПримеры похожих работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какой модуль нужно сдать первым: авторизацию и кадровые данные, движок рубрики или экспорт PDF?",
-    "Можно ли получить доступ к текущему репозиторию с .NET 8 API и 4-страничной спецификации до старта?"
-   ]
-  },
-  "found_at": "2026-11-27T16:19:14+00:00"
- },
- {
-  "id": "freelancer:40838936",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/ai-image-generation/Commerce-Listing-Image-Designer",
-  "title": "AI E-Commerce Listing Image Designer",
-  "description": "Hiring: AI E-commerce Product Listing Image Designer\n\nI am looking for a skilled AI image designer and photo editor for e-commerce product listings on Meesho, Flipkart and other marketplaces.\n\nWork required:\n\n- Create professional product listing images.\n- Generate realistic lifestyle and interior product images using AI.\n- Create product feature infographics.\n- Create product size and measurement images.\n- Edit and enhance existing product photos.\n- Maintain exact product design, texture, colour and shape.\n- Create square 1:1 listing images.\n- Use AI tools and Photoshop/manual editing where necessary.\n\nRequirements:\n\n- Experience in e-commerce product images.\n- Good understanding of marketplace listing image requirements.\n- Expertise in AI image generation and photo editing.\n- Portfolio of previous product listing work is mandatory.\n\nWork arrangement: Freelance / ongoing work.\n\nPlease share your portfolio, per-image pricing and package pricing for 6 images per product.\n\nI will initially assign a paid test project to evaluate quality.",
-  "budget": 1500.0,
-  "budget_min": 600.0,
-  "currency": "INR",
-  "posted_at": "2026-11-27T15:40:19+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 1,
-   "summary_ru": "Клиент ищет фрилансера для создания AI-изображений и редактирования фото товаров для карточек на Meesho, Flipkart и других маркетплейсах, с оплатой за изображение или пакет из 6 картинок. Это дизайн и обработка изображений, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли разработка какого-либо инструмента или автоматизации для генерации изображений, или только сами картинки?",
-    "Есть ли у клиента существующий каталог товаров, который нужно интегрировать с маркетплейсами?"
-   ]
-  },
-  "found_at": "2026-11-27T16:19:14+00:00"
  }
 ]
