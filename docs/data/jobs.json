@@ -1,5 +1,276 @@
 [
  {
+  "id": "freelancer:40840356",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/android/Competitor-Insights-Review-App",
+  "title": "Competitor Insights Review App",
+  "description": "I need a solid, user-friendly app that lets people dig into competitors and wider market trends at a glance. The core feature is a side-by-side comparison of products, prices, and real customer ratings pulled directly from public websites and online stores—no private data feeds, just what shoppers can already see on the open web.\n\nHere is how I picture the flow:\n\n• A user types a company or product name and immediately receives a dashboard that lists competitors, their current prices, star ratings, and top reviews. \n• Trend charts show how those metrics move over time so shifts in the market are obvious. \n• Filters allow drilling down by category, date range, or price band. \n\nBehind the scenes the app will need routines or crawlers that fetch fresh data on a schedule, deduplicate listings, and flag changes. An admin panel for managing sources and updating parsing rules will keep maintenance simple.\n\nDeliverables I expect: \n1. Fully functional cross-platform app (web or hybrid mobile is fine) with clean UI/UX. \n2. Automated data-gathering pipeline that respects robots.txt and rate limits. \n3. Source code, brief technical documentation, and instructions so I can deploy or extend the tool internally. \n4. A short hand-off session walking me through architecture and future scaling considerations.\n\nPreferred tech stacks are flexible—JavaScript (React, Node), Python (Django, FastAPI, Scrapy), or any modern alternative you are comfortable with—as long as the final product is reliable and easy to maintain.\n\nIf you have experience building price-tracking or review-aggregation tools, links to past work or quick demos will help me gauge fit. I’m ready to move quickly once I see a clear plan and timeline.",
+  "budget": 50.0,
+  "budget_min": 50.0,
+  "currency": "USD",
+  "posted_at": "2026-11-29T13:18:01+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "shop",
+   "crm"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "crm",
+   "score": 3,
+   "summary_ru": "Заказчик хочет веб- или мобильное приложение для анализа конкурентов: дашборд с ценами, рейтингами и отзывами из открытых источников, графики трендов, фильтры, плановый сборщик данных с учетом robots.txt и админ-панель для правил парсинга. Объем большой, а бюджет всего 50 USD.",
+   "reply": "You want a dashboard that pulls competitor prices, star ratings and reviews from public store pages, with trend charts, filters, a scheduled crawler that respects robots.txt and rate limits, and an admin panel for parsing rules. At this budget, I'd start with a narrow MVP: one search flow, two or three sources, one price and rating chart, and a basic page for editing source rules. The crawler would run as a scheduled Node or Python job writing to Postgres, with a React frontend. Deduplication and change flags would come in the next phase. The MVP would take about 1–2 weeks. Which stores or marketplaces should be covered first, and how often does the data need to refresh?\n\nYakov\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/",
+   "reply_ru": "Вы хотите дашборд, который собирает цены, рейтинги и отзывы конкурентов с открытых страниц магазинов, с графиками трендов, фильтрами, плановым сборщиком данных с учетом robots.txt и ограничений частоты запросов, а также админ-панелью для правил парсинга. При таком бюджете я бы начал с узкого MVP: один сценарий поиска, два-три источника, один график цен и рейтингов и простая страница для редактирования правил источников. Сборщик работал бы как плановая задача на Node или Python с записью в Postgres, фронтенд на React. Дедупликация и флаги изменений пойдут в следующей фазе. MVP займет примерно 1–2 недели. Какие магазины или маркетплейсы нужно охватить в первую очередь и как часто данные должны обновляться?\n\nYakov\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/",
+   "questions": [
+    "Какие магазины или маркетплейсы нужно охватить в первую очередь и сколько их примерно?",
+    "Как часто данные должны обновляться и готовы ли вы поэтапно разбить проект, учитывая бюджет 50 USD?"
+   ]
+  },
+  "found_at": "2026-11-29T13:27:20+00:00"
+ },
+ {
+  "id": "freelancer:40841468",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/ui-design/Demand-Home-Services-Marketplace",
+  "title": "On-Demand Home Services Marketplace Development",
+  "description": "I'm looking to develop a location-based, on-demand services marketplace focusing initially on home services like cleaning, repairs, and plumbing. The platform will connect customers with nearby verified service providers by allowing them to choose a service and get matched with the best nearby provider.\n\nKey Requirements:\n- User-friendly interface for service selection and provider matching\n- Verification system for service providers\n- Location tracking and matching algorithm\n- Secure payment gateway integration\n\nIdeal Skills and Experience:\n- Experience in developing similar marketplace platforms\n- Strong background in UI/UX design\n- Proficiency in backend development and database management\n- Familiarity with payment gateway integration and location-based services\n\nPlease include your relevant experience in your application.",
+  "budget": 500000.0,
+  "budget_min": 250000.0,
+  "currency": "INR",
+  "posted_at": "2026-11-29T13:14:04+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 5,
+   "summary_ru": "Заказчик хочет разработать маркетплейс бытовых услуг с геолокацией: клиент выбирает услугу, а платформа подбирает ближайшего проверенного исполнителя. Нужны интерфейс выбора услуг, верификация исполнителей, логика геоподбора и интеграция платёжного шлюза. Бюджет 500 000 INR.",
+   "reply": "You want an on-demand marketplace where customers pick a home service and the platform matches them with the nearest verified provider. I'd split it into three parts: a customer-facing flow for choosing services and booking, a provider side with a document check and admin review, and a backend that handles location-based matching (geo queries on provider coordinates, filtered by service type and availability). I'd build on a modern stack with AI-assisted development, which lets me deliver a working MVP in about 5–6 weeks, with the matching logic and admin panel tested before launch. Portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nTwo questions: Do you need native mobile apps for the first release, or is a responsive web app enough? How should provider verification work: manual admin review, or automated document checks?\n\nYakov",
+   "reply_ru": "Вам нужен маркетплейс по запросу, где клиент выбирает бытовую услугу, а платформа подбирает ближайшего проверенного исполнителя. Я бы разделил проект на три части: клиентская часть для выбора услуг и бронирования, сторона исполнителя с проверкой документов и модерацией в админке, и бэкенд, который отвечает за подбор по геолокации (геозапросы по координатам исполнителей с фильтрацией по типу услуги и доступности). Я работаю на современном стеке с ИИ-ассистентами в разработке, поэтому рабочий MVP можно сделать примерно за 5–6 недель, с тестированием логики подбора и админ-панели до запуска. Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nДва вопроса: нужны ли для первого релиза нативные мобильные приложения, или достаточно адаптивного веб-приложения? Как должна работать верификация исполнителей: ручная модерация админом или автоматическая проверка документов?\n\nYakov",
+   "questions": [
+    "Нужны ли нативные мобильные приложения для первого релиза или достаточно адаптивного веб-приложения?",
+    "Как должна работать верификация исполнителей: ручная модерация администратором или автоматическая проверка документов?"
+   ]
+  },
+  "found_at": "2026-11-29T13:27:20+00:00"
+ },
+ {
+  "id": "freelancer:40841460",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/technical-writing/Beginner-Friendly-Tech-Product",
+  "title": "Beginner-Friendly Tech Product Descriptions",
+  "description": "I have a range of technology and electronics items that need clear, easy-to-read product descriptions. Each piece should explain what the item is, how it helps a buyer, and highlight the main specs without drifting into technical jargon. Think of someone who is new to gadgets: your wording must stay simple, friendly, and free of buzzwords, yet still accurate.\n\nThe scope is limited to product descriptions only—no blog posts or social media copy. I will share a list of products, their core features, and any reference links. You rewrite this information into concise paragraphs that feel approachable to beginners, roughly 120–150 words apiece unless a specific item needs more space. \n\nDeliverables \n• One description per product, supplied in a single Word or Google Docs file \n• Language checked for clarity and basic grammar (US English) \n• Ready for immediate upload to an online store \n\nI’d appreciate a quick sample for the first item so we can confirm tone before you proceed with the full batch.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-11-29T13:07:43+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "shop",
+   "score": 2,
+   "summary_ru": "Заказчику нужны простые, понятные описания товаров из категории техники и электроники для интернет-магазина, по 120–150 слов на позицию, с образцом для первого товара. Это копирайтинг, а не разработка, поэтому проект не подходит под услуги.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли вам разработка или доработка интернет-магазина, а не только тексты описаний?",
+    "Есть ли у вас уже сайт или платформа, куда будут загружаться описания?"
+   ]
+  },
+  "found_at": "2026-11-29T13:27:20+00:00"
+ },
+ {
+  "id": "freelancer:40841451",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/web-design/Modern-Page-Bakery-Website",
+  "title": "Modern 3-Page Bakery Website",
+  "description": "I need a clean, modern website built for my neighborhood bakery and I’m aiming to launch it within two weeks. The build is straightforward—just three pages—but I want them to look polished and work flawlessly on phones and tablets.\n\nPages & functions \n• Home: an inviting snapshot of the shop with space for a hero photo, our story, and a strong “Order on Uber Eats / DoorDash” button that links out to the service we already use for online orders. \n• Menu: a well-laid-out, easy-to-scan list of pastries, breads, and seasonal items. I can supply the menu copy and images; you simply bring it to life. \n• Contact Us: a short inquiry form (name, email, message) that sends straight to my bakery inbox plus our address, hours, and map embed.\n\nI already have the logo, product photos, full menu text, and contact info ready to drop in, so you can focus entirely on design, responsive layout, and smooth functionality. The final site must be simple for me to update—WordPress, Webflow, or another intuitive CMS is fine as long as you include a quick hand-off guide.\n\nDeliverables \n– Responsive 3-page site (Home, Menu, Contact) \n– Integration of external ordering link (Uber Eats / DoorDash) \n– Working inquiry form with email notifications \n– CMS access with brief update instructions \n\nIf you can deliver design, development, and a short walkthrough inside the two-week window, I’d love to hear how you’d approach it.",
+  "budget": 1250.0,
+  "budget_min": 750.0,
+  "currency": "INR",
+  "posted_at": "2026-11-29T12:50:34+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "api_integration",
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "site_template",
+   "score": 3,
+   "summary_ru": "Нужно сделать адаптивный трёхстраничный сайт для пекарни (главная, меню, контакты) с кнопкой заказа через Uber Eats / DoorDash, формой обратной связи с email-уведомлениями и простой системой обновления контента. Срок — две недели, бюджет низкий (1250 INR).",
+   "reply": "You need a three-page site for your bakery: a home page with a hero photo, your story and an Uber Eats / DoorDash order button, a menu page that's easy to scan, and a contact page with a form that emails your inbox, plus your address, hours and map. I'd build it on a modern stack with a mobile-first layout so it looks polished on phones and tablets. The menu would be a content-driven section you can edit in a CMS, and the form would send notifications straight to your inbox. Design, development and a short hand-off guide fit comfortably within your two-week window. You can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nTwo quick questions: do you have a preferred CMS, or should I choose the one that's easiest for you to update? And should the menu be split into categories (pastries, breads, seasonal) with individual prices?\n\nYakov",
+   "reply_ru": "Вам нужен трёхстраничный сайт для пекарни: главная с большим фото, историей и кнопкой заказа через Uber Eats / DoorDash, страница меню, которую легко просматривать, и страница контактов с формой, которая отправляет письма на вашу почту, а также адрес, часы работы и карту. Я бы сделал это на современном стеке с адаптивной версткой, чтобы сайт выглядел аккуратно на телефонах и планшетах. Меню будет разделом, который можно редактировать через CMS, а форма будет присылать уведомления прямо на вашу почту. Дизайн, разработка и короткая инструкция по передаче сайта укладываются в ваши две недели. Живые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nДва быстрых вопроса: есть ли у вас предпочтительная CMS или мне выбрать самую простую для вас в обновлении? И нужно ли разбить меню на категории (выпечка, хлеб, сезонные позиции) с отдельными ценами?\n\nYakov",
+   "questions": [
+    "Есть ли у вас предпочтительная CMS (WordPress, Webflow или другая), или выбрать самую простую для обновления?",
+    "Нужно ли разбить меню на категории (выпечка, хлеб, сезонные позиции) с отдельными ценами?"
+   ]
+  },
+  "found_at": "2026-11-29T13:27:20+00:00"
+ },
+ {
+  "id": "freelancer:40841443",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/sales-management/Trade-Sales-Specialist",
+  "title": "UK B2B Trade Sales Specialist",
+  "description": "**B2B Sales Representative – UK Trade Sales – Long-Term Opportunity**\n\nEastcoast Kitchens Ltd is an established UK e-commerce business specialising in kitchen components, accessories and integrated power solutions.\n\nWe are expanding our distribution of EVOline, a premium German brand offering integrated sockets, pop-up power sockets, USB charging and furniture power solutions.\n\nOur product range can be viewed here:\nhttps://eastcoastkitchens.co.uk/748-evoline-sockets\n\n**What we are looking for**\n\nAn experienced, confident and proactive B2B sales representative to develop our UK trade customer base, generate new sales and establish long-term commercial relationships.\n\n**Target customers**\n\n- Independent kitchen retailers and showrooms\n- Kitchen and furniture manufacturers\n- Electrical wholesalers\n- Kitchen installers\n- Worktop manufacturers and suppliers\n- Interior designers\n- Office furniture suppliers\n- Bedroom furniture manufacturers\n\n**Responsibilities**\n\n- Research and identify potential UK trade customers.\n- Identify relevant purchasing managers and decision-makers.\n- Make outbound telephone calls and send personalised introductory emails.\n- Introduce our products and trade pricing.\n- Promote showroom display opportunities and volume discounts.\n- Follow up enquiries and quotations.\n- Convert potential customers into active trade accounts.\n- Develop repeat business and maintain customer relationships.\n- Provide weekly reports detailing activity, progress and sales.\n\n**Requirements**\n\n- Excellent spoken and written English.\n- Proven experience in B2B sales and cold calling.\n- Confidence speaking directly with UK business owners and purchasing managers.\n- Strong negotiation and sales closing skills.\n- Ability to work independently and use initiative.\n- Availability during UK business hours.\n- Experience selling physical products would be advantageous.\n\n**Important**\n\nWe are NOT looking for someone who simply generates contact lists, sends bulk emails or books appointments. We require someone who can actively sell our products, develop customer relationships and generate measurable sales.\n\n**Working arrangements**\n\nInitially, approximately 10 hours per week on a trial basis, with the opportunity to increase hours and establish a long-term working relationship based on results.\n\nAn hourly rate plus performance-related bonuses may be considered.\n\n**When applying, please provide:**\n\n- Details of your previous B2B sales experience.\n- Experience working with UK businesses.\n- Examples of successful sales campaigns.\n- Your approach to generating trade sales for our products.\n- Your hourly rate and availability.\n\nWe are looking for a motivated individual who can take ownership of this opportunity and help grow our trade business.",
+  "budget": 15.0,
+  "budget_min": 10.0,
+  "currency": "GBP",
+  "posted_at": "2026-11-29T12:41:15+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "shop",
+   "booking"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "shop",
+   "score": 1,
+   "summary_ru": "Вакансия на B2B-продажи в Великобритании: нужен менеджер по холодным звонкам и продажам оборудования EVOline на part-time основе. Это не разработка проекта.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": []
+  },
+  "found_at": "2026-11-29T13:27:20+00:00"
+ },
+ {
+  "id": "freelancer:40841432",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/shopify-development/Build-Beauty-Shopify-Store",
+  "title": "Build Beauty Shopify Store",
+  "description": "I’m launching a line of beauty and wellness products and need a complete Shopify store set up to sell these physical items online. The project covers everything from selecting and custom-tailoring a theme in Liquid/CSS to organising products into clear collections, configuring payment and shipping, and ensuring the storefront is fully responsive.\n\nPlease only apply if you can point me to past Shopify builds—ideally in the beauty, cosmetics, or wellness space—that demonstrate both visual polish and solid back-end configuration. I’ll review those examples closely before moving forward.",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "USD",
+  "posted_at": "2026-11-29T12:35:29+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "shop",
+   "score": 4,
+   "summary_ru": "Клиент запускает линейку косметики и товаров для здоровья и хочет получить полностью настроенный магазин на Shopify: подбор и доработку темы (Liquid/CSS), разбивку товаров по коллекциям, доставку и адаптивную версию. Бюджет 250 USD, и клиент просит примеры похожих проектов на Shopify.",
+   "reply": "You're launching a line of beauty and wellness products and need a Shopify store that's clean, easy to browse, and works well on mobile. I'd start by choosing a base theme that fits your brand, customising its Liquid and CSS for your visual style, and organising the catalogue into clear collections with simple navigation. For a store of this scope I'd estimate about 1–2 weeks, depending on how many products and custom sections you need. I don't have Shopify-specific examples to share, but my portfolio has live demos of online shops and front-end work you can review: https://grachoffprod.github.io/portfolio/ Could you tell me roughly how many products and collections you plan to launch with, and whether you already have a theme or brand style guide in mind?\n\nYakov",
+   "reply_ru": "Вы запускаете линейку товаров для красоты и здоровья и нужен аккуратный магазин на Shopify, который легко просматривать и который хорошо работает на телефоне. Я бы начал с выбора базовой темы под ваш бренд, доработал её Liquid и CSS под ваш визуальный стиль и разложил каталог по понятным коллекциям с простой навигацией. Для такого объёма я оцениваю работу примерно в 1–2 недели, в зависимости от количества товаров и нестандартных блоков. Примеров именно на Shopify у меня нет, но в портфолио есть живые демо интернет-магазинов и фронтенд-работ, которые можно посмотреть: https://grachoffprod.github.io/portfolio/ Подскажите, пожалуйста, примерно сколько товаров и коллекций вы планируете запустить и есть ли у вас уже понравившаяся тема или гайд по стилю бренда?\n\nYakov",
+   "questions": [
+    "Сколько товаров и коллекций планируется запустить на старте?",
+    "Есть ли уже выбранная тема Shopify или гайд по стилю бренда?"
+   ]
+  },
+  "found_at": "2026-11-29T13:27:20+00:00"
+ },
+ {
+  "id": "kwork:3276237",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3276237",
+  "title": "Переделать дизайн калькулятора",
+  "description": "Нужно переделать калькулятор на этой странице onlajn-kalkulyator.ru/kalkulyator-dnej/ необходимо изменить дизайн на более современный, добавить вау эффект и новые опции. Изучите. Жду предложений. Напишите какие решения предлагаете, что убрать, что добавить и что подкорректировать.",
+  "budget": 4000.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-11-29 15:42:42",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "calculator"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "calculator",
+   "score": 5,
+   "summary_ru": "Нужно переделать дизайн существующего калькулятора дней на странице onlajn-kalkulyator.ru: сделать интерфейс современнее, добавить эффектную подачу и новые опции, а также пересмотреть состав элементов. Бюджет 4000 ₽ при таком объёме довольно скромный.",
+   "reply": "Вы хотите обновить дизайн калькулятора дней на onlajn-kalkulyator.ru, сделать его современнее, добавить эффектную подачу и новые опции. Я бы начал с аудита текущей версии: что стоит убрать, что оставить, где улучшить удобство на мобильных. Затем предложу обновлённый макет: современная типографика, аккуратные анимации результата, понятные поля ввода и подсказки. Новые опции, например учёт рабочих дней или включение даты окончания, добавлю без поломки текущей логики. Срок — 2–3 дня после согласования макета. Примеры моих работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nКакие опции для вас важнее всего? Есть ли доступ к коду страницы или работать нужно через CMS?\n\nYakov",
+   "reply_ru": "Вы хотите обновить дизайн калькулятора дней на onlajn-kalkulyator.ru, сделать его современнее, добавить эффектную подачу и новые опции. Я бы начал с аудита текущей версии: что стоит убрать, что оставить, где улучшить удобство на мобильных. Затем предложу обновлённый макет: современная типографика, аккуратные анимации результата, понятные поля ввода и подсказки. Новые опции, например учёт рабочих дней или включение даты окончания, добавлю без поломки текущей логики. Срок — 2–3 дня после согласования макета. Примеры моих работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nКакие опции для вас важнее всего? Есть ли доступ к коду страницы или работать нужно через CMS?\n\nYakov",
+   "questions": [
+    "Какие новые опции для калькулятора важнее всего: учёт рабочих дней, праздников, включение даты окончания или что-то другое?",
+    "Есть ли доступ к коду страницы или работать нужно через конструктор/CMS сайта?"
+   ]
+  },
+  "found_at": "2026-11-29T13:27:20+00:00"
+ },
+ {
+  "id": "kwork:3276236",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3276236",
+  "title": "Переделать калькулятор",
+  "description": "Нужно переделать калькулятор на этой странице onlajn-kalkulyator.ru/kalkulyator-nds/ адаптировав его к 2027 г. и видоизменить дизайн на более премиальный. Изучите и напишите какие решения предлагаете, что убрать, что добавить и что подкорректировать.",
+  "budget": 5000.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-11-29 15:40:00",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "calculator"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "calculator",
+   "score": 6,
+   "summary_ru": "Нужно обновить онлайн-калькулятор НДС на странице onlajn-kalkulyator.ru под актуальные условия 2027 года и сделать дизайн более премиальным. Заказчик также просит аудит с предложениями, что убрать, добавить и поправить.",
+   "reply": "Вижу задачу: обновить калькулятор НДС на странице onlajn-kalkulyator.ru под условия 2027 года, сделать дизайн более премиальным и провести аудит с предложениями, что убрать, добавить и поправить.\n\nСделаю так: сначала пройдусь по текущему калькулятору и составлю список правок (логика расчёта, ставки, подсказки, структура блоков). Затем перерисую интерфейс в более сдержанной визуальной системе и обновлю логику под новые ставки. Ориентировочно 5–7 рабочих дней на аудит и версию для согласования.\n\nПодскажите, пожалуйста:\n1. Нужны ли оба сценария, «сумма без НДС» и «сумма с НДС», и какие ставки должны быть в выборе?\n2. Нужна ли только обновлённая страница или ещё встраиваемый виджет для других сайтов?\n\nЖивые демо можно посмотреть в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вижу задачу: обновить калькулятор НДС на странице onlajn-kalkulyator.ru под условия 2027 года, сделать дизайн более премиальным и провести аудит с предложениями, что убрать, добавить и поправить.\n\nСделаю так: сначала пройдусь по текущему калькулятору и составлю список правок (логика расчёта, ставки, подсказки, структура блоков). Затем перерисую интерфейс в более сдержанной визуальной системе и обновлю логику под новые ставки. Ориентировочно 5–7 рабочих дней на аудит и версию для согласования.\n\nПодскажите, пожалуйста:\n1. Нужны ли оба сценария, «сумма без НДС» и «сумма с НДС», и какие ставки должны быть в выборе?\n2. Нужна ли только обновлённая страница или ещё встраиваемый виджет для других сайтов?\n\nЖивые демо можно посмотреть в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Нужны ли оба сценария расчёта («сумма без НДС» и «сумма с НДС») и какие ставки должны быть в выборе?",
+    "Нужна ли только обновлённая страница или ещё встраиваемый виджет для других сайтов?"
+   ]
+  },
+  "found_at": "2026-11-29T13:27:20+00:00"
+ },
+ {
+  "id": "kwork:3276227",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3276227",
+  "title": "Создание и продвижение сайта",
+  "description": "Требуется партнер по созданию и продвижению сайта в арбитражную команду. Мы занимаемся лидогенерацией в разных нишах. Ищем партнера умеющего создавать выгодные связки. Создание лендингов, сайтов, SEO-продвижение, настройка директа и другой рекламы. Рекламный бюджет большой . Основная ниша - ремонт компьютеров, бытовой техники, услуги сантехника , электрика и муж на час.",
+  "budget": 50000.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-11-29 15:35:27",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "landing"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "landing",
+   "score": 5,
+   "summary_ru": "Арбитражная команда ищет партнёра для создания лендингов и сайтов под лидогенерацию в нишах ремонта компьютеров и бытовой техники, сантехники, электрика и мужа на час. Бюджет 50 000 ₽, но в описании есть и SEO, и настройка рекламы, которые выходят за рамки разработки.",
+   "reply": "Вы ищете партнёра, который сделает лендинги и сайты под лидогенерацию в нишах ремонта техники, сантехники, электрика и мужа на час. Я бы для каждой ниши собрал отдельную посадочную страницу на современном стеке: адаптивная вёрстка, быстрая загрузка, формы заявок с отправкой в Telegram или CRM, подключённая аналитика и несколько вариантов заголовка и оффера для тестов. Первый лендинг займёт примерно 3–5 рабочих дней, остальные ниши пойдут быстрее, так как база будет общей. Живые демо смотрите здесь: https://grachoffprod.github.io/portfolio/\n\nКакие гео и основные офферы у вас в каждой нише? И нужна ли интеграция с вашей CRM или достаточно отправки заявок в Telegram?\n\nYakov",
+   "reply_ru": "Вы ищете партнёра, который сделает лендинги и сайты под лидогенерацию в нишах ремонта техники, сантехники, электрика и мужа на час. Я бы для каждой ниши собрал отдельную посадочную страницу на современном стеке: адаптивная вёрстка, быстрая загрузка, формы заявок с отправкой в Telegram или CRM, подключённая аналитика и несколько вариантов заголовка и оффера для тестов. Первый лендинг займёт примерно 3–5 рабочих дней, остальные ниши пойдут быстрее, так как база будет общей. Живые демо смотрите здесь: https://grachoffprod.github.io/portfolio/\n\nКакие гео и основные офферы у вас в каждой нише? И нужна ли интеграция с вашей CRM или достаточно отправки заявок в Telegram?\n\nYakov",
+   "questions": [
+    "Какие гео и основные офферы вы планируете для каждой ниши?",
+    "Нужна ли интеграция с вашей CRM или достаточно отправки заявок в Telegram?",
+    "Входят ли SEO-продвижение и настройка Директа в задачу для исполнителя или вам нужны только сайты и лендинги?"
+   ]
+  },
+  "found_at": "2026-11-29T13:27:20+00:00"
+ },
+ {
   "id": "freelancer:40841394",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/data-analysis/Monthly-Financial-Summary-Build",
@@ -14870,289 +15141,6 @@
    "questions": [
     "Это предложение о постоянной работе в штате или разовый проект с конкретным техническим заданием?",
     "Какой объем работ и сроки подразумеваются за бюджет 25 USD?"
-   ]
-  },
-  "found_at": "2026-11-27T09:41:58+00:00"
- },
- {
-  "id": "freelancer:40838460",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/supabase/WeWeb-Supabase-Integration-Expansion",
-  "title": "WeWeb-Supabase Integration Expansion",
-  "description": "Our live reporting tool already pulls data from Google Ads, Facebook Ads, Shopify and HubSpot through a WeWeb front-end backed by Supabase. I now want to broaden the coverage and surface richer insights for our business users.\n\nYour main focus will be to:\n• add additional third-party app connections (think new ad networks, e-commerce or CRM APIs) using secure OAuth and Supabase edge functions, \n• extend the Postgres schema and RLS policies so each workspace keeps its data isolated, \n• schedule automatic daily syncs, and \n• build the corresponding dashboards inside WeWeb—charts, tables and KPI blocks that follow the existing design style.\n\nDeliverables\n1. Production-ready connector code deployed in Supabase with clear documentation. \n2. Updated database schema and migration script. \n3. New WeWeb pages or components that display the imported metrics. \n4. A concise hand-over note covering setup, env variables and future maintenance.\n\nTech you’ll touch: Supabase Postgres, Row Level Security, edge functions, WeWeb data collections, REST/GraphQL APIs, OAuth 2.0, SQL, JavaScript/TypeScript.\n\nTo get started quickly, we’ll agree on the first two integrations and one new report template; successful delivery will open up a longer roadmap of connectors and dashboards. Share examples of similar data-pipeline or SaaS work you’ve done and any public repos if available.",
-  "budget": 12500.0,
-  "budget_min": 1500.0,
-  "currency": "INR",
-  "posted_at": "2026-11-27T09:22:33+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop",
-   "crm",
-   "api_integration",
-   "saas"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 5,
-   "summary_ru": "Расширение существующего отчётного инструмента на WeWeb и Supabase: новые коннекторы к рекламным, e-commerce и CRM API через OAuth и edge functions, изоляция данных по воркспейсам через RLS, ежедневная синхронизация и новые дашборды в WeWeb. Бюджет небольшой для такого объёма, поэтому стоит начать с первого этапа.",
-   "reply": "You have a working WeWeb and Supabase reporting tool that already pulls from Google Ads, Facebook Ads, Shopify and HubSpot, and you want to add more connectors with OAuth, per-workspace RLS isolation, daily syncs and new dashboards. I would start by agreeing on the first two connectors and the report template. Then I would extend the schema with a migration, build the OAuth flows as edge functions, and test RLS per workspace before working on the WeWeb pages. Each connector would come with its sync job, documentation and env setup notes. For the first milestone (two connectors and one report) I estimate about 2 weeks. Which two integrations should come first, and do you already have OAuth app credentials for them? Also, do your current tables use a workspace_id column for RLS? You can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/",
-   "reply_ru": "У вас уже работает отчётный инструмент на WeWeb и Supabase, который получает данные из Google Ads, Facebook Ads, Shopify и HubSpot, и вы хотите добавить новые коннекторы с OAuth, изоляцию данных по воркспейсам через RLS, ежедневные синхронизации и новые дашборды. Я бы начал с согласования первых двух коннекторов и шаблона отчёта. Затем расширил бы схему миграцией, сделал OAuth-потоки через edge functions и проверил RLS для каждого воркспейса до работы над страницами в WeWeb. Каждый коннектор поставлялся бы с джобом синхронизации, документацией и заметками по настройке переменных окружения. На первый этап (два коннектора и один отчёт) я оцениваю примерно 2 недели. Какие две интеграции должны идти первыми и есть ли у вас уже OAuth-учётные данные для них? Также, используют ли ваши текущие таблицы колонку workspace_id для RLS? Живые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/",
-   "questions": [
-    "Какие две интеграции нужно сделать первыми и есть ли у вас уже OAuth-учётные данные для них?",
-    "Используют ли ваши текущие таблицы колонку workspace_id для RLS?"
-   ]
-  },
-  "found_at": "2026-11-27T09:41:58+00:00"
- },
- {
-  "id": "freelancer:40838450",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/cad-solidworks/CAD-Design-Prototyping-for-Kids",
-  "title": "CAD Design and Prototyping for Kids' DIY Kit",
-  "description": "I'm developing a kids' wooden DIY kit business and need both a CAD design file and a physical prototype created from my existing product prototype.\n\nRequirements:\n- CAD design file ready for laser cutting\n- Physical prototype made from 3mm MDF board\n- Design should ensure easy assembly by young children\n\nIdeal Skills and Experience:\n- Proficiency in CAD software\n- Experience with laser cutting and prototyping\n- Background in designing child-friendly assembly kits\n- Strong attention to detail and safety considerations\n\nPlease include relevant experience in your application.",
-  "budget": 12500.0,
-  "budget_min": 1500.0,
-  "currency": "INR",
-  "posted_at": "2026-11-27T09:15:52+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "mvp"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "mvp",
-   "score": 2,
-   "summary_ru": "Заказчик ищет CAD-файл для лазерной резки и физический прототип из 3-мм MDF для детского деревянного набора-конструктора. Это проектирование и изготовление физического изделия, а не разработка ПО.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужен ли только CAD-файл, или заказчик ожидает и физическое изготовление прототипа?",
-    "Есть ли готовый прототип или чертежи, и в каком формате они доступны?"
-   ]
-  },
-  "found_at": "2026-11-27T09:41:58+00:00"
- },
- {
-  "id": "freelancer:40838449",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/api-integration/Tambah-Fitur-Withdraw-DANA",
-  "title": "Tambah Fitur Withdraw DANA",
-  "description": "Saya mengelola sebuah sistem saldo berbasis rupiah—pengguna menyimpan dana di akun mereka dan saat ini hanya bisa menambah saldo. Saya ingin menambahkan opsi “Tarik ke DANA” agar mereka dapat menarik saldo langsung ke e-wallet tersebut.\n\nLingkup pekerjaan: \n• Integrasi API resmi DANA (register merchant, signature, callback, dan webhook). \n• Formulir penarikan di dashboard pengguna: input nomor DANA, nominal, serta validasi saldo. \n• Otomatisasi status transaksi: pending → sukses/gagal berdasarkan notifikasi DANA. \n• Pencatatan lengkap di database kami (log request/response, fee, reference ID). \n• Dashboard admin sederhana untuk mencatat manual override bila dibutuhkan. \n• Dokumentasi singkat cara deploy dan mengelola credential sandbox maupun production.\n\nTeknologi backend yang kami pakai saat ini dapat saya jelaskan setelah Anda mem-bid; silakan sebutkan pengalaman Anda menghubungkan API pembayaran/ewallet dan perkiraan waktu pengerjaan.",
-  "budget": 15.0,
-  "budget_min": 8.0,
-  "currency": "USD",
-  "posted_at": "2026-11-27T09:14:26+00:00",
-  "lang": "id",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 3,
-   "summary_ru": "Клиенту нужно добавить в существующую систему рублёвых балансов вывод средств на e-wallet DANA: интеграция официального API DANA (merchant-регистрация, подпись, callback и webhook), форма вывода с проверкой баланса, автоматический перевод статусов pending → success/failed, подробное логирование в БД и простая админ-панель для ручных корректировок. Бюджет 15 USD заметно не соответствует объёму работ.",
-   "reply": "Halo! Saya memahami bahwa Anda ingin menambahkan fitur tarik saldo ke DANA pada sistem saldo rupiah yang sudah berjalan. Cakupannya mencakup integrasi API DANA dengan signature, callback dan webhook, formulir penarikan dengan validasi saldo, perubahan status dari pending ke sukses atau gagal, pencatatan log lengkap, serta dashboard admin sederhana untuk override manual.\n\nPendekatan saya: pertama memetakan alur merchant dan webhook DANA, lalu membangun modul withdraw dengan logging di database, kemudian dashboard admin dan dokumentasi deploy. Perkiraan pengerjaan sekitar 2–3 minggu, tergantung kesiapan akses sandbox DANA. Contoh pekerjaan dengan demo langsung ada di https://grachoffprod.github.io/portfolio/\n\nApakah akun merchant DANA dan akses sandbox sudah tersedia? Teknologi backend apa yang dipakai saat ini?\n\nYakov",
-   "reply_ru": "Здравствуйте! Я понимаю, что вы хотите добавить вывод средств на DANA в уже работающую систему рублёвых балансов. Объём работ: интеграция API DANA с подписью, callback и webhook, форма вывода с проверкой баланса, перевод статусов pending → success/failed, подробное логирование, а также простая админ-панель для ручных корректировок.\n\nМой подход: сначала разберу схему merchant и webhook DANA, затем реализую модуль вывода с логированием в БД, после этого админ-панель и документацию по деплою. Ориентировочный срок — 2–3 недели, в зависимости от того, как быстро будет получен доступ к sandbox DANA. Примеры работ с живыми демо — в портфолио: https://grachoffprod.github.io/portfolio/\n\nУ вас уже есть аккаунт мерчанта DANA и доступ к sandbox? Какой бэкенд используется сейчас?\n\nYakov",
-   "questions": [
-    "Есть ли у вас уже аккаунт мерчанта DANA и доступ к sandbox?",
-    "На каком бэкенде работает ваша система?",
-    "Бюджет 15 USD рассчитан на весь объём работ или только на часть задач?"
-   ]
-  },
-  "found_at": "2026-11-27T09:41:58+00:00"
- },
- {
-  "id": "freelancer:40838439",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/unbounce/Unbounce-Landing-Page-Build",
-  "title": "Unbounce Landing Page Build",
-  "description": "I’m looking for an Unbounce pro to turn my brief into a high-converting landing page. I have the copy, brand assets, and a clear goal—I now need your design and technical skills to pull everything together inside the Unbounce builder.\n\nYou’ll handle layout, custom styling, form integration with lead tracking, and make sure the mobile version loads quickly and looks just as polished as desktop. Feel free to use Unbounce’s native blocks or drop in custom HTML/CSS/JS where it will lift performance.\n\nDeliverables\n• A fully functional Unbounce landing page published to my custom domain\n• Forms connected to the built-in lead database (and, if needed, my CRM via webhook or Zapier)\n• Responsive styling and speed optimisations tested on major browsers and devices\n• Handover of all assets plus a quick Loom walkthrough so I can make future edits\n\nI’ll provide brand guidelines, images, and access credentials as soon as we start. If this sounds like a fit, let’s chat and lock in the timeline.",
-  "budget": 400.0,
-  "budget_min": 100.0,
-  "currency": "INR",
-  "posted_at": "2026-11-27T09:00:29+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "landing",
-   "crm",
-   "automation",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "landing",
-   "score": 3,
-   "summary_ru": "Клиент ищет фрилансера, который соберёт лендинг в конструкторе Unbounce по готовому брифу, с настройкой формы, отправкой лидов в базу и CRM через webhook или Zapier, адаптивной версткой и подключением собственного домена. Бюджет очень низкий (400 INR).",
-   "reply": "You need a conversion-focused landing page built inside Unbounce from your copy and brand assets, with the form feeding both the lead database and your CRM through a webhook or Zapier, and mobile speed tuned as carefully as desktop. I'd start by building the layout and sections in the Unbounce builder, adding custom CSS or JS only where it measurably helps performance. Next I'd connect the form and run a test lead through to your CRM to confirm the data arrives correctly. The final steps are browser and device testing, publishing to your domain, and a short Loom walkthrough so you can make your own edits. I can have a first version ready within 2–3 days of starting. Two questions: which CRM should receive the leads, and do you already have DNS access for the domain?\n\nSee the portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен лендинг, оптимизированный под конверсию, который собирается в конструкторе Unbounce из вашего текста и брендовых материалов. Форма должна передавать лиды и в базу Unbounce, и в вашу CRM через webhook или Zapier, а мобильная версия должна работать так же быстро, как десктопная. Я бы начал с верстки блоков и секций в конструкторе Unbounce и добавлял собственный CSS или JS только там, где это заметно улучшает производительность. Затем подключил бы форму и проверил тестовым лидом, что данные корректно доходят до CRM. Финальные этапы: тестирование в браузерах и на устройствах, публикация на вашем домене и короткий видеообзор в Loom, чтобы вы могли вносить правки самостоятельно. Первую версию могу подготовить в течение 2–3 дней с момента старта. Два вопроса: в какую CRM отправлять лиды и есть ли у вас доступ к DNS домена?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "В какую CRM нужно отправлять лиды и есть ли у неё webhook или интеграция с Zapier?",
-    "Есть ли у вас доступ к DNS-настройкам домена, который нужно подключить к лендингу?"
-   ]
-  },
-  "found_at": "2026-11-27T09:41:58+00:00"
- },
- {
-  "id": "freelancer:40838435",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/clickbank/ClickBank-Funnel-Payoneer-Setup",
-  "title": "ClickBank Funnel & Payoneer Setup",
-  "description": "I need a complete, single-link funnel built inside Systeme.io that promotes a high-converting ClickBank product in the Health and Fitness category, specifically one that helps people looking for natural wellness support. \n\nHere is what I expect: \n• You will research current marketplace data, pick the top-performing offer that matches this wellness angle, and connect it to a streamlined opt-in / bridge page inside my Systeme.io account. \n• The funnel must be clean and mobile-friendly, with clear calls to action, an email capture form, and an automatic redirect to the vendor’s sales page. \n• All commissions should be routed through my Payoneer account, so you’ll need to configure the ClickBank payment settings accordingly and verify that payouts flow correctly. \n\nOnce everything is live, please hand over the share link for the funnel, brief instructions for ongoing list management inside Systeme.io, and a quick Loom or screenshot walkthrough showing that the Payoneer integration works.",
-  "budget": 250.0,
-  "budget_min": 30.0,
-  "currency": "USD",
-  "posted_at": "2026-11-27T08:59:03+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "api_integration",
-   "score": 2,
-   "summary_ru": "Клиент хочет запустить партнёрскую воронку для продукта ClickBank в нише здоровья через Systeme.io, а выплаты направить на Payoneer. Основная работа — исследование офферов, маркетинговая воронка и настройка готовых сервисов, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Есть ли у вас уже аккаунты ClickBank, Systeme.io и Payoneer, или их нужно создавать с нуля?",
-    "Нужна ли какая-либо кастомная разработка (код, API-интеграции, собственные скрипты), или задача ограничивается настройкой готовых сервисов?"
-   ]
-  },
-  "found_at": "2026-11-27T09:41:58+00:00"
- },
- {
-  "id": "freelancer:40838434",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/ai-chatbot/WordPress-Assistant-Image-Update",
-  "title": "WordPress AI Assistant & Image Update",
-  "description": "I want to enhance my WordPress site with a small, smart chat-bubble assistant that can instantly answer visitor questions about our products and services. The bot should pull its knowledge from two places: \n• the existing pages and posts already live on the site \n• a short, curated Q&A list I’ll supply \n\nPlease handle the complete setup—selecting or coding the plugin, connecting it with OpenAI (or a comparable NLP engine), indexing the content sources, styling the chat bubble so it fits our theme, and testing until responses feel natural. \n\nAlongside the chatbot work, I need a handful of page images refreshed. I’ll provide the new artwork; you just need to upload, replace, and make sure everything is optimised and displays crisply on desktop and mobile. \n\nDeliverables: \n1. Fully functioning chat-bubble assistant, live on every page, trained on the sources above \n2. Admin guide (one-pager is fine) showing how I can add new Q&As in future \n3. Updated images on the specified pages, compressed and retina-ready \n\nIf you’re comfortable with WordPress, AI chatbot plugins or custom code, and basic media optimisation, this should be a straightforward project. Let me know your timeline and any tool preferences so we can get started right away.",
-  "budget": 250.0,
-  "budget_min": 20.0,
-  "currency": "GBP",
-  "posted_at": "2026-11-27T08:58:42+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "landing",
-   "tg_bot",
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "site_template",
-   "score": 6,
-   "summary_ru": "Нужно добавить на WordPress-сайт всплывающий чат-бот с ИИ (OpenAI или аналог), который отвечает на вопросы посетителей по существующим страницам и по короткому списку Q&A, а также обновить и оптимизировать несколько изображений на страницах. Бюджет 250 GBP.",
-   "reply": "You want a chat bubble on every page that answers visitors from your live pages and posts plus a curated Q&A list, and a refresh of a few page images. I'd build it as a lightweight plugin: index the site content through the WordPress REST API, store embeddings for retrieval, and send answers through OpenAI, with the bubble styled to match your theme. The images would be resized, converted to WebP/AVIF, and given 2x variants so they stay sharp on mobile. The admin guide will explain how to add new Q&As. Rough timeline is about 5–7 days from start to a tested live version. Two questions: will you provide an OpenAI API key or should I set up the account, and how many pages need new images?\n\nYou can check live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вы хотите, чтобы на каждой странице был чат-бот, который отвечает посетителям по вашим живым страницам и постам, а также по короткому списку Q&A, и обновление нескольких изображений на страницах. Я бы сделал это в виде лёгкого плагина: проиндексировал бы контент сайта через WordPress REST API, сохранил эмбеддинги для поиска и отправлял ответы через OpenAI, а сам виджет стилизовал бы под вашу тему. Изображения я бы уменьшил, конвертировал в WebP/AVIF и подготовил версии 2x, чтобы они оставались чёткими на мобильных. Админ-гайд объяснит, как добавлять новые Q&A. Ориентировочный срок — около 5–7 дней от старта до протестированной рабочей версии. Два вопроса: вы предоставите ключ OpenAI API или мне нужно настроить аккаунт, и сколько страниц требуют новых изображений?\n\nЖивые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Вы предоставите ключ OpenAI API или мне нужно самому настроить аккаунт и взять на себя расходы на запросы?",
-    "Сколько страниц нужно обновить изображениями и есть ли у них точные размеры или требования?",
-    "Какая тема WordPress и хостинг используются на сайте?"
-   ]
-  },
-  "found_at": "2026-11-27T09:41:58+00:00"
- },
- {
-  "id": "freelancer:40838429",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/food-delivery/Ayodhya-All-One-Delivery-App",
-  "title": "Ayodhya All-in-One Delivery App",
-  "description": "I’m setting up a 24-hour delivery service in Ayodhya where people can order meals, groceries, and even medicines, all from one place. The entire customer journey will live inside a mobile app available on both Android and iPhone. At checkout, users must be able to pick a specific delivery slot—no fixed 30- or 60-minute promises, just the convenience of scheduling their own time.\n\nTo get this running I need a developer (or team) who can take the idea from concept to stores:\n\n• Customer-facing Android and iOS apps built with a modern stack (Flutter, React Native, or true native—whatever you’re strongest in) \n• Secure backend with REST or GraphQL API, real-time order updates, payment gateway integration, and push notifications \n• Basic admin panel for restaurant, grocery, and pharmacy partners to manage inventory and see orders \n• Dispatcher/driver module (lightweight) so riders receive route details and mark orders complete \n• Source code, build instructions, and short hand-off session once everything is tested\n\nAcceptance criteria \n1. Users can browse local restaurants, grocery shops, and pharmacies, add items from any category to a single cart, and pay in-app. \n2. At checkout, the app shows available delivery slots; once selected, the order is locked to that schedule and visible in the admin/driver modules. \n3. Real-time status tracking with push notifications at every stage—confirmed, being packed, out for delivery, delivered. \n4. Performance tested on mid-range Android phones and current iPhones; core flows complete in under three taps. \n5. Apps approved on Google Play and Apple App Store under my accounts.\n\nIf you’ve built something similar or have a ready-made solution that can be customised quickly, let’s talk timelines and milestones.",
-  "budget": 37500.0,
-  "budget_min": 12500.0,
-  "currency": "INR",
-  "posted_at": "2026-11-27T08:54:14+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "crm",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "crm",
-   "score": 3,
-   "summary_ru": "Заказчик хочет создать мобильное приложение для круглосуточной доставки еды, продуктов и лекарств в Айодхье с выбором слота доставки, real-time статусами, админ-панелью для партнёров и модулем для курьеров. Бюджет 37 500 INR (около $450) сильно не соответствует объёму работ.",
-   "reply": "You're building one app where customers order meals, groceries and medicines from local shops in Ayodhya, choosing their own delivery slot at checkout. I'd split it into phases. First, the backend with slot-based scheduling, order locking, real-time status updates and push notifications, plus a partner admin panel and a lightweight driver view. Then the customer app in a cross-platform framework, so one codebase covers Android and iOS. With a budget of 37,500 INR, a full store-ready release for both platforms is tight, so I'd suggest a first milestone covering the core ordering flow and the admin and driver modules, with store submission as a later stage. A rough estimate for that MVP is 4–6 weeks. Two questions: do you want a fully custom build or a customisable base, and does the driver module need to be in the first release? Portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вы создаёте одно приложение, где клиенты заказывают еду, продукты и лекарства из местных магазинов Айодхьи и выбирают слот доставки при оформлении. Я бы разбил работу на этапы. Сначала бэкенд: планирование по слотам, фиксация заказа, статусы в реальном времени и push-уведомления, плюс админ-панель для партнёров и простой интерфейс для курьеров. Затем клиентское приложение на кроссплатформенном фреймворке, чтобы один код работал на Android и iOS. При бюджете 37 500 INR полноценный релиз в сторы для обеих платформ сложно уместить, поэтому предлагаю первый этап: основной поток заказа и модули для админа и курьеров, а публикация в сторах будет следующим шагом. Ориентировочный срок MVP: 4–6 недель. Два вопроса: нужна ли полностью индивидуальная разработка или допустима доработка готовой основы, и нужен ли модуль курьеров в первом релизе? Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Вам нужна полностью индивидуальная разработка или допустима доработка готовой основы?",
-    "Модуль для курьеров обязателен в первом релизе или его можно перенести на следующий этап?",
-    "Есть ли у вас уже партнёры (рестораны, магазины, аптеки) и каталог товаров, или их нужно будет собирать и загружать с нуля?"
-   ]
-  },
-  "found_at": "2026-11-27T09:41:58+00:00"
- },
- {
-  "id": "freelancer:40838423",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/api-developmet/Build-App-Connectors-Reports",
-  "title": "Build App Connectors & Reports",
-  "description": "I run a live reporting platform that uses WeWeb for the front-end and Supabase (PostgreSQL) behind the scenes. Customers already plug in data from Google Ads, Facebook Ads, Shopify and HubSpot, then log in each day to see fresh numbers. \n\nNow I’m ready to expand. I need someone who can:\n• wire up additional data sources through each provider’s API or a connector tool such as Nango or MindCloud, including handling OAuth and rate-limit logic;\n• map the fetched data to our existing Supabase schema and set up the cron jobs or webhooks that keep it in sync; \n• create new, visually consistent dashboards inside WeWeb so the imported metrics appear in clear charts, tables and filters.\n\nDeliverable for each new integration is a fully working connector plus its matching report, deployed in production, with a brief hand-off note. I’ll validate the work by comparing our numbers to the original source; anything within 2 % is considered spot-on.\n\nYou don’t need years of experience—just solid API skills, a quick learning curve and the ability to move fast without breaking things. When you reply, drop a link or screenshot of one app or dashboard you’ve built so I can see how you think.",
-  "budget": 75000.0,
-  "budget_min": 37500.0,
-  "currency": "INR",
-  "posted_at": "2026-11-27T08:49:26+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 7,
-   "summary_ru": "Заказчик расширяет действующую платформу отчётности (WeWeb + Supabase): нужно подключить новые источники данных через API или коннекторы (Nango/MindCloud) с OAuth и обработкой лимитов, настроить синхронизацию по cron/вебхукам и создать дашборды в WeWeb. Бюджет 75 000 INR, работа предполагает несколько интеграций.",
-   "reply": "You want to add new data sources to your live reporting platform: pull metrics through provider APIs or a connector like Nango or MindCloud, handle OAuth and rate limits, map everything into your Supabase schema with cron or webhook sync, and build matching WeWeb dashboards. I would start with one connector end to end (auth, fetch, mapping, sync, dashboard) so you can check it against the source within your 2% tolerance before we repeat the pattern for the others. For the first integration I'd estimate about a week, including deployment and a hand-off note. Later ones should go faster once the pattern is set. Which data source would you like to start with, and do you already have API credentials or app access for it? You can see my work with live demos here: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вы хотите добавить новые источники данных в действующую платформу отчётности: получать метрики через API провайдеров или через коннектор вроде Nango или MindCloud, обрабатывать OAuth и лимиты запросов, сопоставлять данные со схемой Supabase с синхронизацией по cron или вебхукам и создать соответствующие дашборды в WeWeb. Я бы начал с одного коннектора целиком (авторизация, выгрузка, маппинг, синхронизация, дашборд), чтобы вы могли сверить цифры с источником в пределах 2%, и только потом повторял бы этот шаблон для остальных. Для первой интеграции оцениваю примерно неделю, включая деплой и краткую передачу проекта. Следующие должны идти быстрее, когда шаблон уже готов. С какого источника хотите начать и есть ли у вас уже API-доступ или учётные данные для него? Мои работы с живыми демо здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "С какого источника данных хотите начать: какой именно сервис и какие метрики нужны?",
-    "Есть ли у вас уже API-доступ или учётные данные для этого сервиса, и планируете ли использовать Nango/MindCloud или писать прямую интеграцию?"
-   ]
-  },
-  "found_at": "2026-11-27T09:41:58+00:00"
- },
- {
-  "id": "freelancer:40838422",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/inventory-management/Organize-Excel-Data-for-JTL-40838422",
-  "title": "Organize Excel Data for JTL-Wawi -- 2",
-  "description": "Excel Product Data Organization for JTL-Wawi\n\nI am looking for a reliable freelancer to help organize and clean up product data in an Excel spreadsheet for our inventory management system (JTL-Wawi).\n\nThe spreadsheet contains approximately 200 products that need to be reviewed, organized, and formatted consistently.\n\nTasks:\n\n- Sort products by category and SKU.\n- Identify and remove duplicate entries.\n- Standardize product names and formatting.\n- Organize product prices, stock quantities, and article numbers.\n- Identify missing or incorrect information.\n- Prepare the final Excel and CSV files for further use in JTL-Wawi.\n\nRequirements:\n\n- Basic knowledge of Microsoft Excel.\n- Strong attention to detail.\n- Reliable and accurate working style.\n- Experience with JTL-Wawi or e-commerce is a plus but not required.\n\nAll necessary data and instructions will be provided. No programming or direct access to JTL-Wawi is required.\n\nThis is a straightforward, one-time project. Further similar projects may be available depending on the quality of the work.",
-  "budget": 30.0,
-  "budget_min": 8.0,
-  "currency": "EUR",
-  "posted_at": "2026-11-27T08:48:58+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 2,
-   "summary_ru": "Клиент просит вручную разобрать таблицу Excel примерно на 200 товаров: отсортировать, удалить дубликаты, привести названия к единому формату и подготовить файлы Excel и CSV для JTL-Wawi. Это ручная работа с данными, а не разработка, и бюджет составляет 30 EUR.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли только очистка данных вручную или также автоматизация через скрипт или парсер?",
-    "Какой объём работы в часах вы ожидаете при таком бюджете?"
    ]
   },
   "found_at": "2026-11-27T09:41:58+00:00"
