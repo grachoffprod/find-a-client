@@ -1,5 +1,366 @@
 [
  {
+  "id": "freelancer:40843538",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/mongodb/MEAN-Stack-Product-List",
+  "title": "MEAN Stack Product List",
+  "description": "I need a tiny MEAN-stack demo that pulls a hard-coded collection of products from MongoDB, serves them through a single Express.js endpoint, and renders them on an Angular page.\n\nBackend \n• MongoDB holds a short, fixed dataset. \n• An Express.js route (GET /api/products) returns every document. \n• No auth, no pagination, and no write methods—just the read endpoint and the minimal Mongoose model.\n\nFrontend \n• Angular should call that endpoint with a lightweight service, show a loading indicator, then present the items in a simple vertical list. \n• For each product I only want its name, description, and price visible. No images or extra styling are required—plain structural CSS is fine. \n• If the call fails, show a clear, one-line error message instead of the list; no automatic retries.\n\nPlease keep everything straightforward: one component, one service, and the basic Node server. A short README with setup steps (npm install, ng serve, etc.) will complete the job.",
+  "budget": 30.0,
+  "budget_min": 10.0,
+  "currency": "USD",
+  "posted_at": "2026-11-30T17:42:45+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 6,
+   "summary_ru": "Нужно небольшое демо на MEAN-стеке: фиксированный набор товаров в MongoDB, один Express-маршрут GET /api/products только для чтения и один Angular-компонент, который показывает индикатор загрузки, список с названием, описанием и ценой, а при ошибке выводит одну строку с сообщением. Бюджет 30 USD.",
+   "reply": "You need a small MEAN demo: a fixed set of products in MongoDB, a single read-only GET /api/products route in Express, and one Angular component that loads data through a simple service, shows a loading state, lists name, description and price, and displays a one-line error if the request fails. I would keep it to a basic Node server with a Mongoose model and seed script, one Angular service and one component, plus a README with the setup steps. Working with a modern stack and AI-assisted development, I can deliver the complete project in about 1–2 days. Two quick questions: do you have a preferred Angular version, and would you like the seed data in a JSON file or inserted by a script?\n\nLive demos of my work: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужно небольшое демо на MEAN-стеке: фиксированный набор товаров в MongoDB, один маршрут GET /api/products в Express только для чтения и один Angular-компонент, который загружает данные через простой сервис, показывает индикатор загрузки, выводит список с названием, описанием и ценой, а при ошибке показывает одну строку с сообщением. Я бы сделал базовый Node-сервер с моделью Mongoose и скриптом заполнения данных, один Angular-сервис и один компонент, а также README с шагами установки. Работая с современным стеком и ИИ-ассистентами в разработке, я могу сдать полный проект примерно за 1–2 дня. Два быстрых вопроса: есть ли предпочтительная версия Angular и хотите ли вы, чтобы стартовые данные лежали в JSON-файле или добавлялись скриптом?\n\nЖивые демо моих работ: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Есть ли предпочтительная версия Angular для проекта?",
+    "Стартовые данные лучше хранить в JSON-файле или добавлять в MongoDB скриптом?"
+   ]
+  },
+  "found_at": "2026-11-30T17:44:23+00:00"
+ },
+ {
+  "id": "freelancer:40843530",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/web-design/Modern-Responsive-Consulting-Website",
+  "title": "Modern Responsive Consulting Website Build",
+  "description": "I run a professional services firm and need a clean, modern website that helps visitors quickly understand who we are and what we do. The core goal is simple: when someone lands on the site, they should be able to explore our services, gain confidence in our expertise, and feel encouraged to reach out.\n\nHere’s the structure I have in mind:\n\n• Homepage that makes a strong first impression and guides people deeper into the site. \n• About section introducing the firm and our values. \n• Services page detailing each offering in plain language. \n• Contact page with a straightforward inquiry form that collects the essentials (name, email, phone, brief message) and routes messages to my inbox. \n\nDesign-wise I’m after a minimalist, professional look with a well-chosen color palette, generous white space, and smooth navigation. The finished site must be fully responsive so it looks and works great on both phones and desktops, load quickly, and be easy for me to update through a user-friendly CMS such as WordPress (I’m open to alternatives if you have a better fit).\n\nPlease handle everything from initial layout and styling to basic on-page SEO, performance optimization, and form integration. Once complete, I’d like a short hand-off session or guide so I can manage routine edits myself.\n\nIf this sounds like a project you can deliver, I’m ready to get started.",
+  "budget": 37500.0,
+  "budget_min": 12500.0,
+  "currency": "INR",
+  "posted_at": "2026-11-30T17:35:28+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration",
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "site_template",
+   "score": 6,
+   "summary_ru": "Нужен минималистичный адаптивный сайт для консалтинговой фирмы из четырёх страниц (главная, о компании, услуги, контакты) с формой обратной связи, которая отправляет заявки на почту заказчика. Сайт должен быстро загружаться, легко редактироваться через CMS, например WordPress, и включать базовое SEO.",
+   "reply": "You need a four-page consulting site (home, about, services, contact) that's minimal, fully responsive, fast, and easy to edit yourself, with a contact form routed to your inbox. I'd start with a quick layout and color palette, then build the pages with clean semantic markup, basic on-page SEO (titles, meta descriptions, headings, optimized images), and form delivery to your email. I can build it on WordPress for easy editing, or on a lightweight modern stack if you'd prefer faster load times, and I'd include a short walkthrough so you can handle routine updates. For a project this size I estimate about 5–7 days from kickoff to handoff. You can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nTwo questions: do you already have brand colors, a logo, and copy for the pages, or should I work with placeholder content first? And do you have a domain and hosting, or do you need help setting those up?\n\nYakov",
+   "reply_ru": "Вам нужен сайт из четырёх страниц для консалтинговой фирмы (главная, о компании, услуги, контакты): минималистичный, полностью адаптивный, быстрый и удобный для самостоятельного редактирования, с формой, которая отправляет заявки на вашу почту. Я начну с макета и цветовой палитры, затем сверстаю страницы с аккуратной семантической разметкой, базовым SEO (заголовки, мета-описания, структура заголовков, оптимизированные изображения) и настрою отправку заявок на email. Я могу сделать сайт на WordPress для удобного редактирования или на лёгком современном стеке, если важнее скорость загрузки. Также включу короткое обучение, чтобы вы могли сами вносить регулярные правки. Для проекта такого масштаба я оцениваю срок примерно в 5–7 дней от старта до передачи. Живые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nДва вопроса: есть ли у вас фирменные цвета, логотип и тексты для страниц, или сначала стоит работать с временным контентом? И есть ли у вас домен и хостинг, или нужна помощь с их настройкой?\n\nYakov",
+   "questions": [
+    "Есть ли у вас фирменные цвета, логотип и тексты для страниц, или сначала работать с временным контентом?",
+    "Есть ли у вас домен и хостинг, или нужна помощь с их настройкой?"
+   ]
+  },
+  "found_at": "2026-11-30T17:44:23+00:00"
+ },
+ {
+  "id": "freelancer:40843523",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/user-experience-design/commerce-Mobile-App-Development",
+  "title": "E-commerce Mobile App Development",
+  "description": "I need a skilled mobile app developer to create an e-commerce app focused on selling products. \n\nKey Requirements:\n- User-friendly interface for easy navigation\n- Secure payment gateway integration\n- Product browsing and purchasing features\n- Order tracking capabilities\n\nIdeal Skills and Experience:\n- Proven experience in developing e-commerce mobile apps\n- Strong understanding of UX/UI design principles\n- Expertise in payment integration and security\n- Familiarity with order management systems\n\nLooking for a developer who can bring my vision to life within budget. Please share your portfolio and relevant experience.",
+  "budget": 25.0,
+  "budget_min": 15.0,
+  "currency": "USD",
+  "posted_at": "2026-11-30T17:31:56+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "shop",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "shop",
+   "score": 2,
+   "summary_ru": "Заказчик ищет разработчика мобильного приложения для интернет-магазина с удобной навигацией, просмотром и покупкой товаров и отслеживанием заказов. Бюджет всего 25 USD, а объём работ заметно больше.",
+   "reply": "You need a mobile shop app with clear navigation, product browsing, a purchase flow and order tracking. With a budget this size, I'd start with a focused MVP: catalog, product pages, cart and an order status screen, built as a responsive web app or Telegram Mini App that works well on phones. That keeps the cost and timeline reasonable. Using a modern stack and AI-assisted development, I can deliver a first version in about 1–2 weeks, depending on scope. You can see live demos here: https://grachoffprod.github.io/portfolio/\n\nTwo questions: is a mobile web app acceptable, or do you need native iOS and Android builds? And roughly how many products and order statuses do you expect at launch?\n\nYakov",
+   "reply_ru": "Вам нужно мобильное приложение магазина с понятной навигацией, просмотром товаров, процессом покупки и отслеживанием заказов. При таком бюджете я бы начал с сфокусированного MVP: каталог, карточки товаров, корзина и экран статуса заказа, сделанные как адаптивное веб-приложение или Telegram Mini App, которое хорошо работает на телефонах. Это удерживает стоимость и сроки в разумных рамках. Используя современный стек и разработку с ИИ-ассистентами, я могу выпустить первую версию примерно за 1–2 недели, в зависимости от объёма. Живые демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nДва вопроса: подойдёт ли мобильное веб-приложение или нужны нативные сборки для iOS и Android? И сколько товаров и статусов заказа вы ожидаете к запуску?\n\nYakov",
+   "questions": [
+    "Подойдёт ли мобильное веб-приложение или нужны нативные сборки для iOS и Android?",
+    "Сколько товаров и статусов заказа ожидается к запуску?"
+   ]
+  },
+  "found_at": "2026-11-30T17:44:23+00:00"
+ },
+ {
+  "id": "freelancer:40843520",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/google-ads/Google-Shopping-Setup-Optimization",
+  "title": "Google Shopping Setup & Optimization",
+  "description": "I run a new street-wear clothing brand with a live Shopify site that already generates a trickle of sales. My Google Merchant Center is open and linked, yet none of the products are appearing in Shopping results. The immediate priority is to get every SKU approved and visible, then refine the feed so it drives qualified traffic and conversions.\n\nHere is what I need from you: \n• Diagnose why the existing products are disapproved or missing and fix every error or warning. \n• Optimise titles, descriptions, GTINs, images and structured data so the feed complies 100 % with Google policies and earns the highest quality scores. \n• Sync Merchant Center with Google Ads, set up smart Shopping or Performance Max campaigns if appropriate, and leave them ready for me to scale. \n• Walk me through the process so I understand how to maintain the feed myself—screenshare or concise Loom videos are fine. \n• Advise on any quick-win on-page SEO tweaks or tagging that will support organic visibility for the brand.\n\nI am teaching myself as I go, so clear explanations matter as much as technical fixes. When you reply, focus on relevant experience—examples of fashion or apparel feeds you have rescued or grown will help me choose quickly.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-11-30T17:30:57+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "shop",
+   "score": 3,
+   "summary_ru": "Клиент с Shopify-магазином уличной одежды хочет, чтобы товары появились в Google Shopping: исправить ошибки Merchant Center, оптимизировать фид, настроить синхронизацию с Google Ads и научиться поддерживать фид самостоятельно. Основная часть работы относится к настройке рекламы и маркетингу, а не к разработке.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли вам только настройка и исправление фида, или также ведение рекламных кампаний в Google Ads после запуска?",
+    "Есть ли у вас доступ к админке Shopify и Merchant Center с правами администратора, и используете ли вы приложение для синхронизации товаров?"
+   ]
+  },
+  "found_at": "2026-11-30T17:44:23+00:00"
+ },
+ {
+  "id": "freelancer:40843522",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/logistics-shipping/Site-Ecommerce-Order-Packing",
+  "title": "On-Site Ecommerce Order Packing",
+  "description": "I need a reliable helper who can be physically present at my warehouse each working day to turn incoming ecommerce orders into ready-to-ship parcels. The workflow is straightforward: download the day’s orders, generate and print the AWB label, pack each clothing item in its polybag, attach the correct label, and stack the parcels for pickup. All products are clothes or other soft items, so no fragile handling is required.\n\nI’ll supply the computer, thermal printer, packing material, and an organised station; you bring accuracy, basic PC skills, and the ability to keep pace when order volume spikes. Familiarity with panels such as Shiprocket, Shyplite, Pickrr, or any direct courier dashboard is a plus and will shorten training time.\n\nDaily acceptance criteria:\n• Every order received before the courier cutoff is packed, labelled, and logged on the dispatch sheet. \n• Parcels are sorted into the outgoing bin in time for pickup with no label-to-item mismatches.\n\nIf you have prior on-site packing experience or can share metrics on your past dispatch speed, let me know—I’m ready to get the right person started immediately.",
+  "budget": 37500.0,
+  "budget_min": 12500.0,
+  "currency": "INR",
+  "posted_at": "2026-11-30T17:30:48+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "shop",
+   "score": 1,
+   "summary_ru": "Заказчик ищет человека для ежедневной работы на складе: упаковка одежды, печать AWB-этикеток и подготовка посылок к отправке. Это физический труд на месте, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": []
+  },
+  "found_at": "2026-11-30T17:44:23+00:00"
+ },
+ {
+  "id": "freelancer:40843496",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/css/Clean-WordPress-Design-Refresh",
+  "title": "Clean WordPress Design Refresh",
+  "description": "I need to rebuild my existing WordPress site so it feels fresh, streamlined, and visually up-to-date while preserving every page, post, and permalink exactly as they are today. All text, images, and URLs stay; the transformation is strictly about look and feel.\n\nI don’t have a finished mock-up or mood board, so I’m relying on your design direction. The vibe I’m after is clean and simple—ample white space, clear typography, intuitive navigation, and a layout that looks equally polished on mobile, tablet, and desktop. Think fast-loading, minimal clutter, and a professional finish.\n\nHere’s what a successful hand-off looks like for me:\n• A redesigned WordPress theme or fully configured builder (Elementor, Gutenberg blocks, or a lightweight custom theme) installed on a staging copy of my site. \n• All current content migrated automatically, with no broken links or missing media. \n• Styling that matches the agreed-upon clean aesthetic, including color palette, fonts, button styles, and basic iconography. \n• Core web vitals maintained or improved, with no security or plugin conflicts introduced. \n• A brief written guide (or quick Loom video) showing me how to update text and images within the new layout.\n\nTiming and communication matter: I’d like to review an initial homepage concept early, give feedback, and then have the remaining templates built out. Once everything looks right on staging, you’ll migrate it to the live domain during low-traffic hours.\n\nIf you have a portfolio of similarly minimal WordPress sites, that will help me choose quickly.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-11-30T17:15:37+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "site_template",
+   "score": 7,
+   "summary_ru": "Клиент хочет обновить дизайн существующего сайта на WordPress: сделать его чище и современнее, сохранив все страницы, записи, постоянные ссылки и медиафайлы без изменений. Нужны тестовая копия, миграция контента, гайд по редактированию и перенос на боевой домен.",
+   "reply": "You want a fresh, minimal look for your existing WordPress site while keeping every page, post, permalink, and media file exactly where it is. I'd start by auditing the current theme, plugins, and page layouts, then build a lightweight theme or configure a builder on a staging copy so performance and Core Web Vitals stay strong. You'd get the homepage concept first for feedback, then the inner templates, followed by a check of all links and media before moving to the live domain in a low-traffic window. With modern tooling and AI-assisted development, I'd expect the first homepage concept within 3–4 days and the full staging build within about 2 weeks. Which WordPress version and page builder are you on now, and are there any plugins you must keep? Portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы хотите освежить дизайн существующего сайта на WordPress, сделав его более чистым и минималистичным, но при этом сохранить все страницы, записи, постоянные ссылки и медиафайлы в неизменном виде. Я бы начал с аудита текущей темы, плагинов и структуры страниц, затем собрал бы лёгкую тему или настроил конструктор на тестовой копии сайта, чтобы скорость и Core Web Vitals оставались на хорошем уровне. Сначала вы получите концепцию главной страницы для обратной связи, затем шаблоны внутренних страниц, после чего проверю все ссылки и медиафайлы и перенесу сайт на боевой домен в время низкой посещаемости. С современными инструментами и разработкой с помощью ИИ-ассистентов я ожидаю первую концепцию главной страницы за 3–4 дня, а полную сборку на тестовой копии примерно за 2 недели. Какая у вас сейчас версия WordPress и конструктор страниц и есть ли плагины, которые обязательно нужно сохранить? Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какая у вас сейчас версия WordPress и какой конструктор страниц или тема используются?",
+    "Есть ли плагины, которые обязательно нужно сохранить, например для формы, магазина или SEO?"
+   ]
+  },
+  "found_at": "2026-11-30T17:44:23+00:00"
+ },
+ {
+  "id": "freelancer:40843467",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/woocommerce/commerce-Site-Performance-Plugin",
+  "title": "E-commerce Site & Performance Plugin",
+  "description": "I’m launching a service modelled similar to https://fastfrontwp.com/ and need both the public-facing website and the companion WordPress plugin built from scratch.\n\nWebsite scope \nThe site should mirror FastFrontWP’s clean, conversion-focused layout: home, features, pricing, docs/blog, and a simple support/contact flow. Visitors must be able to buy plans online and log in afterwards to manage their subscription and account details. I’m comfortable with WooCommerce or a comparable solution so long as checkout, plan renewals, and email notifications run smoothly.\n\nPlugin scope \nThe plugin is the product we’ll be selling. Its sole purpose is to improve a customer’s site speed and overall performance—think smart asset optimisation, caching hooks, and lightweight code that works seamlessly on most themes. While it doesn’t have to clone FastFrontWP feature-for-feature on day one, it must deliver a noticeable speed boost out of the box and provide a straightforward settings panel inside WP-Admin.\n\nKey deliverables \n• Fully responsive WordPress theme (or well-customised starter theme) matching the reference design \n• E-commerce flow for purchasing plans, the user account area after login \n• Production-ready performance plugin packaged for download and activation \n• Clear installation/build instructions and hand-off documentation\n\nIf you have recent experience building commercial plugins and launch-ready marketing sites, let’s chat about timelines and milestones.\n\nPlease send me a slow WordPress Website you built, and what is the Before and After Score, so I can understand what you checked on the site. Because I did not understand the 110+ bid in 3 minutes from $30-350. I am dam sure no one checked the site and the plugin details.\n\nAlso, I do not have a fixed budget, so post your budget for the project actually needed.",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "USD",
+  "posted_at": "2026-11-30T17:13:38+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop",
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "shop",
+   "score": 4,
+   "summary_ru": "Клиент хочет запустить сервис по подписке в стиле FastFrontWP: маркетинговый сайт на WordPress с продажей тарифов через WooCommerce, личным кабинетом и отдельный коммерческий плагин для ускорения сайтов. Бюджет 250 USD явно не покрывает весь объём, поэтому стоит предложить поэтапную работу.",
+   "reply": "You're looking for a FastFrontWP-style marketing site with WooCommerce plan sales, a customer account area, and a separate plugin that speeds up WordPress sites. I'd build it in two stages: first the plugin core (asset optimisation, caching hooks, a simple WP-Admin settings panel, tested on a few popular themes), then the theme and checkout with renewals and email notifications. I don't have a case study of this exact plugin to show, so I'd measure Lighthouse/PageSpeed before and after on your staging install and share the real numbers. Rough timeline: about 2 weeks for the plugin MVP, then 2–3 weeks for the site. The full scope is larger than 250 USD, so I'd suggest starting with the plugin and adding the site in milestones. Are you planning WooCommerce Subscriptions for renewals? Do you already have hosting and a preferred theme?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен маркетинговый сайт в стиле FastFrontWP с продажей тарифов через WooCommerce, личным кабинетом и отдельный плагин для ускорения сайтов на WordPress. Я бы делал это в два этапа: сначала ядро плагина (оптимизация ассетов, хуки кэширования, простая панель настроек в WP-Admin, проверка на нескольких популярных темах), затем тема и оформление заказа с продлением подписок и email-уведомлениями. Готового кейса именно по такому плагину у меня нет, поэтому я бы замерял Lighthouse/PageSpeed до и после на вашем staging-сайте и показал реальные цифры. Примерные сроки: около 2 недель на MVP плагина, затем 2–3 недели на сайт. Полный объём больше 250 USD, поэтому предлагаю начать с плагина и добавлять сайт по этапам. Планируете использовать WooCommerce Subscriptions для продлений? Есть ли у вас хостинг и тема, которые хотите использовать?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nЯков",
+   "questions": [
+    "Планируете использовать WooCommerce Subscriptions для продлений тарифов или нужна более простая модель?",
+    "Есть ли у вас хостинг и тема, которые хотите использовать, или их нужно подобрать?"
+   ]
+  },
+  "found_at": "2026-11-30T17:44:23+00:00"
+ },
+ {
+  "id": "freelancer:40843486",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/ai-automation/Remote-Automation-Appointment-Setter",
+  "title": "Remote AI Automation Appointment Setter",
+  "description": "# Appointment Setter (Remote)\n\n**Company:** Telephoned.pro \n**Position:** Appointment Setter \n**Employment Type:** Independent Contractor / Commission Based \n**Location:** Fully Remote \n**Industry:** AI Automation / Business Technology\n\n## About Telephoned.pro\n\nTelephoned.pro is an AI automation company helping businesses transform the way they communicate with customers, manage leads, and operate their daily processes.\n\nWe build advanced AI powered solutions that automate inbound calls, appointment scheduling, lead management, customer follow ups, and other essential business operations.\n\nOur mission is to help businesses save time, reduce operational costs, capture more opportunities, and grow through intelligent automation.\n\nWe are looking for ambitious, motivated, and results driven Appointment Setters to join our growing remote sales team.\n\n## Role Overview\n\nAs an Appointment Setter, your primary responsibility will be to identify potential business clients, initiate conversations with decision makers, introduce Telephoned.pro's AI automation solutions, and schedule qualified sales demonstrations for our closing team.\n\nYou will play an important role in the company's growth by generating new business opportunities and helping us connect with businesses that could benefit from AI automation.\n\nThis is a performance based opportunity suited to individuals who are confident communicating with business owners, enjoy sales, and are motivated by earning based on their results.\n\n## Key Responsibilities\n\n- Make outbound cold calls to potential business clients.\n- Contact business owners, managers, and other decision makers.\n- Introduce Telephoned.pro and explain the value of AI automation.\n- Identify businesses that could benefit from automated customer communication and operational processes.\n- Qualify prospects based on their business needs and interest.\n- Handle initial objections professionally and maintain engaging conversations.\n- Schedule qualified demonstrations with interested prospects.\n- Follow up with potential clients when necessary.\n- Maintain accurate records of calls, conversations, and appointments.\n- Consistently work towards weekly appointment and performance targets.\n\n## Compensation\n\n**$2,500 commission per successfully closed client.**\n\nOur commission structure rewards performance and gives you the opportunity to earn substantial income based on the business you generate.\n\nAdditional performance bonuses may also be available for outstanding results and achieving designated targets.\n\nThere is no fixed earning ceiling. Your earnings depend on your performance and the number of clients generated through your appointments.\n\nCommission is earned when a client acquired through your appointment successfully signs and pays, subject to the company's commission agreement.\n\n## What We Are Looking For\n\n- Excellent verbal communication skills.\n- Confidence when speaking with business owners and decision makers.\n- Strong persuasion and objection handling abilities.\n- Self motivation and a results oriented mindset.\n- Ability to work independently in a remote environment.\n- Consistency and willingness to make a high volume of outbound calls.\n- Good organizational and time management skills.\n- Professional attitude and willingness to learn.\n\nPrevious sales, cold calling, telemarketing, or appointment setting experience is an advantage, but not essential.\n\nWe welcome individuals who are ambitious, coachable, competitive, and eager to develop their sales skills.\n\n## Training and Support\n\nSuccessful candidates will receive access to:\n\n- Structured onboarding and sales training.\n- Appointment setting scripts and conversation frameworks.\n- Industry specific prospecting guidance.\n- Objection handling resources.\n- Product and service training.\n- Ongoing guidance and support from the sales management team.\n- Access to internal communication and reporting channels.\n\nOur goal is to provide you with the knowledge and resources necessary to succeed.\n\n## Performance Expectations\n\nWe are looking for individuals who take this opportunity seriously and are committed to consistent activity and measurable results.\n\nAppointment Setters are expected to:\n\n- Maintain consistent daily outbound calling activity.\n- Aim for at least 5 qualified appointments per week.\n- Attend team communications and training sessions when required.\n- Follow the company's sales processes and guidelines.\n- Maintain professionalism throughout all prospect interactions.\n- Commit to building a consistent pipeline of potential clients.\n\n## Why Join Telephoned.pro?\n\n- Fully remote working opportunity.\n- Flexible working schedule.\n- Performance based earning potential.\n- High commission opportunities.\n- No geographical restrictions.\n- Opportunity to work in the rapidly growing AI automation industry.\n- Training and development opportunities.\n- Opportunity to grow alongside an ambitious and expanding company.\n\n## How to Apply\n\nInterested candidates must submit their application through our official recruitment page:\n\nhttps://telephoned.pro/careers/appointment-setter\n\n**IMPORTANT: The only way to apply for this position is through the official application link above.**\n\nWe do not accept applications through email, WhatsApp, LinkedIn messages, or any other channel.\n\nPlease complete the application form on our website to be considered for the position.\n\nWe look forward to hearing from ambitious individuals who are ready to join Telephoned.pro and grow with us.\n\n---\n\n**Your results determine your earnings. Your ambition determines how far you can go.**",
+  "budget": 50000.0,
+  "budget_min": 20000.0,
+  "currency": "EUR",
+  "posted_at": "2026-11-30T17:05:24+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "booking",
+   "automation"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "automation",
+   "score": 1,
+   "summary_ru": "Вакансия на удалённую позицию Appointment Setter в компании Telephoned.pro: холодные звонки бизнесу и назначение демо за комиссию $2 500 за клиента. Это продажи и обзвон, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Есть ли в заказе какая-либо часть разработки, например, интеграция или настройка AI-автоматизации, или речь только о продажах и обзвоне?"
+   ]
+  },
+  "found_at": "2026-11-30T17:44:23+00:00"
+ },
+ {
+  "id": "freelancer:40843482",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/administrative-support/Part-Time-Moving-House-Assistant",
+  "title": "Part-Time Moving House Assistant",
+  "description": "I need a reliable set of hands to smooth out all the admin around my upcoming house move and to make sure every stick of unwanted furniture finds a new home (and a fair price).\n\nThe biggest chunk of the job is marketing my used furniture. You will draft eye-catching listings, upload them to Facebook Marketplace and Carousell, answer buyer questions promptly, and coordinate pick-ups or deliveries so that everything leaves on schedule. If you think Gumtree or eBay could speed things up, I am open to your suggestions.\n\nAlongside sales, I want a neat, always-up-to-date moving checklist. This includes booking removalists, locking in cleaners, tracking utility switch-offs, and filing all confirmations in a shared Google Drive folder. Gentle reminders when a deadline is creeping up will save me a lot of stress.\n\nDeliverables \n• Complete set of live listings with photos, prices, and agreed pickup times \n• Daily or ad-hoc buyer message handling until each item is sold or collected \n• A shared, cloud-based moving checklist that shows task status, key dates, and attached documents \n• End-of-week summary outlining items sold, tasks completed, and anything that needs my sign-off\n\nGoogle Sheets, Docs, or Trello—use whatever keeps us both in the loop; just keep communication clear, concise, and timely.",
+  "budget": 30.0,
+  "budget_min": 15.0,
+  "currency": "SGD",
+  "posted_at": "2026-11-30T17:02:53+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "booking",
+   "automation"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "automation",
+   "score": 1,
+   "summary_ru": "Нужен помощник на неполный день для переезда: продать мебель через Facebook Marketplace и Carousell (объявления, ответы покупателям, самовывоз), а также вести чек-лист переезда с записью грузчиков и клинеров и напоминаниями. Это ручная административная и торговая работа, а не разработка. Бюджет 30 SGD.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли здесь какая-либо разработка, например простой сервис или таблица с автоматическими напоминаниями, или задача только в ручном ведении продаж и организации переезда?",
+    "Планируется ли получить от заказчика доступ к Google Drive или Trello как к готовой системе, которую нужно настроить?"
+   ]
+  },
+  "found_at": "2026-11-30T17:44:23+00:00"
+ },
+ {
+  "id": "freelancer:40843477",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/web-design/creative-writing-typing",
+  "title": "creative writing and typing -- 2",
+  "description": "I’m ready to put the name “Choudhary” on the web for the very first time. My goal is simple: build a professional-looking website or online profile that introduces who I am, the work I do, and the best ways to reach me. Because this is my first project here, I’m counting on your guidance as well as your technical skills—whether you prefer WordPress, straightforward HTML / CSS / JavaScript, or another modern stack—to make the process smooth.\n\nWhat I need from you \n• A clean, mobile-responsive site (or single-page online profile) branded around “Choudhary.” \n• Help shaping the basic sections—about, services, gallery or portfolio, and contact form. \n• Assistance with domain setup and hosting if required, so the site is live and working at the end.\n\nOnce everything looks good and the site is online, I’ll consider the project complete and release the final milestone. If you can chat and get started quickly, let’s talk and move ahead today.",
+  "budget": 1250.0,
+  "budget_min": 750.0,
+  "currency": "INR",
+  "posted_at": "2026-11-30T17:01:13+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "site_template",
+   "score": 4,
+   "summary_ru": "Клиент хочет простой адаптивный сайт-визитку или одностраничный профиль на имя «Choudhary» с разделами «О себе», услугами, галереей и контактной формой, а также помощь с доменом и хостингом. Бюджет низкий (1250 INR), а описание расплывчатое и не совпадает с заголовком.",
+   "reply": "Hi, I read your brief: you want a clean, mobile-responsive one-page profile for Choudhary with an about section, services, a gallery or portfolio, and a contact form, and you want it live on a domain by the end. I would build it as a fast single-page site in modern HTML, CSS and JavaScript (or WordPress if you want to edit content yourself later), with a working contact form and a short guide so you can update the text. For this scope, I estimate about 2–4 days once I have your content. You can see live demos here: https://grachoffprod.github.io/portfolio/\n\nDo you already have a domain and hosting, or should I help you choose and set them up? And do you have the text, photos and work samples ready for the gallery?\n\nYakov",
+   "reply_ru": "Привет, я прочитал ваше описание: вам нужен аккуратный адаптивный одностраничный профиль на имя Choudhary с разделами «О себе», услугами, галереей или портфолио и контактной формой, и к концу сайт должен работать на домене. Я бы сделал быстрый одностраничный сайт на современном HTML, CSS и JavaScript (или на WordPress, если хотите потом сами редактировать контент), с рабочей контактной формой и короткой инструкцией, как обновлять текст. Для такого объёма оцениваю около 2–4 дней, когда будет готов контент. Живые демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nУ вас уже есть домен и хостинг или помочь с выбором и настройкой? И готовы ли текст, фотографии и примеры работ для галереи?\n\nYakov",
+   "questions": [
+    "Есть ли у клиента уже домен и хостинг, или их нужно подобрать и настроить с нуля?",
+    "Готовы ли текст о себе, услуги, фотографии и примеры работ для галереи?",
+    "Нужна ли привязка контактной формы к конкретной почте или мессенджеру для получения заявок?"
+   ]
+  },
+  "found_at": "2026-11-30T17:44:23+00:00"
+ },
+ {
+  "id": "kwork:3276495",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3276495",
+  "title": "Привлечение клиентов на сайт",
+  "description": "Мы — веб-студия varmint Создаём сайты и личные кабинеты, разрабатываем CRM и AI-инструменты, автоматизируем работу с заявками и поддерживаем проекты после запуска. Ссылка на наш сайт прикреплена в профиле \nИщем специалиста, которые целенаправленно сможет искать лидов. Или специалиста, который работает с предпринимателями и может рекомендовать нас своим клиентам. За нахождение каждого клиента предусмотрена фиксированная выплата. \nЕсли вам подходит такой формат, откликнитесь здесь, на Kwork",
+  "budget": 4000.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-11-30 20:41:19",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "crm"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "crm",
+   "score": 1,
+   "summary_ru": "Веб-студия ищет исполнителя для поиска клиентов и рекомендаций своих услуг за фиксированную выплату за каждого привлечённого клиента. Это партнёрский лидогенерация, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Есть ли в этом проекте какая-либо задача по разработке или интеграции, или речь только о поиске и передаче клиентов?"
+   ]
+  },
+  "found_at": "2026-11-30T17:44:23+00:00"
+ },
+ {
+  "id": "kwork:3276509",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3276509",
+  "title": "Сделать сайт",
+  "description": "Сделать простую сайт визитку фирмы грузоперевозок, напишите кто сможет, дизайн на ваше усмотрение. \nСрок 2-3 дня \nБюджет 10 000",
+  "budget": 10000.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-11-30 19:54:11",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "landing"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "landing",
+   "score": 6,
+   "summary_ru": "Клиент ищет исполнителя для простого сайта-визитки компании грузоперевозок с дизайном на усмотрение исполнителя. Срок 2–3 дня, бюджет 10 000 ₽.",
+   "reply": "Вам нужен одностраничный сайт-визитка для компании грузоперевозок: услуги, контакты и понятная форма заявки, с дизайном, который подберу сам. Сделаю адаптивную верстку, потому что заявки на перевозки часто приходят с телефона. Работаю на современном стеке и использую ИИ-ассистенты в разработке, поэтому укладываюсь в 2–3 дня: сначала согласуем структуру и стиль, затем сделаю макет, после ваших правок выложу финальную версию. Уточните, пожалуйста: есть ли у вас логотип, фирменные цвета и тексты или их нужно подготовить? Нужны ли хостинг и домен, или они уже есть?\n\nПосмотреть примеры работ с живыми демо можно здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен одностраничный сайт-визитка для компании грузоперевозок: услуги, контакты и понятная форма заявки, с дизайном, который подберу сам. Сделаю адаптивную верстку, потому что заявки на перевозки часто приходят с телефона. Работаю на современном стеке и использую ИИ-ассистенты в разработке, поэтому укладываюсь в 2–3 дня: сначала согласуем структуру и стиль, затем сделаю макет, после ваших правок выложу финальную версию. Уточните, пожалуйста: есть ли у вас логотип, фирменные цвета и тексты или их нужно подготовить? Нужны ли хостинг и домен, или они уже есть?\n\nПосмотреть примеры работ с живыми демо можно здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Есть ли у вас логотип, фирменные цвета и тексты для сайта или их нужно подготовить?",
+    "Нужны ли хостинг и домен, или они уже есть?"
+   ]
+  },
+  "found_at": "2026-11-30T17:44:23+00:00"
+ },
+ {
   "id": "freelancer:40843453",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/web-development/Commerce-Website-Development-40843453",
@@ -14809,365 +15170,5 @@
    ]
   },
   "found_at": "2026-11-28T16:49:17+00:00"
- },
- {
-  "id": "telegram:FreelancehuntProjects/910928",
-  "source": "telegram",
-  "url": "https://t.me/FreelancehuntProjects/910928",
-  "title": "Завантаження і активація ~5500 товарів на Rozetka з готового XML-фіду",
-  "description": "Завантаження і активація ~5500 товарів на Rozetka з готового XML-фіду\n💰\n 800 UAH\n🛠\n#php\n#парсинг_данных\nПотрібно вивести товари на Rozetka. Є акаунт продавця і готовий XML-фід на ~5500 товарів. У фіді вже є назви, описи, фото, ціни й характеристики, а наявність і ціни оновлюються автоматично. Фід підключено до кабінету, але товари поки не активні.Завдання: щоб якомога більше товарів стали активними й…",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "2026-11-28T16:44:25+00:00",
-  "lang": "ru",
-  "project_type": null,
-  "direct": true,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "automation",
-   "score": 3,
-   "summary_ru": "Нужно загрузить и активировать около 5500 товаров на Rozetka из готового XML-фида, где уже есть названия, описания, фото, цены и характеристики. Бюджет низкий: 800 UAH.",
-   "reply": "Вам нужно вывести около 5500 товаров из готового XML-фида на Rozetka и добиться, чтобы максимум из них стал активным. Названия, описания, фото и цены уже есть, поэтому основная задача в поиске и устранении причин, по которым товары не проходят активацию. Я бы проверил фид на соответствие требованиям Rozetka (обязательные поля, категории, характеристики, фото), собрал список ошибок и исправил их скриптом на PHP. Скрипт также мог бы автоматически отправлять товары и вести лог по каждой позиции. Ориентировочно 2–4 дня на анализ и скрипт, затем запуск и отчёт. Оплата возможна в USDT (TRC20/TON) или другим удобным способом. Вопросы: есть ли у вас доступ к API Rozetka или загрузка идёт только через кабинет с XML? Какие ошибки сейчас показывает кабинет по непрошедшим товарам?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужно вывести около 5500 товаров из готового XML-фида на Rozetka и добиться, чтобы максимум из них стал активным. Названия, описания, фото и цены уже есть, поэтому основная задача в поиске и устранении причин, по которым товары не проходят активацию. Я бы проверил фид на соответствие требованиям Rozetka (обязательные поля, категории, характеристики, фото), собрал список ошибок и исправил их скриптом на PHP. Скрипт также мог бы автоматически отправлять товары и вести лог по каждой позиции. Ориентировочно 2–4 дня на анализ и скрипт, затем запуск и отчёт. Оплата возможна в USDT (TRC20/TON) или другим удобным способом. Вопросы: есть ли у вас доступ к API Rozetka или загрузка идёт только через кабинет с XML? Какие ошибки сейчас показывает кабинет по непрошедшим товарам?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Есть ли у вас доступ к API Rozetka или загрузка идёт только через кабинет с XML-фидом?",
-    "Какие ошибки сейчас показывает кабинет Rozetka по товарам, которые не активировались?",
-    "Нужно ли обрабатывать обновления наличия и цен после первичной загрузки или это разовая задача?"
-   ]
-  },
-  "found_at": "2026-11-28T16:49:17+00:00"
- },
- {
-  "id": "freelancer:40840282",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/flutter/Launch-Web-Portal-Apps-Stores",
-  "title": "Launch Web Portal Apps to Stores",
-  "description": "We are looking for an experienced mobile app developer to wrap our existing responsive web portal (VoIP & telecom management platform) into mobile apps for both iOS and Android, handle developer console configurations, and manage the full submission process until both apps are 100% live in the stores.\n\nPROJECT SCOPE:\n1. App Wrapper Setup:\n - Convert/wrap our responsive web app using Capacitor, Flutter, or React Native WebView shell.\n - Configure splash screen, app icons, status bar styling, safe-area insets, and proper offline/error fallback pages.\n - Ensure smooth navigation, external link handling, and file downloads (PDF/CSV/CDR reports).\n\n2. Developer Accounts & Store Setup:\n - Assist and guide us in setting up our own Apple Developer and Google Play Console accounts (all accounts will be created in our company name).\n - Prepare store listings: app descriptions, metadata, category, privacy policy URL, and store screenshots for all required screen sizes.\n\n3. Google Play 14-Day Testing Requirement:\n - Full management of the Google Play closed testing phase using Testers Community (https://www.testerscommunity.com/) or equivalent tester network.\n - Meet Google's requirement of 14 continuous days of closed testing with 20+ active testers to unlock production release access.\n\n4. Store Approvals & Review Support:\n - Submit both apps for review on the App Store and Google Play Store.\n - Handle any reviewer feedback, technical queries, or revision requests (especially Apple Guideline 4.2 compliance) until full public approval.\n\nPAYMENT TERMS & MILESTONE CONDITION:\n- 100% Milestone-based.\n- Milestone will ONLY be released after BOTH apps are officially approved and publicly live on Google Play and Apple App Store.\n- Please do not bid if you cannot commit to supporting the review process until final publication.\n\nREQUIRED SKILLS:\n- Mobile App Development (iOS & Android)\n- Capacitor / Flutter / React Native\n- App Store & Google Play Console Submission & Review Management\n- Experience with Google Play 14-day closed testing cycles",
-  "budget": 250.0,
-  "budget_min": 30.0,
-  "currency": "USD",
-  "posted_at": "2026-11-28T15:50:52+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "saas"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "saas",
-   "score": 4,
-   "summary_ru": "Нужно обернуть существующий адаптивный веб-портал для VoIP и телеком-управления в мобильные приложения для iOS и Android, настроить аккаунты разработчика и провести приложения через ревью до публикации в сторах, включая 14-дневное закрытое тестирование в Google Play. Оплата только по milestone после публикации обоих приложений, бюджет 250 USD.",
-   "reply": "You need your existing responsive VoIP and telecom portal packaged as iOS and Android apps, with store accounts, listings, and review handling covered until both are live. I would wrap it with Capacitor so the web codebase stays shared, and handle the splash screen, icons, safe-area insets, offline fallback, and file downloads for the PDF, CSV, and CDR reports. Store listings and submissions can run in parallel with the 14-day closed test, so I estimate about 3–4 weeks overall, with the test window as the main constraint. The usual risk is Apple Guideline 4.2, so the app needs to offer enough native functionality beyond a website wrapper. Portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nTwo questions: do you already have 20+ testers lined up, or should that be sourced through Testers Community within the budget? Does the login and billing flow happen fully on the web, since Apple may review that closely?\n\nYakov",
-   "reply_ru": "Вам нужно упаковать существующий адаптивный портал для VoIP и телеком-управления в приложения для iOS и Android, а также взять на себя аккаунты разработчика, карточки в сторах и работу с ревью до публикации обоих приложений. Я бы использовал Capacitor, чтобы сохранить общую кодовую базу с веб-версией, и занялся бы сплэш-экраном, иконками, safe-area, офлайн-страницей ошибок и скачиванием отчётов PDF, CSV и CDR. Подготовку карточек и отправку на ревью можно вести параллельно с 14-дневным закрытым тестированием, поэтому ориентировочный срок — 3–4 недели, и главное ограничение здесь — окно тестирования. Основной риск — Apple Guideline 4.2, поэтому приложению нужна нативная функциональность, а не только обёртка сайта. Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nДва вопроса: уже есть 20+ тестировщиков, или их нужно подобрать через Testers Community в рамках бюджета? Проходят ли логин и оплата полностью в вебе, ведь Apple может пристально это проверять?\n\nYakov",
-   "questions": [
-    "Есть ли у вас уже 20+ тестировщиков для закрытого тестирования в Google Play, или их нужно подобрать через Testers Community в рамках бюджета?",
-    "Проходят ли логин и оплата полностью в вебе? Apple может тщательно проверять такие приложения на соответствие 4.2."
-   ]
-  },
-  "found_at": "2026-11-28T15:52:47+00:00"
- },
- {
-  "id": "freelancer:40840283",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/ai-automation/Social-Content-Drafting-Agent",
-  "title": "AI Social Content Drafting Agent",
-  "description": "I want to automate the “blank-page” stage of posting on both Instagram and Facebook while still keeping full control over what finally goes live. The goal is an AI-powered agent that studies the style, voice, and performance history of my existing posts, pulls fresh photos and videos from my Facebook and Instagram libraries, a shared Google Drive, and my website, then assembles complete post drafts—image or video asset, caption, and hashtags—for my review.\n\nScope of work \n• Connect to Meta Graph API, Google Drive API, and my site’s media endpoint so the agent can continually harvest new assets. \n• Analyse past captions, hashtags, and engagement metrics to learn my brand voice. \n• Generate ready-to-publish drafts but stop short of scheduling or publishing; everything must remain in Drafts for my manual approval. \n• Output drafts in a review-friendly format (Meta’s Creator Studio, a Notion database, or Google Sheet—open to suggestions). \n• Provide clean, well-commented code, a brief setup guide, and a quick Loom walkthrough so I can rerun the agent on demand without touching the code.\n\nAcceptance criteria \n1. Each run gathers the latest media from all three sources. \n2. At least five unique draft posts per platform are produced, each with caption (≤2,000 characters) and relevant hashtags (≤30). \n3. No content is published or scheduled automatically; drafts only. \n4. Documentation lets me redeploy the agent on a standard VPS or locally in under 30 minutes.\n\nIf you’ve built similar social-media automations with Python, LangChain, OpenAI, or comparable tools, outline your proposed stack and any prior results when you reply.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-11-28T15:49:22+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "automation",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "automation",
-   "score": 6,
-   "summary_ru": "Клиент хочет AI-агента, который собирает свежие фото и видео из Instagram, Facebook, Google Drive и сайта, изучает стиль его прошлых постов и формирует черновики (медиа, подпись, хэштеги) для ручной проверки без автопубликации. Бюджет 750 USD, объём работ заметный из-за интеграции с Meta API.",
-   "reply": "You want an agent that pulls fresh photos and videos from Instagram, Facebook, Google Drive and your site, learns your voice from past captions and engagement, and leaves complete drafts (asset, caption, hashtags) in a review queue, with nothing published automatically. I'd build it in Python: Meta Graph API and Google Drive API for harvesting, an OpenAI model with few-shot examples from your best-performing posts for captions and hashtags, and Notion or Google Sheets as the review board. Each run is a single command driven by a config file, so you can rerun it without touching code. Estimated timeline: about 2 weeks for the core agent, plus a day for the setup guide and recorded walkthrough. Two things to confirm: do you already have a Meta app with access to Instagram and Page insights, and which review board do you prefer? Portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен агент, который забирает свежие фото и видео из Instagram, Facebook, Google Drive и с вашего сайта, изучает ваш стиль по прошлым подписям и показателям вовлечённости и формирует готовые черновики (медиа, подпись, хэштеги) в очереди на проверку, без автоматической публикации. Я бы сделал его на Python: Meta Graph API и Google Drive API для сбора материалов, модель OpenAI с примерами ваших самых успешных постов для подписей и хэштегов, а в качестве доски для проверки Notion или Google Sheets. Каждый запуск выполняется одной командой с конфигурационным файлом, так что перезапускать агента можно без работы с кодом. Ориентировочный срок: около 2 недель на основной агент и ещё день на инструкцию по развёртыванию и записанный видеообзор. Нужно уточнить два момента: есть ли у вас уже приложение Meta с доступом к статистике Instagram и Страницы Facebook и какая доска для проверки вам удобнее? Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Есть ли у вас уже приложение в Meta for Developers с доступом к статистике Instagram и Страницы Facebook, или его нужно будет создавать и проходить проверку?",
-    "Какой инструмент для проверки черновиков вам удобнее: Notion, Google Sheets или Creator Studio?"
-   ]
-  },
-  "found_at": "2026-11-28T15:52:47+00:00"
- },
- {
-  "id": "freelancer:40840266",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/android/HRMS-Location-Tracking-Enhancements",
-  "title": "HRMS Location Tracking Enhancements",
-  "description": "I already have an HRMS with a PHP web dashboard and its companion Android APK; both are stable but need stronger, more configurable location-tracking features. Here’s what I’m aiming for:\n\nLive Map \n• I want to display employees’ live positions on a map inside the dashboard, but only for the teams or departments I pick from an admin drop-down. Any group I leave unchecked must stay invisible.\n\nAutomatic Tracking Logic \n• As soon as an employee in a selected team taps “Check In,” the Android app should start pinging GPS at regular intervals (we can agree on the exact interval during development) and stop automatically when the same user checks out. No tracking should run in the background for anyone who is not checked in.\n\nHistory & Routes \n• Every captured point needs to be stored so I can pull a complete route for a given date range and play it back on the map. I still need the quick snapshot of where the user was at Check In and Check Out.\n\nDashboard Changes \n• Add filter controls for department/team selection, a toggle for live view, and a date picker to review past routes. \n• Make sure data seen on the map syncs cleanly with whatever is stored for reports.\n\nAPK Changes \n• Use the newest stable location API that balances accuracy with battery use. \n• Respect Android runtime permissions and fail gracefully if the user revokes them while still checked in.\n\nData Flow \nThe app is already authenticated through our current REST endpoints; you just need to extend them for the new GPS payloads, then read those on the PHP side for display and reporting.\n\nDeliverables \n1. Updated Android source (Studio project) and compiled APK \n2. Modified PHP modules/views and any SQL updates \n3. Brief setup notes so I can deploy on staging and production\n\nI can spin up staging servers and share existing code as soon as we agree on an approach, so let me know any clarifying questions and your estimated turnaround.",
-  "budget": 1500.0,
-  "budget_min": 600.0,
-  "currency": "INR",
-  "posted_at": "2026-11-28T15:48:16+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 3,
-   "summary_ru": "Доработка существующей HRMS: живая карта сотрудников по выбранным командам, автоматический GPS-трекинг между Check In и Check Out в Android-приложении, хранение маршрутов и их воспроизведение за выбранный период в PHP-дашборде. Бюджет низкий для объёма работ.",
-   "reply": "You need three things added to your working HRMS: a live map filtered by the teams an admin selects, GPS pings that run only between Check In and Check Out, and stored route history that can be played back for a date range. I'd start with the REST payload extension and the SQL schema for location points, then build the PHP map view with the team filter and date picker, and finally the Android side using the fused location provider, with graceful handling if permissions are revoked mid-shift. Given the scope, I'd split it into two phases: backend and dashboard first, then the APK. You can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nWhich features are must-haves for the first phase, given the budget? And do you have a preferred map provider, such as Google Maps or OpenStreetMap?\n\nYakov",
-   "reply_ru": "Нужно добавить три вещи в вашу работающую HRMS: живую карту сотрудников с фильтром по командам, которые выбирает администратор, GPS-пинги только между Check In и Check Out и сохранение истории маршрутов с воспроизведением за выбранный период. Я бы начал с расширения REST-payload и SQL-схемы для точек местоположения, затем сделал бы PHP-представление карты с фильтром по командам и выбором даты, а в конце Android-часть с использованием fused location provider и корректной обработкой отзыва разрешений во время смены. Учитывая объём, я бы разбил работу на два этапа: сначала бэкенд и дашборд, затем APK. Демо живых примеров можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nКакие функции обязательны для первого этапа с учётом бюджета? И есть ли у вас предпочтительный провайдер карт, например Google Maps или OpenStreetMap?\n\nYakov",
-   "questions": [
-    "Какие функции обязательны для первого этапа с учётом бюджета?",
-    "Есть ли предпочтительный провайдер карт, например Google Maps или OpenStreetMap?"
-   ]
-  },
-  "found_at": "2026-11-28T15:52:47+00:00"
- },
- {
-  "id": "freelancer:40840261",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/web-development/Multi-Product-Commerce-Site-Build",
-  "title": "Multi-Product E-Commerce Site Build",
-  "description": "I’m ready to launch an online store that can comfortably house a large catalogue of physical products. Shoppers must be able to browse intuitive categories, use a fast predictive search, filter results, and land on clean product pages that clearly show price, variants, shipping options, and—crucially—live stock levels. When an item reaches zero inventory the system must automatically prevent further sales and display an “out of stock” notice.\n\nAt checkout, customers should have the choice to pay by credit or debit card or complete a direct bank transfer. Please set these gateways up end-to-end, including test transactions, currency settings, order confirmation emails, and refund flows.\n\nOn the back end I need an admin dashboard where I can:\n• Add or bulk-upload products, assign them to multiple categories, and manage images and descriptions. \n• Track inventory in real time and receive low-stock alerts. \n• View, filter, and export order data.\n\nThe storefront has to be fully responsive, loading quickly on mobile and desktop, and optimised for search engines out of the box (meta tags, clean URLs, and an XML sitemap). I’m open to whichever modern platform or framework you believe best meets these needs—whether that’s Shopify, WooCommerce, Magento, or another proven solution—as long as it keeps future scaling and maintenance straightforward.\n\nDeliverable: a production-ready e-commerce website deployed on my chosen hosting, complete with sample data so I can verify every workflow from product search through to payment and confirmation emails.",
-  "budget": 1250.0,
-  "budget_min": 750.0,
-  "currency": "INR",
-  "posted_at": "2026-11-28T15:27:58+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "shop",
-   "score": 3,
-   "summary_ru": "Заказчик хочет запустить интернет-магазин с большим каталогом физических товаров: категории, предиктивный поиск, фильтры, страницы товаров с вариантами и остатками, блокировкой продажи при нулевом складе, адаптивный дизайн, SEO и админ-панель с массовой загрузкой товаров, уведомлениями о низком остатке и выгрузкой заказов. Бюджет 1250 INR явно не соответствует объему работ.",
-   "reply": "You need a multi-category online store with predictive search, filters, product pages that show variants and live stock, automatic sales blocking at zero inventory, and an admin panel for bulk product uploads, low-stock alerts and order exports, plus responsive design and SEO basics. I'd build it on a modern stack and use AI-assisted development to move quickly. I would start with the catalog, stock logic and admin panel, since they form the core of the store, then add search, SEO and order emails, and deliver a working version with sample data for you to test every workflow. A realistic timeline for the full scope is about 3–4 weeks. You can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nDoes the 1250 INR budget cover the full scope or only a first phase? Roughly how many products do you expect at launch?",
-   "reply_ru": "Вам нужен многокатегорийный интернет-магазин с предиктивным поиском, фильтрами, страницами товаров с вариантами и актуальными остатками, автоматической блокировкой продаж при нулевом складе, а также админ-панелью для массовой загрузки товаров, уведомлений о низком остатке и выгрузки заказов, плюс адаптивный дизайн и базовое SEO. Я бы построил проект на современном стеке и использовал разработку с ИИ-ассистентами, чтобы двигаться быстро. Сначала сделал бы каталог, логику остатков и админ-панель, так как это основа магазина, затем добавил бы поиск, SEO и письма о заказах, и передал бы рабочую версию с тестовыми данными, чтобы вы могли проверить все сценарии. Реалистичный срок для полного объема — около 3–4 недель. Живые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nПокрывает ли бюджет 1250 INR полный объем или только первый этап? Примерно сколько товаров вы ожидаете к запуску?",
-   "questions": [
-    "Бюджет 1250 INR покрывает весь описанный объем работ или только первый этап?",
-    "Примерно сколько товаров планируется загрузить к запуску?"
-   ]
-  },
-  "found_at": "2026-11-28T15:52:47+00:00"
- },
- {
-  "id": "freelancer:40840260",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/mechanical-engineering/Motorized-Pet-Product-Furniture-Grade",
-  "title": "Motorized Pet Product in a Furniture-Grade Cabinet",
-  "description": "An independent inventor is developing a patent-pending furniture-grade, semi-automated pet care cabinet. It has a moving mechanism that works by motor or by hand, closed waste handling and built-in storage.\nWe need an experienced mechanical designer to turn our concept into an alpha prototype that we can build. We give you the functions, the main sizes and a few fixed rules. You choose the mechanisms and the detailed design. A beta package (near-production materials and production drawings) is quoted now and contracted only after the alpha passes its tests.\nWe build the prototypes and develop the electronics and firmware ourselves. You design the mechanics and the cabinet, select the motors and actuators, and leave space and mounts for the electronics.\nFull details are shared after you sign an NDA and an IP assignment agreement.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-11-28T15:26:35+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "mvp"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "mvp",
-   "score": 1,
-   "summary_ru": "Заказчик ищет механического конструктора для разработки полуавтоматического шкафа-мебели для ухода за питомцами с мотором или ручным приводом и альфа-прототипа. Это инженерная конструкторская работа (механика, CAD, мебельный корпус), а не разработка ПО, поэтому она не соответствует услугам Yakov.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Есть ли в проекте программная часть, которую нужно разработать (например, веб-панель или приложение для управления шкафом)?",
-    "Нужен ли только механический дизайн и прототип, или заказчик ожидает также интеграцию электроники через API или программное управление?"
-   ]
-  },
-  "found_at": "2026-11-28T15:52:47+00:00"
- },
- {
-  "id": "freelancer:40840250",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/full-stack-development/Responsive-Web-App-Build",
-  "title": "Responsive Web & App Build -- 2",
-  "description": "I need one seasoned professional or a tightly-knit team that can take my idea from sketches to a live, production-ready experience on the web as well as on Android and iOS. This is a full-stack engagement: you will shape the UI/UX, craft the frontend, wire up the backend, and publish the finished apps to their respective stores while deploying the website on my chosen hosting.\n\nI am expecting a single, consistent look and feel across all platforms, smooth performance, and clean, maintainable code. You should be comfortable working with modern stacks (React, Vue, Flutter, React Native, Swift, Kotlin, Node, Django—whichever you can justify) and able to advise me on the best architecture for scalability and security.\n\nDeliverables I will review:\n\n• Interactive UI/UX prototypes for web, Android, and iOS \n• Fully responsive website connected to its backend/API \n• Android and iOS apps built from the same design language \n• Source code and documentation ready for hand-off and future updates \n• Assistance through testing, deployment, and first release\n\nIf you thrive on owning a project end-to-end, let’s talk timelines, milestones, and any clarifications you need before we start.",
-  "budget": 25.0,
-  "budget_min": 15.0,
-  "currency": "USD",
-  "posted_at": "2026-11-28T15:16:54+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "api_integration",
-   "mvp"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "mvp",
-   "score": 2,
-   "summary_ru": "Клиент ищет команду для полного цикла разработки: UI/UX-прототипы, адаптивный сайт с бэкендом и API, Android- и iOS-приложения с единым дизайном и публикацией в сторах. Бюджет 25 USD явно не соответствует такому объёму работ.",
-   "reply": "You want one design language across a responsive website and Android/iOS apps, taken from sketches through store release. I'd start by turning your sketches into a clickable prototype and a shared set of UI components, then build the responsive web frontend and its API backend on a modern stack so the mobile versions can reuse the same logic and design. Store submission and native-specific work would be scoped separately once we agree on the mobile approach. For a first milestone covering the prototype and the web version, I'd estimate about 2–3 weeks. Could you share your sketches or a feature list for the first release? And would you prefer native apps for each store or a cross-platform app?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вы хотите единый дизайн для адаптивного сайта и приложений под Android и iOS, от наброски до публикации в сторах. Я бы начал с превращения ваших эскизов в кликабельный прототип и общего набора UI-компонентов, затем сделал бы адаптивный фронтенд и бэкенд с API на современном стеке, чтобы мобильные версии могли переиспользовать логику и дизайн. Публикация в сторах и платформенно-специфичные доработки оценивались бы отдельно, после того как мы выберем подход к мобильным приложениям. Для первого этапа, включающего прототип и веб-версию, я оцениваю срок примерно в 2–3 недели. Не могли бы вы прислать эскизы или список функций для первого релиза? И какой вариант вам ближе: нативные приложения для каждого стора или кроссплатформенное приложение?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Есть ли у вас эскизы или список функций для первого релиза?",
-    "Бюджет 25 USD — это на первый этап (прототип и веб-версия) или на весь объём работ?",
-    "Вам нужны нативные приложения под каждый стор или подойдёт кроссплатформенное решение?"
-   ]
-  },
-  "found_at": "2026-11-28T15:52:47+00:00"
- },
- {
-  "id": "freelancer:40840233",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/shopify-development/Premium-Shopify-Experience",
-  "title": "Premium Shopify UX/UI Experience",
-  "description": "Project Overview\n\nWe are a UK-based startup developing a new premium consumer brand and are looking for an experienced UX/UI designer and Shopify developer to design and build our e-commerce website.\n\nOur objective is to create a sophisticated, modern, mobile-first website with the visual quality and user experience associated with leading luxury and premium consumer brands.\n\nWe are particularly inspired by the design principles of Apple, Rolex, Bang & Olufsen and RIMOWA.\n\nWe are not looking for a generic Shopify template or a standard e-commerce website.\n\nWe want a distinctive digital experience combining premium branding, elegant product presentation, editorial storytelling and seamless online shopping.\n\nPlease note: Due to the confidential nature of our business, further details about the company, products and specialist website functionality will only be shared with shortlisted applicants following the signing of a Non-Disclosure Agreement (NDA).\n\nWebsite Requirements\n\nThe website will require approximately 25–35 pages/screens, many of which will share reusable templates and components.\n\nThe project will include:\n\n* Premium homepage with cinematic imagery and video.\n* E-commerce product and collection pages.\n* Custom product landing pages.\n* Customer registration and login.\n* Customer account dashboard.\n* Shopping basket and secure checkout.\n* Educational and editorial content sections.\n* Interactive charts and data visualisation.\n* Custom product-related functionality.\n* Contact and customer support pages.\n* Standard legal and policy pages.\n* Newsletter/email capture.\n\nCertain proprietary features will be discussed following NDA execution.\n\nDesign Expectations\n\nWe require a high standard of modern UX/UI design, including:\n\n* Mobile-first design.\n* Minimalist, luxury-inspired visual identity.\n* Excellent typography and spacing.\n* High-quality product presentation.\n* Subtle animations and micro-interactions.\n* Scroll-based storytelling where appropriate.\n* Intuitive navigation.\n* Fast, responsive interfaces.\n* Accessibility best practices.\n* Consistent design systems and reusable components.\n\nThe website should feel premium, refined and contemporary without unnecessary visual clutter.\n\nSEO & AI Search\n\nThe website must be structured for strong technical SEO and AI search discoverability.\n\nRequirements include:\n\n* SEO-friendly site architecture.\n* Semantic HTML and logical heading structure.\n* Structured data/schema markup.\n* Internal linking and breadcrumbs.\n* Mobile performance optimisation.\n* Core Web Vitals considerations.\n* Search-engine-accessible content.\n* Editorial pages designed for long-form educational content.\n\nPreferred Technology\n\nOur preferred platform is Shopify.\n\nWe are open to technical recommendations, but the final website must be easy for our team to manage and update.\n\nDeliverables\n\nWe require:\n\n1. Sitemap review and UX planning.\n2. Wireframes.\n3. High-fidelity Figma designs.\n4. Mobile and desktop responsive designs.\n5. Complete design system.\n6. Fully developed e-commerce website.\n7. Payment and checkout integration.\n8. Technical SEO implementation.\n9. Website testing and optimisation.\n10. Launch assistance.\n11. Full source-file and project handover.\n12. Post-launch bug-fix support.\n\nBudget\n\nWe are an early-stage startup with a carefully managed budget.\n\nOur indicative budget is £4,000–£6,000, depending on experience, quality of work and the agreed scope.\n\nWe prefer fixed-price proposals with milestone payments.\n\nAdvanced custom functionality can be quoted separately once the complete project brief has been shared.\n\nQuestions for Applicants\n\nPlease answer the following:\n\n1. Can you provide three examples of premium e-commerce websites you have personally designed and developed?\n2. Do you handle both UX/UI design and Shopify development yourself?\n3. Can you provide examples of mobile-first designs created in Figma?\n4. Have you developed custom Shopify functionality beyond standard themes and plugins?\n5. What is your approach to website performance, technical SEO and AI search readiness?\n6. What is your estimated price for a premium website of approximately 25–35 pages/screens using reusable templates?\n7. What is your estimated completion timeline?\n8. How many design revisions are included?\n9. Will we receive full ownership of the completed designs, source files and custom code?\n10. Are you willing to sign a mutual NDA before receiving the full project brief?\n\nPlease start your application with the words “Premium Digital Experience” to confirm you have read the requirements.\n\nWe are looking for a reliable, detail-oriented freelancer with excellent design standards who may also be interested in supporting the brand as it grows.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-11-28T15:05:40+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "landing",
-   "shop",
-   "api_integration"
-  ],
-  "analysis": null,
-  "found_at": "2026-11-28T15:52:47+00:00"
- },
- {
-  "id": "freelancer:40840227",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/product-research/Shopify-Product-Research-Listing",
-  "title": "Shopify Product Research & Listing",
-  "description": "I need a detail-oriented Shopify specialist to populate my store with new products right away. The catalogue is still blank, so every item will require full research before it can be published. That means locating reliable information online, distilling it into clear benefits-focused copy, sourcing or creating high-quality images, and then entering everything directly into the Shopify admin so each listing goes live error-free.\n\nSpeed is crucial—I’d like to see the first batch live as soon as possible—yet accuracy, engaging language, and an eye for conversion must never slip. You should feel comfortable handling product titles, long and short descriptions, key features, pricing, variant options, and basic on-page SEO fields. If you already use tools such as Google Lens, Canva, or Photoshop to refine photos, even better; the goal is for every listing to look cohesive and professional the moment it hits the storefront.\n\nDeliverables:\n• A mutually agreed number of fully researched and published product listings\n• Compelling, original copy for each item (no copy-paste)\n• High-resolution images correctly sized and optimised\n• Correct pricing, SKU, inventory, and variant data\n• Meta titles and descriptions filled for basic SEO\n• A brief hand-over note summarising the work completed and any next steps\n\nI’m ready to give fast feedback and approvals so we can keep momentum. Let me know how quickly you can begin and how many polished listings you can realistically deliver in the first 24–48 hours.",
-  "budget": 37500.0,
-  "budget_min": 12500.0,
-  "currency": "INR",
-  "posted_at": "2026-11-28T14:56:18+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 2,
-   "summary_ru": "Клиент ищет специалиста по Shopify, который исследует товары, напишет описания, подберёт или подготовит изображения и заполнит карточки товаров в пустом магазине. Это наполнение контентом и ручной ввод данных, а не разработка, поэтому проект не подходит под услуги.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли какая-либо техническая доработка магазина Shopify (тема, приложения, интеграции), или задача только в наполнении каталога?",
-    "Есть ли у вас готовый список товаров и поставщик, или исследование ассортимента входит в объём работ?"
-   ]
-  },
-  "found_at": "2026-11-28T15:52:47+00:00"
- },
- {
-  "id": "freelancer:40840218",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/php/Commerce-Website-for-Physical-Goods-40840218",
-  "title": "E-Commerce Website for Physical Goods",
-  "description": "I need a full-featured e-commerce site that lets me sell products online—specifically physical products that need shipping. The store must present each item clearly, guide customers through a secure checkout, and give me a simple back-end to add or edit products, track stock, and process orders.\n\nKey things I expect:\n• Clean, mobile-responsive design that matches my brand \n• Product pages with multiple photos, descriptions, and variant options \n• Integrated payment gateways (Stripe, PayPal, plus any other mainstream option you recommend) \n• Shipping setup for real-time rates and label generation so I can fulfil orders quickly \n• Order dashboard that shows status at a glance and emails customers automatically when their package ships \n• Basic on-page SEO and Google Analytics connected before launch \n• Clear hand-off: short video or guide walking me through day-to-day tasks (adding products, printing labels, refunds)\n\nYou can build on a platform you know best—Shopify, WooCommerce, or another that fits these needs—as long as it supports easy growth and minimal monthly overhead.\n\nI’m ready to move forward as soon as I see a concise plan, timeline, and examples of similar stores you’ve launched.",
-  "budget": 25.0,
-  "budget_min": 15.0,
-  "currency": "USD",
-  "posted_at": "2026-11-28T14:45:32+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "shop",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "shop",
-   "score": 3,
-   "summary_ru": "Заказчик хочет интернет-магазин физических товаров с вариантами, галереями фото, админкой для товаров, остатков и заказов, расчётом доставки в реальном времени, печатью этикеток и автоматическими письмами об отправке. Бюджет 25 USD явно не покрывает такой объём.",
-   "reply": "You need a store for physical goods with variants, multi-photo product pages, a back-office for stock and orders, live shipping rates with label printing, and automatic shipping emails. I'd build the core on a ready platform like Shopify or WooCommerce rather than from scratch, which keeps monthly costs low and launch fast, then add the shipping integration and order-status automation as custom code. The full scope is well beyond a $25 budget, so I'd suggest starting with a core store (catalog, variants, checkout, Google Analytics) and adding shipping and email automation in a second phase. The core store would take about 1–2 weeks. Which carriers do you ship with, and roughly how many products and variants do you expect at launch?\n\nSee live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен магазин физических товаров с вариантами, страницами товаров с несколькими фото, админкой для управления остатками и заказами, расчётом доставки в реальном времени с печатью этикеток и автоматическими письмами об отправке. Я бы сделал основу на готовой платформе вроде Shopify или WooCommerce, а не с нуля: так ниже ежемесячные расходы и быстрее запуск. Интеграцию доставки и автоматизацию статусов заказов добавил бы как кастомный код. Полный объём заметно выходит за бюджет 25 USD, поэтому предлагаю начать с базового магазина (каталог, варианты, оформление заказа, Google Analytics), а доставку и письма добавить вторым этапом. Базовый магазин займёт примерно 1–2 недели. Какими службами доставки вы пользуетесь и сколько товаров и вариантов ожидаете к запуску?\n\nЖивые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какими службами доставки вы пользуетесь и нужна ли печать этикеток именно для них?",
-    "Сколько товаров и вариантов ожидаете к запуску?"
-   ]
-  },
-  "found_at": "2026-11-28T14:56:00+00:00"
- },
- {
-  "id": "freelancer:40840207",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/customer-service/Admin-Pesanan-Pelanggan",
-  "title": "Admin Pesanan & Pelanggan",
-  "description": "Saya membutuhkan bantuan jarak jauh untuk menangani alur pesanan dan informasi pelanggan toko online saya. Fokus utamanya:\n\n• Memeriksa pesanan yang masuk di dashboard, memastikan detail alamat, metode pembayaran, dan stok sudah tepat. \n• Memperbarui status pengiriman, mengunggah nomor resi, serta mencatat setiap perubahan di spreadsheet Google Sheets agar data selalu rapi dan mudah ditelusuri. \n• Menanggapi pertanyaan sederhana pelanggan melalui email atau chat (template jawaban sudah tersedia), lalu meneruskan kasus kompleks kepada saya jika diperlukan. \n• Menyusun laporan mingguan singkat tentang jumlah pesanan, pengembalian, dan isu pelanggan untuk membantu saya mengambil keputusan stok.\n\nSaya mencari seseorang yang teliti, nyaman bekerja dari rumah, dan terbiasa dengan input data ataupun layanan pelanggan dasar. Familiaritas dengan Google Workspace, e-commerce dashboard (mis. Shopify, WooCommerce, atau marketplace lokal), dan komunikasi tertulis yang jelas dalam Bahasa Indonesia merupakan nilai tambah.\n\nBerikan gambaran singkat pengalaman serupa yang pernah Anda pegang, perkiraan jam kerja harian yang tersedia, serta perangkat atau koneksi internet yang Anda gunakan. Saya akan memilih kandidat yang bisa mulai segera dan berkomitmen setidaknya satu bulan dengan peluang diperpanjang.",
-  "budget": 25.0,
-  "budget_min": 15.0,
-  "currency": "USD",
-  "posted_at": "2026-11-28T14:37:08+00:00",
-  "lang": "id",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "shop",
-   "automation"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 2,
-   "summary_ru": "Заказчик ищет удалённого помощника-администратора для интернет-магазина: проверка заказов и адресов, обновление статусов и трек-номеров, ответы клиентам по шаблонам и еженедельные отчёты в Google Sheets. Это операционная работа, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли вам разработка, например автоматическая выгрузка заказов из вашей платформы в Google Sheets или интеграция с мессенджером для ответов клиентам?",
-    "На какой платформе работает магазин (Shopify, WooCommerce или местный маркетплейс) и есть ли к ней API?"
-   ]
-  },
-  "found_at": "2026-11-28T14:56:00+00:00"
- },
- {
-  "id": "freelancer:40840202",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/android-app-development/Premium-Railway-Information-Android-App",
-  "title": "Premium Railway Information Android App",
-  "description": "ANDROID APP DEVELOPMENT PROJECT\n\nComplete Railway Information Application – UI/UX, Development & Google Play Store Publishing\n\nProject Type: Railway Information Android Application\nPlatform: Android\nMaximum Fixed Budget: ₹10,000 INR\nDevelopment Technology: Kotlin + Jetpack Compose\nClient: Private Client\nApp Name & Company Name: Confidential\n\n---\n\n1. PROJECT OVERVIEW\n\nWe are looking for an experienced Android Developer to develop a complete, modern, premium and professional Railway Information Android Application from scratch.\n\nThe application will provide Indian railway passengers with useful railway information through 11 different tools.\n\nOur priority is to build a fast, lightweight, reliable and extremely easy-to-use application with world-class UI/UX.\n\nThe application must be developed as a native Android application, not a website wrapped inside an Android WebView.\n\n2. UI/UX DESIGN – HIGHEST PRIORITY\n\nWe want a premium, modern and professional design.\n\nDesign Theme:\n\n- Navy Blue & White.\n- Modern and elegant interface.\n- Original and unique UI/UX.\n- Beautiful typography and icons.\n- Premium cards and buttons.\n- Smooth animations and transitions.\n- Proper spacing and visual hierarchy.\n- Light Mode and Dark Mode.\n- English and Hindi language support.\n\nDo not use ordinary templates or outdated designs.\n\nDesign Approval Process\n\nBefore starting complete development:\n\n1. Create and show the Home Screen UI.\n2. Wait for client approval.\n3. Show all 11 railway tool screens.\n4. Show More Menu, Profile and Settings.\n5. Complete the design approval.\n6. Start full development after approval.\n\nThe client must be able to review and approve each major screen.\n\n3. REQUIRED 11 RAILWAY TOOLS\n\nIntegrate the following existing RapidAPI endpoints:\n\n1. Station Search – SearchStation\n2. Train Search – SearchTrain\n3. Trains Between Stations – TrainsBetweenStations V3\n4. Live Train Status – Get Train Live Status\n5. Train Schedule – Get Train Schedule\n6. PNR Status – Get PNR Status V3\n7. Seat Availability – CheckSeatAvailability V2\n8. Train Classes – GetTrainClasses\n9. Fare Enquiry – Get Fare\n10. Trains By Station – Get Trains By Station\n11. Live Station – Get Live Station\n\nOnly these 11 approved tools should be included.\n\nDo not create duplicate or unnecessary railway tools.\n\nUse real API responses. No mock APIs, fake results or hardcoded railway information.\n\n4. COMPLETE UI SCREENS\n\nA. App Opening\n\n- Splash Screen\n- Onboarding\n- Language Selection\n- Home Screen\n\nB. Home Screen\n\n- Railway Information Search\n- Google Sign-In button\n- All 11 Railway Tools\n- Recent Searches\n- Saved Trains\n- Train Alerts\n- Advertisement placement\n- Bottom Navigation\n\nC. Railway Tool Screens\n\nEvery tool must have:\n\n- Input Screen\n- Loading State\n- Results Screen\n- Error State\n- Empty State where applicable\n\nD. More Menu\n\n- My Profile\n- Saved Trains\n- Train Alerts\n- Language Settings\n- Theme Settings\n- Notification Settings\n- About Application\n- Privacy Policy\n- Terms & Conditions\n- Help & Support\n- Contact Us\n- Delete Account\n- App Version\n\nE. Bottom Navigation\n\n- Home\n- Search\n- Alerts\n- Saved\n- More\n\n5. GOOGLE SIGN-IN & ACCOUNT\n\n- Google Sign-Up.\n- Google Login.\n- Firebase Authentication.\n- No mandatory login popup when opening the app.\n- Home Screen should open directly.\n- Google Sign-In option available on Home Screen.\n- Account Management.\n- Delete Account functionality.\n\nGuest access should be available for ordinary railway information features.\n\n6. GOOGLE ADMOB INTEGRATION\n\nGoogle AdMob is an important part of the business model.\n\nRequired:\n\n- Banner Ads.\n- Native Ads.\n- Other suitable permitted ad formats.\n- Responsive ad placements.\n- Proper spacing around advertisements.\n- No accidental-click placements.\n- No interruption during important railway tasks.\n\nThe goal is to maximize sustainable advertising revenue while maintaining an excellent user experience.\n\n7. BACKEND & API SECURITY\n\n- Secure backend API integration.\n- API keys must remain on the server.\n- Proper caching.\n- Error handling.\n- Loading indicators.\n- Retry functionality.\n- Proper API response handling.\n- No exposed secrets in the Android application.\n\n8. ANDROID TECHNICAL REQUIREMENTS\n\n- Android Studio.\n- Kotlin.\n- Jetpack Compose.\n- MVVM Architecture.\n- Responsive layouts.\n- Modern Android navigation.\n- Smooth performance.\n- Proper Android permissions.\n- Different Android screen-size testing.\n- Crash and bug fixing.\n\n9. GOOGLE PLAY STORE PUBLISHING\n\nDeveloper must assist with:\n\n- Complete Android Studio Project.\n- Full Source Code.\n- App Icon.\n- Play Store Screenshots.\n- Privacy Policy.\n- Terms & Conditions.\n- Data Safety information.\n- Signed Release AAB.\n- Android Testing.\n- Play Console Submission Assistance.\n- Fixing issues identified during review within the agreed scope.\n\nFinal publishing is subject to Google Play approval and applicable testing requirements.\n\n10. LEGAL & COMPLIANCE\n\nThis is an independent railway information application.\n\n- Do not use Indian Railways or IRCTC official logos.\n- Do not claim government affiliation.\n- Do not copy another application's branding or proprietary design.\n- Use only legally permitted API data.\n- Verify commercial-use and redistribution permissions.\n- Follow Google Play Developer and AdMob policies.\n- Include appropriate privacy and data disclosures.\n\n11. SOURCE CODE & OWNERSHIP\n\nThe client must receive:\n\n- Complete Kotlin Source Code.\n- Complete Android Studio Project.\n- Backend Source Code.\n- Build Instructions.\n- API Integration Documentation.\n- Signed AAB.\n- All necessary project assets.\n\nAll project deliverables and agreed intellectual property rights must be transferred to the client.\n\nClient-owned Google Play Console, AdMob and backend accounts must remain under the client's control.\n\n12. BUDGET & MILESTONES\n\nMaximum Fixed Budget: ₹10,000 INR.\n\nPlease provide a realistic milestone-based delivery plan.\n\nSuggested milestones:\n\n1. UI/UX Design Approval.\n2. Android UI Development.\n3. API & Backend Integration.\n4. Google Sign-In & AdMob.\n5. Testing and Bug Fixing.\n6. Signed AAB and Play Store Submission Assistance.\n\nDo not begin additional paid work without client approval.\n\nIf the complete scope cannot be delivered within the budget, clearly explain the limitations and propose a realistic scope before accepting the project.\n\n13. DEVELOPER QUESTIONS\n\nPlease answer all questions:\n\n1. Do you have experience with Kotlin and Jetpack Compose?\n2. Have you published Android applications on Google Play Store?\n3. Can you integrate all 11 RapidAPI endpoints?\n4. Can you build a secure backend?\n5. Can you implement Google Sign-In?\n6. Can you integrate Google AdMob?\n7. Can you provide the complete source code?\n8. Can you prepare a signed AAB?\n9. Can you assist with Play Store publishing?\n10. Can you deliver the agreed scope within ₹10,000?\n\nImportant: We are looking for a developer who can deliver a genuine, production-quality Android application, not just a UI prototype.\n\nPlease share your previous Android application work, portfolio, estimated timeline and fixed-price quotation.\n\nMaximum Budget: ₹10,000 INR.",
-  "budget": 12500.0,
-  "budget_min": 1500.0,
-  "currency": "INR",
-  "posted_at": "2026-11-28T14:31:54+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration",
-   "mvp",
-   "fixes"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 3,
-   "summary_ru": "Нужно разработать нативное Android-приложение на Kotlin и Jetpack Compose с 11 железнодорожными инструментами на базе RapidAPI, дизайн-согласованием, Firebase-авторизацией, AdMob и публикацией в Google Play. Фиксированный бюджет ₹10 000, что мало для такого объёма работ.",
-   "reply": "You need a native Android app that connects 11 RapidAPI railway endpoints, with a design approval stage, Firebase sign-in, AdMob, and Play Store release. The core of this is the API layer: a server-side proxy that keeps the keys private, normalizes responses from the 11 endpoints, and handles loading, errors, and caching so the app stays fast. I would build and test that layer first, then the screens after you approve the design. My rough estimate is 1–2 weeks for the backend and integrations, with the app after that depending on final scope. Since the fixed budget has to cover UI, auth, ads, and publishing, I'd like to agree on what's included before we start.\n\nDo you already have RapidAPI subscriptions for all 11 endpoints, and would you like the backend hosted on your side or mine?\n\nYou can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужно нативное Android-приложение, которое подключает 11 railway-эндпоинтов RapidAPI, с этапом согласования дизайна, входом через Firebase, AdMob и публикацией в Google Play. Основа здесь — слой API: серверный прокси, который хранит ключи в безопасности, нормализует ответы от 11 эндпоинтов и обрабатывает загрузку, ошибки и кэширование, чтобы приложение работало быстро. Я бы сначала собрал и протестировал этот слой, а экраны делал бы после вашего согласования дизайна. Ориентировочно это 1–2 недели на backend и интеграции, а дальше приложение, в зависимости от итогового объёма. Так как фиксированный бюджет должен покрыть интерфейс, авторизацию, рекламу и публикацию, сначала хочу согласовать, что входит в работу.\n\nУ вас уже есть подписки RapidAPI на все 11 эндпоинтов, и где вы хотите разместить backend: у себя или у меня?\n\nЖивые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "У вас уже есть подписки RapidAPI на все 11 эндпоинтов или их нужно подключать с нуля?",
-    "Где вы хотите разместить backend-прокси: на вашем сервере или на моём?",
-    "Бюджет ₹10 000 фиксированный: входят ли в него дизайн всех экранов, публикация в Google Play и настройка AdMob, или это отдельные этапы?"
-   ]
-  },
-  "found_at": "2026-11-28T14:56:00+00:00"
  }
 ]
