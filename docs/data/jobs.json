@@ -1,5 +1,158 @@
 [
  {
+  "id": "freelancer:40842148",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/ai-automation/Part-Time-Automation-Specialist",
+  "title": "Part-Time AI Automation Specialist",
+  "description": "I oversee a growing property-management portfolio as well as several cloud-hosted applications. I need someone who can step in a few hours each week and build, test, and maintain AI-powered workflows that cover both realms—tenant-facing activities on one side and back-end cloud reliability on the other.\n\nImmediate priority lies in our cloud stack. I want streamlined automations that can watch for alerts coming from AWS CloudWatch, Azure Monitor, or similar tools, triage the signal, run a safe fix or rollback script when possible, and log everything for audit. Where an automated remedy isn’t appropriate, the workflow should escalate into Slack or Microsoft Teams with concise context so my on-call engineer can act quickly. Backups and periodic system-health sweeps must also be scheduled, verified, and reported without manual touch.\n\nOnce that foundation is steady, we will extend the same discipline to the property side—integrating our PMS, email, SMS, and possibly GPT-powered chat to handle tenant questions, maintenance triage, and rent reminders.\n\nDeliverables I’m expecting in the first phase:\n• A working automation pipeline that ingests cloud alerts, triggers incident-handling playbooks, and posts structured notifications. \n• Scheduled, self-verifying backups and nightly health checks with clear success/failure logs. \n• Documentation and hand-off instructions a non-dev team member can follow. \n• A brief roadmap outlining how we will bring tenant messaging and maintenance requests under the same automation umbrella next.\n\nYou are free to choose the stack—Python, Node, Terraform, Zapier, n8n, or another orchestration layer—so long as it is maintainable and the logic is test-driven. Security, version control (Git), and clear logging are mandatory.\n\nIf you enjoy optimizing operations with a mix of AI, scripting, and cloud best practices, let’s talk and get the first set of automations live.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-11-30T00:08:59+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "automation",
+   "score": 6,
+   "summary_ru": "Клиент ищет специалиста на частичную занятость, который построит автоматизацию для облачной инфраструктуры: приём алертов из CloudWatch и Azure Monitor, запуск безопасных скриптов исправления, логирование и эскалацию в Slack или Teams. Также нужны резервные копии и ночные проверки здоровья систем. Позже планируется подключить PMS, почту, SMS и GPT-чат для жильцов.",
+   "reply": "You need a pipeline that takes CloudWatch and Azure Monitor alerts, triages them, runs safe remedies or rollbacks when appropriate, logs every action, and escalates to Slack or Teams with concise context when a human should act. Scheduled backups and nightly health checks also need to be verified automatically. I'd start with that cloud layer: an event ingestion service in Python or Node, playbooks written as code with tests, configuration kept in Git, and structured audit logs. Notifications would include the alert, recent metrics, and the action taken. The property side (PMS, SMS, GPT chat) can follow once the foundation is stable. For the first phase (alert ingestion, two or three playbooks, backups, health checks, and handoff docs), I estimate about 2–3 weeks part-time. Which cloud accounts and monitoring tools do you use today, and which remedial actions must always require approval?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен конвейер, который принимает алерты из CloudWatch и Azure Monitor, сортирует их, при необходимости запускает безопасные исправления или откаты, логирует каждое действие и передаёт в Slack или Teams краткий контекст, если нужен человек. Также должны автоматически проверяться плановые резервные копии и ночные проверки здоровья систем. Я бы начал с облачного уровня: сервис приёма событий на Python или Node, сценарии реагирования в виде кода с тестами, конфигурация в Git и структурированные аудит-логи. Уведомления будут содержать сам алерт, свежие метрики и предпринятое действие. Сторона недвижимости (PMS, SMS, GPT-чат) может подключиться после того, как фундамент станет стабильным. На первый этап (приём алертов, два-три сценария реагирования, резервные копии, проверки здоровья и документация для передачи) я оцениваю около 2–3 недель при работе на неполной ставке. Какие облачные аккаунты и инструменты мониторинга вы используете сейчас и какие корректирующие действия всегда должны требовать одобрения?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какие облачные аккаунты и инструменты мониторинга вы используете сейчас (AWS, Azure, другие)?",
+    "Какие корректирующие действия (перезапуск, откат, изменение конфигурации) допустимы автоматически, а какие всегда требуют подтверждения?",
+    "Есть ли у вас уже Slack или Microsoft Teams и существующие процессы дежурств (on-call), которые нужно встроить в автоматизацию?"
+   ]
+  },
+  "found_at": "2026-11-30T00:43:31+00:00"
+ },
+ {
+  "id": "freelancer:40841947",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/branding/Online-Store-Modernization",
+  "title": "Online Store Modernization",
+  "description": "I'm looking for a complete overhaul of my online store to make it look more modern and trustworthy. This includes redesigning all aspects of the store.\n\nKey Requirements:\n- Redesign of Homepage and Main Navigation\n- Update Product Pages and Improve Product Photos\n- Revamp Checkout, Payment, and Customer Reviews Sections\n- Complete Redesign of Brand Colors, Logo, and Overall Brand Style\n\nIdeal Skills and Experience:\n- Expertise in eCommerce site design\n- Strong portfolio showcasing modern and trustworthy designs\n- Experience in brand development and redesign\n- Proficient in user experience (UX) optimization\n- Ability to provide high-quality product photography or enhancements\n\nI look forward to your proposals!",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "USD",
+  "posted_at": "2026-11-29T23:54:05+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "shop",
+   "score": 2,
+   "summary_ru": "Заказчик хочет полностью обновить дизайн интернет-магазина: главную страницу, карточки товаров, оформление заказа и отзывов, а также логотип, фирменные цвета и стиль бренда. Основная часть работы связана с визуальным дизайном, брендингом и фотографией, а не с разработкой.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Есть ли у магазина текущая платформа или CMS, и нужно ли переносить его на новую технологию или только менять внешний вид?",
+    "Планируется ли изменение функционала оформления заказа и интеграций с платежными системами, или речь только о визуальной части?"
+   ]
+  },
+  "found_at": "2026-11-30T00:43:31+00:00"
+ },
+ {
+  "id": "freelancer:40842133",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/website-design/Enhance-Shop-Appeal-Source-Trending",
+  "title": "Enhance Shop Appeal & Source Trending Apparel",
+  "description": "I'm seeking an expert to improve my online store's attractiveness and identify popular apparel products to sell. \n\nThe project involves two main tasks:\n\n1. Improve Store Appeal:\n - Redesign the website for a more professional look.\n - Optimize the layout to make navigation intuitive and user-friendly.\n - Enhance product presentation with high-quality images and compelling descriptions.\n\n2. Source Popular Apparel Products:\n - Research and recommend trending and in-demand apparel items.\n - Provide insights on potential profit margins and target demographics for each product.\n\nIdeal Skills and Experience:\n - Proven experience in e-commerce website design and product sourcing.\n - Strong understanding of current apparel trends and consumer preferences.\n - Ability to analyze market data and provide actionable insights.\n - Excellent communication skills for regular updates and collaboration.\n\nPlease include a portfolio showcasing previous work and relevant experience in your bids.",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "USD",
+  "posted_at": "2026-11-29T23:54:05+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "shop",
+   "score": 3,
+   "summary_ru": "Клиент хочет переделать дизайн существующего интернет-магазина одежды и получить исследование трендовых товаров с оценкой маржи и целевой аудитории. Основная часть работы относится к дизайну и маркетинговому исследованию, а не к разработке.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Какой стек или платформа используется для магазина сейчас (Shopify, WooCommerce, самописный сайт)?",
+    "Нужна ли реализация изменений на сайте, или достаточно макетов и рекомендаций?",
+    "Есть ли у вас уже ассортимент и поставщики, или поиск товаров начинается с нуля?"
+   ]
+  },
+  "found_at": "2026-11-30T00:43:31+00:00"
+ },
+ {
+  "id": "freelancer:40842132",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/shopify-development/Elegant-Shopify-Store-for-Luxury-40842132",
+  "title": "Elegant Shopify Store for Luxury Skincare Brand – Beauty Experience Required",
+  "description": "Description:\n\nE'LORE is a new luxury skincare brand for women 45–60. Our message: \"Your beauty has never left you.\" Our first product is a fragrance-free face & hand cream, sold as a single jar or a 2-jar gift set.\n\nI'm looking for one top-tier Shopify designer to build an elegant, premium Shopify store that:\n\nMakes a woman feel seen. She thinks, \"This brand understands me.\"\nMakes a man think, \"I've got to buy this for my wife.\"\n\nThis is a competitive selection. Only the strongest portfolios with the best value will be shortlisted.\n\nThe look: high-end European skincare in soft ivory, champagne gold and warm nude, with elegant serif fonts. Calm, minimal and mobile-first. Never pink, loud or clinical.\n\nWhat you'll build\n\nPremium Shopify theme setup and customization\nPages: Home, Product (single + gift set), Our Story, FAQ, Contact, Policies\nGift-ready checkout and waitlist / email signup (Klaviyo or Shopify Email)\nPayments, taxes and shipping, ready for a 3PL\nBasic SEO, a speed check and a short walkthrough\n\nI provide: logo, colors, fonts, photos and copy.\n\nMust-haves\n\nProven beauty or skincare Shopify experience, with 2–3 live store links\nA strong eye for elegant, luxury design\nYou build it yourself, with no subcontracting\nCollaborator access to my Shopify account\n\nTimeline: 3–4 weeks. Payment: fixed price in 3 milestones, through Freelancer.com.\n\nStart your bid with \"Still You\" and include:\n\n2–3 live beauty or skincare Shopify stores you built\nThe theme you'd use for E'LORE and why\nOne idea that appeals to women and makes men buy it as a gift\nYour best fixed price, timeline and revisions",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-11-29T23:53:15+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "shop",
+   "score": 5,
+   "summary_ru": "Нужен премиальный интернет-магазин на Shopify для нового бренда люксовой косметики E'LORE: главная, страницы товара и подарочного набора, «О нас», FAQ, контакты, политики, подарочный чекаут и email-подписка. Дизайн мобильный, в палитре айвори, шампань и нюд, с элегантными serif-шрифтами. Срок 3–4 недели, фиксированная цена, в объявлении 750 USD.",
+   "reply": "Still You. I read the brief: a calm, mobile-first luxury store for E'LORE's fragrance-free cream, with product and gift-set pages, a gift-ready checkout and email signup, all in ivory, champagne and nude with serif type. I would start from a clean Shopify theme and customize the typography, spacing and product layouts so it feels refined rather than clinical. For the gift angle, I'd add a short personal note field at checkout so a husband can write a line for his wife, which makes the purchase feel personal. I can deliver in 3–4 weeks at a fixed price of $750, with two rounds of revisions included. I don't have Shopify beauty stores to link here, but you can see my live demos at the portfolio. Do you already have a Shopify plan and a Klaviyo account? Will the gift set use variants or a separate product?\n\nhttps://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Still You. Я прочитал бриф: спокойный, адаптивный под мобильные устройства премиальный магазин для крема E'LORE без отдушек, со страницами товара и подарочного набора, подарочным оформлением заказа и подпиской на email, в палитре айвори, шампань и нюд, с serif-шрифтами. Я бы начал с чистой темы Shopify и подстроил типографику, отступы и макеты товаров, чтобы выглядело утонченно, а не клинически. Для подарочной темы добавил бы при оформлении короткое поле для персонального сообщения, чтобы муж мог написать пару строк жене, и покупка стала личной. Могу сделать за 3–4 недели по фиксированной цене $750, с двумя раундами правок. Ссылок на живые магазины Shopify для косметики у меня здесь нет, но живые демо можно посмотреть в портфолио. Есть ли у вас уже тариф Shopify и аккаунт Klaviyo? Подарочный набор будет на вариантах товара или отдельным товаром?\n\nhttps://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Есть ли у вас уже тариф Shopify и аккаунт Klaviyo или их нужно будет подключить с нуля?",
+    "Подарочный набор будет реализован через варианты товара или как отдельный товар?"
+   ]
+  },
+  "found_at": "2026-11-30T00:43:31+00:00"
+ },
+ {
+  "id": "freelancer:40842126",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/lead-generation/Kaltakquise-Terminvereinbarung",
+  "title": "B2B-Kaltakquise Terminvereinbarung",
+  "description": "Ich suche Unterstützung bei der Kaltakquise im B2B-Umfeld, damit ich konstant qualifizierte Termine für meine Verkaufsgespräche erhalte. \n\nAufgabe \n• Du recherchierst passende Firmenkontakte (Branche und Unternehmensgröße lege ich mit dir gemeinsam fest). \n• Du identifizierst den richtigen Ansprechpartner und nimmst per Telefon oder E-Mail proaktiv Kontakt auf. \n• Ziel jedes Kontaktes ist es, einen konkreten Termin für ein Verkaufsgespräch in meinem Kalender zu vereinbaren. \n\nBenötigte Datensätze je Unternehmen \n– Name der Kontaktperson \n– Position/Funktion \n– E-Mail-Adresse \n– Telefonnummer \n– Firmenadresse \n\nErwartungen \n• Erfahrung mit Telefonakquise, Lead-Recherche und CRM-Pflege. \n• Klare, dokumentierte Gesprächsergebnisse und gepflegte Kontaktlisten (Excel, Google Sheets oder direkt im CRM). \n• Freundliches, überzeugendes Auftreten in Deutsch; saubere, rechtssichere Ansprache. \n\nLieferumfang \nAm Ende jeder Woche erhalte ich eine aktualisierte Liste aller kontaktierten Firmen inklusive vereinbarter Termine sowie kurz notierter Gesprächsnotizen. Wenn du bereits Tools wie LinkedIn Sales Navigator, Hunter oder ähnliches nutzt, erwähne das bitte in deiner Bewerbung. \n\nVergütung\nAttraktive High-Ticket-Provision pro abgeschlossenem Vertrag\n(Details im Kennenlerngespräch).",
+  "budget": 1500.0,
+  "budget_min": 750.0,
+  "currency": "EUR",
+  "posted_at": "2026-11-29T23:50:55+00:00",
+  "lang": "de",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "crm",
+   "automation"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "crm",
+   "score": 1,
+   "summary_ru": "Заказчик ищет исполнителя для B2B-кольд-колла: поиск контактов, телефонные звонки и e-mail-рассылка с целью назначить встречи на продажи, с оплатой в виде комиссии за контракт. Это работа по продажам и ручной прозвон, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли разработка CRM или автоматизации, или требуется только ручной прозвон и подбор контактов?",
+    "Предполагается ли интеграция с существующей CRM или календарём для записи встреч?"
+   ]
+  },
+  "found_at": "2026-11-30T00:43:31+00:00"
+ },
+ {
   "id": "freelancer:40842121",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/seo/Resolve-Google-Merchant-Center-Landing",
@@ -14990,161 +15143,6 @@
    "questions": [
     "Какие функции из списка обязательны для первой версии, а какие можно отложить?",
     "У вас уже есть списки кандидатов и избирателей в CSV или их нужно будет подготовить?"
-   ]
-  },
-  "found_at": "2026-11-27T17:16:33+00:00"
- },
- {
-  "id": "pph:4532615",
-  "source": "pph",
-  "url": "https://www.peopleperhour.com/freelance-jobs/design/web-design/web-design-cloaked-table-events-immersive-entertainment-br-4532615",
-  "title": "Web Design: Cloaked Table Events, immersive entertainment brand",
-  "description": "About Us\n\nWe are looking for an experienced, creative website designer to build a professional, visually striking website for Cloaked Table Events, a new UK immersive entertainment brand combining mystery, deception, strategy, audience participation and theatrical entertainment.\n\nWe currently have three event concepts:\n\nThe Cloaked Table – Our flagship immersive experience, including theatrical dining events.\n\nThe Cloaked Trials – A full-day experience featuring outdoor challenges and immersive gameplay.\n\nThe Cloaked Table Corporate – Interactive corporate entertainment and team-building experiences.\n\nWe have an established brand identity, logo, photography, video footage, website mock-ups and marketing materials that will be supplied.\n\nDesign & Functionality\n\nWe want a website that feels like entering a world of mystery and suspense. The design should be dark, cinematic and atmospheric, incorporating dramatic photography, video, elegant typography and subtle gold and red accents. Thematically, our events are based around 'The Traitors' TV programme. \n\nThe website should feel premium and exciting whilst remaining user-friendly, particularly on mobile devices.\n\nWe are not looking for complex bespoke development. Our preference is an established platform such as WordPress or Wix that our team can easily manage and update independently, although we are open to recommendations.\n\nWebsite Structure\n\nWe envisage approximately 6–8 pages or templates:\n\nHomepage – Dramatic introduction, featured events and clear booking options.\n\nUpcoming Events – Searchable event listings with dates, locations, prices and booking links.\n\nOur Experiences – Overview of our event formats.\n\nThe Cloaked Table – Dedicated flagship experience page.\n\nThe Cloaked Trials – Dedicated full-day experience page.\n\nCorporate & Private Events – Information and booking enquiry form.\n\nVenues & Partnerships – Information for prospective venue partners.\n\nAbout / Contact – Company information, contact details and enquiry form.\n\nWe are happy to combine pages where appropriate to remain within budget.\n\nEssential Features\n\nProfessional, responsive and mobile-friendly design.\n\nEasy-to-use content management system.\n\nAbility to add and update events, dates, venues, prices and imagery.\n\nEvent listings with date and location filters.\n\nOnline ticket booking or third-party ticketing integration.\n\nCorporate and private booking enquiry forms.\n\nSocial media integration.\n\nBasic SEO and Google Analytics setup.\n\nCookie consent and SSL/security configuration.\n\nBasic training and handover.\n\nTicketing Requirements\n\nWe have not yet selected a ticketing provider and welcome recommendations on two approaches:\n\nOption A: Integration with an established third-party ticketing provider.\n\nOption B: Direct ticket purchases through our website.\n\nWe would like to understand the setup costs, ongoing charges, ticketing fees and administrative advantages of each option. A bespoke ticketing platform is not required.\n\nDesign Reference\n\nWe like the event listings and search functionality of www.murder57.com, but our website must have its own distinctive design and brand identity.\n\nBudget & Timescale\n\nBudget: £500–£800 for the initial website.\n\nWe are seeking a fixed-price quotation with a clear breakdown of deliverables and a realistic delivery timescale.\n\nWhat to Include in Your Proposal\n\nPlease provide:\n\nExamples of previously designed websites.\n\nRecommended website platform and reasons for choosing it.\n\nFixed-price quotation and breakdown of deliverables.\n\nEstimated completion timescale.\n\nRecommended ticketing solution and associated costs.\n\nOngoing hosting, maintenance and licence fees.\n\nConfirmation of full website ownership and administrator access.\n\nDetails of included training, support and revisions.\n\nExperience in events, entertainment, hospitality, leisure or ticket-selling websites would be particularly advantageous.\n\nOur objective is to launch a professional, engaging and scalable website that establishes Cloaked Table Events as a recognisable entertainment brand and provides a strong foundation for future growth.",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": null,
-  "lang": "en",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "booking",
-   "api_integration",
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "booking",
-   "score": 5,
-   "summary_ru": "Заказчик ищет создание сайта для UK-бренда иммерсивных развлечений Cloaked Table Events: тёмный кинематографичный дизайн, 6–8 страниц, поиск и фильтры по событиям, формы бронирования и интеграция с сервисом продажи билетов на WordPress или Wix. Бюджет £500–800, фиксированная цена.",
-   "reply": "You need a dark, cinematic website for Cloaked Table Events with 6–8 templates: a homepage, searchable event listings with date and location filters, the two flagship experience pages, a corporate enquiry form, venue partner information and contact details. I would build it on WordPress or Wix, whichever your team prefers, so you can update events, prices and imagery yourselves. I would set up a responsive layout with your gold and red accents, video and photo sections, and an events collection managed in the CMS. Ticketing would connect to a third-party provider via embedded widgets or links, which avoids custom code. I'd also configure SEO basics, Google Analytics, cookie consent, SSL and social links, then hand over with a short training session. Estimated timeline is 2–3 weeks from receiving your brand assets. You can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nDo you already have a preference between WordPress and Wix? And are you open to comparing ticketing providers before choosing one?\n\nYakov",
-   "reply_ru": "Вам нужен тёмный кинематографичный сайт для Cloaked Table Events с 6–8 шаблонами: главная страница, поиск событий с фильтрами по дате и локации, две страницы флагманских форматов, форма заявки на корпоративные мероприятия, информация для партнёров-площадок и контакты. Я бы сделал сайт на WordPress или Wix, в зависимости от того, что удобнее вашей команде, чтобы вы сами могли обновлять события, цены и изображения. Настрою адаптивную вёрстку с золотыми и красными акцентами, блоки с видео и фото и коллекцию событий в CMS. Продажа билетов подключается через встраиваемый виджет или ссылку на стороннего провайдера, без написания собственного кода. Также настрою базовое SEO, Google Analytics, согласие на cookies, SSL и ссылки на соцсети, а в конце проведу короткое обучение. Ориентировочный срок — 2–3 недели с момента получения брендовых материалов. Живые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nУ вас уже есть предпочтение между WordPress и Wix? И открыты ли вы к сравнению провайдеров билетов перед выбором?\n\nYakov",
-   "questions": [
-    "Есть ли у вас предпочтение между WordPress и Wix?",
-    "Готовы ли вы сравнить несколько провайдеров продажи билетов перед выбором?"
-   ]
-  },
-  "found_at": "2026-11-27T17:16:33+00:00"
- },
- {
-  "id": "pph:4532604",
-  "source": "pph",
-  "url": "https://www.peopleperhour.com/freelance-jobs/social-media/facebook-marketing/paid-media-executive-4532604",
-  "title": "Paid Media Executive",
-  "description": "Are you a seasoned paid ads expert who knows how to turn budget into predictable, scalable revenue? We're looking for a Senior Paid Ads Specialist to take ownership of our paid acquisition channels and drive growth to the next level.\n\nAbout the Role\nYou will lead the strategy and execution of our Facebook and Google advertising, from campaign structure and testing to optimization and scaling. This is a hands-on senior position with real ownership of budget, performance, and results.\n\nKey Responsibilities\nOwn and manage Facebook Ads and Google Ads campaigns (Search, Display, YouTube, Performance Max, Shopping)\nBuild and execute paid media strategies aligned with revenue and growth targets\nOptimize daily performance across CPM, CTR, CPC, CPL/CPA, and ROAS, and scale winning campaigns profitably\nDesign structured testing frameworks for audiences, creatives, copy, and landing pages\nOversee conversion tracking and attribution: Meta Pixel, Conversions API, Google Tag Manager, GA4\nWork closely with Content, Design, and Sales teams to improve creative quality and funnel conversion\nDeliver clear performance reports with insights and actionable recommendations to management\nMentor junior team members and share best practices\n\nRequirements\nAt least 3 years of hands-on experience running Facebook Ads and Google Ads\nProven track record managing large monthly ad budgets with measurable, data-backed results\nStrong command of Meta Ads Manager, Google Ads, GA4, and Google Tag Manager\nExperience with Looker Studio, Excel, or Google Sheets for reporting and analysis\nDeep understanding of marketing funnels, retargeting, lookalike audiences, and A/B testing\nStrong analytical mindset, strategic thinking, and ability to work independently under KPI pressure\nNice to have: experience with TikTok Ads, team leadership experience, or Google Ads and Meta Blueprint certifications",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": null,
-  "lang": "en",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "landing",
-   "automation",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "automation",
-   "score": 1,
-   "summary_ru": "Вакансия на постоянную позицию Senior Paid Ads Specialist: управление рекламой в Facebook и Google, оптимизация кампаний и отчётность. Это трудоустройство, а не разовый проект разработки.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Это разовый проект или постоянная позиция в штате компании?"
-   ]
-  },
-  "found_at": "2026-11-27T17:16:33+00:00"
- },
- {
-  "id": "pph:4532591",
-  "source": "pph",
-  "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/software-testing/android-tester-groups-needed-google-play-closed-testing-4532591",
-  "title": "Android Tester Groups Needed – Google Play Closed Testing",
-  "description": "Project Overview:\n\nWe are looking for established QA agencies, Android testing communities or group leaders who already have a group of 12–14 genuine Android users available for Google Play closed testing.\n\nImportant: We are NOT looking for individual testers or recruiters to find people from scratch.\n\nWe need an existing group/community with genuine Android users who can participate together throughout the 14-day testing period.\n\nWho Should Apply? (First Preference)\n\n- QA agencies with an existing Android testing team.\n- Android tester community owners.\n- Group leaders managing 12–14 or more genuine Android users.\n- Freelancers who already have an established Android tester network.\n\nProject Requirements:\n\n1. Tester Participation\n\n- Provide at least 12 genuine Android testers (preferably 12–14).\n- All testers must have real Android smartphones.\n- Maintain at least 12 continuously opted-in testers for 14 consecutive days.\n- Provide tester email addresses for Google Play test access.\n- Confirm device models and Android versions.\n\n2. Application Testing\n\nThe application is a music streaming platform. Testing will cover:\n\n- Reliable music listening and streaming.\n- Easy navigation and account access.\n- Registration and login.\n- Genre-based playlist playback.\n- Music continuing to play when the phone screen is locked.\n\n3. Daily Coordination\n\n- Coordinate your existing tester group.\n- Daily testing effort: 20–40 minutes per tester.\n- Collect genuine daily feedback.\n- Maintain participation records and issue logs.\n- Provide daily progress reports.\n- A dedicated WhatsApp group will be used for instant communication and coordination.\n\nTracking & Reporting:\n\nGoogle Forms and Google Sheets will be provided or used for daily participation and feedback tracking.\n\nStrict Requirements:\n\n- No bots, fake accounts or fabricated participation.\n- No AI-generated or fabricated testing feedback.\n- No unregistered or inexperienced testers.\n- All testers must personally perform the testing.\n- Never share Gmail passwords, OTPs or recovery codes. Only Google account email addresses are required.\n\nPrevious Experience:\n\nApplicants must share:\n\n- Previous Google Play closed-testing or Android QA experience.\n- Agency website, community page or relevant project URLs.\n- Confirmation that they already manage a group of 12–14 or more Android testers.\n\nPayment:\n\nPayment will be released after successful completion, verification of daily records and submission of the final report. Scheduled release is on or after day 25, subject to agreed PeoplePerHour payment and escrow rules.\n\nProject starts within 7 days of agreement and receipt of the testing materials.\n\nWe welcome established agencies, community owners and experienced group leaders interested in a long-term testing partnership.",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": null,
-  "lang": "en",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "automation",
-   "score": 1,
-   "summary_ru": "Заказчик ищет агентства или руководителей групп с готовыми 12–14 реальными Android-тестерами для 14-дневного закрытого тестирования музыкального стриминга в Google Play. Это координация живых тестировщиков, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли какая-либо разработка или автоматизация, например скрипты для сбора отчётов или интеграция с Google Forms и Sheets, или требуется только управление группой тестировщиков?",
-    "Есть ли у вас уже готовая группа из 12–14 реальных Android-пользователей, или задача предполагает набор тестировщиков с нуля?"
-   ]
-  },
-  "found_at": "2026-11-27T17:16:33+00:00"
- },
- {
-  "id": "pph:4532573",
-  "source": "pph",
-  "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/website-development/website-redesign-and-development-for-an-independent-coffee-s-4532573",
-  "title": "Website Redesign and Development for an Independent Coffee Shop",
-  "description": "We are looking for an experienced web developer to redesign and improve the website of our coffee shop based in Frankfurt am Main, Germany.\n\nOur goal is to create a modern, visually appealing, and user-friendly website that reflects our brand identity and provides an enjoyable browsing experience for our customers.\n\nWe are open to either improving our existing website or developing a completely new website from scratch, depending on the developer’s recommendations and proposed approach.\n\n**Project requirements:**\n\n- Modern, clean, and professional website design.\n- Fully responsive layout for desktop, tablet, and mobile devices.\n- Improved user experience and intuitive navigation.\n- Attractive homepage reflecting the atmosphere of our coffee shop.\n- Dedicated menu page with product descriptions and prices.\n- Photo gallery showcasing our interior, coffee, and food.\n- Contact information, business location, and opening hours.\n- Integration with Google Maps.\n- Improved website performance and loading speed.\n- Basic SEO optimization.\n- Easy-to-manage content management system.\n- German and English language support.\n- GDPR-compliant website functionality.\n\n**Expected deliverables:**\n\n- Website design and development.\n- Fully functional and responsive website.\n- Testing across different devices and browsers.\n- Organized and maintainable source code.\n- Basic documentation for future content updates.\n\nWe are open to creative suggestions regarding the design, structure, and technology used for this project.\n\nPlease include examples of your previous website development projects, your proposed approach, estimated completion time, and project cost in your proposal.\n\nWe look forward to working with a reliable professional who can help us create a high-quality digital presence for our coffee shop.",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": null,
-  "lang": "en",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 6,
-   "summary_ru": "Клиент из Франкфурта хочет обновить или заново сделать сайт кофейни: адаптивный дизайн, страницы меню с ценами и галереей, Google Maps, двуязычность (немецкий и английский), SEO, простая CMS и соответствие GDPR. Бюджет не указан.",
-   "reply": "You need a fresh, bilingual site for your Frankfurt coffee shop: a warm homepage, a clear menu with prices, a photo gallery, Google Maps and opening hours, all GDPR-compliant and easy to update. I would start by checking your current site's speed and structure, then either refactor it or rebuild it on a modern stack, depending on what that shows. The design would be mobile-first, the content would sit in a simple CMS so your team can edit menu items and photos without a developer, and German and English versions would be built in from the start. With AI-assisted development I can usually deliver a first version in about 2–3 weeks, including testing across devices and a short guide for content updates. Could you share the link to your current site and tell me roughly how many menu items you have? And is there a target launch date? You can see live demos of my work here: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен современный двуязычный сайт для кофейни во Франкфурте: тёплая главная страница, понятное меню с ценами, фотогалерея, Google Maps и часы работы, с соблюдением GDPR и простым обновлением контента. Я бы начал с проверки скорости и структуры текущего сайта, а затем либо доработал его, либо пересобрал на современном стеке, в зависимости от результатов. Дизайн будет адаптивным (mobile-first), контент будет храниться в простой CMS, чтобы ваша команда могла менять позиции меню и фото без разработчика, а немецкая и английская версии будут заложены с самого начала. С помощью ИИ-ассистентов в разработке я обычно могу сдать первую версию примерно за 2–3 недели, включая тестирование на разных устройствах и короткую инструкцию по обновлению контента. Не могли бы вы прислать ссылку на текущий сайт и примерно сказать, сколько позиций в меню? И есть ли целевая дата запуска? Живые демо моих работ можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какой у вас сайт сейчас (ссылка) и что в нём не устраивает: дизайн, скорость или управление контентом?",
-    "Сколько позиций в меню и сколько фото для галереи вы планируете загрузить?",
-    "Есть ли у вас целевая дата запуска или желаемые сроки?"
-   ]
-  },
-  "found_at": "2026-11-27T17:16:33+00:00"
- },
- {
-  "id": "pph:4532551",
-  "source": "pph",
-  "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/programming-coding/dealermargin-autotrader-integration-developer-review-bri-4532551",
-  "title": "DealerMargin Autotrader integration – developer review brief",
-  "description": "We need an experienced PHP developer to review DealerMargin's Autotrader Connect stock integration before go-live, then maintain it. The code is built and working in Autotrader's sandbox. This is a review, fix and sign-off job, not a build.\nBackground\nDealerMargin is a UK web app for small used-car dealers (stock, margin-scheme VAT, invoices). It's plain PHP 8 and MySQL on Cloudways. We're an Autotrader Connect partner (Stock and Media Updates). Autotrader's AI policy requires AI-assisted code to be owned by a competent developer, so we need you to review it and be our named technical contact.\nDealerMargin logs in to Autotrader with one partner key. Dealers only give us their advertiser ID.\nWhat's built\nAbout 1,000 lines of PHP:\n• includes/autotrader.php: login with a cached 15-minute token, retries (429, 503, 401), registration lookup, image upload, and stock create, update, sold and delete\n• vehicle_edit.php: syncs when a car's details, photos or sale change; shows the car's Autotrader status and destination tickboxes\n• settings.php: dealer enters their advertiser ID, checked against GET /advertisers\n• autotrader_import.php: one-off import of a dealer's existing Autotrader stock\n• autotrader_test.php: founder-only test bench showing every request and response\nTested in the sandbox on 25 Nov 2026: create (201), duplicate create (409, then the existing advert is adopted), update, sold and delete all work.\nWhat to review\n1.  Requests match Autotrader's spec (Stock, Media, Vehicles, Advertisers), including the sold and deleted payloads\n2.  Security: keys and tokens never leak; the token cache can't be read over the web; dealers can only reach their own cars; the test bench is locked down\n3.  Failure handling when Autotrader is slow or down\n4.  Only the data Autotrader needs is sent (never buyer details)\n5.  Code quality and PHP 8 compatibility\n6.  Readiness for Autotrader's go-live checks\nKnown gaps\n• GET /stock/{id} returns \"not found\" in the sandbox, so we can't read one advert back\n• Sync runs while the dealer waits: should it move to a queue?\n• A failed sync is only retried when the dealer next saves the car\n• No CSRF tokens anywhere in the app\n• Database columns are added on first use, not by migrations\nAccess\nCode is shared as a zip after an NDA. You'll test with our sandbox partner credentials and a founder login on test advertiser 66897. Nothing touches live Autotrader until the go-live checks pass.\nDeliverables\nPhase 1 (fixed price):\n[ ] A written review, with issues ranked by severity\n[ ] Fixes as changed files, with change notes\n[ ] Sign-off that you're happy to own the integration\n[ ] Support with Autotrader's go-live demo if they ask for one\nPhase 2 (retainer or hourly): be the named technical contact, fix issues, and keep up with API changes.\nAbout you\nYou have solid PHP 8, MySQL and REST/OAuth experience, ideally including Autotrader Connect or other UK motor-trade feeds, and you work UK hours.\nTo apply\nSend:\n• Similar integrations you've done\n• Your Phase 1 price and timescale\n• Your Phase 2 rate\n• One question you'd ask about the code",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": null,
-  "lang": "en",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "api_integration",
-   "saas"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 6,
-   "summary_ru": "Ревью, исправление и сопровождение PHP 8-интеграции со складом Autotrader Connect для сервиса дилеров DealerMargin перед запуском. Нужен также постоянный технический контакт для обновлений API.",
-   "reply": "You need the Autotrader Connect integration in DealerMargin reviewed before go-live: request shapes against the Stock, Media, Vehicles and Advertisers specs, token caching and retries, whether any buyer data leaks into payloads, and locking down the test bench and token cache. I'd work through those areas in that order, rank findings by severity, and deliver fixes as changed files with notes, then sign off with a clear list of anything still open. The known gaps (queued sync, retrying failed syncs beyond the next save, CSRF, columns added on first use) I'd scope as separate items so you can prioritise them. Rough timeline: 1–2 weeks for the review and fixes once I have the zip and sandbox access, depending on how many issues turn up. You can see live demos at https://grachoffprod.github.io/portfolio/\n\nTwo questions: is the go-live demo date already fixed? And should moving sync to a queue be part of Phase 1 or left for Phase 2?\n\nYakov",
-   "reply_ru": "Вам нужно проверить интеграцию DealerMargin с Autotrader Connect перед запуском: соответствие запросов спецификациям Stock, Media, Vehicles и Advertisers, кэширование токенов и повторные запросы, отсутствие данных покупателей в payload, а также защиту тестового стенда и кэша токенов. Я бы прошёл эти области в таком порядке, ранжировал найденные проблемы по серьёзности, передал исправления измененными файлами с пояснениями и затем дал заключение со списком оставшихся вопросов. Известные пробелы (очередь для синхронизации, повтор неудачной синхронизации не только при следующем сохранении, CSRF, колонки, добавляемые при первом использовании) я бы выделил в отдельные пункты, чтобы вы могли расставить приоритеты. Ориентировочный срок: 1–2 недели на ревью и исправления после получения архива и доступа к сендбоксу, в зависимости от количества найденных проблем. Живые демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nДва вопроса: дата демо для go-live уже зафиксирована? И входит ли перенос синхронизации в очередь в Phase 1 или оставляем это на Phase 2?\n\nYakov",
-   "questions": [
-    "Дата демо для go-live уже зафиксирована?",
-    "Входит ли перенос синхронизации в очередь в Phase 1 или оставляем это на Phase 2?"
    ]
   },
   "found_at": "2026-11-27T17:16:33+00:00"
