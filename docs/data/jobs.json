@@ -1,5 +1,494 @@
 [
  {
+  "id": "freelancer:40843552",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/ecommerce/Commerce-Setup-Marketing-for-Personal",
+  "title": "E-Commerce Setup and Marketing for Personal Trainer Business Course",
+  "description": "We are seeking an e-commerce and marketing team to establish an online store and market our eight-week Personal Trainer's Business Blueprint, a NASM-approved program that helps certified personal trainers build the business skills needed to attract and retain clients. The program is offered as a Self-Paced Workbook and as an Interactive Eight-Week Course with weekly videos, homework, and live group meetings, and course content is already developed. We need help setting up the e-commerce platform, creating marketing campaigns and sales funnels for both versions, and generating sales, with a focus on reaching newer certified personal trainers. Ideal candidates have experience selling online educational products and marketing to fitness professionals. This project is needed as soon as possible.",
+  "budget": 300.0,
+  "budget_min": 150.0,
+  "currency": "USD",
+  "posted_at": "2026-11-30T22:52:40+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "shop",
+   "score": 4,
+   "summary_ru": "Нужно создать интернет-магазин для продажи двух версий курса для персональных тренеров (самостоятельная рабочая тетрадь и 8-недельный интерактивный курс с видео и живыми встречами), а также запустить маркетинговые кампании и воронки продаж. Срочный проект с бюджетом 300 USD.",
+   "reply": "You need an online store for two versions of your NASM-based business course: a self-paced workbook and an eight-week interactive program with videos, homework, and live meetings. I would set up the storefront and product pages for both versions, add course access for buyers after purchase, and build the sales pages that your campaigns will point to. With a modern stack and AI-assisted development, I can have a working first version in about 1–2 weeks. Ad campaigns and funnel marketing would be outside my scope, so I'd focus on the store and the technical side. Two questions: do you already have a platform or hosting in mind, and how should course content be delivered (a video platform, an LMS, or pages on your site)? You can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен интернет-магазин для двух версий курса по бизнесу для персональных тренеров на базе NASM: самостоятельной рабочей тетради и 8-недельной интерактивной программы с видео, домашними заданиями и живыми встречами. Я бы настроил витрину и страницы товаров для обеих версий, добавил доступ к материалам курса после покупки и сделал продающие страницы, на которые будут вести ваши кампании. С современным стеком и разработкой с помощью ИИ-ассистентов могу выпустить первую рабочую версию примерно за 1–2 недели. Рекламные кампании и маркетинг воронок выходят за рамки моей работы, поэтому я сосредоточусь на магазине и технической части. Два вопроса: есть ли у вас уже платформа или хостинг, и как лучше доставлять материалы курса (видеоплатформа, LMS или страницы на вашем сайте)? Живые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nЯков",
+   "questions": [
+    "Есть ли у вас уже выбранная платформа или хостинг для магазина?",
+    "Как лучше доставлять материалы курса: через видеоплатформу, LMS или страницы на вашем сайте?"
+   ]
+  },
+  "found_at": "2026-11-30T18:41:00+00:00"
+ },
+ {
+  "id": "freelancer:40843599",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/laravel/WhatsApp-Ticket-Tracking-Board",
+  "title": "WhatsApp Ticket Tracking Board",
+  "description": "I need a straightforward admin panel that connects to my WhatsApp Business number, detects each incoming chat, and turns it into a “ticket” on a kanban-style board with three columns: new, in progress, and completed. \n\nFor every ticket the system must automatically store the customer’s name, phone number, and the exact request details pulled from the first message. I want to be able to drag the card across the board as work progresses, edit the stored details at any time, and search or filter by name or phone number when I’m looking for a past conversation.\n\nPlease build this as a web app that I can host myself. I’m open to popular stacks—Node.js, Laravel, or Python are all fine as long as the final solution reliably connects through the official WhatsApp Business API (or a reputable provider such as Twilio or 360dialog) and respects Meta’s policies.\n\nDeliverables \n• A deployable source code package (frontend, backend, database schema) \n• Installation guide and environment variable template \n• Short video or screenshot walkthrough showing a ticket moving from new → in progress → completed and the stored customer data visible on the card \n\nI’ll test by sending a few real WhatsApp messages; if each one creates a ticket with the required fields and I can drag it between stages without errors, the job is complete.",
+  "budget": 30.0,
+  "budget_min": 10.0,
+  "currency": "USD",
+  "posted_at": "2026-11-30T18:38:37+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "crm",
+   "api_integration",
+   "saas"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "crm",
+   "score": 5,
+   "summary_ru": "Нужна простая веб-панель, которая подключается к WhatsApp Business, создаёт тикет для каждого нового чата и показывает их на канбан-доске из трёх колонок: new, in progress, completed. В карточке хранятся имя, телефон и текст первого запроса, а тикеты можно редактировать и искать по имени или телефону. Бюджет 30 USD при таком объёме работ низкий.",
+   "reply": "You need a small web board that pulls each WhatsApp Business conversation into a three-column kanban (new, in progress, completed), storing the customer's name, phone number and the first request text, with editing and search by name or phone. I would build it in Node.js with a lightweight database and connect through the WhatsApp Cloud API webhook, or 360dialog or Twilio if you already use one, so a ticket is created as soon as a message arrives. Drag-and-drop status changes, inline editing and filtering are quick to build with a modern stack, and AI-assisted development lets me move fast. A working version you can test with real messages could be ready in about 3 to 4 days, including the deployment guide and the walkthrough video.\n\nSee live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Нужна небольшая веб-доска, которая подтягивает каждую переписку WhatsApp Business в канбан из трёх колонок (new, in progress, completed) и сохраняет имя клиента, номер телефона и текст первого запроса, с возможностью редактирования и поиска по имени или телефону. Я бы сделал это на Node.js с лёгкой базой данных и подключением через вебхук WhatsApp Cloud API, либо через 360dialog или Twilio, если вы уже используете один из них, чтобы тикет создавался сразу при поступлении сообщения. Перетаскивание карточек между статусами, редактирование и фильтрация делаются быстро на современном стеке, а разработка с ИИ-ассистентами позволяет двигаться быстрее. Рабочую версию, которую можно проверить на реальных сообщениях, я смогу подготовить примерно за 3–4 дня, включая инструкцию по развёртыванию и видео-обзор.\n\nЖивые демо смотрите в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "У вас уже есть подтверждённый бизнес-аккаунт Meta и номер WhatsApp Business с доступом к API, или это нужно настраивать с нуля?",
+    "Доску будет использовать один человек или команда? От этого зависит, нужна ли авторизация с несколькими пользователями."
+   ]
+  },
+  "found_at": "2026-11-30T18:41:00+00:00"
+ },
+ {
+  "id": "freelancer:40841974",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/api-integration/React-Frontend-API-Integration-40841974",
+  "title": "React Frontend API Integration",
+  "description": "My current site is built with React, and I need an extra pair of hands over the next few weeks to wire it up to several REST and GraphQL endpoints. Your main focus will be integrating those APIs cleanly, handling auth, state, and error flows so that every request feels seamless to the user. Along the way you’ll naturally touch responsive layout tweaks and a few performance hot-spots, but the priority is getting solid data flowing.\n\nI work with a modern stack—HTML5, CSS3 (mostly modules and a little Tailwind), vanilla JavaScript where it makes sense, and of course React with hooks. Everything lives in Git, so branching, pull-request reviews and clear commit messages are part of the rhythm. We’ll communicate on Slack and share sprint boards, so good written English and a collaborative attitude matter as much as clean code.\n\nThe deadline is within a month, and I already have endpoints, tokens, and mock responses ready, so you can jump in right after the kickoff call.\n\nDeliverables I’ll review against:\n• React components and hooks that consume the provided APIs \n• Error, loading, and empty-state handling wired to global state/context \n• Responsive behaviour verified down to 320 px \n• Merge-ready PRs with clear commit history and passing tests\n\nIf this sounds like your comfort zone, let’s talk today so you can dive into the repo tomorrow.",
+  "budget": 3000.0,
+  "budget_min": 1500.0,
+  "currency": "USD",
+  "posted_at": "2026-11-30T18:35:44+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 8,
+   "summary_ru": "Нужно подключить существующий React-сайт к нескольким REST и GraphQL эндпоинтам с обработкой авторизации, состояния загрузки, ошибок и пустых данных, а также адаптивной вёрсткой до 320 px. Срок до месяца, эндпоинты, токены и моки уже готовы.",
+   "reply": "You want the React site wired to several REST and GraphQL endpoints, with auth, global loading/error/empty states, and layouts that hold up at 320 px. I would start with a single API layer that handles tokens, request retries, and response normalization, then build hooks and context on top so the components stay thin. Error and empty states would be centralized rather than handled ad hoc in each screen. Since your endpoints and mocks are ready, I expect the core integration in about two weeks, with the responsive pass and tests in the remaining time before the deadline. Small, reviewable PRs with clear commits fit well with your Git workflow. Two questions: is auth JWT with refresh tokens or session-based, and do you use Apollo Client for GraphQL or plain fetch? You can see live demos at https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужно подключить React-сайт к нескольким REST и GraphQL эндпоинтам с авторизацией, глобальными состояниями загрузки, ошибок и пустых данных, а также вёрсткой, которая работает на 320 px. Я бы начал с единого слоя для работы с API, который отвечает за токены, повторные запросы и нормализацию ответов, а затем построил бы поверх него хуки и контекст, чтобы компоненты оставались простыми. Обработка ошибок и пустых состояний была бы централизована, а не реализовывалась по-разному на каждом экране. Так как эндпоинты и моки уже готовы, основную интеграцию я ожидаю примерно за две недели, а адаптивность и тесты уложатся в оставшееся до дедлайна время. Небольшие PR с понятными коммитами хорошо подходят под ваш Git-процесс. Два вопроса: авторизация построена на JWT с refresh-токенами или на сессиях, и используете ли вы Apollo Client для GraphQL или обычный fetch? Живые демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Как устроена авторизация: JWT с refresh-токенами или сессии?",
+    "Для GraphQL используется Apollo Client или нужен собственный слой на fetch?",
+    "Есть ли сейчас тесты в проекте и какой инструмент используется (Jest или Vitest)?"
+   ]
+  },
+  "found_at": "2026-11-30T18:41:00+00:00"
+ },
+ {
+  "id": "freelancer:40843585",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/advertisement-design/Elegant-Afternoon-Tea-Carousel",
+  "title": "Elegant Afternoon Tea Carousel Ad",
+  "description": "I'm looking for a photo carousel ad to promote my afternoon tea event. The goal is to visit a page with event details. \n\nThe photo carousel should be designed in an elegant and luxurious style to attract my ideal guests. \n\nIt should highlight:\n- Beautiful food and drink photos\n- The venue’s elegant setting\n- Price, date, and booking details\n\nIdeal Skills and Experience:\n- Graphic design experience\n- Experience creating engaging photo carousels\n- Ability to create an elegant and luxurious aesthetic\n- Familiarity with conversion optimization techniques",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "USD",
+  "posted_at": "2026-11-30T18:31:08+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "booking"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "booking",
+   "score": 2,
+   "summary_ru": "Нужен дизайнер для фотокарусели-рекламы элегантного афternoon tea-мероприятия с акцентом на конверсию на страницу бронирования. Это графический дизайн и рекламный креатив, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли вам только графика для рекламы или также посадочная страница с бронированием?",
+    "На каких рекламных платформах будет размещаться карусель?"
+   ]
+  },
+  "found_at": "2026-11-30T18:41:00+00:00"
+ },
+ {
+  "id": "freelancer:40843582",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/2d-drafting/Vehicle-CAD-Drawing-Library",
+  "title": "U.S. Vehicle CAD Drawing Library",
+  "description": "**Job title**\n\nScaled 2D Vehicle Drawings for All Vehicles Sold in the U.S., Including Imports | Model Years 2000–Present\n\n**Project description**\n\nWe are commissioning a complete library of original, dimensioned 2D vehicle drawings for a commercial collision-repair platform. Users will select individual body panels, identify areas excluded from painting, and include the drawings in customer and insurer reports.\n\n**Vehicle coverage**\n\nCover every make, model, body style and generation of road vehicle sold in the United States, including imports, from model year 2000 through the latest released model year at contract award. This includes domestic and foreign manufacturers, active and discontinued makes, passenger cars, SUVs, pickups, vans, motorcycles, commercial trucks, buses and specialty road vehicles. Include generations introduced before 2000 if they were sold in the U.S. for a covered model year.\n\nCreate a distinct drawing set whenever body geometry or paintable areas change. Account for door count, cab and bed combinations, van length and roof height, facelifts, widebody versions and trim-specific panels or openings. Carryover years may share drawings where the geometry matches and you document the applicable years.\n\nProvide a coverage spreadsheet mapping every covered U.S. model year and configuration to its drawing-set ID, evidence source and delivery batch. Track missing drawings and unresolved variants through final delivery.\n\n**Deliverables for each vehicle configuration**\n\n1. Five scaled orthographic views: front, rear, left side, right side and top. Show actual left/right differences, including fuel doors and other asymmetric features.\n2. A layered, editable native CAD or vector master, a full-size 1:1 DXF in millimetres, one standalone SVG per view, and a dimensioned vector PDF with a stated paper size, print scale and scale bar. Keep labels and dimension lines separate from the vehicle artwork.\n3. Individually selectable exterior panels drawn as named, closed vector paths. Give glass, lamps, grille openings, vents and unpainted inserts their own paths linked to the parent panel. The software must be able to highlight a panel and show its excluded areas in a contrasting color.\n4. A CSV or JSON measurement file with stable panel and SVG IDs, panel name and side, measurement view, projected width and height in mm, and gross, excluded and net projected areas in m². Use the same physical panel ID across views to prevent double counting.\n5. A measurement log, source and rights register, file index, and instructions for editing and exporting the files. Document the SVG-to-millimetre conversion. We will handle software integration.\n\n**Dimension accuracy and acceptance**\n\nShow overall length, body width excluding mirrors, height and wheelbase. Include mirror-to-mirror width where verified. Identify the measurement endpoints and vehicle configuration. Show metric and inch dimensions on the review sheet.\n\nDocument how you established scale and independently checked it. For example, calibrate a side view against overall length, then compare the drawn wheelbase with a separately documented wheelbase. Record the source, date, reference value, drawn value and difference. Explain how you verified panel boundaries and internal openings.\n\nState the **maximum dimensional error in millimetres** you can achieve for overall vehicle dimensions and individual panels. Separately state the **maximum percentage error for projected panel areas**, your validation method and sample size. We will agree on numerical acceptance tolerances before production. Clearly distinguish measured, geometry-derived, estimated and unavailable values.\n\nCalculate net projected paintable area by subtracting excluded regions within the panel boundary. Count overlapping exclusions once. Identify curved returns or hidden portions omitted by the 2D projection. If you can supply validated curved-surface areas, label and quote them separately.\n\nWe will check each batch against the coverage spreadsheet, open the editable files, select panels and exclusions by ID, reproduce sample area calculations, and verify the PDF scale at 100% print size. Include corrections and resubmission in your price.\n\n**Copyright and ownership**\n\nThe awarded freelancer must sign a copyright assignment before starting. Upon payment for each milestone, the freelancer assigns to the client all worldwide rights they own in the original commissioned work for that milestone, including all transferable copyrights for their full term and extensions. This covers drawings, CAD geometry, panel paths, project-specific models, editable source files, documentation, revisions and exports.\n\nThe client must be free to modify, reproduce, publish, distribute, license, sublicense, sell and transfer the work in any medium, including paid software, APIs, downloadable assets and reports, without ongoing royalties, seat fees, export fees or attribution requirements. To the extent legally permitted, contributors must waive moral rights or consent to editing and use without attribution.\n\nAll artwork must be original. Do not trace or reuse stock blueprints, wrap templates, downloaded vectors, manufacturer artwork or commercial 3D meshes. Disclose external sources and obtain written approval before incorporating third-party material or using subcontractors. Secure signed assignments from all contributors. The freelancer may not resell, publish, reuse or display the commissioned files in a portfolio without the client’s written permission.\n\n**What to include in your bid**\n\nPlease confirm in writing:\n\n“We can deliver the complete library covering every make, model, body style and generation of road vehicle sold in the United States, including imports, from model year 2000 through the latest released model year at award. We can provide the editable source files, measurement evidence and signed copyright assignments described above.”\n\nInclude your total price for the complete library, estimated number of distinct drawing sets, price and schedule by batch, proposed accuracy tolerances, monthly delivery capacity and final completion date. Disclose any coverage exceptions explicitly.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-11-30T18:29:39+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "api_integration",
+   "score": 2,
+   "summary_ru": "Заказчик хочет получить библиотеку из нескольких тысяч размеченных 2D-чертежей кузовов всех легковых, грузовых и мототранспортных средств, продаваемых в США (2000–н.в.), с CSV/JSON-таблицами измерений и векторными файлами. Это инженерно-чертёжная работа по сбору и обмеру данных, а не разработка ПО, поэтому она не относится к услугам Якова.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли заказчику программная часть (например, API или модуль выбора панелей), или весь объём — это только подготовка чертежей и файлов?",
+    "Какой объём работ заказчик считает реалистичным за бюджет 750 USD при таком количестве конфигураций?"
+   ]
+  },
+  "found_at": "2026-11-30T18:41:00+00:00"
+ },
+ {
+  "id": "freelancer:40843567",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/adobe-photoshop/Custom-Photoshop-Actions-Template",
+  "title": "Custom Photoshop Actions & Template",
+  "description": "I have a repeating workflow for our team photos that I’d like to condense into one click. What I need is a Photoshop action set (.atn) that will: \n\n• Knock out the current background, drop in a preset replacement, and add a subtle rim-light with controllable light-ray accents. \n• Run a light round of skin smoothing and minimal blemish removal, clean up stray objects, sharpen just enough, and leave all key steps on editable layers.\n\nAlongside the action set, please build a reusable layered PSD master file that the action points to—smart-object driven, organized folders, labeled adjustment layers, and editable text placeholders for names and titles. I will supply sample finished images plus the original team photos so you can match the exact look.\n\nAcceptance criteria \n1. One compiled .atn file that performs the full sequence without manual intervention. \n2. A PSD template that stays non-destructive and works with lanscape-orientation shots up to 3600 px 8x12\". \n3. Short README outlining layer structure and where to swap assets.\n\nIf you have a proven track record creating advanced Photoshop automation (actions, droplets, scripts) and can deliver clean, well-named layers, I’m ready to start right away.",
+  "budget": 250.0,
+  "budget_min": 20.0,
+  "currency": "GBP",
+  "posted_at": "2026-11-30T18:06:04+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "automation",
+   "score": 2,
+   "summary_ru": "Заказчик просит создать набор экшенов Photoshop (.atn) и шаблон PSD для автоматической обработки командных фото: замена фона, эффекты освещения, ретушь кожи и мелкие правки. Это работа в самом Photoshop, а не программная разработка, поэтому она вне ваших услуг.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужны ли заказчику только экшены и PSD-шаблон для Photoshop, или также скрипт или автоматизация вне Photoshop?",
+    "Какой объём фотографий нужно обрабатывать регулярно и нужна ли интеграция с файловой системой или сервисом загрузки?"
+   ]
+  },
+  "found_at": "2026-11-30T18:41:00+00:00"
+ },
+ {
+  "id": "freelancer:40843564",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/sales/Commission-Based-Sales-Agent-for-40843564",
+  "title": "Commission-Based Sales Agent for B2B Cybersecurity SaaS (20% Recurring Commission)",
+  "description": "About us\nWe're an early-stage B2B cybersecurity SaaS company. Our platform scans web applications for security vulnerabilities and backs every finding with evidence, so engineering leaders can trust and defend the results. We sell monthly and yearly subscription plans to startups, SaaS companies, IT agencies and software teams. We'll share full company and product details with shortlisted candidates.\n\nThe role\nWe're looking for experienced, self-driven sales agents to find and close new paying customers. This is a commission-only role. It's fully remote, with flexible hours, and open to candidates worldwide.\n\nWhat you'll do\n\nFind and reach out to prospects: CTOs, engineering heads, security leads and startup founders\nBook and run demos or discovery calls (we provide training, sales material and a demo account)\nClose subscription deals and hand new customers over to us for onboarding\nShare a short pipeline update every week\n\nCommission structure\n\n20% commission on every payment made by each customer you bring in\nYou keep earning on every recurring payment for the first 6 months of that customer's subscription\nExample: if your customer pays $100 a month, you earn $20 a month for 6 months ($120 in total from that one customer)\nCommission is paid only on payments we actually receive. Refunds and chargebacks are deducted.\nMonthly payouts, with transparent tracking of every customer you refer\nNo cap on earnings. The more customers you close, the more you earn.\n\nWho we're looking for\n\nA proven track record in B2B sales, ideally SaaS, cybersecurity or developer tools\nAn existing network of tech decision-makers (a strong plus)\nGood written and spoken English\nSelf-motivated and comfortable working on commission\n\nTo apply, please include\n\nA short summary of your B2B or SaaS sales experience\nExamples of deals you've closed (industry and deal size)\nWhich countries or industries you can reach",
+  "budget": 37500.0,
+  "budget_min": 12500.0,
+  "currency": "INR",
+  "posted_at": "2026-11-30T18:03:06+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "saas"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "saas",
+   "score": 1,
+   "summary_ru": "Вакансия на комиссионную роль агента по продажам для B2B SaaS в сфере кибербезопасности: поиск клиентов, проведение демо и закрытие сделок за 20% комиссии. Это не проект разработки, поэтому отклик не нужен.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Есть ли в этой роли какая-либо разработка, например интеграции или доработка платформы, или это чисто продажи?",
+    "Предусмотрена ли фиксированная оплата или только комиссия без базовой ставки?"
+   ]
+  },
+  "found_at": "2026-11-30T18:41:00+00:00"
+ },
+ {
+  "id": "freelancer:40843563",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/eventplanning/Kids-Face-Painter-for-Community",
+  "title": "Kids' Face Painter for Community Event",
+  "description": "I'm organizing a community event at a restaurant and need a skilled face painter for kids. We are celebrating MOD Pizza turning 18th. This event will be celebrating MOD Pizza's 18th birthday. The event is from 4p - 8p on Wednesday, December 2nd. At the MOD Pizza Citygate location, 1350 Main Chapel Way Gambrills, Maryland, 21054. \n\nRequirements:\n- Quick, simple designs to accommodate many children\n- Design options: Animals, superheroes, flowers, rainbows, fun patterns, and pizza\n- Setup inside, in MOD Pizza Gambrills location\n\nIdeal Skills and Experience:\n- Experience with face painting for children\n- Ability to work efficiently and quickly\n- Friendly and engaging with kids\n- Professional setup and cleanup\n\nPlease provide a portfolio or examples of previous work. I am booking ASAP.",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "USD",
+  "posted_at": "2026-11-30T18:03:05+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "booking"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "booking",
+   "score": 1,
+   "summary_ru": "Заказчик ищет специалиста по детскому аквагриму для мероприятия 2 декабря в ресторане MOD Pizza в Гэмбриллс (Мэриленд), с 16:00 до 20:00. Это физическая услуга на месте, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Подходит ли этот проект под разработку, или заказчику нужен только исполнитель на месте?"
+   ]
+  },
+  "found_at": "2026-11-30T18:41:00+00:00"
+ },
+ {
+  "id": "freelancer:40843562",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/workflow-automation/Complete-Zoho-Recruit-Setup",
+  "title": "Complete Zoho Recruit Setup",
+  "description": "I want my new Zoho Recruit account transformed into a fully-functioning engine that runs the entire hiring cycle for my job-consultancy business—from the moment an applicant hits “apply” right through to final placement. The build must cover both sides of the desk:\n\n• Employer management: saving each company’s contact and profile details, publishing their job openings in a click, and keeping clear status updates plus follow-up notes on every role. \n• Candidate management: collecting applications and CVs directly from my website or linked job boards, matching each candidate to suitable vacancies, and triggering automated emails or reminders as they move through interview stages.\n\nTo make this seamless, I will need custom pipelines, workflows, templates, resume parsing, and reporting dashboards configured inside Zoho Recruit, along with basic user training so my team can administer everything once the system is live. Integration with my website career page and any standard job boards is part of the brief, and I’ll judge delivery successful when I can track a candidate from first click to placement and see each employer’s open positions and communications at a glance.",
+  "budget": 37500.0,
+  "budget_min": 12500.0,
+  "currency": "INR",
+  "posted_at": "2026-11-30T18:02:16+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 4,
+   "summary_ru": "Нужно настроить Zoho Recruit как систему для всего цикла найма: карточки работодателей и вакансий, приём откликов и резюме с сайта и job-бордов, подбор кандидатов, автоматические письма по этапам и дашборды. Бюджет (37 500 INR) небольшой для такого объёма, поэтому оценка средняя.",
+   "reply": "You want Zoho Recruit to run the whole hiring cycle: employer profiles and openings on one side, candidate intake from your career page and job boards, matching, and automated stage emails on the other, all visible as a candidate-to-placement trail. I'd start by mapping your stages and reviewing the Zoho account, then configure modules, pipelines, email templates and reporting dashboards, and connect the website form and job board feeds through the Zoho API. I'd finish with a walkthrough for your team. For this scope I'd estimate about 2–3 weeks, though the job board integrations may take longer depending on their APIs. Two questions: which job boards need to be connected, and does your Zoho account already have API access? You can see live demos of my work here: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы хотите, чтобы Zoho Recruit вёл весь цикл найма: с одной стороны карточки работодателей и вакансий, с другой приём откликов и резюме с сайта и job-бордов, подбор кандидатов и автоматические письма на каждом этапе, а всё это видно как путь от кандидата до трудоустройства. Я бы начал с описания ваших этапов и проверки аккаунта Zoho, затем настроил модули, воронки, шаблоны писем и дашборды, а также подключил форму с сайта и ленты job-бордов через Zoho API. Завершил бы обучением вашей команды. Для такого объёма я оцениваю около 2–3 недель, хотя интеграции с job-бордами могут занять больше времени в зависимости от их API. Два вопроса: какие job-борды нужно подключить и есть ли у вашего аккаунта Zoho доступ к API? Живые демо моих работ можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какие job-борды нужно подключить к Zoho Recruit?",
+    "Есть ли у вашего аккаунта Zoho доступ к API и какая версия Zoho Recruit используется?",
+    "Какие этапы найма должны быть в воронке и какие письма нужно автоматизировать?"
+   ]
+  },
+  "found_at": "2026-11-30T18:41:00+00:00"
+ },
+ {
+  "id": "freelancer:40843558",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/social-media-marketing/Used-Gadgets-Social-Videos",
+  "title": "Used Gadgets Social Ad Videos",
+  "description": "I’ve just overhauled our e-commerce site for pre-owned gadget (mobile phones, laptops, tablets, smartwatches, earphones) and now I’m ready to flood social feeds with thumb-stopping content that convinces shoppers to buy from us. I need a creative partner who already understands the used-mobile phone space and can translate that knowledge into short, persuasive videos and paid ads across Facebook, Instagram, YouTube and TikTok.\n\nThe core message you’ll push is simple: we carry an ever-changing mix of iPhone, Samsung, Google, Honor and OPPO in multiple grades and price points, so customers can always find the exact phone they want without paying new-phone prices.\n\nHere’s what I’m looking for:\n\nDeliverables \n1. A quick content plan outlining hooks, angles and posting cadence for each platform. \n2. 6–8 vertical videos (15–30 seconds) that spotlight our variety of models and conditions, edited in 1080×1920 with on-screen text and captions. \n3. Platform-specific ad copy, headlines, thumbnails and CTAs that drive clicks straight to product pages. \n4. Full campaign setup in Meta Ads Manager, TikTok Ads and YouTube/Google Ads—ready for my approval before launch.\n\nAcceptance criteria \n• Messaging is laser-focused on getting people to BUY used phones. \n• Every creative clearly shows multiple brands and conditions. \n• Videos comply with each platform’s ad policies and follow best practices for engagement and conversion.\n\nDrop links to past e-commerce or tech ads you’ve produced, plus any quick thoughts on hooks that could work for our audience. If you can make second-hand tech look first-class, let’s get started.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "SGD",
+  "posted_at": "2026-11-30T17:58:09+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "shop",
+   "score": 2,
+   "summary_ru": "Клиент хочет запустить рекламу на подержанные гаджеты (телефоны, ноутбуки, планшеты и др.): контент-план, 6–8 вертикальных видео, рекламные тексты и настройка кампаний в Meta, TikTok и Google Ads. Это маркетинг, видеопродакшн и ведение рекламы, а не разработка, поэтому проект не подходит.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Есть ли у вас уже готовый сайт-магазин, который нужно доработать или связать с рекламой, или задача только в креативах и кампаниях?",
+    "Планируете ли вы отдельно разрабатывать функционал каталога или интеграции с рекламными системами?"
+   ]
+  },
+  "found_at": "2026-11-30T18:41:00+00:00"
+ },
+ {
+  "id": "freelancer:40843551",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/sqlite/Simple-Python-SQLite-ETL-Pipeline",
+  "title": "Simple Python SQLite ETL Pipeline",
+  "description": "I have a single CSV that needs to travel through a lightweight ETL flow. Using Python (pandas preferred), please extract the file’s contents, de-duplicate the rows, and handle any blanks by filling them with a safe default—0 for numerics or “Unknown” for text. After cleaning, keep only the columns required for the downstream calculations and reporting I will specify in the code comments.\n\nDuring the transform step the script should calculate clear, easy-to-verify averages or similar summary statistics (e.g., mean price per category). Once the data is ready, spin up an SQLite database, create a suitably typed table, and load the results. A concise SQL example that pulls the transformed records and demonstrates the aggregate metric will round things off.\n\nDeliverables \n• Well-commented Python script (stand-alone, no external secrets) \n• Generated SQLite .db file containing the loaded table \n• One or two sample SQL queries that read from the new table \n• Short README explaining each ETL phase, how to run the script, and how to inspect the output\n\nI’m aiming for something a beginner can maintain, so keep the code clear and dependency-light—standard library plus pandas and sqlite3 are fine. Target turnaround: within three days.",
+  "budget": 30.0,
+  "budget_min": 10.0,
+  "currency": "USD",
+  "posted_at": "2026-11-30T17:52:10+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "automation",
+   "score": 5,
+   "summary_ru": "Нужен простой Python-скрипт ETL на pandas: прочитать один CSV, удалить дубликаты, заполнить пропуски (0 для чисел, «Unknown» для текста), посчитать средние по категориям, загрузить результат в SQLite. Также нужны два SQL-примера и README. Бюджет 30 USD, срок 3 дня.",
+   "reply": "You need a small Python script that reads one CSV, removes duplicate rows, fills blanks (0 for numbers, “Unknown” for text), keeps only the columns your reports need, calculates category averages, and loads everything into a typed SQLite table. I'd structure it as separate extract, transform and load functions with plain comments, so a beginner can maintain it later. Only pandas and sqlite3 will be used, with no secrets or external services. I can deliver the script, the .db file, the SQL examples and the README within 2 days. Could you share a sample of the CSV or its column names and types, and tell me which category and metric you want averaged?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен небольшой Python-скрипт, который читает один CSV, удаляет дубликаты строк, заполняет пропуски (0 для чисел, «Unknown» для текста), оставляет только нужные для отчётов колонки, считает средние по категориям и загружает всё в типизированную таблицу SQLite. Я бы разбил код на отдельные функции extract, transform и load с понятными комментариями, чтобы его было легко поддерживать даже новичку. Будут использоваться только pandas и sqlite3, без секретов и внешних сервисов. Скрипт, файл .db, SQL-примеры и README могу сдать в течение 2 дней. Пришлите, пожалуйста, пример CSV или названия колонок и их типы, а также скажите, по какой категории и какой метрике нужно считать среднее.\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Можете прислать пример CSV или хотя бы названия колонок и их типы?",
+    "По какой категории и какой метрике нужно считать среднее значение?"
+   ]
+  },
+  "found_at": "2026-11-30T18:41:00+00:00"
+ },
+ {
+  "id": "freelancer:40843539",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/dot-net-core/ASP-NET-Core-SQL-Server",
+  "title": "ASP.NET Core + SQL Server Developer for Healthcare Project | ongoing | India",
+  "description": "About the project\n\nWe're looking for an individual developer to help improve an existing healthcare operations platform used daily by an operations team. It handles case intake, appointments at partner centres or at home, medical reports, client status updates and monthly billing.\n\nThe platform is live and needs steady improvement: new client integrations, better screens, bug fixes, safer releases and a planned software upgrade. You'll work with our technical lead, who sets priorities, defines tasks and reviews changes.\n\nThis is not a greenfield project and not a rewrite. We need someone who enjoys improving a real system safely, one change at a time.\n\nStack\n- C#, ASP.NET Core MVC (.NET 5, with planned modernization to .NET 10)\n- Razor views, JavaScript/jQuery and Bootstrap\n- SQL Server 2022, with a lot of logic in stored procedures; Dapper and ADO.NET\n- IIS on Windows Server\n- REST APIs (JSON, payload encryption), SFTP and background jobs, including a separate Coravel application\n- Excel import and export (ClosedXML), WhatsApp and SMS gateways, Azure Blob storage\nWhat you'll work on\n- Bringing new clients' cases into the system (file imports and APIs)\n- Building and securing REST APIs to a client's written spec\n- Improving existing screens and business logic, with tests\n- Fixing bugs in an existing codebase you didn't write\n- Helping move the code to a supported .NET version\nMust have\n- 3+ years of C# and ASP.NET Core MVC in production\n- Strong SQL Server: reading and writing stored procedures, parameterised queries, indexes\n- Experience working on legacy code: reading it, adding tests and changing it safely\n- REST API design and integration\n- Ability to work on existing Razor views and JavaScript/jQuery screens\n- Git and pull requests; comfortable with code review\n- Regular use of AI coding tools (Cursor, Claude Code, Copilot or similar), with your own testing and review of generated code and adherence to project confidentiality rules\n- Clear written English and regular updates\nNice to have\n- IIS deployment and Windows Server\n- Insurance, healthcare or other regulated-data projects\n- Encryption (AES), SFTP, background jobs",
+  "budget": 750.0,
+  "budget_min": 400.0,
+  "currency": "INR",
+  "posted_at": "2026-11-30T17:44:45+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "booking",
+   "api_integration",
+   "fixes"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "fixes",
+   "score": 3,
+   "summary_ru": "Ongoing-работа над действующей платформой для медицинских операций на ASP.NET Core MVC и SQL Server: новые импорты и API клиентов, доработка экранов и бизнес-логики, исправление багов в чужом legacy-коде. Бюджет очень низкий (750 INR), а требования к опыту на C#/.NET в продакшене не подтверждаются профилем.",
+   "reply": "You need someone to keep a live healthcare operations platform improving safely: new client imports and APIs, changes to screens and business logic, and bug fixes in code someone else wrote. I'd start by reading the stored procedures and the flows you want changed, then make each change as a small, reviewable pull request with a test wherever the existing code allows it and a short note on what to check before release. As a first step I'd suggest one bug fix or one client import, delivered within about a week, so we can see how we work together. Two questions: which area should I start with, and is there a staging environment I can test on before IIS deployments?\n\nYou can check my portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен человек, который будет безопасно улучшать работающую платформу для медицинских операций: новые импорты и API клиентов, изменения экранов и бизнес-логики, исправление багов в чужом коде. Я начну с чтения хранимых процедур и потоков, которые нужно изменить, и буду вносить каждое изменение небольшим pull request, который легко проверить. Там, где позволяет существующий код, добавлю тест, а также короткую заметку о том, что проверить перед релизом. В качестве первого шага предлагаю один баг или один импорт клиента, примерно за неделю, чтобы мы увидели, как работаем вместе. Два вопроса: с какой области начать и есть ли тестовая среда для проверки перед деплоем на IIS?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "С какой части системы лучше начать: импорт файлов, API клиентов или исправление багов?",
+    "Есть ли тестовая среда (staging), где можно проверять изменения перед деплоем на IIS?"
+   ]
+  },
+  "found_at": "2026-11-30T18:41:00+00:00"
+ },
+ {
+  "id": "kwork:3276512",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3276512",
+  "title": "Одностраничный сайт с AI-агентом и встроенной оплатой",
+  "description": "Нужно сделать одностраничный сайт и подключить к сайту AI-агента, который отвечает посетителям, выполняет заданный сценарий/«скилл»(скилл готовый есть) и принимает оплату. Нужны: встраиваемый чат-виджет, интеграция с [OpenAI/Claude/другая модель], подключение к [Stripe/ЮKassa/CloudPayments] и тд и тп.",
+  "budget": 15000.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-11-30 21:26:32",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "landing",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 4,
+   "summary_ru": "Нужно сделать одностраничный сайт с встраиваемым чат-виджетом AI-агента, который отвечает посетителям по готовому скиллу и подключен к модели (OpenAI/Claude или другой). Бюджет 15 000 ₽ небольшой для такого объёма, а часть требований в описании ещё не конкретизирована.",
+   "reply": "Вы хотите одностраничный сайт, в который встроен чат-виджет с AI-агентом: он отвечает посетителям и ведёт их по готовому сценарию. Сделаю лендинг на современном стеке, виджет встрою отдельным скриптом, а модель подключу через API. Запросы к модели пойдут через серверную часть, чтобы ключи не попадали во фронтенд. Готовый скилл перенесу как сценарий ответов. Ориентировочно: лендинг и виджет 3–4 дня, интеграция агента и тестирование ещё 2–3 дня. Пример работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nЧто уточнить: в каком формате у вас готовый скилл (промпт, JSON, код) и какую модель планируете использовать?\n\nYakov",
+   "reply_ru": "Вы хотите одностраничный сайт, в который встроен чат-виджет с AI-агентом: он отвечает посетителям и ведёт их по готовому сценарию. Сделаю лендинг на современном стеке, виджет встрою отдельным скриптом, а модель подключу через API. Запросы к модели пойдут через серверную часть, чтобы ключи не попадали во фронтенд. Готовый скилл перенесу как сценарий ответов. Ориентировочно: лендинг и виджет 3–4 дня, интеграция агента и тестирование ещё 2–3 дня. Пример работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nЧто уточнить: в каком формате у вас готовый скилл (промпт, JSON, код) и какую модель планируете использовать?\n\nYakov",
+   "questions": [
+    "В каком формате у вас готовый скилл: промпт, JSON-сценарий или код?",
+    "Какую языковую модель планируете использовать: OpenAI, Claude или другую?",
+    "Нужна ли история диалогов и хранение заявок, или достаточно ответов в режиме чата?"
+   ]
+  },
+  "found_at": "2026-11-30T18:41:00+00:00"
+ },
+ {
+  "id": "kwork:3276523",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3276523",
+  "title": "Вёрстка черно-белой газеты формата А3 из 8 полос",
+  "description": "Добрый день. Необходима верстка черно-белой газеты из 8 полос формата А3. \nЕсть образец, есть материал. Дизайн так-таковой не требуется, можно взять с образца, он самы простой.",
+  "budget": 3000.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-11-30 21:12:20",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "site_template",
+   "score": 1,
+   "summary_ru": "Заказчик просит сверстать черно-белую печатную газету из 8 полос формата А3 по готовому образцу и материалам. Это полиграфическая верстка, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужен ли файл для печати в PDF или исходники в InDesign/Figma?",
+    "Какой тираж и есть ли требования к типографии по полям и вылетам?"
+   ]
+  },
+  "found_at": "2026-11-30T18:41:00+00:00"
+ },
+ {
+  "id": "kwork:3276518",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3276518",
+  "title": "Бот в Тг",
+  "description": "Нужен бот для небольшого магазина обуви который будет показывать ассортимент и в дальнейшем перенаправлять в личные сообщения для оформления заказа. Выслушаю предлодения и доработки",
+  "budget": 5000.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-11-30 20:58:57",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "tg_bot",
+   "fixes"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "tg_bot",
+   "score": 6,
+   "summary_ru": "Нужен Telegram-бот для небольшого магазина обуви: показывать ассортимент и переводить клиентов в личные сообщения для оформления заказа. Заказчик открыт к предложениям и доработкам.",
+   "reply": "Вы хотите бота для магазина обуви, который показывает каталог и переводит клиента в личные сообщения для оформления заказа. Сделаю каталог с категориями, размерами, фото и ценами, кнопку «Оформить заказ», которая ведёт к диалогу с менеджером, и простые команды для обновления товаров. Работаю на современном стеке с ИИ-ассистентами, поэтому базовая версия будет готова за 3–5 дней. Где вам удобнее вести ассортимент: в таблице (Google Sheets) или прямо в боте? И сколько менеджеров будут получать заявки? Примеры похожих работ с живыми демо: https://grachoffprod.github.io/portfolio/\nYakov",
+   "reply_ru": "Вы хотите бота для магазина обуви, который показывает каталог и переводит клиента в личные сообщения для оформления заказа. Сделаю каталог с категориями, размерами, фото и ценами, кнопку «Оформить заказ», которая ведёт к диалогу с менеджером, и простые команды для обновления товаров. Работаю на современном стеке с ИИ-ассистентами, поэтому базовая версия будет готова за 3–5 дней. Где вам удобнее вести ассортимент: в таблице (Google Sheets) или прямо в боте? И сколько менеджеров будут получать заявки? Примеры похожих работ с живыми демо: https://grachoffprod.github.io/portfolio/\nYakov",
+   "questions": [
+    "Где удобнее вести ассортимент: в Google Sheets или прямо в боте через админ-команды?",
+    "Сколько менеджеров будут получать заявки и нужно ли уведомлять их о новых обращениях?"
+   ]
+  },
+  "found_at": "2026-11-30T18:41:00+00:00"
+ },
+ {
+  "id": "telegram:FreelancehuntProjects/911017",
+  "source": "telegram",
+  "url": "https://t.me/FreelancehuntProjects/911017",
+  "title": "Разработка веб-приложения",
+  "description": "Разработка веб-приложения\n🛠\n#python\n#веб_программирование\nТЕХНИЧЕСКОЕ ЗАДАНИЕ\nРазработка веб-приложения «Крути та вигравай»\n1. Формат проекта\nРазработать самостоятельное адаптивное веб-приложение, размещённое на собственном сервере и домене.\nПриложение должно открываться по обычной HTTPS-ссылке из:\nInstagram Direct;\nInstagram Stories;\nInstagram Bio;…",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "2026-11-30T18:31:12+00:00",
+  "lang": "ru",
+  "project_type": null,
+  "direct": true,
+  "topics": [
+   "saas"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "saas",
+   "score": 6,
+   "summary_ru": "Нужно сделать адаптивное веб-приложение «Крути и выигрывай» на собственном домене с HTTPS-ссылкой, которую можно открыть из Instagram Direct, Stories и Bio. Описание обрывается, поэтому полный объём ТЗ пока неизвестен.",
+   "reply": "Вы хотите получить адаптивное веб-приложение «Крути и выигрывай» на своём домене: пользователь открывает ссылку из Instagram, крутит колесо и получает приз. Я бы собрал его на современном стеке с мобильной версткой, учётом попыток, защитой от повторных прокруток и простой админкой для призов и статистики. С ИИ-ассистентами в разработке реально уложиться примерно в 1–2 недели после согласования ТЗ. Сколько призов планируется и есть ли лимит на их количество? Нужна ли выдача призов через промокоды или Telegram? Оплатить можно в USDT (TRC20 / TON) или другим удобным способом, обсудим.\n\nЖивые демо можно посмотреть в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы хотите получить адаптивное веб-приложение «Крути и выигрывай» на своём домене: пользователь открывает ссылку из Instagram, крутит колесо и получает приз. Я бы собрал его на современном стеке с мобильной версткой, учётом попыток, защитой от повторных прокруток и простой админкой для призов и статистики. С ИИ-ассистентами в разработке реально уложиться примерно в 1–2 недели после согласования ТЗ. Сколько призов планируется и есть ли лимит на их количество? Нужна ли выдача призов через промокоды или Telegram? Оплатить можно в USDT (TRC20 / TON) или другим удобным способом, обсудим.\n\nЖивые демо можно посмотреть в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Сколько призов планируется и есть ли лимит на их количество?",
+    "Как должна выдаваться награда: промокод, сообщение в Telegram или что-то другое?",
+    "Полное ТЗ обрывается в описании. Можете прислать его целиком, чтобы оценить объём и бюджет?"
+   ]
+  },
+  "found_at": "2026-11-30T18:41:00+00:00"
+ },
+ {
   "id": "freelancer:40843538",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/mongodb/MEAN-Stack-Product-List",
@@ -14693,482 +15182,5 @@
    ]
   },
   "found_at": "2026-11-28T17:46:12+00:00"
- },
- {
-  "id": "freelancer:40840387",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/python/Build-Mac-Stock-Trading-Bot",
-  "title": "Build Mac US Stock Trading Bot",
-  "description": "Developer Needed: Build and Deploy an Automated US Stock Trading Bot (Desktop/Mac)\n\nProject overview\nI'm looking for an experienced developer to build and deploy an automated intraday trading bot (\"SmartScalp\") that trades US stocks through my INDmoney Global Stocks account. The bot will run on my personal Mac. I need a clean, well-documented, tested system that I can understand, run, and maintain myself.\n\nScope of work\n\nBroker integration: Connect to the INDmoney Trading API (authentication, live price streaming via WebSocket, order placement, cancellation, order status, positions).\nStrategy engine: Implement a VWAP + EMA based intraday strategy with configurable parameters (EMA periods, entry/exit rules, timeframes). Initial tickers: SPY, QQQ, AMD, configurable via a settings file.\nBacktesting: Test the strategy on historical minute-level US market data and produce a performance report (win rate, drawdown, P&L, number of trades).\nPaper trading mode: Simulated trading with live data and no real orders. The bot must not be able to place live orders until I explicitly switch modes.\nRisk management: Max position size, max daily loss, max trades per day, stop-loss/take-profit, and a one-command emergency stop that closes or cancels everything.\nAPI constraints: Respect INDmoney's rate limits (currently documented as 5 order placements and 5 cancellations per minute) and handle daily token expiry (7:00 AM IST).\nMarket hours handling: US market hours fall overnight in Japan (JST). The bot must handle time zones and daylight saving changes correctly, and start and stop automatically.\nDesktop deployment: Set up the bot to run reliably on my Mac, including auto-start on schedule, auto-restart after crashes, reconnection after internet drops, and sleep prevention during market hours.\nLogging and alerts: Full trade and error logs, plus alerts (Telegram or email) for fills, errors, disconnects, and loss limits.\nHandover: Documentation (setup, config, how to run and stop) and a recorded or live walkthrough of the code and deployment.\n\nDeliverables\n\nSource code in a Git repository (that I own)\nREADME with setup and run instructions\nBacktest report and paper-trading results\nUnit tests for the strategy and risk logic\nConfig file for all parameters (no hardcoded values or keys)\nDeployment scripts and a short runbook (what to do if something fails)\n\nRequired skills\n\nStrong Python (asyncio, WebSockets, REST APIs)\nExperience with pandas/NumPy and backtesting (e.g., vectorbt, backtrader, or custom)\nPrior algorithmic trading or market-data projects (please share examples)\nmacOS deployment (launchd/cron), logging, and error handling\nClear written English communication\n\nNice to have\n\nExperience with Indian broker APIs or INDmoney specifically\nUnderstanding of US market microstructure and order types\nGit, Docker, and CI basics\n\nSecurity requirements (non-negotiable)\n\nYou will never receive my brokerage login or live API token. Development uses paper/simulated mode, and I will enter credentials myself on my machine.\nAPI keys are stored in environment variables or the macOS Keychain, never in code or in the repository.\nNo third-party servers or services that touch my credentials or trade data without my approval.\nCode must be fully readable (no obfuscation or hidden network calls).\n\nMilestones (suggested)\n\nProject setup, broker API connection, and market data (read-only)\nStrategy plus backtesting report\nPaper trading with risk controls and alerts\nDesktop deployment and a supervised test session\nHandover, documentation, and walkthrough\n\nPayment is milestone-based, and I'd like a short bug-fix/support window (e.g., 2 weeks) after delivery.\n\nTo apply, please include\n\nRelevant trading-bot or fintech projects you've built\nHow you'd approach backtesting and avoiding overfitting\nYour estimated timeline and budget\nYour availability for check-ins in the Japan time zone",
-  "budget": 250.0,
-  "budget_min": 30.0,
-  "currency": "USD",
-  "posted_at": "2026-11-28T17:10:49+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": null,
-  "found_at": "2026-11-28T17:46:12+00:00"
- },
- {
-  "id": "freelancer:40840379",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/react-native/Airport-Timetable-Updates-App",
-  "title": "Airport Timetable & Updates App",
-  "description": "I run a busy ferry-airport hub and need a straightforward mobile app that keeps travelers instantly informed. The core of the build is a clean, reliable timetable screen that pulls real-time departure and arrival data, with a companion feed for upcoming events or promotions we schedule throughout the year. Passengers should be able to glance at a route, tap for detail, and receive a push notification when anything shifts.\n\nYou are free to choose the tech stack—React Native, Flutter, native Android/iOS—so long as the final binaries run smoothly on both major platforms and can be handed off with source code. An intuitive admin panel (web-based is fine) must let my team add or modify schedules and event posts without touching code.\n\nKey deliverables \n• Universal iOS & Android app, store-ready \n• Real-time timetable module tied to our JSON or REST feed \n• Events section with image, title, date, and rich-text body \n• Push notifications for schedule changes or new events \n• Branded UI that respects our existing color palette and logo \n• Lightweight admin dashboard for content management \n• Clear hand-over documentation and a short video walkthrough \n\nAcceptance will be based on a fully functional demo build, smooth data refresh under spotty network conditions, and successful submission guidance for both app stores. Let’s build something passengers will actually use on the go.",
-  "budget": 1500.0,
-  "budget_min": 600.0,
-  "currency": "INR",
-  "posted_at": "2026-11-28T17:05:50+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "crm"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "crm",
-   "score": 3,
-   "summary_ru": "Заказчик хочет мобильное приложение для пассажиров аэропорта и паромной переправы: экран расписания с данными в реальном времени из JSON/REST, раздел событий, push-уведомления об изменениях и простую админ-панель для управления контентом. Бюджет очень маленький (1500 INR) при большом объёме работ.",
-   "reply": "You need a traveler-facing app for your ferry-airport hub: a real-time timetable pulled from your JSON/REST feed, an events section, push alerts for schedule changes, and an admin panel your team can use without code. I'd build the timetable and admin panel first with React Native or Flutter, so iOS and Android come from one codebase that you can hand off with the source. Push notifications and store submission guidance would follow as a second phase. At a 1500 INR budget, I'd suggest starting with that core milestone, which I can deliver in about 2 to 3 weeks. The full store-ready scope would need a larger budget. You can see live demos here: https://grachoffprod.github.io/portfolio/\n\n1. Is the 1500 INR budget for the full app or only the first phase?\n2. Could you share a sample of the timetable JSON or REST feed?\n\nYakov",
-   "reply_ru": "Вам нужно приложение для пассажиров вашего паромно-аэропортового узла: расписание в реальном времени из вашего JSON/REST-фида, раздел событий, push-уведомления об изменениях расписания и простая админ-панель, которой команда сможет пользоваться без кода. Я бы сначала сделал расписание и админ-панель на React Native или Flutter, чтобы iOS и Android собирались из одной кодовой базы, которую можно передать вместе с исходниками. Push-уведомления и помощь с публикацией в сторах были бы вторым этапом. При бюджете 1500 INR я бы предложил начать с этого основного этапа, на него уйдёт примерно 2–3 недели. Полный объём с публикацией в сторах потребует большего бюджета. Живые демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\n1. Бюджет 1500 INR относится ко всему приложению или только к первому этапу?\n2. Не могли бы вы прислать пример JSON или REST-фида с расписанием?\n\nЯков",
-   "questions": [
-    "Бюджет 1500 INR относится ко всему приложению или только к первому этапу?",
-    "Можете прислать пример JSON или REST-фида с расписанием?"
-   ]
-  },
-  "found_at": "2026-11-28T17:46:12+00:00"
- },
- {
-  "id": "kwork:3276146",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3276146",
-  "title": "Доработать перепост вакансий из MAX в ВК и ОК",
-  "description": "Нужен разработчик Python для доработки существующего обработчика: перенос вакансий из нашего канала MAX в свои группы ВКонтакте и Одноклассников. \nЧто уже есть: обработчик установлен на VPS, читает MAX, хранит публикации и отдельные очереди для ВК и ОК. В каждой очереди на последней проверке было около 255 записей. Автоматическая публикация в соцсети пока не запущена. \nПроблема: в ВК создан ключ сообщества с правами на стену и фото, но его совместимость с обработчиком не проверена. Для ОК ранее найденный токен не подошёл: API сообщил, что приложение не является внешним. Нужны проверка авторизации и необходимые доработки. \nЧто требуется: \n1. Изучить существующий код и подключить MAX → ВК и MAX → ОК. \n2. Перенести архив очереди и автоматически публиковать новые вакансии, сохраняя текст, ссылки и по возможности фото. \n3. Сверять уже опубликованные записи, избегать дублей, хранить статусы и не повторять отправку вслепую при ошибке. \n4. Проверить по одной реальной вакансии в каждой группе, затем настроить перенос всей очереди. \n5. Сохранить базу, журнал и работающий MAX-бот; перед изменениями сделать резервную копию. \n6. Передать исходный код, инструкцию и результаты проверки. \nУкажите опыт с MAX, VK API и API ОК, стоимость и сроки отдельно для ВК и ОК. Нужны оценка до начала работ и безопасный способ передачи доступов. Ключи в открытой переписке не публикуем.",
-  "budget": 8000.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-11-28 20:17:38",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "api_integration",
-   "fixes"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 5,
-   "summary_ru": "Нужно доработать существующий Python-обработчик, который читает канал MAX, и подключить публикацию вакансий во ВК и Одноклассники без дублей, с сохранением статусов и переносом архива очереди. Ключ ВК не проверен, токен ОК отклонён из-за статуса приложения.",
-   "reply": "Правильно понял задачу: в существующем обработчике, который уже читает ваш канал MAX и ведёт очереди, нужно подключить публикацию вакансий во ВК и ОК без дублей и с сохранением статусов. Сначала проверю, подходит ли ключ сообщества ВК для wall.post и загрузки фото, и разберусь, почему ОК отклоняет токен: скорее всего, нужен другой тип приложения или метод авторизации. Затем добавлю сверку уже опубликованных записей, журнал и повтор отправки только после явной ошибки, сделаю бэкап и проверю по одной вакансии в каждой группе. Ориентировочно ВК — 2–3 дня, ОК — 2–4 дня после получения доступа к приложению; точнее оценю после изучения кода. Вопросы: можете показать настройки приложения ОК (тип, статус «внешнее»)? Нужно ли переносить фото или достаточно текста со ссылкой? Примеры моих работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Правильно понял задачу: в существующем обработчике, который уже читает ваш канал MAX и ведёт очереди, нужно подключить публикацию вакансий во ВК и ОК без дублей и с сохранением статусов. Сначала проверю, подходит ли ключ сообщества ВК для wall.post и загрузки фото, и разберусь, почему ОК отклоняет токен: скорее всего, нужен другой тип приложения или метод авторизации. Затем добавлю сверку уже опубликованных записей, журнал и повтор отправки только после явной ошибки, сделаю бэкап и проверю по одной вакансии в каждой группе. Ориентировочно ВК — 2–3 дня, ОК — 2–4 дня после получения доступа к приложению; точнее оценю после изучения кода. Вопросы: можете показать настройки приложения ОК (тип, статус «внешнее»)? Нужно ли переносить фото или достаточно текста со ссылкой? Примеры моих работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Можете показать настройки приложения ОК (тип приложения и статус «внешнее»)?",
-    "Нужно ли переносить фото, или достаточно текста со ссылкой?"
-   ]
-  },
-  "found_at": "2026-11-28T17:46:12+00:00"
- },
- {
-  "id": "freelancer:40840365",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/sales/Commission-Sales-Partner-for-Agency",
-  "title": "Commission Sales Partner for Agency Growth",
-  "description": "Summary\nContinuation Media is a Rochester, NY marketing and growth agency that helps established small and midsize businesses find what’s holding back their growth and fix the underlying system.\n\nOur founder is a former advertising consultant at Meta.\n\nWe’re looking for an independent, commission-only sales partner to identify businesses that could benefit from our services, start conversations, run discovery, and close qualified clients.\n\nYou focus on sales. Continuation handles strategy, onboarding, fulfillment, and delivery through our internal team and specialist partners.\n\nThere is no earnings cap.\n\nWhat You’d Sell:\n\nOur primary offerings are business websites and SEO / Local SEO, with additional services available when they’re a good fit.\n\nOur Services and Typical Prices:\n\nWebsites\n$1,000 simple / $5,000 standard / $7,500–$12,000+ advanced\n\nSEO / Local SEO\n$1,500–$2,250/month\n\nMeta (Facebook/Instagram) Ads\n$1,000 30-day pilot, then $1,250–$2,000/month + ad spend\n\nGoogle Ads\n~ $1,000/month + ad spend\n\nCRM & Lead Follow-Up Systems\n~$3,000 setup + monthly support\n\nGrowth Strategy\n$1,250 diagnostic / $2,500+ roadmap\n\nContractor Customer Acquisition\n$1,000 pilot for patio, hardscape, and other high-ticket contractors\n\nYou don’t need to be a marketing expert. We provide service descriptions, pricing, qualification criteria, and support so you can focus on understanding the prospect and identifying whether there’s a legitimate fit.\n\nCompensation:\n\nCommission is based on collected revenue, excluding ad spend, third-party costs, and taxes.\n\nFor customers you find + close:\nOne-time projects / setups / pilots\n20%\nMonthly services - month 1\n20%\nMonthly services - months 2–6\n10%\n\nFor customers you find + founder closes:\nOne-time projects / setups / pilots\n10%\nMonthly services - month 1\n10%\nMonthly services - months 2–6\n5%\n\nThere is no commission cap.\n\nExamples:\nA $5,000 website you find and close pays you $1,000.\nA $1,500/month SEO client who stays for six months pays you $1,050 in total commissions.\nA $1,000 Meta or contractor pilot that turns into $1,250/month management pays you $825 over six months.\n\nThis is an independent contractor opportunity rather than a salaried position. Your earnings depend on the opportunities you generate and the business you close.\n\nWhat You’d Do:\n\nResearch and identify prospective businesses\nStart conversations by phone, email, LinkedIn, in person, through your network, or through other channels that fit your sales style\nRun discovery conversations with business owners\nUnderstand their business, goals, and current problems\nRecommend the appropriate Continuation service when there’s a genuine fit\nFollow up and close qualified opportunities\nBring our founder into complex or highly strategic conversations when useful\nKeep a simple shared sales pipeline up to date\n\nYou are not expected to perform marketing, advertising, SEO, web development, or other fulfillment work.\n\nWhat Continuation Provides:\n\nYou’ll have access to:\nService menu and pricing\nOne-page offer cards for each service\nQualification criteria\nSales materials and proposals\nStrategic and technical support from our founder\nFulfillment through Continuation and specialist partners\nClient onboarding and delivery\nA shared sales pipeline\nWeekly pipeline support during your first 90 days\n\nYou can use your own sales style. We’re not looking for someone to read a rigid script.\n\nWho This Suits:\n\nThis opportunity is a strong fit for someone who:\nEnjoys talking with business owners\nIs comfortable initiating conversations and prospecting\nCan build rapport without using high-pressure tactics\nCan run a thoughtful discovery conversation\nIs comfortable recommending a solution rather than simply taking orders\nCan manage their own pipeline and follow-up\nIs motivated by commission-based earning potential\nHas experience selling B2B services, marketing, websites, SaaS, consulting, or other higher-value services\nExisting relationships with local businesses or small-business owners are a significant advantage.\n\nYou do not need to be a marketing expert. You do need to be comfortable learning enough about a business problem to have a credible conversation and know when to bring our founder in.\n\nStarting Out:\n\nYour first 90 days are a ramp: weekly coaching calls with the founder, clear activity goals, and a 90-day review to plan how we grow together.\n\nThe goal is: have real conversations with real businesses, create qualified opportunities, and close the first clients.\n\nIf the partnership works for both sides, we continue and grow it from there.\n\nInterested?\n\nTell us:\nYour sales background\nThe kinds of services and businesses you’ve sold to\nHow you typically generate your own opportunities\nWhether you have existing business-owner relationships or a particular market you know well\nThe type of sales environment in which you do your best work",
-  "budget": 10000.0,
-  "budget_min": 5000.0,
-  "currency": "USD",
-  "posted_at": "2026-11-28T16:47:56+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "landing",
-   "crm",
-   "saas"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "crm",
-   "score": 1,
-   "summary_ru": "Вакансия на комиссионную позицию менеджера по продажам для маркетингового агентства в Рочестере (США): поиск клиентов, проведение переговоров и закрытие сделок. Это не проект разработки, поэтому не подходит под услуги Yakov.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужно ли уточнять что-то по этой вакансии? Она относится к продажам, а не к разработке, поэтому отклик не предлагается."
-   ]
-  },
-  "found_at": "2026-11-28T16:49:17+00:00"
- },
- {
-  "id": "freelancer:40840364",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/blockchain/Build-Local-Crypto-Ecosystem",
-  "title": "Build Local Crypto Ecosystem",
-  "description": "# Invitation to Blockchain Developers & Crypto Professionals – Build a Multi-Utility Crypto Payment Coin\n\nWe are looking for experienced **Blockchain Developers, Crypto Architects, Web3 Developers, and Crypto Exchange Listing Professionals** to collaborate with us on developing and launching a next-generation multi-utility cryptocurrency coin and payment ecosystem.\n\n## Project Overview\n\nOur vision is to build a multi-utility cryptocurrency coin on **Polygon CDK (Layer 2) or Cosmos-based blockchain architecture**, designed to function as a digital payment and financial utility ecosystem.\n\nThe project aims to bridge cryptocurrency, stablecoins, and real-world payment services through a secure, scalable, and user-friendly platform.\n\n## Core Use Cases & Utilities\n\nThe ecosystem is intended to support the following functionalities:\n\n- **Crypto-to-Fiat Conversion:** Enable users to convert cryptocurrency into fiat currencies through compliant payment and exchange partners.\n- **Crypto-to-Stablecoin Conversion:** Seamless conversion between supported cryptocurrencies and stablecoins such as USDT and USDC.\n- **Real-World Payments:** Enable users to utilize cryptocurrency for day-to-day payments.\n- **Bill Payments:** Integrate payment facilities for:\n - Restaurant and dining payments\n - Electricity bills\n - Water bills\n - Gas bills\n - Mobile and internet bills\n - Insurance premiums\n - Hospital and medical bills\n - Education fees\n - Shopping and merchant payments\n - Other utility and service payments\n- **Merchant Payment Ecosystem:** Develop a network of merchants and service providers who accept payments through the ecosystem.\n- **Wallet Integration:** Build a secure wallet ecosystem for storing, transferring, swapping and utilizing digital assets.\n- **Blockchain Infrastructure:** Develop or deploy the coin on Polygon CDK L2 or Cosmos-based architecture, depending on technical feasibility, cost, scalability and long-term requirements.\n\n## Token / Coin Development & Market Strategy\n\nWe are also looking for professionals with experience in:\n\n- Cryptocurrency token or native coin development.\n- Polygon CDK L2 or Cosmos blockchain development.\n- Blockchain architecture and deployment.\n- Smart contracts and security audits.\n- DEX integration and liquidity pool setup.\n- CEX listing application and onboarding, particularly smaller and emerging exchanges.\n- Exchange listing documentation and technical integration.\n- Liquidity management and market-making strategy, where compliant and transparent.\n- Tokenomics, trading liquidity, market visibility and community-building strategies.\n- Coin launch strategy and long-term market development.\n\nWe are interested in developing a sustainable market strategy that increases visibility, adoption, liquidity and genuine market demand for the coin. We are not looking for artificial price manipulation or guaranteed price pumping.\n\n## Who We Are Looking For\n\nWe invite freelancers, independent developers, blockchain development teams and crypto consultants who have relevant experience and can contribute to one or more areas of this project.\n\nInterested professionals are requested to share:\n\n1. Previous blockchain and cryptocurrency projects.\n2. Experience with Polygon CDK, Cosmos SDK or other Layer 2 technologies.\n3. Coin/token development portfolio.\n4. Exchange listing experience and exchanges previously onboarded.\n5. Proposed technical architecture.\n6. Estimated development cost and project timeline.\n7. Post-launch support and maintenance details.\n\nWe are open to working with individuals, freelancers, development agencies and strategic technical partners.\n\n**If you have the expertise, experience and vision to help build a real-world multi-utility crypto payment ecosystem, we invite you to connect with us for further discussions.**\n\n*We are looking for long-term collaboration, innovation, transparency and execution.*",
-  "budget": 37500.0,
-  "budget_min": 12500.0,
-  "currency": "INR",
-  "posted_at": "2026-11-28T16:47:14+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "api_integration",
-   "score": 2,
-   "summary_ru": "Заказчик ищет команду для разработки мультифункциональной криптомонеты на Polygon CDK или Cosmos с платёжной экосистемой, а также для листинга на биржах и маркет-мейкинга. Основная часть работы относится к блокчейн-инфраструктуре, токеномике и выводу монеты на рынок, что не входит в мои услуги.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Какой объём работ по интеграции платёжных провайдеров и кошелька вы хотите закрыть отдельно от разработки блокчейна?",
-    "Уже выбрана ли архитектура (Polygon CDK или Cosmos), или решение о ней ещё предстоит принять?"
-   ]
-  },
-  "found_at": "2026-11-28T16:49:17+00:00"
- },
- {
-  "id": "freelancer:40840360",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/web-design/Service-Business-Website-Creation-40840360",
-  "title": "Service Business Website Creation",
-  "description": "I’m ready to establish a professional online presence and need a clean, mobile-friendly business website that helps visitors understand what I do and trust my services. The site will focus on four core pages—Home, About, Services, and Contact—laid out in a straightforward navigation so prospective clients can quickly find the information they need.\n\nHere’s what I’m looking for:\n\n• A modern, fully responsive design that adapts perfectly to phones, tablets, and desktops. \n• Simple, intuitive page structure with clear calls-to-action that invite visitors to get in touch. \n• Smooth, fast load times and basic on-page SEO setup so search engines can index the content properly. \n• A secure contact form (or similar inquiry method) on the Contact page. \n• Content management via WordPress or another user-friendly platform so I can update text and images on my own after launch. \n• Revisions until the final look and feel match the agreed vision. \n\nDeliverables will include all theme or template files, graphics, and documentation on how to update and maintain the site. If you can also recommend lightweight plugins, caching, or performance tweaks to keep everything running fast, that’s a plus.\n\nPlease share a couple of recent projects that showcase similar business or service websites, outline your estimated timeline, and let me know any questions you need answered before we begin.",
-  "budget": 8.0,
-  "budget_min": 2.0,
-  "currency": "USD",
-  "posted_at": "2026-11-28T16:40:12+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "site_template",
-   "score": 2,
-   "summary_ru": "Нужен простой адаптивный сайт-визитка на 4 страницы (Главная, О нас, Услуги, Контакты) с безопасной формой обратной связи, базовым SEO и возможностью самостоятельно редактировать контент, например в WordPress. Бюджет очень низкий (8 USD).",
-   "reply": "You need a four-page business site (Home, About, Services, Contact) that's fully responsive, loads fast, has basic SEO, a secure contact form, and is easy for you to update yourself in WordPress or a similar platform. I'd build it on a modern stack with AI-assisted development, which keeps the timeline short: roughly 5–7 days from brief to launch, including a couple of revision rounds. You'd receive the theme files, graphics, a short update guide, and a list of lightweight plugins and caching settings for speed. Do you already have your logo, brand colors, and text content? And would you prefer WordPress or a simpler builder-style platform? You can see live demos here: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен четырехстраничный сайт-визитка (Главная, О нас, Услуги, Контакты), который адаптируется под любые устройства, быстро загружается, имеет базовое SEO, безопасную форму обратной связи и легко обновляется самостоятельно в WordPress или похожей платформе. Я бы собрал его на современном стеке с использованием ИИ-ассистентов в разработке, что позволяет уложиться в короткие сроки: примерно 5–7 дней от брифа до запуска, включая пару раундов правок. Вы получите файлы темы, графику, краткую инструкцию по обновлению и список легких плагинов и настроек кэширования для скорости. Есть ли у вас логотип, фирменные цвета и текстовые материалы? И какую платформу вы предпочитаете: WordPress или более простой конструктор? Живые демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Есть ли у вас готовые логотип, фирменные цвета и тексты для страниц или их нужно подготовить?",
-    "Вы предпочитаете WordPress или более простой конструктор сайтов для самостоятельного редактирования?"
-   ]
-  },
-  "found_at": "2026-11-28T16:49:17+00:00"
- },
- {
-  "id": "freelancer:40840358",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/rpa-development/Android-RPA-Task-Automation",
-  "title": "Android RPA Task Automation",
-  "description": "I need a reliable robotic-process-automation script that can take over the daily grind inside one of my Android applications. The bot must:\n\n• Fill in several on-screen forms and submit them \n• Tap through a series of screens, choosing the right options along the way \n• Read specific pieces of information after each run and store/export that data for later use \n\nAll of this has to run unattended on a server-side setup, so think headless Android (emulator, containerised device farm, or a similar approach that lives entirely off the physical phone). Stability and easy redeployment are more important to me than the exact framework, but experience with tools such as Appium, UIAutomator, or Robot Framework will probably get you there fastest.\n\nDeliverables \n1. A fully commented automation script/project that performs the three tasks above end-to-end. \n2. A concise README that explains environment setup and how to schedule or trigger the run from the server. \n3. A short screen-capture or log demonstrating one successful execution.\n\nI’ll test by spinning the project up on my own server instance; if the bot completes the full flow without manual input and the exported data matches what the app displays, we’re done.",
-  "budget": 150000.0,
-  "budget_min": 75000.0,
-  "currency": "INR",
-  "posted_at": "2026-11-28T16:39:36+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "automation",
-   "score": 6,
-   "summary_ru": "Клиенту нужен надёжный RPA-скрипт для Android-приложения, который работает без физического телефона на сервере: заполняет и отправляет формы, проходит по экранам с выбором нужных опций и извлекает данные после каждого запуска для экспорта.",
-   "reply": "You need a headless Android flow that fills and submits forms, moves through screens by choosing the right options, and extracts values after each run into an exportable file. I would build it in Python with Appium (UiAutomator2) against a containerised emulator, so everything runs on your server without a physical phone. The script would be split into modules for form filling, navigation, and data extraction, with logging, retries for flaky screens, and a single entry point that cron or Docker can trigger. The README would cover setup and redeployment. I expect a first working version covering the full flow in about a week, followed by fixes after your server test. Two questions: which Android version and app build should I target, and what format should the export take (CSV, JSON, or a database)? Portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен безголовый Android-сценарий, который заполняет и отправляет формы, проходит по экранам, выбирая нужные опции, и после каждого запуска извлекает значения в файл для экспорта. Я бы сделал это на Python с Appium (UiAutomator2) поверх контейнеризированного эмулятора, чтобы всё работало на вашем сервере без физического телефона. Скрипт разбил бы на модули для заполнения форм, навигации и извлечения данных, добавил бы логирование, повторные попытки для нестабильных экранов и одну точку входа, которую может запускать cron или Docker. В README будут описаны настройка и повторное развёртывание. Ожидаю первую рабочую версию, покрывающую весь сценарий, примерно за неделю, затем доработки по результатам вашего теста на сервере. Два вопроса: под какую версию Android и сборку приложения делать сценарий, и в каком формате нужен экспорт (CSV, JSON или база данных)? Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Под какую версию Android и сборку приложения нужно делать автоматизацию?",
-    "В каком формате нужно экспортировать данные (CSV, JSON, база данных) и куда их отправлять?",
-    "Есть ли у приложения доступ к тестовой среде или тестовым аккаунтам, чтобы не отправлять реальные формы при разработке?"
-   ]
-  },
-  "found_at": "2026-11-28T16:49:17+00:00"
- },
- {
-  "id": "freelancer:40840351",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/machine-learning/SaaS-Product-Recommendation-Platform",
-  "title": "SaaS AI Product Recommendation Platform",
-  "description": "I am building a multi-tenant SaaS that serves real-time product or shopping recommendations to many different businesses on a subscription basis. Each merchant will be able to connect an existing Shopify or WooCommerce store, sync its catalogue automatically, and immediately start displaying personalized “You may also like” items on their storefront.\n\nWhat I need developed is the full platform: the AI engine that learns from click-stream, purchase history and catalogue metadata, the merchant and admin dashboards, the store connectors that authenticate through the Shopify and WooCommerce APIs, and the public endpoints / JavaScript snippet that any connected shop can drop into its theme to retrieve recommendations on demand.\n\nKey expectations \n• Multi-tenant architecture so every merchant’s data remains isolated while the core model continues to improve across tenants. \n• Real-time or near-real-time inference: recommendations should return in well under 200 ms for a typical catalogue. \n• Self-serve onboarding, subscription management and metered billing. \n• Clean, documented code (preferably Python/Node back-end with React/Vue front-end, but I’m open), containerised deployment scripts and an infrastructure-as-code template for AWS or GCP. \n• A small test suite proving the system works end-to-end with a sample Shopify store. \n\nDelivery is complete when I can spin up the stack from a fresh repo, connect a test store, and watch live recommendations appear on its product pages.",
-  "budget": 36.0,
-  "budget_min": 18.0,
-  "currency": "EUR",
-  "posted_at": "2026-11-28T16:35:02+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "shop",
-   "saas"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "saas",
-   "score": 2,
-   "summary_ru": "Заказчик хочет создать мультитенантную SaaS-платформу с ИИ-рекомендациями товаров: подключение магазинов Shopify и WooCommerce, движок на основе кликов и покупок, панели для продавцов и администратора, подписки с оплатой по использованию, JS-сниппет для вывода рекомендаций и инфраструктура в AWS или GCP. Объём очень большой, а бюджет всего 36 EUR.",
-   "reply": "You're building a multi-tenant recommendation SaaS: Shopify and WooCommerce connectors, a recommendation API under 200 ms with a drop-in JS snippet, plus merchant and admin dashboards with subscriptions and metered billing. That's a large scope for one brief, so I'd start with a working vertical slice: Shopify catalogue sync, a basic similarity or co-purchase model behind a cached endpoint, the snippet on a product page, and tenant isolation in the data layer. I'd build on a modern stack and use AI-assisted development to move quickly, then add the dashboards, billing and model upgrades in later phases. A first end-to-end demo with a test store would take about 2–3 weeks, and I'd estimate the full scope separately.\n\nYou can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nTwo questions: which features are must-have for the first delivery, and do you already have a Shopify test store with a sample catalogue?\n\nYakov",
-   "reply_ru": "Вы создаёте мультитенантную SaaS-платформу с рекомендациями: подключение Shopify и WooCommerce, API рекомендаций быстрее 200 мс с готовым JS-сниппетом, а также панели для продавцов и администратора с подписками и оплатой по использованию. Это большой объём для одного брифа, поэтому я бы начал с рабочего вертикального среза: синхронизация каталога Shopify, базовая модель похожести или совместных покупок за кэшируемым эндпоинтом, сниппет на странице товара и изоляция данных между тенантами. Я бы использовал современный стек и ИИ-ассистенты в разработке, чтобы двигаться быстро, а панели, биллинг и улучшение модели добавил бы на следующих этапах. Первая демонстрация end-to-end с тестовым магазином займёт около 2–3 недель, полный объём я оценю отдельно.\n\nЖивые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nДва вопроса: какие функции обязательны для первой поставки и есть ли у вас тестовый магазин Shopify с примером каталога?\n\nYakov",
-   "questions": [
-    "Какие функции обязательны для первой поставки, а что можно отложить на следующие этапы?",
-    "Есть ли у вас тестовый магазин Shopify и пример каталога товаров для проверки интеграции?"
-   ]
-  },
-  "found_at": "2026-11-28T16:49:17+00:00"
- },
- {
-  "id": "freelancer:40840336",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/full-stack-development/WhatsApp-Automated-Real-Estate-Listing",
-  "title": "WhatsApp-Automated Real Estate Listing Platform",
-  "description": "Hello,\n\nI am looking for an experienced Full-Stack Developer to build a Real Estate Property Listing Website for my company APNA PROJECT, based in Patna, Bihar, India.\n\nMy Budget: ₹25,000–₹50,000\n\nMy main requirement is WhatsApp-based Property Listing Automation.\n\nRequired Features:\n\n1. Professional, mobile-responsive real estate website.\n2. Property listing pages with images, price, location, area, road width and facing.\n3. Search and filter properties by location and budget.\n4. Admin dashboard to approve, edit and publish listings.\n5. WhatsApp Business API integration.\n6. Seller should be able to submit property details and photos through WhatsApp.\n7. Property data should automatically enter the website database.\n8. Admin approval before publishing.\n9. Buyers should be able to enquire about properties through WhatsApp.\n10. SEO-friendly URLs and fast loading speed.\n\nPlease provide:\n\n- Your previous real estate website projects.\n- Live working demo of WhatsApp property listing automation.\n- Your proposed technology stack.\n- Total development cost.\n- Delivery timeline.\n- Maintenance and support details.\n- Source code and ownership terms.\n\nI am looking for a long-term development partner, not just a website designer.\n\nPlease share your proposal and relevant portfolio.\n\nRegards,\nAPNA PROJECT",
-  "budget": 37500.0,
-  "budget_min": 12500.0,
-  "currency": "INR",
-  "posted_at": "2026-11-28T16:21:22+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "automation",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "automation",
-   "score": 5,
-   "summary_ru": "Клиент из Патны (Индия) хочет получить адаптивный сайт недвижимости с поиском и фильтрами, админ-панелью для модерации объявлений и автоматизацией через WhatsApp Business API: продавцы присылают данные и фото, а покупатели оставляют заявки. Бюджет 25 000–50 000 ₹ (37 500 ₹ на платформе), клиент ищет долгосрочного разработчика.",
-   "reply": "You need a property listing site for APNA PROJECT with listing pages, search by location and budget, and an admin panel where every listing is approved before it goes live. The WhatsApp part is the core: sellers send details and photos through the WhatsApp Business API, the data lands in the database as a draft, and buyers' enquiries get routed to you. I'd build the frontend in a modern React-based stack, use Node.js for the backend and webhooks, and PostgreSQL for listings, with SEO-friendly URLs and fast loading built in from the start. With AI-assisted development I can deliver a working MVP of the core flow in about 3–4 weeks, then add features in stages. Live demos of my work are at https://grachoffprod.github.io/portfolio/\n\nTwo questions: do you already have a WhatsApp Business API account with a verified number, and roughly how many listings do you expect per month?\n\nYakov",
-   "reply_ru": "Вам нужен сайт для объявлений о недвижимости для APNA PROJECT: страницы объектов, поиск по локации и бюджету, и админ-панель, где каждое объявление проходит модерацию перед публикацией. Ключевая часть — WhatsApp: продавцы присылают данные и фото через WhatsApp Business API, информация попадает в базу как черновик, а заявки покупателей направляются вам. Фронтенд я бы сделал на современном React-стеке, бэкенд на Node.js для обработки вебхуков, базу на PostgreSQL, с SEO-friendly URL и быстрой загрузкой с самого начала. С помощью ИИ-ассистентов в разработке я могу сдать рабочий MVP основного сценария примерно за 3–4 недели, а дальнейшие функции добавлять поэтапно. Живые демо моих работ: https://grachoffprod.github.io/portfolio/\n\nДва вопроса: есть ли у вас уже аккаунт WhatsApp Business API с подтверждённым номером и примерно сколько объявлений вы ожидаете в месяц?\n\nYakov",
-   "questions": [
-    "У вас уже есть аккаунт WhatsApp Business API с подтверждённым номером?",
-    "Примерно сколько объявлений в месяц вы ожидаете и нужны ли продавцам отдельные роли или личные кабинеты?"
-   ]
-  },
-  "found_at": "2026-11-28T16:49:17+00:00"
- },
- {
-  "id": "freelancer:40840314",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/javascript/Full-Stack-Web-Developer-MERN",
-  "title": "Full-Stack Web Developer | MERN Stack | Custom Web Application Development -- 2",
-  "description": "Online Shopping Web Application – Project Description\n\nI want to build a modern, professional, and fully functional e-commerce web application for my online shop. The goal is to create an attractive and user-friendly shopping experience where customers can easily browse products, explore categories, add items to their carts, and place orders online.\n\nThe website should have a clean, responsive design that works smoothly on desktops, tablets, and mobile devices.\n\nThe application should include a complete homepage with featured products, promotional banners, product categories, special offers, and a search feature. Customers should be able to view detailed product information, including images, descriptions, prices, available sizes or variations, and stock availability.\n\nI also need a complete shopping cart and checkout system where customers can manage their orders, enter delivery information, select payment methods, and place orders easily. User registration, login, customer profiles, order history, and order tracking should also be included.\n\nOn the backend, I want a powerful admin dashboard where I can manage products, categories, inventory, customers, orders, discounts, and website content without needing technical knowledge.\n\nThe application should be secure, fast, scalable, and easy to maintain. I also want proper database integration, API development, payment gateway integration, and a reliable order management system.\n\nMy goal is to create a complete online shopping platform that makes it easy for customers to shop and easy for me to manage my business.\n\nPreferred Technology: MERN Stack (MongoDB, Express.js, React.js, and Node.js).\n\nThe final result should be a professional e-commerce platform ready to support my online business and future growth.",
-  "budget": 8.0,
-  "budget_min": 2.0,
-  "currency": "USD",
-  "posted_at": "2026-11-28T16:09:41+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "shop",
-   "api_integration",
-   "saas"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "shop",
-   "score": 2,
-   "summary_ru": "Заказчик хочет полноценный интернет-магазин на MERN: каталог, поиск, корзину, оформление заказа, личные кабинеты с историей и трекингом заказов и админ-панель для управления товарами, заказами и скидками. Бюджет очень низкий для такого объёма работ.",
-   "reply": "You're looking for a full e-commerce platform: a storefront with catalog, search, cart and checkout, customer accounts with order history and tracking, and an admin panel for products, inventory, orders and discounts, all on MERN. Since the scope is large, I'd suggest starting with an MVP: catalog, cart, checkout with basic order management and a simple admin panel. Discounts, tracking and extra features could follow in later phases. With modern tooling and AI-assisted development, I can deliver the first phase quickly and give you a clear timeline once we agree on scope.\n\nSee the portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужна полноценная платформа интернет-магазина: витрина с каталогом, поиском, корзиной и оформлением заказа, личные кабинеты с историей и трекингом заказов и админ-панель для управления товарами, остатками, заказами и скидками, всё на MERN. Поскольку объём работ большой, я бы предложил начать с MVP: каталог, корзина, оформление заказа с базовым управлением заказами и простая админ-панель. Скидки, трекинг и дополнительные функции можно добавить на следующих этапах. Благодаря современным инструментам и разработке с помощью ИИ-ассистентов я могу быстро сделать первый этап и дать понятные сроки, как только согласуем объём.\n\nПосмотреть портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какие функции обязательны для первого запуска, а что можно добавить позже?",
-    "Сколько товаров и категорий планируется на старте и какой у вас бюджет и срок запуска?"
-   ]
-  },
-  "found_at": "2026-11-28T16:49:17+00:00"
- },
- {
-  "id": "freelancer:40839349",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/analytics/Long-Term-Website-Marketing-Partner",
-  "title": "Long-Term Website Marketing Partner Needed - 27/11/2026 18:08 EST",
-  "description": "I run a steady pipeline of website and e-commerce builds for small-to-mid-sized clients and I’m looking for one reliable partner who can take full ownership of the growth side—search marketing, paid advertising, and persuasive written content—on every new project that lands on my desk.\n\nHere’s how I see us working together: while my in-house team handles design and development, you step in as soon as the site or store framework is ready. You will research keywords, map on-page SEO, craft product and landing-page copy, set up Google Ads, Facebook/Instagram campaigns, and write any supporting content pieces (blog posts, email flows, advertising creatives) that keep traffic and conversions rising. Performance tracking and clear reporting are part of the routine so we can show clients tangible results and refine campaigns quickly.\n\nFor the first few projects I’ll spell out objectives, target audiences, and available assets; after that I’d like you to run largely autonomously, proposing campaigns and content calendars proactively. Consistent communication in English, a collaborative mindset, and a record of success with platforms such as Shopify, WooCommerce, WordPress, Google Ads, Meta Ads, and basic analytics tools are essential.\n\nWhen you respond, please share: \n• Two or three recent website or online-store examples where you handled SEO, ads, and copy, including brief metrics or wins. \n• The main tools you lean on for keyword research, ad management, and content planning. \n• Your preferred working arrangement (hourly, per-project, or retainer) and typical turnaround time for campaign set-up and copy batches.\n\nIf we click on the first assignment, I’d like to keep you on every build that follows. Looking forward to creating long-term wins together.",
-  "budget": 15.0,
-  "budget_min": 8.0,
-  "currency": "USD",
-  "posted_at": "2026-11-28T16:05:23+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "landing",
-   "shop",
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 2,
-   "summary_ru": "Клиент ищет долгосрочного партнёра для продвижения сайтов и интернет-магазинов: SEO, реклама в Google Ads и Meta, копирайтинг и аналитика. Работа в основном маркетинговая, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли разработка или доработка сайта/магазина, или только маркетинговое сопровождение?",
-    "Какой объём рекламного бюджета и какой формат работы (почасовой, проектный или ретейнер) предполагается?"
-   ]
-  },
-  "found_at": "2026-11-28T16:49:17+00:00"
- },
- {
-  "id": "freelancer:40839329",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/internet-marketing/Long-Term-Website-Marketing-Partner",
-  "title": "Long-Term Website Marketing Partner Needed",
-  "description": "I run a steady pipeline of website and e-commerce builds for small-to-mid-sized clients and I’m looking for one reliable partner who can take full ownership of the growth side—search marketing, paid advertising, and persuasive written content—on every new project that lands on my desk.\n\nHere’s how I see us working together: while my in-house team handles design and development, you step in as soon as the site or store framework is ready. You will research keywords, map on-page SEO, craft product and landing-page copy, set up Google Ads, Facebook/Instagram campaigns, and write any supporting content pieces (blog posts, email flows, advertising creatives) that keep traffic and conversions rising. Performance tracking and clear reporting are part of the routine so we can show clients tangible results and refine campaigns quickly.\n\nFor the first few projects I’ll spell out objectives, target audiences, and available assets; after that I’d like you to run largely autonomously, proposing campaigns and content calendars proactively. Consistent communication in English, a collaborative mindset, and a record of success with platforms such as Shopify, WooCommerce, WordPress, Google Ads, Meta Ads, and basic analytics tools are essential.\n\nWhen you respond, please share: \n• Two or three recent website or online-store examples where you handled SEO, ads, and copy, including brief metrics or wins. \n• The main tools you lean on for keyword research, ad management, and content planning. \n• Your preferred working arrangement (hourly, per-project, or retainer) and typical turnaround time for campaign set-up and copy batches.\n\nIf we click on the first assignment, I’d like to keep you on every build that follows. Looking forward to creating long-term wins together.",
-  "budget": 15.0,
-  "budget_min": 8.0,
-  "currency": "USD",
-  "posted_at": "2026-11-28T16:05:20+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "landing",
-   "shop",
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 1,
-   "summary_ru": "Заказчик ищет долгосрочного партнёра по маркетингу для сайтов и интернет-магазинов: SEO, настройка рекламы в Google Ads и Meta, копирайтинг и контент-план. Это маркетинговая работа, а не разработка, бюджет всего 15 USD.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужны ли здесь разработка или технические доработки сайтов, или заказчику нужны только маркетинг и контент?"
-   ]
-  },
-  "found_at": "2026-11-28T16:49:17+00:00"
- },
- {
-  "id": "freelancer:40840290",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/virtual-assistant/project-40840290",
-  "title": "مساعد إداري لتنسيق الأعمال اليومية",
-  "description": "أحتاج إلى يدٍ تساعدني في إبقاء كل تفاصيل شركتنا الإلكترونية تحت السيطرة بينما أركّز على أعمال أخرى. خلال الشهر التجريبي أريدك أن تجعل تنظيم المهام والتنسيق مع الموردين أولويتك الأولى؛ كل شيء آخر يدور حول هذا المحور.\n\nكيف سيبدو يومك؟\n• تتلقى استفسارات العملاء عبر واتساب وتعيد توجيهها أو تتابعها بحسب الحاجة. \n• تتواصل مع المورّدين والفريق لضمان وصول الطلبات وإنهاء المهام المعلّقة. \n• تدوّن قائمة مهام يومية، تراجعها معي سريعاً، وتذكّرني بما ينتظر قراري. \n• تسجّل المواعيد والتذكيرات، وتبقي السجلات البسيطة مرتّبة. \n• تراقب الدخل والمصروفات وتُدخل الفواتير في Google Sheets أو Excel. \n• في نهاية كل يوم ترسل تقريراً مختصراً يوضح المنجز، المعلّق، وما يحتاج موافقتي.\n\nما أبحث عنه\n– إجادة تامة للعربية مع إنجليزية جيدة. \n– مهارة عالية في التنظيم والمتابعة خلال 2-3 ساعات عمل يومية من الأحد إلى الخميس. \n– إتقان واتساب، جداول Google أو Excel، والبريد الإلكتروني. \n– خبرة سابقة كمساعد افتراضي أو منسّق أعمال ميزة مهمة.\n\nالعقد سيكون بالساعة مع فترة تجريبية شهرية قابلة للتمديد إلى تعاون طويل الأمد إذا وجدنا التناغم المطلوب.",
-  "budget": 250.0,
-  "budget_min": 30.0,
-  "currency": "USD",
-  "posted_at": "2026-11-28T15:53:56+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "automation",
-   "score": 1,
-   "summary_ru": "Клиент ищет виртуального ассистента на почасовой контракт для ежедневной координации: ответы клиентам в WhatsApp, связь с поставщиками, ведение задач, учёт расходов и отчёты. Это работа по найму и ручной административный труд, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": []
-  },
-  "found_at": "2026-11-28T16:49:17+00:00"
- },
- {
-  "id": "kwork:3276145",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3276145",
-  "title": "Создать скрипт, чтобы делал из текста модули BibleQuote",
-  "description": "Нужно создать срипт/программу, которая будет делать модули для программы BibleQuote. Готовые текста будет брать из тхт, word, pdf и т д (не важно). Присылайте предложения.",
-  "budget": 5000.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-11-28 19:41:11",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "automation",
-   "score": 6,
-   "summary_ru": "Нужен скрипт или программа, которая конвертирует готовые тексты из TXT, Word, PDF и других форматов в модули для программы BibleQuote. Бюджет 5000 ₽, заказчик принимает предложения.",
-   "reply": "Правильно понимаю, что нужен инструмент, который принимает текст из TXT, Word или PDF и собирает из него модуль для BibleQuote со структурой по книгам, главам и стихам? Подход такой: сначала парсер для каждого формата с нормализацией текста, затем генератор файлов модуля в нужной структуре. Базовая версия с командной строкой будет готова примерно за 2–3 дня, полная с проверкой результата за неделю. По объёму бюджет 5000 ₽ выглядит реалистично.\n\nЕсть ли у вас пример готового модуля BibleQuote, по которому можно сверить структуру? И нужен ли интерфейс или достаточно скрипта, который запускается из командной строки?\n\nПримеры живых демо смотрите в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Правильно понимаю, что нужен инструмент, который принимает текст из TXT, Word или PDF и собирает из него модуль для BibleQuote со структурой по книгам, главам и стихам? Подход такой: сначала парсер для каждого формата с нормализацией текста, затем генератор файлов модуля в нужной структуре. Базовая версия с командной строкой будет готова примерно за 2–3 дня, полная с проверкой результата за неделю. По объёму бюджет 5000 ₽ выглядит реалистично.\n\nЕсть ли у вас пример готового модуля BibleQuote, по которому можно сверить структуру? И нужен ли интерфейс или достаточно скрипта, который запускается из командной строки?\n\nПримеры живых демо смотрите в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Есть ли у вас пример готового модуля BibleQuote, по которому можно сверить структуру?",
-    "Нужен ли графический интерфейс или достаточно скрипта, который запускается из командной строки?"
-   ]
-  },
-  "found_at": "2026-11-28T16:49:17+00:00"
- },
- {
-  "id": "kwork:3276139",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3276139",
-  "title": "Создать или доработать 3D модель кошечки",
-  "description": "Здравствуйте! Разрабатываю небольшой личный проект — интерактивного виртуального питомца в подарок дочке. \nНужна милая мультяшная 3D-кошечка, максимально похожая на приложенные референсы, с подвижным скелетом, выразительной мимикой и естественными кошачьими движениями. \nУ меня уже есть редактируемая модель в Blender со скелетом и анимациями, но художественное качество пока не устраивает. \nХотел бы узнать стоимость и сроки двух вариантов: \n1. Доработка существующей модели, её геометрии, скелета, мимики и 7–10 основных анимаций. \n2. Создание новой модели по референсам с аналогичным набором возможностей и анимаций. \nШерсть хотелось бы стилизованную, выполненную небольшими объёмными прядками и изгибами геометрии, без отдельных волосков. Поверхность мягкая, матовая. \nНа выходе необходимы редактируемый Blender-проект, текстуры, скелет, мимика, отдельные анимации и экспорт GLB для Godot. \nПрикладываю референсы желаемого результата и материалы текущей модели.",
-  "budget": 5000.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-11-28 19:07:14",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "fixes"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "fixes",
-   "score": 2,
-   "summary_ru": "Заказчик хочет доработать существующую 3D-модель мультяшной кошечки в Blender (геометрия, скелет, мимика, 7–10 анимаций) или создать новую по референсам и экспортировать в GLB для Godot. Это 3D-моделирование и анимация, которые не входят в услуги разработки, бюджет 5000 ₽.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Какой объём художественной работы подразумевается: только доработка существующей модели или полное создание персонажа с нуля?",
-    "Нужна ли интеграция модели с Godot-проектом (настройка сцены, скриптов, логики питомца), или достаточно файлов Blender и GLB?"
-   ]
-  },
-  "found_at": "2026-11-28T16:49:17+00:00"
- },
- {
-  "id": "kwork:3276138",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3276138",
-  "title": "Отредактировать сайт https://prime-wheel.ru",
-  "description": "Требуется устранить баг, переделать мобильную версию сайта под площадку озон, добавить страницы для нового товара и новые товарные карточки, отредактировать фото товара .Планируется 4 страницы и примерно 50 едениц товара. Возможно изменение интерфейса на ПК версию",
-  "budget": 5000.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-11-28 19:06:16",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "fixes"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "fixes",
-   "score": 4,
-   "summary_ru": "Нужно исправить баг на сайте prime-wheel.ru, переделать мобильную версию под формат карточек Ozon, добавить 4 страницы и около 50 товарных карточек с новыми фото, при необходимости доработать десктопную версию. Бюджет 5000 ₽ при таком объёме низкий, а задача описана расплывчато.",
-   "reply": "Вижу задачу: нужно поправить баг на prime-wheel.ru, адаптировать мобильную версию под формат карточек Ozon, добавить 4 страницы и около 50 товарных карточек, а также при необходимости доработать десктопную версию. Сначала разберу баг и текущую верстку, затем сделаю мобильную версию и шаблон карточек, после чего наполню страницы товарами. Размещение фото, кадрирование и приведение к единому размеру беру на себя, а ретушь могу не делать. Ориентировочно: баг и мобильная версия займут 3–4 дня, страницы и карточки ещё 3–5 дней, в зависимости от объёма данных. Уточните, пожалуйста: есть ли таблица с товарами (название, цена, характеристики, фото) и на чём сделан сайт, конструктор или своя разработка? Примеры моих работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вижу задачу: нужно поправить баг на prime-wheel.ru, адаптировать мобильную версию под формат карточек Ozon, добавить 4 страницы и около 50 товарных карточек, а также при необходимости доработать десктопную версию. Сначала разберу баг и текущую верстку, затем сделаю мобильную версию и шаблон карточек, после чего наполню страницы товарами. Размещение фото, кадрирование и приведение к единому размеру беру на себя, а ретушь могу не делать. Ориентировочно: баг и мобильная версия займут 3–4 дня, страницы и карточки ещё 3–5 дней, в зависимости от объёма данных. Уточните, пожалуйста: есть ли таблица с товарами (название, цена, характеристики, фото) и на чём сделан сайт, конструктор или своя разработка? Примеры моих работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Есть ли у вас таблица с товарами (название, цена, характеристики, фото) для загрузки на сайт?",
-    "На чём сделан сайт prime-wheel.ru: на конструкторе или на собственной разработке?",
-    "Какой баг нужно исправить и есть ли доступ к админке или хостингу?"
-   ]
-  },
-  "found_at": "2026-11-28T16:49:17+00:00"
  }
 ]
