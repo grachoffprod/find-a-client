@@ -1,5 +1,310 @@
 [
  {
+  "id": "freelancer:40843874",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/app-designer/Senior-Designer-for-Premium-Products",
+  "title": "Senior UI/UX Designer for Premium Products",
+  "description": "Senior Product Designer (UI/UX, Figma) – High-End Web & App Design\n\nWe are looking for an exceptional, high-end Senior Product Designer (UI/UX) with a sharp eye for clean aesthetics, intuitive user journeys, and modern design systems.\nHow we work:\n• Our backend architect builds clean REST/JSON APIs, and our frontend developers bring your designs to life.\n• You will work exclusively in Figma (inside our workspace), delivering pixel-perfect UI, scalable Design Systems, clean component libraries, and interactive prototypes.\n• Paid Design Trial: We will select 2 top candidates for a small, paid design test to evaluate your UX thinking, visual polish, and Figma structure before moving forward with the full project.\nHow to apply (Required):\n1. Start your proposal with the word \"FIGMA-UX\" so we know you read the full description.\n2. Share direct links to 2–3 high-end UI/UX projects personally designed in Figma.",
+  "budget": 5000.0,
+  "budget_min": 3000.0,
+  "currency": "USD",
+  "posted_at": "2026-11-30T22:57:35+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "mvp"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "mvp",
+   "score": 2,
+   "summary_ru": "Заказчик ищет Senior Product Designer для UI/UX-дизайна в Figma: дизайн-системы, компонентные библиотеки и интерактивные прототипы. Разработку делает их команда, а от дизайнера требуется только дизайн, с оплачиваемым тестовым заданием.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли от исполнителя также фронтенд-разработка или только дизайн в Figma?"
+   ]
+  },
+  "found_at": "2026-11-30T23:24:08+00:00"
+ },
+ {
+  "id": "freelancer:40843871",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/api/Trello-JobAdder-Application-Automation",
+  "title": "Trello-JobAdder Application Automation",
+  "description": "I want to strip the manual busy-work out of our medical recruitment pipeline by linking JobAdder with Trello in one seamless workflow.\n\nHere’s the flow I need built:\n\n• A job is opened in JobAdder → the automation checks the candidate’s record against a standard document checklist for that specific medical role type (doctors, nurses, allied health, etc.). \n• If any item from “all documents needed for medical job applications” is missing, the system triggers a personalised email through JobAdder asking the candidate to upload the outstanding files. \n• Once the file set is complete, the automation creates—or, if it already exists, updates—a Trello card in the appropriate board and list. The card must include every document, the job details, links, and a short instruction note so my admin assistant can hit “submit” on the external application site without hunting for anything. \n• The card is then moved (or labelled) “Ready for Submission” to signal that the file is complete.\n\nKey points you’ll need to cover \n• Pulling and pushing data through JobAdder’s API (or a no-code connector such as Zapier/Make, if you prefer) without breaking compliance rules. \n• Attaching documents to Trello in a tidy, easy-to-open format and mapping candidate/job fields cleanly to card custom fields. \n• Clear error handling: if JobAdder is missing a field, or Trello rejects an attachment, I want an alert. \n• Minimal clicks for me—in practice, the only manual step after setup should be my admin pressing “submit” on the final external portal.\n\nAcceptance criteria \n– A live test showing the end-to-end flow for at least one doctor and one nurse role. \n– All triggered emails contain the correct merge fields and send from JobAdder, not a third-party domain. \n– Trello card contains every required element: documents, candidate name, role, application link, and a concise “how-to-submit” note. \n– Full documentation of the steps, fields mapped, and how to adjust the standard role checklists in the future.\n\nIf you’ve built similar API-led workflows—or if you already live in Zapier, Make, Python or Node-JS for automations—this will be right up your alley. I’m ready to get started as soon as I see a sensible plan and timeline.",
+  "budget": 1000.0,
+  "budget_min": 950.0,
+  "currency": "AUD",
+  "posted_at": "2026-11-30T22:54:48+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "automation",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "automation",
+   "score": 6,
+   "summary_ru": "Нужно автоматизировать воронку рекрутинга медперсонала: связать JobAdder с Trello, проверять документы кандидатов по чек-листу для роли, отправлять письма о недостающих файлах из JobAdder и создавать или обновлять карточку Trello с полным пакетом для ручной отправки. Бюджет 1000 AUD, нужны тестовый запуск для врача и медсестры и документация.",
+   "reply": "You want a JobAdder-to-Trello flow that checks each candidate's documents against the checklist for their role, emails the missing items from JobAdder, and creates or updates a Trello card once the file is complete, so your admin only has to press submit. I would build it on the JobAdder API with a small Python or Node service (or Make, if you prefer no-code). Checklists would live in a config per role type, so you can change them without touching code. Trello attachments and custom fields would be mapped from the candidate and job records, with alerts for missing fields or failed uploads. Rough timeline: about 2 weeks for the build, live testing with one doctor and one nurse role, and written documentation. Could you confirm whether you already have JobAdder API access? Also, who manages the Trello boards on your side? Portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен поток из JobAdder в Trello: он проверяет документы каждого кандидата по чек-листу для его роли, отправляет из JobAdder письмо с недостающими файлами, а когда пакет полный, создаёт или обновляет карточку в Trello, чтобы администратору оставалось только нажать «отправить». Я бы сделал это на API JobAdder с небольшим сервисом на Python или Node (или на Make, если предпочитаете без кода). Чек-листы хранились бы в конфиге для каждого типа роли, поэтому их можно менять без правок кода. Вложения и кастомные поля Trello заполнялись бы из данных кандидата и вакансии, а при нехватке полей или ошибке загрузки приходили бы оповещения. Примерный срок: около 2 недель на разработку, живое тестирование на одной роли врача и одной медсестры и письменная документация. Подскажите, есть ли у вас уже доступ к API JobAdder? И кто у вас ведёт доски в Trello? Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Есть ли у вас уже доступ к API JobAdder и права администратора для подключения приложения?",
+    "Кто у вас ведёт доски в Trello и с какого адреса должны уходить письма о недостающих документах?"
+   ]
+  },
+  "found_at": "2026-11-30T23:24:08+00:00"
+ },
+ {
+  "id": "freelancer:40843857",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/test-automation/Role-Based-HRM-Portal-Testing",
+  "title": "Role-Based HRM Portal Testing",
+  "description": "I run an HRM portal that supports nine distinct user roles—Director/CEO, Super Admin, HR Admin, HR Executive/Recruiter, Department Head/Manager, Payroll/Accounts, Employee, IT/Asset Admin, and Auditor (read-only). I need a manual tester to work through the entire system and verify that role-based permissions are set up correctly.\n\nThe focus is on access and permissions rather than functional automation. For every role, please walk through real-world scenarios and confirm exactly what the user can add, edit, approve, or delete. Your tests must span the full breadth of the platform:\n\n• Employee records, documents, and personal details \n• Leave, attendance, recruitment, and performance-related tasks \n• Payroll, reports, system settings, and audit logs \n\nI expect concise, reproducible test cases, clear pass/fail results, and a consolidated bug/permissions gap report that I can hand straight to my development team. Screenshots or short screen-capture clips should accompany any failed step so the issue is unambiguous.\n\nFeel free to use any test management tool you prefer ( Google docs—whatever keeps the evidence tidy); just export everything to a shareable format at the end. If you notice edge cases that sit outside the permission matrix but could expose data, flag them too.\n\nAccuracy and clarity matter more to me than speed, but I’d like to review initial findings within the first few days so we can adjust scope if needed.",
+  "budget": 1500.0,
+  "budget_min": 600.0,
+  "currency": "INR",
+  "posted_at": "2026-11-30T22:36:25+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "automation",
+   "score": 1,
+   "summary_ru": "Заказчик ищет мануального тестировщика, который проверит права доступа девяти ролей в HRM-портале и составит отчёт о тестах и пробелах в правах. Это ручное QA-тестирование, а не разработка, и бюджет низкий (1500 INR).",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли вам разработка или доработка прав доступа, если тестирование выявит пробелы?",
+    "Есть ли у проекта доступ к тестовому окружению с учётными записями для всех девяти ролей?"
+   ]
+  },
+  "found_at": "2026-11-30T23:24:08+00:00"
+ },
+ {
+  "id": "freelancer:40843852",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/python/YouTube-Automation-Channel-Strategy-Tool",
+  "title": "YouTube Automation & Channel Strategy Tool",
+  "description": "I need a developer who can take the repetitive grind out of growing my YouTube presence and give me data-backed clarity on what to publish next. The core of the job is an automation workflow—built with the YouTube Data API, Python (or another language you prefer), and any lightweight scheduler—that will handle uploads, manage video metadata, and pull performance metrics into a clear dashboard so I can spot what’s working at a glance.\n\nWe are offering the following terms\n\n1.\nI will pay $10 per new site.\n\n2.\nI will pay $20/mo in arrears to manage our site PROVIDED THAT you fully commit to the continuous development and advancement process of our operations. \n\n3.\nWe are not interested in a POOR ATTITUDE FROM EXCUSES AS WE HAVE A QUICK ASSERTION TO DETECT LIARS AND CHEATS.\n\n4.\nWE WILL ALSO REWARD YOU BY PAYING YOU $X for every new paid member from our operations \n\nAnd /or\n\nFrom each item that we sell from our Merchandise. \n\n5.\nWe have over 15 quality ideas (fully researched) that we need a YouTube Channel per website/App to continuously develop and expand our operations. \n\n6.\n\nDO NOT APPLY IF YOU'RE LOOKING FOR A JOB.\n\nBeyond the technical build, I’m also prioritising help with choosing a profitable niche and mapping out future video topics. I want the tool to surface content gaps and keyword ideas drawn from competitor channels and trending search terms, then package those insights into an easy-to-follow planning sheet.\n\nKey results I expect\n• A secure script or web app that can: authenticate to multiple channels, queue uploads with preset titles/descriptions/thumbnails, update thumbnails in bulk, and fetch daily stats (views, CTR, watch time, subs). \n• A niche and topic recommendation module that uses the same data feed (plus Google Trends if helpful) to rank ideas by search volume and competition. \n• One-click CSV/Sheets export of both performance data and content plan.\n\nIf you already have experience blending YouTube API calls with smart analytics or have built similar channel-development tools, this should be a straightforward project. I’m flexible on tech stack as long as it is well-documented and easy for me to maintain after hand-off.",
+  "budget": 30.0,
+  "budget_min": 10.0,
+  "currency": "AUD",
+  "posted_at": "2026-11-30T22:32:11+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "automation",
+   "api_integration",
+   "saas"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "automation",
+   "score": 3,
+   "summary_ru": "Заказчик хочет инструмент на YouTube Data API: массовая загрузка видео с шаблонами метаданных и миниатюр для нескольких каналов, ежедневная статистика в дашборде и модуль подбора ниш и тем с экспортом в CSV/Sheets. Бюджет 30 AUD крайне низкий для такого объёма, а условия оплаты и вознаграждения расплывчаты.",
+   "reply": "You want a YouTube toolkit that queues uploads with preset metadata and thumbnails across several channels, pulls daily stats (views, CTR, watch time, subs) into a dashboard, and ranks topic ideas by search demand and competition, with CSV/Sheets export. I'd build it in Python on the YouTube Data API with OAuth for multiple channels, a lightweight scheduler for uploads and daily stats, and a simple dashboard plus export. The full scope is considerably larger than the 30 AUD budget, so I'd suggest a first milestone: authentication, the bulk upload queue, and the stats export, with the niche module added afterwards. I'd include documentation and a short hand-off guide. Milestone one would take about one week.\n\nHow many channels would be connected, and do you already have a Google Cloud project with API access? Is Google Trends data needed in the first milestone?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен инструмент для YouTube: очередь загрузок с готовыми метаданными и миниатюрами для нескольких каналов, ежедневная статистика (просмотры, CTR, время просмотра, подписчики) в дашборде и модуль, который ранжирует идеи тем по спросу и конкуренции, с экспортом в CSV/Sheets. Я бы сделал это на Python с YouTube Data API, авторизацией OAuth для нескольких каналов, простым планировщиком для загрузок и ежедневной статистики, а также небольшим дашбордом и экспортом. Полный объём заметно больше бюджета в 30 AUD, поэтому предлагаю первый этап: авторизацию, массовую очередь загрузок и экспорт статистики, а модуль ниш добавить позже. Включу документацию и короткую инструкцию для передачи проекта. Первый этап займёт около недели.\n\nСколько каналов нужно подключить и есть ли у вас проект в Google Cloud с доступом к API? Нужны ли данные Google Trends уже в первом этапе?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Сколько каналов нужно подключить к инструменту?",
+    "Есть ли у вас проект в Google Cloud с доступом к YouTube Data API?",
+    "Нужны ли данные Google Trends уже в первом этапе работ?"
+   ]
+  },
+  "found_at": "2026-11-30T23:24:08+00:00"
+ },
+ {
+  "id": "pph:4532901",
+  "source": "pph",
+  "url": "https://www.peopleperhour.com/freelance-jobs/writing-translation/research-writing/need-an-economist-to-collect-and-analyse-statistical-data-4532901",
+  "title": "Need an economist to collect and analyse statistical data",
+  "description": "Articles Academy is looking for economists for remote, project-based work on data for academic studies in economics. Depending on the project, we involve a specialist for the full data cycle or for a single stage.\n\nBefore each project starts, you and the manuscript author agree on the research question and the data needed to answer it.\n\nSCOPE OF WORK\n1. Open data: find data in statistical databases, registers and reports (for example, World Bank, IMF, OECD, Eurostat, national statistics offices); check whether indicators are comparable across years, countries or groups; combine the data into a dataset with all sources documented.\n2. Statistical analysis: prepare the data, check for missing values and duplicates, choose a method that fits the research question and test its assumptions, and prepare tables and charts with a clear explanation of the results and their limitations.\n\nYou can apply for one type of task only, for example open data collection or statistical analysis.\n\nSKILLS REQUIRED\n- At least one completed research project in which you can explain your contribution, where the data came from and how the results were obtained\n- Experience finding primary data sources, checking indicators and organising data in Excel, Google Sheets or similar tools\n- For analysis: confident use of at least one tool (R, Python, Stata, SPSS, EViews, jamovi or JASP)\n- Experience with panel data, time series or econometric methods is a plus\n\nDELIVERABLES\n- A dataset with sources and variable descriptions\n- For analysis: tables, charts and a file with the code or formulas that allows the calculations to be reproduced\n- A short note explaining the methods used and the limitations of the results\n\nThe scope, timeline and fee are agreed before each project starts. The specialist's contribution is acknowledged according to the work done and the rules of the target journal.\n\nHOW TO APPLY\nPlease include:\n1. One example of a similar project: where the data came from, what you did personally and what you handed over\n2. The topics and types of tasks you are ready to take on\n3. The tools you use\n4. Your hourly rate or the typical fee for a similar project",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": null,
+  "lang": "en",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "automation",
+   "score": 1,
+   "summary_ru": "Academy Articles ищет экономиста для удалённой проектной работы: сбор открытых статистических данных (World Bank, IMF, OECD, Eurostat) и статистический анализ для академических исследований. Это исследовательская и аналитическая работа, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли автоматизация сбора данных из статистических баз, например скрипты для выгрузки через API, или задача полностью аналитическая?"
+   ]
+  },
+  "found_at": "2026-11-30T23:24:08+00:00"
+ },
+ {
+  "id": "pph:4532868",
+  "source": "pph",
+  "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/erp-crm-development/zoho-crm-to-monday-com-crm-4532868",
+  "title": "Zoho CRM to Monday.com CRM",
+  "description": "We currently run Zoho CRM and are looking to change to Monday.com CRM. We are requesting pricing for all our data from Zoho to Monday.com to be migrated across once we have created our Monday.com account.",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": null,
+  "lang": "en",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "crm"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "crm",
+   "score": 6,
+   "summary_ru": "Клиенту нужно перенести все данные из Zoho CRM в новый CRM на Monday.com после создания аккаунта. Бюджет не указан, объём данных и список модулей пока неизвестны.",
+   "reply": "You want to move your full Zoho CRM dataset into a new Monday.com CRM, so the core work is mapping Zoho modules (contacts, accounts, deals, notes, activities) to Monday.com boards and columns while keeping the links between records intact. My approach: export the data from Zoho through its API, map the fields and relations, run a test import on a small sample to check the results, then do the full migration and a verification pass that compares record counts and key fields. For a typical dataset this would take about 3–5 working days, depending on volume and custom fields.\n\nHow many records and which modules do you need to move? Do you have admin access to both accounts?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы хотите перенести все данные из Zoho CRM в новый CRM на Monday.com, поэтому основная задача — сопоставить модули Zoho (контакты, компании, сделки, заметки, активности) с досками и колонками Monday.com и сохранить связи между записями. Мой подход: выгрузить данные из Zoho через API, сопоставить поля и связи, провести тестовый импорт на небольшой выборке, затем выполнить полную миграцию и проверку, сравнив количество записей и ключевые поля. Для типичного объёма данных это займёт около 3–5 рабочих дней, в зависимости от объёма и пользовательских полей.\n\nСколько записей и какие модули нужно перенести? Есть ли у вас админ-доступ к обоим аккаунтам?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Сколько примерно записей и какие модули нужно перенести (контакты, компании, сделки, заметки, вложения)?",
+    "Есть ли у вас админ-доступ к Zoho CRM и аккаунту Monday.com?"
+   ]
+  },
+  "found_at": "2026-11-30T23:24:08+00:00"
+ },
+ {
+  "id": "pph:4532867",
+  "source": "pph",
+  "url": "https://www.peopleperhour.com/freelance-jobs/design/web-design/change-of-design-of-my-website-4532867",
+  "title": "Change of design of my Website",
+  "description": "I run Bienvenue à Rennes, a small independent travel agency in Rennes, France. We offer guided circuits, day trips and walking tours in English, French and Portuguese. The design is finished: I need a developer to build it as a real website.\n\nWhat I need\n- Build the site in WordPress + Elementor on a staging copy (Hostinger), following my design as the visual reference. This is a build job, not a redesign.\n- 14 page templates: home, trips list, 2 circuit pages, day trips list and day trip page, guided tour page, destinations list and destination page, plan your trip (quote form), about, contact, blog list, legal pages.\n- Header and footer as theme templates, responsive on mobile, tablet and desktop.\n- Bókun booking widget embedded on tour and day trip pages (our account already exists).\n- Forms (quote request and contact) with GDPR consent and anti-spam.\n- Multilingual set-up for English, French and Portuguese (plugin to be agreed), with hreflang.\n- Basic SEO set-up, image optimisation, 301 redirects from the old site, cookie banner.\n\nWhat I provide\n- A clickable design with all 14 pages, plus PDF and images.\n- A detailed English developer brief: visual identity (colors, fonts, components), content of every page, media list, open points and a delivery checklist.\n- Logo files, brand manual and photos. French and Portuguese texts will be supplied by me.\n\nSkills\nWordPress, Elementor Pro, responsive design, multilingual sites (WPML, Polylang or TranslatePress), booking widget integration, forms, basic SEO.",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": null,
+  "lang": "en",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "booking",
+   "api_integration",
+   "calculator",
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "site_template",
+   "score": 6,
+   "summary_ru": "Нужно сверстать готовый дизайн туристического сайта небольшого агентства во Франции на WordPress + Elementor: 14 шаблонов страниц, адаптивные шапка и подвал, виджет бронирования Bókun, формы с GDPR, мультиязычность (EN/FR/PT), базовое SEO и редиректы со старого сайта. Бюджет не указан.",
+   "reply": "From your brief, you need the finished design for Bienvenue à Rennes built as a working WordPress + Elementor site on a Hostinger staging copy: 14 page templates, responsive header and footer as theme templates, the Bókun widget on tour and day trip pages, GDPR-compliant quote and contact forms, EN/FR/PT with hreflang, plus SEO basics, image optimisation, 301 redirects and a cookie banner. My approach is to set up the theme and global templates first, build the page templates against your clickable design, then add the multilingual structure, booking widget and forms, and finish with redirects and QA on mobile, tablet and desktop. For this scope I'd estimate roughly 2–3 weeks. Which multilingual plugin do you prefer, Polylang or WPML, and will I get admin access to the Hostinger staging copy? You can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Судя по брифу, вам нужно превратить готовый дизайн Bienvenue à Rennes в рабочий сайт на WordPress + Elementor на тестовой копии в Hostinger: 14 шаблонов страниц, адаптивные шапка и подвал как шаблоны темы, виджет Bókun на страницах туров и однодневных поездок, формы заявки и контакта с соблюдением GDPR, версии на EN/FR/PT с hreflang, а также базовое SEO, оптимизация изображений, 301-редиректы и баннер cookie. Мой подход: сначала настроить тему и глобальные шаблоны, затем собрать страницы по вашему кликабельному дизайну, после этого добавить мультиязычность, виджет бронирования и формы, и завершить редиректами и проверкой на мобильных, планшетах и десктопах. Для такого объёма я ориентировочно оцениваю 2–3 недели. Какой плагин для мультиязычности вы предпочитаете, Polylang или WPML, и будет ли у меня админ-доступ к тестовой копии в Hostinger? Живые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какой плагин для мультиязычности вы предпочитаете: Polylang или WPML?",
+    "Будет ли у меня админ-доступ к тестовой копии сайта в Hostinger?",
+    "Есть ли желаемый срок запуска?"
+   ]
+  },
+  "found_at": "2026-11-30T23:24:08+00:00"
+ },
+ {
+  "id": "pph:4532858",
+  "source": "pph",
+  "url": "https://www.peopleperhour.com/freelance-jobs/marketing-branding-sales/sales-calls/uk-b2b-caller-for-engineering-prototype-supplier-4532858",
+  "title": "UK B2B caller for engineering prototype supplier",
+  "description": "I need an experienced UK-based B2B caller. We are a precision machining and rapid prototyping manufacturer based in China, I head a UK support team.\n\nTechnologies: CNC machining (including 5-axis), 3D printing, vacuum casting, sheet metal, tooling, injection moulding, die casting and finishing.\n\nTarget sectors: road automotive and EV, electronics and semiconductors, instruments, energy, hydrogen and flow control, powertrain and off-highway, packaging, automation and industrial machinery.\n\nThe work:\n1. Follow up warm contacts (proposed 4-week trial, 1 day a week)\n2. If the trial goes well, move on to cold calling (proposed 8 weeks, 1 day a week or more)\n\nYou will speak to engineering and purchasing contacts. The aim is a quote request, a part to benchmark or a short Teams call. Engineering or manufacturing experience is strongly preferred.\n\nPlease send:\n- Your hourly or day rate, any setup fee, minimum term and notice period\n- Two relevant campaign examples and a reference\n- Typical calls and conversations per day\n- How you screen against the TPS and CTPS, and your data protection terms\n\nYou must make the calls yourself. Please confirm this and that you are UK-based.",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": null,
+  "lang": "en",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "automation",
+   "mvp"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "automation",
+   "score": 1,
+   "summary_ru": "Нужен британский B2B-колл-специалист для поиска клиентов производителя прецизионной обработки и прототипирования из Китая: обзвон инженеров и закупщиков, назначение встреч и запросов КП. Это продажи и обзвон, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": []
+  },
+  "found_at": "2026-11-30T23:24:08+00:00"
+ },
+ {
+  "id": "pph:4532835",
+  "source": "pph",
+  "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/website-development/wordpress-website-speed-up-4532835",
+  "title": "WordPress Website Speed Up",
+  "description": "I need a freelancer with years of experience and UK based to speed up my website.",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": null,
+  "lang": "en",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "site_template",
+   "score": 4,
+   "summary_ru": "Клиенту нужно ускорить сайт на WordPress. Бюджет не указан, описание короткое, и не ясно, какие именно проблемы с производительностью у сайта.",
+   "reply": "You want your WordPress site to load faster, most likely to improve Core Web Vitals and overall page speed. I would start with a baseline audit in PageSpeed Insights and GTmetrix, then check hosting, caching, image sizes, and plugins that add unnecessary scripts or database queries. Typical fixes include caching and asset optimization, image compression and lazy loading, removing unused plugins, and reducing render-blocking resources. I would test everything on a staging copy before going live. For a site like this I'd estimate 2–4 working days, depending on the number of pages and plugins. Could you share the site URL and current hosting? Also, do you have admin access or a staging environment? Portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужно, чтобы сайт на WordPress загружался быстрее, скорее всего для улучшения Core Web Vitals и общей скорости страниц. Я бы начал с базового аудита в PageSpeed Insights и GTmetrix, затем проверил бы хостинг, кеширование, размеры изображений и плагины, которые добавляют лишние скрипты или запросы к базе. Типичные меры: настройка кеширования и оптимизация ресурсов, сжатие изображений и ленивая загрузка, удаление неиспользуемых плагинов, уменьшение блокирующих отрисовку ресурсов. Всё тестирую на копии сайта перед публикацией. Для такого сайта оцениваю срок в 2–4 рабочих дня, в зависимости от количества страниц и плагинов. Не могли бы вы прислать адрес сайта и информацию о текущем хостинге? И есть ли у вас доступ администратора или тестовая среда? Портфолio с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какой у сайта адрес и какой у вас сейчас хостинг?",
+    "Есть ли у вас доступ администратора к WordPress и тестовая копия сайта (staging)?",
+    "Какие показатели скорости сейчас и какой результат вы хотите получить?"
+   ]
+  },
+  "found_at": "2026-11-30T23:24:08+00:00"
+ },
+ {
+  "id": "kwork:3276559",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3276559",
+  "title": "Помочь открыть личный кабинет «Честного знака» на Mac",
+  "description": "Ищу специалиста, который удалённо поможет открыть личный кабинет «Честного знака» и войти в него с Mac. Если для входа нужно настроить браузер, расширение, нужна помощь с этим на компьютере. \nРезультат — я могу самостоятельно открыть сайт и войти в свой кабинет с Mac.",
+  "budget": 1000.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-12-01 01:44:49",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "saas"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "saas",
+   "score": 2,
+   "summary_ru": "Нужна удалённая помощь с открытием личного кабинета «Честного знака» и входом в него с Mac, включая настройку браузера или расширения. Это разовая техподдержка, а не разработка проекта.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Какая именно ошибка появляется при входе в личный кабинет: на этапе регистрации, подтверждения или авторизации?",
+    "Нужна ли помощь только с настройкой на Mac или ещё и с оформлением доступа в системе?"
+   ]
+  },
+  "found_at": "2026-11-30T23:24:08+00:00"
+ },
+ {
   "id": "freelancer:40843843",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/web-design/Bold-Hero-Gym-Landing-Page",
@@ -14894,299 +15199,5 @@
    ]
   },
   "found_at": "2026-11-29T00:19:41+00:00"
- },
- {
-  "id": "freelancer:40840688",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/affiliate-marketing/Promote-Bali-Fitness-Retreat-Bookings",
-  "title": "Promote Bali Fitness Retreat Bookings",
-  "description": "About the Project\n\nWe are launching the Bali Fitness & Adventure Retreat 2027, an exclusive 7-day group experience taking place from 29 March – 4 April 2027 in Bali, Indonesia.\n\nOur retreat combines adventure, travel, fitness, cultural experiences and social connections in a beautiful boutique resort.\n\nWe are looking for sales partners, affiliate marketers, influencers and community owners who already have access to an audience that could be interested in this kind of experience.\n\nWhat We Are Looking For\n\nWe are NOT looking for video editors, photographers, graphic designers or content creators to produce marketing materials.\n\nInstead, we want people who can help us reach potential customers and generate actual bookings.\n\nYour role would be to:\n\n* Share our retreat with your existing audience, community or network.\n* Promote our official retreat website and booking page.\n* Introduce the experience to people who are interested in travel, adventure, fitness and unique group experiences.\n* Generate qualified leads and, most importantly, confirmed bookings.\n\nWho Should Apply?\n\nWe are particularly interested in:\n\n* Travel influencers and travel bloggers.\n* Digital nomads with established communities.\n* Travel and adventure Facebook group administrators.\n* Fitness and lifestyle influencers.\n* Affiliate marketers with experience generating sales.\n* Newsletter owners and travel community managers.\n* Individuals with strong international networks and relevant audiences.\n\nYou do not necessarily need hundreds of thousands of followers. A smaller but highly relevant and engaged audience can be much more valuable.\n\nCommission-Based Collaboration\n\nWe offer commission for every successfully confirmed booking generated through your promotion.\n\nOur commission structure:\n\n* 1st confirmed booking: $50\n* 2nd confirmed booking: $60\n* 3rd confirmed booking: $70\n* 4th booking onwards: $75 per booking\n\nNo upfront payment or content production is required.\n\nHow to Apply\n\nPlease tell us:\n\n1. What audience or community do you have access to?\n2. How many followers or potential customers can you reach?\n3. What platforms or channels would you use to promote the retreat?\n4. Have you generated sales or bookings for travel-related products before?\n5. How would you approach promoting this particular retreat?\n\nWe are looking for people who can genuinely bring customers, not simply increase views or likes.\n\nIf you have the right audience and believe you can generate bookings, we would love to hear from you!",
-  "budget": 30.0,
-  "budget_min": 10.0,
-  "currency": "USD",
-  "posted_at": "2026-11-28T23:31:02+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "booking"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "booking",
-   "score": 1,
-   "summary_ru": "Клиент ищет партнёров по продажам и аффилиатов, которые будут продвигать групповый фитнес-ретрит на Бали и приводить подтверждённые бронирования за комиссию. Это маркетинговая работа, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли разработка или доработка страницы бронирования, или требуется только продвижение готового сайта?",
-    "Есть ли у вас техническое задание на интеграцию с системой бронирования или оплатой?"
-   ]
-  },
-  "found_at": "2026-11-29T00:19:41+00:00"
- },
- {
-  "id": "freelancer:40840687",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/manufacturing/Find-Doll-Manufacturer-Master-Doll",
-  "title": "Find a Doll Manufacturer or Master Doll Artist for Mya House | 1:12 Scale, Low MOQ -- 2",
-  "description": "I’m looking for an experienced sourcing specialist to find the right manufacturer or independent doll artist for Mya, the signature character of Mya House, a luxury heirloom dollhouse brand. Mya will be included with every house we sell. I’m open to makers anywhere in the world, including a small studio or an individual artist who can produce the approved doll consistently.\n\nWhat we need\n\n* Size and proportions: Mya is a 1:12 scale child doll, 11 to 12 cm tall in total, including her head. She needs realistic child proportions and an original face based on our designs.\n* Face and hair: A finely sculpted resin head with a natural expression, carefully painted features, and individually rooted hair. The hairline and face need to look beautiful in close-up photography.\n* Body and movement: A flexible outer body over a concealed metal skeleton. Mya needs to sit naturally in her dollhouse furniture, stand, and be repositioned without obvious exposed joints.\n* Clothing: Finely tailored, removable outfits. We plan to release seasonal clothing, so customers must be able to change her outfit easily.\n* Quantity: One paid prototype first, followed by approximately 10 to 15 finished Mya dolls per year. A supplier who can make one sample but then requires 100 or more dolls is not a fit.\n* Commercial use: The maker must be willing to produce our original character exclusively for Mya House and repeat the approved face, hair, proportions and finish.\n\nPlease come prepared with at least two qualified prospects ready to show me before I award the project. For each one, please include the maker’s name, location, and clear photos or portfolio links showing work they personally produced. I especially want to see a finished face and hairline up close, clothing details, and the actual size of the doll shown. Please tell me whether you have spoken directly with the maker and what they have already confirmed. A list of factory websites alone will not be enough.\n\nPayment is for successfully sourcing the maker. Once I have reviewed your two prospects and at least one maker whose work I approve has confirmed directly in writing that they can make Mya to our specifications, produce a paid prototype, and fulfill 10 to 15 dolls per year, I will award the project and release the agreed sourcing payment immediately. You do not have to wait for the prototype to be made. The prototype and production costs will be paid separately.\n\nThis has been a very challenging project, so please don’t take it lightly. Finding someone who can make a doll is easy. Finding someone who can make this doll beautifully at this size and quantity is the work. If you succeed, I can guarantee more sourcing projects almost immediately, including Mya’s family and wardrobe.\n\nPlease message me for more details and to see our original designs for Mya before approaching makers on our behalf.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-11-28T23:25:12+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "mvp"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "mvp",
-   "score": 1,
-   "summary_ru": "Заказчик ищет производителя или независимого мастера для изготовления кукły Mya (масштаб 1:12, ручная работа, небольшой тираж). Это задача по сорсингу и поиску подрядчика, а не разработка ПО.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужен ли заказчику разработчик для какой-либо цифровой части проекта, например сайта или онлайн-каталога, или речь только о поиске производителя?",
-    "Есть ли в задаче какие-либо программные требования, такие как учёт заказов или интеграция с платёжной системой?"
-   ]
-  },
-  "found_at": "2026-11-29T00:19:41+00:00"
- },
- {
-  "id": "freelancer:40840680",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/cpanel/ployer-site-avec-chatgpt-code",
-  "title": "Déployer un site créé avec chatgpt code source sur /entre",
-  "description": "Je dispose d’un fichier ZIP contenant la nouvelle version de mon site créé avec chat gpt. Mon objectif est clair : l’installer dans le sous-dossier /entre de plancherflottanflor.ca tout en laissant le site actuel à la racine actif. Je vous fournirai l’accès complet à mon panneau d’hébergement (cPanel), au gestionnaire de fichiers et aux bases de données afin que vous puissiez réaliser l’opération sans interruption de service.\n\nLe ZIP devrait renfermer tous les éléments du site, mais je n’ai pas pu vérifier s’il inclut une base de données. Vous devrez donc :\n• extraire le contenu dans /entre ; \n• importer la base MySQL si elle est présente (ou m’indiquer ce qu’il manque et créer la base) ; \n• ajuster wp-config.php et effectuer les remplacements d’URL nécessaires pour que le site réponde parfaitement sur plancherflottanflor.ca/entre. \n\nUne fois le site en ligne, je veux pouvoir me connecter au tableau de bord, procéder à des mises à jour futures et, le moment venu, rediriger le domaine principal vers cette nouvelle instance. Je compte sur vos compétences en migration WordPress, gestion FTP/SFTP, phpMyAdmin, correction d’erreurs PHP et recherche-remplacement de liens.\n\nLivrables attendus :\n- Site entièrement fonctionnel à l’URL /entre \n- Accès administrateur confirmé \n- Courte documentation (max. 2 pages) listant : base, identifiants créés, étapes pour mettre à jour le site et méthode pour basculer le domaine le jour J \n\nSi vous pouvez garantir un déploiement propre, rapide et sans interruption, faisons équipe.",
-  "budget": 30.0,
-  "budget_min": 10.0,
-  "currency": "CAD",
-  "posted_at": "2026-11-28T23:16:04+00:00",
-  "lang": "fr",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "site_template",
-   "score": 3,
-   "summary_ru": "Клиент хочет развернуть новую версию сайта, созданного через ChatGPT, в подпапке /entre на plancherflottanflor.ca, не затрагивая текущий сайт в корне. Нужно распаковать файлы, импортировать базу (если есть), настроить wp-config.php, заменить URL, выдать доступ администратора и подготовить краткую документацию. Бюджет очень низкий (30 CAD) при значительном объёме работ и риске для действующего сайта.",
-   "reply": "Bonjour, je comprends que vous souhaitez installer la nouvelle version de votre site dans le sous-dossier /entre de plancherflottanflor.ca, sans toucher au site actuel à la racine, puis pouvoir le gérer et basculer le domaine plus tard. Ma démarche : vérifier le contenu du ZIP et la présence d'une base de données, extraire les fichiers dans /entre, importer la base ou en créer une, ajuster wp-config.php et remplacer les URLs, puis tester le site et l'accès administrateur. Je rédigerai aussi la documentation courte demandée. Délai estimé : 1 à 2 jours selon la taille de la base et l'état du ZIP.\n\n1. Le ZIP contient-il un fichier .sql, ou faut-il récupérer la base depuis l'installation actuelle ?\n2. Avez-vous une sauvegarde complète du site actuel avant l'intervention ?\n\nPour voir des démos en ligne : https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Здравствуйте! Я понимаю, что вы хотите установить новую версию сайта в подпапку /entre на plancherflottanflor.ca, не затрагивая текущий сайт в корне, а затем иметь возможность управлять им и позже переключить домен. Мой план: проверить содержимое ZIP и наличие базы данных, распаковать файлы в /entre, импортировать базу или создать новую, настроить wp-config.php и заменить URL, после чего протестировать сайт и доступ администратора. Также подготовлю краткую документацию, которую вы просили. Ориентировочный срок: 1–2 дня в зависимости от размера базы и состояния ZIP.\n\n1. Есть ли в ZIP файл .sql или базу нужно получить из текущей установки?\n2. Есть ли у вас полная резервная копия текущего сайта перед работами?\n\nДемо-версии моих работ можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "В ZIP-архиве есть файл .sql, или базу нужно взять из текущей установки?",
-    "Есть ли у вас полная резервная копия текущего сайта перед началом работ?"
-   ]
-  },
-  "found_at": "2026-11-28T23:23:38+00:00"
- },
- {
-  "id": "freelancer:40840672",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/social-media-management/Publicador-Diario-TikTok-Espa",
-  "title": "Publicador Diario TikTok España",
-  "description": "Cada mañana te compartiré por Google Drive un vídeo ya editado y listo para subir. Solo necesito que entres a la cuenta de TikTok que ya existe, lo publiques ese mismo día y completes los detalles creativos: redactar un texto breve y natural en español, añadir hashtags relevantes y escoger un sonido en tendencia que encaje con la pieza. \n\nTodo el proceso suele tomar unos diez minutos. Me interesa constancia (una publicación al día, de lunes a domingo), buen criterio para las tendencias locales en España y cuidado absoluto con las normas de la plataforma. \n\nEntrego un calendario con el orden de subida y el contexto de cada clip; tú devuelves un pequeño resumen semanal con la hora de publicación y las métricas básicas (views, likes, comentarios). \n\nEntregables específicos: \n• 1 publicación diaria usando el vídeo proporcionado \n• Copy, hashtags y sonido elegidos por ti \n• Informe semanal sencillo en Excel o Google Sheets \n\nImprescindible residir en España para entender las referencias culturales y acceder a los audios sugeridos. Si puedes comprometerte a la rutina y a la calidad del texto, empecemos esta misma semana.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-11-28T23:02:43+00:00",
-  "lang": "es",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "automation",
-   "score": 2,
-   "summary_ru": "Клиент ищет человека, который каждый день публикует готовое видео в существующий TikTok-аккаунт в Испании, пишет подписи, хэштеги и выбирает трендовые звуки, а затем присылает еженедельный отчёт в Excel или Google Sheets. Это ручная контентная работа с обязательным проживанием в Испании, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли только публикация и отчётность, или клиенту также важно, чтобы исполнитель разрабатывал стратегию контента?",
-    "Есть ли у проекта требование к проживанию в Испании, и готов ли клиент работать с исполнителем из другой страны?"
-   ]
-  },
-  "found_at": "2026-11-28T23:23:38+00:00"
- },
- {
-  "id": "freelancer:40840476",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/cold-calling/Outbound-Sales-Closer-Needed",
-  "title": "Outbound B2B Sales Closer Needed",
-  "description": "About the Role:\nTaviona (tavionadesigns.com) is hiring 1 remote Outbound Sales Representative to launch Tuesday, December 1, 2026, at 9:00 AM PST. In this full-cycle phone sales role, you will call pre-validated U.S. home service contractors, walk them through verified mobile website speed and bug issues, and collect one-call $1,600 payments over the phone.\n\nThere is zero list scraping and zero post-sale fulfillment work. Once the client completes payment, our development team handles 100% of the build while you move on to the next prospect.\n\nCompensation:\n• Base Pay: $15.00 per hour guaranteed base\n• Commission: $100.00 uncapped cash bonus (6.25%) per paid $1,600 close\n\nSchedule & Growth Path:\n• Launch Date: Tuesday, December 1, 2026, at 9:00 AM PST\n• Starting Schedule: Part-time, 20 hours per week (Monday – Friday, 9:00 AM – 1:00 PM PST)\n• Full-Time Unlock: Immediately scales to full-time, 45 hours per week (Monday – Friday, 9 hours/day) after your first paid close\n\nDaily Responsibilities:\n• Execute high-volume outbound B2B calls to pre-validated U.S. home service contractors using a proven one-call close script\n• Build urgency around mobile website performance and conversion issues\n• Collect $1,600 payments live on the phone via Square checkout links\n• Log call outcomes, pipeline stages, and closed deals accurately across our workflow tools\n\nTools & Tech Stack Used Daily:\n• BatchDialer (predictive dialer)\n• Square (payment checkout links)\n• Trello (pipeline and deal tracking)\n• Slack (daily team communication)\n\nRequirements:\n• Must reside and work within the United States (remote)\n• Fluent, clear verbal and written English communication skills for live phone negotiations with U.S. business owners\n• Proven experience in outbound cold calling, inside sales, telesales, or one-call B2B closing\n• Quiet home office environment, reliable high-speed internet, and a quality USB/wired headset\n• Available to start Tuesday, December 1, 2026, at 9:00 AM PST\n\nHow to Stand Out:\nPlease include a link to a 60-second voice introduction recorded on Vocaroo.com in your application screener question so our hiring team can review your phone presence right away.",
-  "budget": 15.0,
-  "budget_min": 8.0,
-  "currency": "USD",
-  "posted_at": "2026-11-28T22:36:05+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "automation",
-   "score": 1,
-   "summary_ru": "Вакансия удалённого аутбаунд-продажам по телефону для Taviona: обзвон владельцев компаний домашних услуг, продажа сайтов за $1 600 и оплата через Square. Это наём на должность продавца с почасовой оплатой, а не проект разработки.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": []
-  },
-  "found_at": "2026-11-28T23:23:38+00:00"
- },
- {
-  "id": "freelancer:40840648",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/ai-audio-to-audio/Tool-for-Live-Action-Short",
-  "title": "AI Tool for Live-Action Short Films",
-  "description": "I want to turn a finished script into a complete, story-based short film at the click of a button. The tool you build should accept my dialogue and scene descriptions, then automatically generate realistic live-action visuals, layer in suitable voices, music, and sound effects, and finally render a ready-to-share video file.\n\nKey expectations \n• Realistic live-action look—not cartoon or stylised fantasy \n• AI handles visual synthesis and all audio elements; I’ll supply the story itself \n• Smooth, automated pipeline I can trigger with a simple prompt or file upload\n\nIf you prefer Python, Node, or another stack, that’s fine as long as the final solution is well-documented and runs on readily available GPUs or a cloud service. Feel free to leverage tools such as Stable Diffusion, Runway, Pika, ElevenLabs, or custom models—whatever achieves credible live-action results and clear, high-quality sound.\n\nDeliverables \n1. Working prototype (CLI, web app, or notebook) that ingests a script and outputs a finished video \n2. Source code with setup instructions \n3. A sample film produced by the system to demonstrate quality \n\nI’m happy to iterate on creative and technical details, but the core goal is a single-step experience that transforms my script into a polished, realistic short film complete with voices, music, and effects.",
-  "budget": 3000.0,
-  "budget_min": 1500.0,
-  "currency": "USD",
-  "posted_at": "2026-11-28T22:23:16+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "saas",
-   "mvp"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "mvp",
-   "score": 4,
-   "summary_ru": "Заказчик хочет получить прототип инструмента, который превращает готовый сценарий в короткий игровой фильм: генерирует реалистичное видео, озвучку, музыку и звуковые эффекты и выдаёт готовый файл одним действием. Бюджет 3000 USD, но объём работ очень большой, а требования к качеству видео могут оказаться сложными.",
-   "reply": "You want a pipeline that takes a finished script and outputs a complete live-action short with voices, music and effects, triggered in a single step. I would build it as a prototype: a parser that splits the dialogue and scene descriptions into shots, a video generation step through a model API (Runway or Pika, or a self-hosted Stable Video Diffusion if you need more control), ElevenLabs for voices, a music and SFX layer, and an ffmpeg render stage. All of it would sit behind a simple web UI or CLI with setup docs. Keeping characters and locations consistent across shots is the hardest part, so I would test that on one scene before building the full chain. Estimated timeline: 3–4 weeks for a working prototype, with the sample film as a separate milestone. You can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен конвейер, который берёт готовый сценарий и за один шаг выдаёт законченный игровой короткометражный фильм с озвучкой, музыкой и звуковыми эффектами. Я бы сделал прототип: парсер, который разбивает диалоги и описания сцен на шоты, этап генерации видео через API моделей (Runway или Pika, либо self-hosted Stable Video Diffusion, если нужен больший контроль), ElevenLabs для голосов, слой музыки и SFX и рендер через ffmpeg. Всё это будет работать через простой веб-интерфейс или CLI с документацией по установке. Самая сложная задача — сохранить персонажей и локации одинаковыми между шотами, поэтому сначала я бы проверил это на одной сцене, а потом собрал полную цепочку. Ориентировочный срок: 3–4 недели на рабочий прототип, пример фильма — отдельным этапом. Живые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nЯков",
-   "questions": [
-    "Какой хронометраж примера фильма вам нужен (например, 1–3 минуты) и сколько сцен в типичном сценарии?",
-    "Есть ли предпочтительные инструменты генерации видео (Runway, Pika, Stable Diffusion) или можно выбрать сам, учитывая стоимость API?"
-   ]
-  },
-  "found_at": "2026-11-28T22:27:40+00:00"
- },
- {
-  "id": "freelancer:40840645",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/python/Erase-Watermarks-for-Publication",
-  "title": "Erase AI Watermarks for Publication",
-  "description": "I have a collection of images and accompanying passages that still carry tell-tale AI watermarks, both visual and textual. The material comes from an external source and I need it cleaned up so I can confidently include it in a forthcoming book.\n\nYour task is to remove every AI-generated stamp, signature, hash string or embedded marker—whether it sits in the corner of a JPEG, hides in metadata, or appears as repeating phrases inside the text—while preserving the original look, resolution and stylistic intent. You are free to use the most effective methods: content-aware fill in Photoshop, inpainting in Stable Diffusion, invisible watermark detectors, custom Python scripts or any other proven technique.\n\nAcceptance criteria\n• Images are delivered in the same dimensions and format, free of visible or invisible AI watermarks. \n• Text passages return as clean, fluent prose with no leftover watermark phrases or artefacts, matched to the original formatting. \n• All cleaned assets pass common watermark-detection tools and a manual review.\n\nPlease outline briefly how you would approach both image and text cleaning and provide a small sample of comparable work if possible.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-11-28T22:19:52+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "automation",
-   "score": 1,
-   "summary_ru": "Заказчик хочет удалить метки ИИ-генерации (водяные знаки, метаданные, фразы в тексте) из изображений и текстов, чтобы выдать их за созданные человеком и пройти детекторы для публикации в книге. Это обход систем происхождения контента, поэтому проект не подходит.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": []
-  },
-  "found_at": "2026-11-28T22:27:40+00:00"
- },
- {
-  "id": "freelancer:40840608",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/android/Local-Service-Booking-App-Development-40840608",
-  "title": "Local Service Booking App Development - 28/11/2026 16:31 EST",
-  "description": "I’m building a mobile app that lets users quickly find and book trusted local providers. The first vertical I want live is data-recovery specialists who can rescue files from damaged USB drives, hard disks, and other failed storage media. Users should be able to browse nearby technicians, read reviews, view pricing, and lock in an appointment without leaving the app.\n\nHere’s the workflow I have in mind:\n• Geo-location surfaces providers within a chosen radius. \n• In-app chat and push notifications streamline pre-booking questions. \n• Simple booking flow captures preferred time, device type, and problem description, then confirms the slot with up-front pricing. \n• A lightweight dashboard lets providers manage availability and mark jobs complete so customers receive status updates in real time.\n\nCore deliverables:\n• iOS and Android builds (React Native or Flutter are both fine). \n• Basic admin panel (web-based) for provider onboarding and job tracking. \n• Secure payment integration (Stripe preferred). \n• Database schema that cleanly separates service categories so I can expand later into home repair, beauty, tutoring, and other verticals.\n\nAcceptance criteria: an end-to-end demo on TestFlight and an Android test track showing a successful booking from user selection to provider confirmation and Stripe test payment.\n\nIf this scope is clear and you’ve shipped similar service-booking apps before, let’s talk timelines and milestones.",
-  "budget": 50.0,
-  "budget_min": 50.0,
-  "currency": "USD",
-  "posted_at": "2026-11-28T21:44:05+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "crm",
-   "booking",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "booking",
-   "score": 3,
-   "summary_ru": "Заказчик хочет мобильное приложение для поиска и бронирования мастеров по восстановлению данных рядом с пользователем: геопоиск, чат, онлайн-запись с ценой, панель для провайдеров, сборки для iOS и Android и веб-админка. Объём большой, а бюджет всего 50 USD.",
-   "reply": "You're building a booking app for data-recovery technicians: geo-search, in-app chat, a booking flow with upfront pricing, a provider dashboard, iOS and Android builds, and a web admin. That's a lot of scope for 50 USD, so I'd suggest starting with a focused MVP: one vertical, the booking flow end to end, and a basic admin panel. The rest can follow as separate milestones. I work with a modern stack and AI-assisted development, so I can get a TestFlight and Android test track build running quickly once the scope is locked. My rough estimate is about a week for the MVP core and one to two more weeks for the mobile builds and demo.\n\nWhich features must be in the first demo? Is the 50 USD budget for the MVP only or for the full scope?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вы создаёте приложение для записи к специалистам по восстановлению данных: геопоиск, чат внутри приложения, запись с предварительной ценой, панель для исполнителей, сборки для iOS и Android и веб-админка. Для 50 USD это большой объём, поэтому я бы начал с сфокусированного MVP: одна категория услуг, сквозной сценарий записи и простая админ-панель. Остальное можно добавить отдельными этапами. Я работаю на современном стеке с использованием ИИ-ассистентов в разработке, поэтому после фиксации объёма смогу быстро поднять сборку для TestFlight и тестовый трек Android. Моя примерная оценка: около недели на ядро MVP и ещё одна-две недели на мобильные сборки и демо.\n\nКакие функции обязательны для первого демо? Бюджет 50 USD предназначен только для MVP или для всего объёма?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какие функции обязательны для первого демо: геопоиск, чат, запись или панель провайдера?",
-    "Бюджет 50 USD относится только к MVP или ко всему объёму работ?"
-   ]
-  },
-  "found_at": "2026-11-28T22:27:40+00:00"
- },
- {
-  "id": "freelancer:40840609",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/google-sheets/Pesquisa-Dados-Empresas-BIZ",
-  "title": "Pesquisa de Dados de Empresas no BIZ",
-  "description": "Preciso de um freelancer para pesquisar empresas na plataforma BIZ. Os dados devem ser coletados com precisão e organizados em uma planilha do Excel ou Google Sheets. \n\nRequisitos: \n- Nome da empresa, site e contatos \n- Coletar e organizar e-mail, telefone e WhatsApp \n- Formato final em Excel ou Google Sheets \n\nHabilidades Ideais: \n- Proficiência em Excel e Google Sheets \n- Atenção aos detalhes e precisão \n- Experiência em pesquisa de dados",
-  "budget": 30.0,
-  "budget_min": 10.0,
-  "currency": "USD",
-  "posted_at": "2026-11-28T21:34:46+00:00",
-  "lang": "pt",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "automation",
-   "score": 2,
-   "summary_ru": "Клиент ищет исполнителя, который вручную соберёт контакты компаний (название, сайт, e-mail, телефон, WhatsApp) с платформы BIZ и оформит их в Excel или Google Sheets. Это ручной сбор данных, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": []
-  },
-  "found_at": "2026-11-28T22:27:40+00:00"
- },
- {
-  "id": "freelancer:40840606",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/embedded-systems/ESP-Industrial-PCB-Design-Validation-40840606",
-  "title": "ESP32 Industrial PCB Design & Validation",
-  "description": "4-Layer ESP32 Hardware completion & Thermal Simulation (Current: 80% Schematic) ===================================== This is not a simple project it requires high level of expertise ================================ PROJECT BUDGET & BIDDING TERMS: • Budget: Strict Fixed Price between $50.00 USD and $75.00 USD. • Selection Criteria: The best, most technically sound proposal strictly within this budget range ($50 - $75) will be awarded immediately. • NDA Required: A signed NDA is mandatory prior to releasing existing KiCad schematic source files. • Notice: Bids exceeding $75 or generic placeholder bids will be ignored automatically. • Anti-Spam Check: Start your proposal with the exact passphrase: \"TITAN-VALIDATED\". ===================================================================== ### Project Overview: We are seeking a Senior Hardware / Embedded Electronics Engineer to perform an end-to-end design audit, simulation, schematic completion, 4-layer PCB layout, and thermal/reliability validation for an industrial-grade ESP32 controller board. Schematic is currently ~85% complete in KiCad. --- ### Appendix A: Scope of Work and Deliverables #### Milestone 1: Schematic Audit, Peripheral Integration & Electrical Simulation ##### A. Scope of Work (Milestone 1) 1. **Circuit Simulation & Power Integrity (PI/PDN):** - Full audit of current KiCad schematic; fix industrial design flaws. - Simulate and validate critical sub-circuits, transient behavior, and PDN stability in Siemens HyperLynx / LTspice before routing. - PDN/PI analysis: Optimize plane impedance, decoupling capacitor selection/placement, voltage stability, and noise suppression across all rails. - Startup and transient load noise analysis. 2. **Schematic Review & Hardware Integration:** - **BOM Optimization:** Replace high-cost, long lead-time, single-source, or NRND/EOL parts with active, reliable, dual-sourced alternatives (DigiKey/Mouser/LCSC) without compromising performance. - **MCU & Module Interfacing:** - Route 2 spare HLK GPIOs to ESP32 EN & GPIO0; connect HLK UART to ESP32 UART0 (shared GND) for boot mode control/reflashing via HLK (verify pull-ups/debounce prevent accidental bootloader entry on HLK reboot). - Route HLK USB lines to add a MicroSD card slot. - Add 1x PoE RJ45 connector & 12V output DC barrel jack. - Add 1x RS485 connector using THVD1400D transceiver. - Add ES7210 (4-ch differential ADC) for 2x differential analog MIC inputs. - Add 2x MAX98357A (mono I2S Class-D amps on shared I2S bus, split via SD_MODE) for 2x Class-D BTL speaker outputs (verify zero pin conflicts with strapping, flash, or RS485). - **Added I/O & Connectors:** - 1x Illuminated ON/OFF Switch Connector (JST): Low-side N-Channel MOSFET for LED, hardware RC debounce (10kΩ pull-up + 100nF cap), TVS ESD clamping diode. - 4x Dry-Contact Sensor Connectors (2-Pin JST): Hardware RC debounce (10kΩ + 100nF) + bidirectional TVS ESD diodes on each. - 2x Active Sensor Connectors (3-Pin JST: VCC, GND, SIG): Resettable PTC Polyfuse on VCC, 100nF decoupling, TVS ESD diode on signal. - **COTS Peripherals Specification (Dedicated BOM Section):** - Select and specify manufacturer MPNs, datasheets, sourcing links, and mating pre-crimped JST harnesses for: (1) 2x IP65/IP67 enclosed cavity speakers (8Ω 2W) (2) 2x IP67 waterproof analog ECM mic capsules (silicone boots + hydrophobic membrane) (3) 1x IP65/IP67 illuminated metal momentary/latching pushbutton (O-ring sealed) (4) 4x IP67 waterproof door reed switches (5) 2x outdoor weather-sealed active motion sensors (PIR / 24GHz mmWave radar 0-1m). - **Hardware Design Constraints:** - Polarized/keyed connectors (JST-XH 2.54mm or JST-PH 2.0mm) with clear Pin 1 silk screen. - TVS diodes placed immediately adjacent to connector pins ahead of MCU tracks. - **Power Architecture & Sequencing:** - 12V, 5V, and 3.3V rails must fully stabilize before ESP32 EN/Reset is pulled high (brownout prevention). - TPS e-fuse & buck stages: Soft-start and inrush current limiting under high capacitive loads. - Connect TPS PG pin to buck converter EN pins and to ESP32 GPIO. - Verify resistor divider on TPS EN line (UVLO protection, max 7V rating). - Connect TPS LDSTRT to ESP32 GPIO via timer logic for startup handshake. - Connect PG pin of each buck converter to separate ESP32 GPIOs; TPS IMON to ADC-capable GPIO. 3. **Safety & Isolation:** - Establish galvanic isolation strategy, defining creepage and clearance rules between high-power AC/DC tracks and low-voltage logic/RF sections. ##### B. Milestone 1 Deliverables - Fully organized, unencrypted KiCad schematic source files and custom project libraries (symbols/footprints). - Preliminary Production BOM & External COTS Build BOM (Excel/CSV with MPNs, lifecycle status, sourcing links). - ERC Report (zero critical violations). - Native simulation files (.hyp, .asc, or LTspice profile files) and exported waveform/impedance reports. - Preliminary Isolation & Safety Design Note (creepage/clearance). --- #### Milestone 2: 4-Layer PCB Layout, Thermal/Reliability Simulation & Production Package ##### A. Scope of Work (Milestone 2) 1. **PCB Design & Layout (4-Layer):** - Industrial DFM/DFA compliant layout. - Dedicated AGND and DGND separation for ES7210 and MAX98357A, tied at a single star-ground point to eliminate audio hum and switching noise. - Strict galvanic isolation and clearance between high-power tracks and low-voltage logic/RF. - Full compliance with Espressif hardware design guidelines for ESP32 module placement and RF keepout. 2. **Thermal & Reliability Simulation:** - Full FEA/CFD Thermal Simulation (ANSYS Icepak or Siemens Simcenter Flotherm) under continuous 24/7 load across -10°C to +65°C ambient. - Reliability assessment for up to 95% RH humidity and component derating (capacitors ≥105°C, voltage derated by 20-30%) proving 5+ years operational lifetime (Arrhenius / IPC-9592 standards). - Identify hotspots (HLK module, power stages) and apply mitigations (thermal vias, copper pours). 3. **Testing, Programming & Manufacturing Prep:** - Dedicated ICT test points for 3.3V, 12V, GND, and critical signals. - Flashing interface with auto-reset circuit for ESP32. - DFM/DFA checks and panelization support. - Post-manufacturing bring-up support for design-related flaws. ##### B. Milestone 2 Deliverables - Native KiCad PCB layout and schematic files. - PCB Stackup Definition (layer count, copper weight, dielectric specs). - HyperLynx DRC / EMI DRC Report (zero critical errors). - Thermal Simulation Package: Native source files (ANSYS Icepak / Flotherm), high-res simulation video demo, and detailed PDF report with 3D thermal heat maps. - Reliability Package: Component Derating & 5-Year Lifetime Estimation Report. - 3D STEP Assembly Model (.step). - Manufacturing Package: Gerbers (RS-274X/X2), NC Drill, ODB++ or IPC-2581, IPC-D-356 Netlist, Final Verified Netlist, Centroid (Pick & Place), Assembly Drawings (PDF), Fabrication Notes & Specs Sheet (ENIG, copper weights, IPC class). - Solder Paste (Stencil) Files (Top/Bottom). - Production BOM (including 2x KH-FPC2.4G-1.13IPEX-240 Antennas & secondary alternates). - Manufacturing Readiness Reports (DFM/DFA) & Signed Manufacturing Release Checklist. - Test Strategy & Bring-up Package: Test points map, power-up checklist, flashing guide, and Hardware-to-Software GPIO Mapping Sheet. - Panelization Support: Panelized Gerber layout with fiducials and break-away tabs. - Technical Documentation: Creepage/Clearance Isolation Note, Design Revision Log, Controlled Impedance & SI Report (HyperLynx SI / Z-Planner: 90Ω USB, 100Ω RS485/HUB75, 50Ω RF), and Engineering Calculation Package. Note: We require an NDA",
-  "budget": 250.0,
-  "budget_min": 30.0,
-  "currency": "USD",
-  "posted_at": "2026-11-28T21:31:39+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "api_integration",
-   "score": 1,
-   "summary_ru": "Заказчик ищет инженера-схемотехника для доработки и разводки 4-слойной печатной платы на ESP32 (аудит KiCad-схемы, PDN-анализ, подбор COTS-компонентов, термосимуляция) с фиксированным бюджетом $50–75 и требованием NDA. Это аппаратная электроника, а не разработка ПО, и бюджет несопоставим с объёмом работ.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Вы ожидаете только схемотехнический аудит и симуляцию или полную разводку 4-слойной платы и термоанализ? Бюджет $50–75 покрывает только часть работ.",
-    "Есть ли у вас опыт или планы по программной части (прошивка ESP32, интеграции), или проект полностью аппаратный?"
-   ]
-  },
-  "found_at": "2026-11-28T22:27:40+00:00"
  }
 ]
