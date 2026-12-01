@@ -1,5 +1,273 @@
 [
  {
+  "id": "freelancer:40844384",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/data-entry/PDF-Contact-Data-Extraction",
+  "title": "PDF Contact Data Extraction",
+  "description": "I have a batch of PDFs that contain contact information in mixed layouts. I want every piece of usable data captured—names, job titles, company names, email addresses, phone numbers, physical addresses, websites, social links, anything that qualifies as contact detail—and entered into a Google Sheet that I’ll share with you at the start of the job. \n\nPlease organise the sheet so each row represents one unique person or organisation. When the same individual or company appears more than once, consolidate their information into a single row instead of leaving duplicates scattered throughout. Consistency in column naming and formatting is important, as the file will be fed directly into a CRM once we sign off.\n\nDeliverable \n• A Google Sheet containing all extracted contacts, fully merged and cleaned, with no empty placeholder rows. \n\nAcceptance criteria \n• Random spot-checks on at least 10% of the entries show no missed details from the source PDFs and no unmerged duplicates. \n• The sheet opens without warnings and respects standard UTF-8 encoding so special characters display correctly.\n\nIf you prefer to use Python (PyPDF2, pdfminer), R, or specialised OCR tools for scanned pages, that’s fine as long as the final output is accurate.",
+  "budget": 37500.0,
+  "budget_min": 12500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-01T06:28:12+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "crm"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "crm",
+   "score": 5,
+   "summary_ru": "Нужно извлечь все контактные данные (имена, должности, компании, email, телефоны, адреса, сайты, соцсети) из пачки PDF с разной версткой, объединить дубликаты и вывести результат в Google Sheet для загрузки в CRM.",
+   "reply": "You need every contact detail from a batch of PDFs with mixed layouts pulled into one Google Sheet, with duplicate people and companies merged into single rows so the file can go straight into your CRM. I would build a Python pipeline: pdfplumber for text-based pages, Tesseract OCR for scanned ones, and regex plus rules for emails, phones, websites and social links. Before writing to Sheets through the Google API as UTF-8, I would normalise the data (lowercased emails, consistent phone format) so duplicates match reliably. I would share a sample sheet for your review before the full run. A first version for a batch like this should take about 2-3 days, with fixes after your spot-check. Two questions: roughly how many PDFs are there, and how many are scanned images rather than selectable text? Do you already have a column list for the CRM, or should I propose one?\n\nSee the portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужно собрать все контактные данные из пачки PDF с разной версткой в одну Google-таблицу и объединить дубликаты людей и компаний в одну строку, чтобы файл сразу можно было загрузить в CRM. Я бы сделал пайплайн на Python: pdfplumber для страниц с текстом, Tesseract OCR для сканов, а для email, телефонов, сайтов и соцссылок использовал бы регулярные выражения и правила. Перед записью в Sheets через Google API в UTF-8 я бы нормализовал данные (email в нижнем регистре, единый формат телефонов), чтобы дубликаты надёжно совпадали. Перед полной обработкой могу показать вам образец таблицы для проверки. Первая версия для такого объёма займёт около 2–3 дней, с правками после вашей выборочной проверки. Два вопроса: сколько примерно PDF-файлов и сколько из них являются сканами, а не текстом с возможностью выделения? Есть ли у вас готовый список колонок для CRM, или предложить свой?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Сколько примерно PDF-файлов в пачке и сколько из них являются сканами, а не текстом?",
+    "Есть ли готовый список колонок для CRM или предложить свой вариант?"
+   ]
+  },
+  "found_at": "2026-12-01T06:53:36+00:00"
+ },
+ {
+  "id": "freelancer:40844353",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/api/Dashboard-Balas-WhatsApp",
+  "title": "Dashboard Balas WhatsApp",
+  "description": "Saya membutuhkan sebuah sistem ringan yang memungkinkan tim kami membalas seluruh chat pelanggan yang masuk ke satu nomor WhatsApp Bisnis dari satu dashboard terpusat. Fokus utamanya adalah efisiensi—admin cukup login, melihat daftar percakapan yang tersusun rapi, lalu membalas atau mencari riwayat chat dengan cepat.\n\nRuang lingkup inti \n• Integrasi ke satu nomor WhatsApp Bisnis (melalui WhatsApp Business API, Twilio, 360dialog, atau solusi serupa). \n• Tampilan daftar chat real-time lengkap dengan kolom pencarian percakapan. \n• Panel percakapan dua kolom (daftar chat di kiri, isi chat di kanan) agar admin dapat membalas instan. \n• Hak akses dasar untuk satu atau beberapa admin (boleh hard-coded pada fase awal). \n• Deploy berbasis web (preferensi: Node.js, Laravel, atau stack modern sejenis—saya terbuka jika Anda punya rekomendasi).\n\nAlur kerja yang saya bayangkan \n1. Pesan masuk ke nomor WhatsApp Bisnis. \n2. Sistem menarik pesan dan menampilkannya di dashboard. \n3. Admin memilih chat, menulis balasan, dan mengirim. \n4. Pesan terkirim ke pelanggan serta tercatat di riwayat. \n\nKeluaran yang saya harapkan \n• Source code lengkap dengan README singkat berisi cara instalasi dan environment variables yang diperlukan. \n• URL demo (staging) untuk uji coba. \n• Panduan singkat pengguna (maks. 1 halaman) agar admin kami langsung bisa memulai. \n\nJika Anda juga mampu menambahkan template balasan cepat atau label pelanggan, sebutkan biaya tambahan dan estimasi waktunya—fitur itu mungkin kami perlu di fase berikut. \n\nPrioritas saya adalah tampilan sederhana, stabil, dan mudah dipelihara. Beri tahu stack yang Anda usulkan, perkiraan durasi pengerjaan, serta contoh proyek serupa yang pernah Anda bangun.",
+  "budget": 25.0,
+  "budget_min": 15.0,
+  "currency": "USD",
+  "posted_at": "2026-12-01T06:01:00+00:00",
+  "lang": "id",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 4,
+   "summary_ru": "Нужен веб-дашборд для команды, чтобы отвечать на все чаты с одного номера WhatsApp Business: список диалогов в реальном времени с поиском, двухколоночная панель, базовый доступ для админов, деплой и документация. Бюджет низкий (25 USD) для такого объёма.",
+   "reply": "Halo, saya sudah membaca brief Anda: Anda membutuhkan dashboard web sederhana untuk membalas chat dari satu nomor WhatsApp Bisnis, dengan daftar percakapan real-time, pencarian, panel dua kolom, dan riwayat pesan. Saya akan membangunnya dengan Node.js (Express) dan frontend ringan, lalu menghubungkannya ke WhatsApp Cloud API melalui webhook untuk menerima pesan dan mengirim balasan. Riwayat disimpan di database SQLite atau PostgreSQL, dan akses admin awalnya hard-coded. Perkiraan pengerjaan sekitar 5–7 hari kerja untuk versi staging lengkap dengan README dan panduan pengguna. Apakah Anda sudah memiliki akun Meta Business dan nomor WhatsApp Bisnis yang terverifikasi? Dan sudah memilih provider (Meta langsung, Twilio, atau 360dialog)?\nContoh proyek saya bisa dilihat di https://grachoffprod.github.io/portfolio/\nYakov",
+   "reply_ru": "Здравствуйте, я изучил ваш бриф: вам нужен простой веб-дашборд, чтобы отвечать на чаты с одного номера WhatsApp Business, с живым списком диалогов, поиском, двухколоночной панелью и историей сообщений. Я бы сделал это на Node.js (Express) с лёгким фронтендом и подключил WhatsApp Cloud API через webhook для приёма сообщений и отправки ответов. История хранится в SQLite или PostgreSQL, доступ админов на первом этапе захардкожен. Ориентировочный срок — около 5–7 рабочих дней для полной staging-версии с README и руководством пользователя. Есть ли у вас аккаунт Meta Business и верифицированный номер WhatsApp Business? И выбран ли провайдер (Meta напрямую, Twilio или 360dialog)?\nПримеры моих работ с живыми демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\nYakov",
+   "questions": [
+    "Есть ли у вас уже аккаунт Meta Business и верифицированный номер WhatsApp Business?",
+    "Какой провайдер вы планируете использовать: Meta напрямую, Twilio или 360dialog?"
+   ]
+  },
+  "found_at": "2026-12-01T06:53:36+00:00"
+ },
+ {
+  "id": "freelancer:40844357",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/mobile-app-development/Barcode-System-Technical-Mentor",
+  "title": "Barcode System Technical Mentor",
+  "description": "I have a complete set of functional requirements for a barcode-based manufacturing tracking system. My in-house team will build a mobile app that runs on the shop floor and must talk seamlessly to barcode scanners, label printers, and weighing scales. \n\nYour role is to act as a hands-on technical mentor who keeps us moving fast and in the right direction. I will rely on you to:\n\n• Validate the overall architecture for production order creation, unique batch-ID assignment, real-time activity tracking across workstations, weight capture, quality inspection recording, packaging, and inventory updates. \n• Help the team wire up hardware interfaces (USB, Bluetooth, or network as appropriate) so barcode generation, scanning, label printing, and scale readings flow into the central database without latency or data loss. \n• Review code, spot bottlenecks early, and suggest proven patterns for offline data sync, fail-safe transactions, and batch-wise reporting. \n• Troubleshoot roadblocks quickly via walkthroughs, screen-shares, or short prototype snippets so the team stays on schedule. \n\nAcceptance criteria \n– Architecture and interface designs are signed off by you before coding starts. \n– Each hardware device can be discovered, paired, and exercised from the app with sample data you approve. \n– A walk-through build demonstrates creation of a production order, barcode label print, workstation scan, weight capture, and automatic inventory update without errors. \n– All critical paths pass your final review, allowing us to move into full implementation with confidence. \n\nIf you have delivered similar shop-floor tracking solutions and enjoy coaching developers toward a tight, time-bound release, I would like to start weekly mentoring sessions immediately.",
+  "budget": 250.0,
+  "budget_min": 20.0,
+  "currency": "GBP",
+  "posted_at": "2026-12-01T05:59:45+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "mvp"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "mvp",
+   "score": 3,
+   "summary_ru": "Заказчик ищет технического ментора на регулярной основе для внутренней команды, которая разрабатывает мобильное приложение учёта производства по штрихкодам (сканеры, принтеры этикеток, весы). Ментор должен утверждать архитектуру, помогать с интеграцией оборудования, ревьюить код и проводить сессии по решению проблем.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли вам разработка самого приложения или только менторинг и ревью команды?",
+    "Сколько часов в неделю требуется и на какой срок рассчитан проект до релиза?",
+    "Какая платформа и стек выбраны для мобильного приложения и какое оборудование будет подключаться?"
+   ]
+  },
+  "found_at": "2026-12-01T06:53:36+00:00"
+ },
+ {
+  "id": "flru:5531111",
+  "source": "flru",
+  "url": "https://www.fl.ru/projects/5531111/prodvijenie-sayta-na-tilde.html",
+  "title": "Продвижение сайта на Тильде",
+  "description": "-Настройка Яндекс.Директ и запуск рекламной компании\n-СЕО продвижение сайта на Тильде по тематике Ремонт квартир",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "Tue, 01 Dec 2026 06:33:15 GMT",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "landing"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "landing",
+   "score": 1,
+   "summary_ru": "Нужно настроить рекламную кампанию в Яндекс.Директ и выполнить SEO-продвижение существующего сайта на Тильде по тематике ремонта квартир. Это маркетинговая работа, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужно ли также вносить изменения в дизайн или структуру самого сайта на Тильде, или задача только в рекламе и продвижении?",
+    "Какой регион и какой бюджет на рекламу в Яндекс.Директ планируется?"
+   ]
+  },
+  "found_at": "2026-12-01T06:53:36+00:00"
+ },
+ {
+  "id": "flru:5531101",
+  "source": "flru",
+  "url": "https://www.fl.ru/projects/5531101/optimizirovat-filtr-na-vordpress.html",
+  "title": "Оптимизировать фильтр на вордпресс",
+  "description": "Интернет-магазин на WordPress, около 6 000 товаров. Самописный фильтр по 4 произвольным полям грузит страницу по 5–7 секунд, в логах медленных запросов висит тяжёлый WP_Query с...",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "Tue, 01 Dec 2026 06:05:40 GMT",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "shop",
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "shop",
+   "score": 7,
+   "summary_ru": "Нужно ускорить самописный фильтр в интернет-магазине на WordPress с примерно 6 000 товарами. Сейчас страница грузится 5–7 секунд из-за тяжёлого WP_Query по 4 произвольным полям. Описание в объявлении обрезано, поэтому детали уточню.",
+   "reply": "Судя по описанию, проблема в WP_Query с фильтрацией по 4 произвольным полям: на 6 000 товарах meta_query без нормальных индексов и с лишними подсчётами даёт 5–7 секунд загрузки. Я бы сначала разобрал медленный запрос и план выполнения, затем решил, что выгоднее: добавить индексы и переписать выборку, вынести значения фильтра в отдельную таблицу или кешировать результаты и счётчики. Ориентировочный срок — 3–5 рабочих дней после доступа к сайту и логам. Какой у вас хостинг и есть ли Redis или объектный кеш? Фильтр работает на WooCommerce или на собственных типах записей?\n\nПосмотреть живые демо можно в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Судя по описанию, проблема в WP_Query с фильтрацией по 4 произвольным полям: на 6 000 товарах meta_query без нормальных индексов и с лишними подсчётами даёт 5–7 секунд загрузки. Я бы сначала разобрал медленный запрос и план выполнения, затем решил, что выгоднее: добавить индексы и переписать выборку, вынести значения фильтра в отдельную таблицу или кешировать результаты и счётчики. Ориентировочный срок — 3–5 рабочих дней после доступа к сайту и логам. Какой у вас хостинг и есть ли Redis или объектный кеш? Фильтр работает на WooCommerce или на собственных типах записей?\n\nПосмотреть живые демо можно в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какой у вас хостинг и есть ли Redis или объектный кеш?",
+    "Фильтр работает на WooCommerce или на собственных типах записей?",
+    "Можете прислать полное описание задачи и доступ к сайту или логам медленных запросов?"
+   ]
+  },
+  "found_at": "2026-12-01T06:53:36+00:00"
+ },
+ {
+  "id": "flru:5531102",
+  "source": "flru",
+  "url": "https://www.fl.ru/projects/5531102/zakazat-eda-otzyiv.html",
+  "title": "Заказать еда отзыв",
+  "description": "1)Переходим по ссылке \n2)Нажимаем сверху Самовывоз\n3)Выбираем 1 любой соус добавляем в корзину\n4)Нажимаем к оплате, ТИП ОПЛАТЫ ВЫБИРАЕМ НАЛИЧНЫЕ\n5)Нажимаем заказать, ждем когда...",
+  "budget": 50.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "Tue, 01 Dec 2026 06:05:14 GMT",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "shop"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "shop",
+   "score": 1,
+   "summary_ru": "Заказчик предлагает выполнять задания за 50 рублей: оформлять самовывоз заказа еды на сайте с выбором наличной оплаты и получать отзыв. Это не проектная разработка, а накрутка заказов и отзывов.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли здесь разработка сайта или интеграция, или задача только в выполнении заказов и отзывов?"
+   ]
+  },
+  "found_at": "2026-12-01T06:53:36+00:00"
+ },
+ {
+  "id": "kwork:3276584",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3276584",
+  "title": "Переписать тексты после ии",
+  "description": "Есть лендинг, я вместе с ии написали тексты. Все блоки там где должны быть, смысл передают правильный, но звучит местами не по человечески. Нужна редактура. Прочитать, переписать другими словами. Если вы прочитали задачу, укажите в отклике \"Привет, я прочитал\".",
+  "budget": 2000.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-12-01 09:24:46",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "landing"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "landing",
+   "score": 2,
+   "summary_ru": "Нужно отредактировать тексты уже готового лендинга, написанные с помощью ИИ: переписать их живым языком, сохранив смысл и структуру блоков. Это работа с текстом, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужно ли сохранять текущую верстку и структуру блоков без изменений?",
+    "Есть ли требования к тону текста или целевой аудитории?"
+   ]
+  },
+  "found_at": "2026-12-01T06:53:36+00:00"
+ },
+ {
+  "id": "telegram:freelancce/16944",
+  "source": "telegram",
+  "url": "https://t.me/freelancce/16944",
+  "title": "Сентябрь: +193.000 рублей",
+  "description": "Сентябрь: +193.000 рублей\nОктябрь: +210.000 рублей\nНоябрь: +240.000 рублей\nЗвучит как-то нереально. Но примерно так выглядит средняя зарплата технического специалиста на удаленке\nСуть работы:\n создавать чат-ботов в специальном конструкторе по\nготовой инструкции, \nгде за несколько часов можно легко делать 3.000 - 4.000 рублей чистыми.\nВ первый месяц работы, новички зарабатывают 50-60.000 рублей, а ребята поопытнее от 170.000+ рублей в месяц, работая по 3-4ч в день.\nВсе, что нужно для старта \n— запустить этот бот.\n Там уже рассказали, как с помощью технички на фрилансе заработать несколько месячных зарплат и наконец уволиться из найма в 2026 году.",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "2026-12-01T06:00:08+00:00",
+  "lang": "ru",
+  "project_type": null,
+  "direct": true,
+  "topics": [
+   "tg_bot"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "tg_bot",
+   "score": 1,
+   "summary_ru": "Объявление о «работе» по созданию чат-ботов в конструкторе с обещаниями высокого дохода (до 190 000 ₽ в месяц) и запуском «бота» для старта. Это не проект на разработку, а похоже на схему вовлечения с обещаниями лёгких денег.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": []
+  },
+  "found_at": "2026-12-01T06:53:36+00:00"
+ },
+ {
+  "id": "telegram:theyseeku/40955",
+  "source": "telegram",
+  "url": "https://t.me/theyseeku/40955",
+  "title": "Сколько на самом деле платят за сборку простых чат-ботов в 2026 году?",
+  "description": "Сколько на самом деле платят за сборку простых чат-ботов в 2026 году?\nВот обычные задачи от малого бизнеса, которые делаются на конструкторе за 2–3 часа:\n• Софт-меню для ресторана — \n+17 000\n рублей\n• Приём оплат и скидки для автомойки — \n+15 000 рублей\n• Запись и напоминания для стоматологии — \n+13 000 рублей\n• Реферальная система конструктора ботов — \n+5 000 рублей\nЗдесь не нужно знать сложные коды и уметь программировать, достаточно открыть готовую инструкцию и следовать четкому плану. Занятость на 2-3ч в день, оплата 3-4 000 рублей.\nНа старте, ученики Алексея зарабатывают 50-60 000 руб/мес, а ребята поопытнее от 130 000 рублей чистыми в месяц.\nВсе, что нужно для старта, пройти короткое \nобучение\n→ найти клиента по готовой методике → собрать бота по шаблону → сдать на проверку наставнику → забрать оплату\nПошаговый план и бесплатное обучение в этом боте: \n@tech_spec_pro_bot",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "2026-12-01T06:01:00+00:00",
+  "lang": "ru",
+  "project_type": null,
+  "direct": true,
+  "topics": [
+   "tg_bot"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "tg_bot",
+   "score": 1,
+   "summary_ru": "Это не заказ на разработку, а реклама обучения и «заработка на сборке ботов» через конструктор с выплатами ученикам, то есть предложение работы и продажи курса. Конкретного проекта для клиента здесь нет.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Есть ли здесь реальный заказ на разработку бота для конкретного бизнеса, или это только приглашение на курс?"
+   ]
+  },
+  "found_at": "2026-12-01T06:53:36+00:00"
+ },
+ {
   "id": "freelancer:40844339",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/ios/App-Store-Launch-Support",
@@ -14924,282 +15192,5 @@
    "questions": []
   },
   "found_at": "2026-11-29T07:48:27+00:00"
- },
- {
-  "id": "freelancer:40841060",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/flutter/Service-Selling-Mobile-App-Development",
-  "title": "Service-Selling Mobile App Development -- 2",
-  "description": "I need a mobile application for phones and tablets that lets customers discover, book, and pay for my services, whether those services are delivered online or in person. The customer journey should be straightforward: browse offerings, choose a time slot when required, check out securely, and receive an instant confirmation with push notifications.\n\nThe build must run smoothly on current iOS and Android versions. I’m open to native development or cross-platform solutions such as Flutter or React Native, provided the final binaries meet App Store and Google Play requirements. A Stripe or PayPal payment gateway works; the choice can follow whatever integrates most cleanly with the chosen stack.\n\nKey deliverables\n• Production-ready iOS and Android apps optimised for phone and tablet screens \n• Documented source code and clear build instructions \n• Admin interface—web-based or built-in—to add/edit services, manage bookings, issue refunds, and view sales analytics \n• UI/UX matching my brand style (colours, logo files will be supplied) \n• Initial population of up to 20 services to demonstrate real data flow \n• Store-submission assets and assistance through the first live deployment\n\nThe work is considered complete once a test user can purchase a service end-to-end, receives a push confirmation, and the layout displays neatly on both standard phone and tablet resolutions.",
-  "budget": 25.0,
-  "budget_min": 15.0,
-  "currency": "USD",
-  "posted_at": "2026-11-29T06:51:28+00:00",
-  "lang": "pt",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "booking",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "booking",
-   "score": 2,
-   "summary_ru": "Заказчик ищет мобильное приложение для iOS и Android, где клиенты выбирают услуги, записываются на время, оплачивают и получают push-уведомление, плюс веб-админка для услуг, бронирований, возвратов и аналитики. Бюджет 25 USD явно не соответствует объёму работ.",
-   "reply": "Olá! Entendi que você precisa de um aplicativo para iOS e Android, onde clientes escolhem serviços, marcam horário, pagam e recebem confirmação por push, além de um painel administrativo para gerenciar agendamentos, reembolsos e vendas. Para isso eu usaria React Native ou Flutter, com um backend simples para agenda e notificações. O escopo completo é grande para 25 USD, então sugiro começar por um MVP com o fluxo de agendamento e confirmação, e depois adicionar o restante. Prazo estimado para o MVP: 2 a 3 semanas. Você já tem a lista de serviços e os arquivos da marca? E a conta de desenvolvedor da Apple e do Google Play já está disponível? Veja alguns demos ao vivo no portfólio: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Olá! Entendi, что вам нужно приложение для iOS и Android, где клиенты выбирают услуги, записываются на время, оплачивают и получают подтверждение через push, а также административная панель для управления записями, возвратами и продажами. Для этого я бы использовал React Native или Flutter с простым бэкендом для расписания и уведомлений. Полный объём работ велик для 25 USD, поэтому предлагаю начать с MVP с записью и подтверждением, а остальное добавить позже. Ориентировочный срок MVP: 2–3 недели. У вас уже есть список услуг и файлы фирменного стиля? И аккаунты разработчика Apple и Google Play уже доступны? Посмотрите живые демо в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "У вас уже есть список услуг и файлы фирменного стиля (логотип, цвета)?",
-    "Аккаунты разработчика Apple и Google Play уже есть, или их нужно будет оформить?"
-   ]
-  },
-  "found_at": "2026-11-29T06:51:53+00:00"
- },
- {
-  "id": "freelancer:40841056",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/data-scraping/Scrape-NCR-Real-Estate-Consultants",
-  "title": "Scrape NCR Real Estate Consultants",
-  "description": "I need a clean, well-structured spreadsheet that captures every real-estate consultant actively marketing services in Delhi, Noida, Ghaziabad, Hapur and Meerut—even if their office sits elsewhere in the NCR. Any public, reliable online source is fair game, from Google Maps to property portals, business directories, LinkedIn profiles or company websites; just be sure each record can be verified.\n\nThe spreadsheet must include, in separate columns:\n• Consultant or firm name \n• Full office address (street, city, pin) \n• Phone number(s) \n• Email address \n• Website (if available) \n• Specific areas served (clearly mentioning the five target cities) \n• Property types handled (e.g., residential, commercial, plots, industrial, etc.) \n• Source URL used for verification \n\nAcceptance criteria \n1. No missing mandatory fields for any entry except where the information truly does not exist online; flag such cases. \n2. Duplicate listings removed; each consultant appears only once. \n3. Source link leads directly to the page where the details were gathered. \n4. File delivered in Excel or Google Sheets format, ready for filter and search.\n\nOnce the sheet meets these points, the task is complete.",
-  "budget": 12500.0,
-  "budget_min": 1500.0,
-  "currency": "INR",
-  "posted_at": "2026-11-29T06:48:38+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "automation",
-   "score": 3,
-   "summary_ru": "Заказчик хочет получить вручную проверенную таблицу с контактами риэлторов в Дели, Нойде, Газиабаде, Хапуре и Мируте, где каждая запись подтверждена ссылкой на источник. По сути это ручной сбор данных с проверкой каждой записи, а не разработка парсера, а бюджет около 12 500 INR невелик.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли вам готовая таблица данных или инструмент (парсер/скрипт), который будет собирать и обновлять такие записи?",
-    "Из каких конкретно источников вы ожидаете данные и как планируете подтверждать каждую запись?"
-   ]
-  },
-  "found_at": "2026-11-29T06:51:53+00:00"
- },
- {
-  "id": "freelancer:40841040",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/business-development/Startup-Seeks-Staffing-BDM",
-  "title": "Startup Seeks IT Staffing BDM",
-  "description": "I’ve just launched an IT staffing startup and now need a hands-on Business Development Manager who can open doors with direct companies that hire tech talent. Your primary mission is to secure contract-staffing engagements across a mix of roles—software engineers, cloud specialists, data scientists, cybersecurity experts, and every other skill set our clients might request.\n\nWhat you’ll actually do \n• Identify and qualify potential direct-hire companies in North America and beyond that rely on external partners for contract staff. \n• Pitch our contract-staffing solution, tailor proposals, negotiate terms, and close deals. \n• Build and maintain long-term client relationships so we become their first call when new tech positions appear. \n• Feed market insights back to me so we can refine pricing, delivery strategy, and recruiter allocation.\n\nSuccess indicators in the first 90 days \n• A curated list of at least 50 warm prospects with verified decision-makers. \n• Five or more discovery calls or virtual meetings booked each week. \n• Our first signed contract or master service agreement on the books.\n\nYou’ll thrive here if you already have a strong network of hiring managers, HR directors, or procurement leads inside product companies and enterprise IT departments, and you enjoy the fast pace—and upside—of a startup environment. CRM proficiency (HubSpot or similar), solid LinkedIn prospecting skills, and clear written communication are must-haves.\n\nIf you’re ready to help a young firm scale quickly, let’s talk.",
-  "budget": 37500.0,
-  "budget_min": 12500.0,
-  "currency": "INR",
-  "posted_at": "2026-11-29T06:37:29+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "crm"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "crm",
-   "score": 1,
-   "summary_ru": "Стартап по IT-подбору персонала ищет Business Development Manager для поиска клиентов, продаж контрактного стаффинга и ведения CRM (HubSpot). Это вакансия по продажам, а не разработка проекта.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли вам разработка CRM-системы или только сотрудник для продаж с работой в HubSpot?"
-   ]
-  },
-  "found_at": "2026-11-29T06:51:53+00:00"
- },
- {
-  "id": "freelancer:40841037",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/google-sheets/Mobile-CRM-Flow-for-Showroom",
-  "title": "Mobile CRM Flow for Showroom",
-  "description": "*CRM Flow – Ashok Leyland LCV Showroom*\n(Google Sheet + Apps Script web app, login by Google account)\n\n*1. ROLES*\n• Owners – view everything\n• Sales Manager (3) – assign leads, mark Lost, see workshop enquiries\n• Team Leader (3) – approve leads of their DSEs\n• DSE (field) – add enquiries/updates, sees only own data\n• CRE/Telecaller – calls data on phone, updates status\n• Finance Manager – access from Booking stage onwards\n• Admin – approves Booking\n\nHierarchy: Owner > Sales Manager > Team Leader > DSE\n(1 Sales Manager has 2 TLs, 1 has 1 TL)\n\n*2. STAGES & WHO MOVES THEM*\n1) *Enquiry* – Customer name, Mobile, Model, Area, Segment, Source (Field / CRE / Workshop / Walk-in / Meta Ads), Customer type (first-time / existing transporter / replacement)\n2) *Lead* – Team Leader must approve first. Fields: Test drive (yes/no), Last talk, Update, Expected booking date, Next follow-up date (compulsory)\n3) *Booking* – only Admin can approve, after receiving the money\n4) *Finance* – Bank name, Documents checklist (received / pending), Status: Paper pending > Paper submitted > File login > Approved > DO pending (Finance Manager, Sales Manager or TL can update)\n5) *Delivery* – final stage after DO\n6) *Lost* – only Sales Manager can mark it. Lost reason dropdown: Price / Competitor (which brand) / Finance rejected / Postponed\n\n*3. ASSIGNMENT*\n• CRE and Workshop enquiries go to Sales Manager only\n• Sales Manager assigns the lead to a DSE\n• Team Leader gets linked automatically from the DSE\n• Should be able to track how many enquiries each CRE gave\n\n*4. EVERY CUSTOMER RECORD*\n• Reminder date\n• Photo upload (saved in Drive)\n• History log: who changed what and when\n• Duplicate mobile number check\n\n*5. TODAY'S DASHBOARD (by role)*\n• DSE/CRE – today's follow-ups + overdue\n• Team Leader – leads to approve, DSEs who haven't punched anything today\n• Sales Manager – unassigned leads, bookings vs target\n• Owner – one screen: today's enquiries, leads, bookings, deliveries, month target\n\n*6. REPORTS (auto)*\n• Enquiry > Lead > Booking > Delivery conversion per DSE / TL / Sales Manager\n• Bookings by model, area and source\n• Top lost reasons\n• Leads with no follow-up for 3+ days\n• Finance files pending and number of days\n• Monthly target per DSE: target vs achieved\n\nMonth wise DATA sorted or filtered\n\nNo extra data, no quotation/invoice, no WhatsApp automation for now. Keep it simple and fast on mobile.",
-  "budget": 3000.0,
-  "budget_min": 1000.0,
-  "currency": "INR",
-  "posted_at": "2026-11-29T06:36:12+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "crm",
-   "booking",
-   "automation",
-   "saas"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "crm",
-   "score": 4,
-   "summary_ru": "Клиент хочет мобильную CRM для шоурума Ashok Leyland на базе Google Sheets и Apps Script с входом через Google-аккаунт. Нужны роли (владельцы, менеджеры, тимлиды, DSE, CRE, финансы, админ), воронка из пяти этапов, дашборды по ролям, авто-отчёты и загрузка фото в Drive. Бюджет 3000 INR сильно ограничивает объём работ.",
-   "reply": "You need a mobile-first CRM for a Leyland showroom: role-based access through Google login, a five-stage pipeline from enquiry to delivery, separate dashboards for each role, and automatic reports, all built on a Google Sheet with an Apps Script web app. I would build it in phases: first the data model and role permissions, then the pipeline screens with the duplicate-number check and history log, then dashboards and reports. Using a modern stack and AI-assisted development, I can get a working version of the core flow to you in about 2–3 weeks, with the rest added after your team tests it. Two questions: do you already have the Google Sheet structure, or should I set it up from scratch? And roughly how many people will use it daily on mobile?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужна CRM для шоурума Leyland, удобная с телефона: вход через Google-аккаунт с разграничением ролей, воронка из пяти этапов от заявки до выдачи, отдельные дашборды для каждой роли и автоматические отчёты. Всё будет построено на Google Sheet с веб-приложением на Apps Script. Я бы делал поэтапно: сначала модель данных и права ролей, затем экраны воронки с проверкой дублей номеров и журналом изменений, затем дашборды и отчёты. Используя современный стек и разработку с помощью ИИ-ассистентов, я могу подготовить рабочую версию основного процесса примерно за 2–3 недели, а остальное добавлю после тестирования вашей командой. Два вопроса: структура Google Sheet уже есть или её нужно создать с нуля? И сколько человек будут ежедневно работать с системой с телефона?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Структура Google Sheet уже есть или её нужно создать с нуля?",
-    "Сколько человек будут ежедневно работать с системой с телефона?"
-   ]
-  },
-  "found_at": "2026-11-29T06:51:53+00:00"
- },
- {
-  "id": "freelancer:40841032",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/google-sheets/Build-Mobile-CRM-Flow-Web",
-  "title": "Build Mobile CRM Flow Web App",
-  "description": "*CRM Flow – Ashok Leyland LCV Showroom*\n(Google Sheet + Apps Script web app, login by Google account)\n\n*1. ROLES*\n• Owners – view everything\n• Sales Manager (3) – assign leads, mark Lost, see workshop enquiries\n• Team Leader (3) – approve leads of their DSEs\n• DSE (field) – add enquiries/updates, sees only own data\n• CRE/Telecaller – calls data on phone, updates status\n• Finance Manager – access from Booking stage onwards\n• Admin – approves Booking\n\nHierarchy: Owner > Sales Manager > Team Leader > DSE\n(1 Sales Manager has 2 TLs, 1 has 1 TL)\n\n*2. STAGES & WHO MOVES THEM*\n1) *Enquiry* – Customer name, Mobile, Model, Area, Segment, Source (Field / CRE / Workshop / Walk-in / Meta Ads), Customer type (first-time / existing transporter / replacement)\n2) *Lead* – Team Leader must approve first. Fields: Test drive (yes/no), Last talk, Update, Expected booking date, Next follow-up date (compulsory)\n3) *Booking* – only Admin can approve, after receiving the money\n4) *Finance* – Bank name, Documents checklist (received / pending), Status: Paper pending > Paper submitted > File login > Approved > DO pending (Finance Manager, Sales Manager or TL can update)\n5) *Delivery* – final stage after DO\n6) *Lost* – only Sales Manager can mark it. Lost reason dropdown: Price / Competitor (which brand) / Finance rejected / Postponed\n\n*3. ASSIGNMENT*\n• CRE and Workshop enquiries go to Sales Manager only\n• Sales Manager assigns the lead to a DSE\n• Team Leader gets linked automatically from the DSE\n• Should be able to track how many enquiries each CRE gave\n\n*4. EVERY CUSTOMER RECORD*\n• Reminder date\n• Photo upload (saved in Drive)\n• History log: who changed what and when\n• Duplicate mobile number check\n\n*5. TODAY'S DASHBOARD (by role)*\n• DSE/CRE – today's follow-ups + overdue\n• Team Leader – leads to approve, DSEs who haven't punched anything today\n• Sales Manager – unassigned leads, bookings vs target\n• Owner – one screen: today's enquiries, leads, bookings, deliveries, month target\n\n*6. REPORTS (auto)*\n• Enquiry > Lead > Booking > Delivery conversion per DSE / TL / Sales Manager\n• Bookings by model, area and source\n• Top lost reasons\n• Leads with no follow-up for 3+ days\n• Finance files pending and number of days\n• Monthly target per DSE: target vs achieved\n\nMonth wise DATA sorted or filtered\n\nNo extra data, no quotation/invoice, no WhatsApp automation for now. Keep it simple and fast on mobile.",
-  "budget": 10000.0,
-  "budget_min": 5000.0,
-  "currency": "INR",
-  "posted_at": "2026-11-29T06:31:22+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "crm",
-   "booking",
-   "automation",
-   "saas"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "crm",
-   "score": 5,
-   "summary_ru": "Клиент хочет мобильное CRM-веб-приложение на Google Sheets и Apps Script для автосалона: вход через Google-аккаунт, роли и иерархия, этапы от заявки до доставки с согласованиями, дашборды по ролям, автоматические отчеты и загрузка фото в Drive. Бюджет 10000 INR, объём работы большой.",
-   "reply": "You want a mobile-first CRM for a showroom, built on Google Sheets with an Apps Script web app: Google login with role-based access, a five-stage pipeline with Team Leader and Admin approvals, role-specific dashboards, auto reports, and photo uploads to Drive. I would build it as one Apps Script web app with a Sheet per data type, a role check on every request, and a lightweight mobile UI, then add dashboards and reports on top. Given the scope, I would deliver in phases: the pipeline and roles first, then dashboards and reports, with a first working version in about 2 weeks. Two questions: Do all models and segments use the same fields, or do some need different ones? Who will own the Google Sheet and Apps Script project after handover? Portfolio with live demos: https://grachoffprod.github.io/portfolio/ Yakov",
-   "reply_ru": "Вам нужна CRM для мобильного использования в автосалоне, построенная на Google Sheets и веб-приложении Apps Script: вход через Google-аккаунт с ролевым доступом, воронка из пяти этапов с согласованием Team Leader и Admin, дашборды для каждой роли, автоматические отчёты и загрузка фото в Drive. Я бы сделал одно веб-приложение Apps Script с отдельным листом для каждого типа данных, проверкой роли на каждом запросе и лёгким мобильным интерфейсом, а дашборды и отчёты добавил бы поверх. Учитывая объём, работу лучше вести по этапам: сначала воронка и роли, затем дашборды и отчёты. Первая рабочая версия будет примерно через 2 недели. Два вопроса: одинаковые ли поля у всех моделей и сегментов или где-то нужны другие? Кто будет владеть Google-таблицей и проектом Apps Script после сдачи? Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/ Yakov",
-   "questions": [
-    "Одинаковые ли поля у всех моделей и сегментов или для некоторых нужны другие?",
-    "Кто будет владеть Google-таблицей и проектом Apps Script после сдачи?"
-   ]
-  },
-  "found_at": "2026-11-29T06:51:53+00:00"
- },
- {
-  "id": "freelancer:40841011",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/api/CASA-Docs-for-Gmail-API",
-  "title": "CASA Docs for Gmail API",
-  "description": "I’m ready to submit my app for Google’s CASA review, but I still need the complete set of security documents Google requires. The app connects to the Gmail and Drive APIs and requests only read-only scopes, yet Google still expects the same rigor in the paperwork.\n\nYour task is to craft every document Google lists for the “Preparation” phase—architecture and data-flow diagrams, encryption and key-management notes, vulnerability-management procedures, incident-response plan, employee access controls, and the Security Assessment Questionnaire—so they meet CASA wording, depth, and format.\n\nI will give you: \n• a concise description of the app’s flow, tech stack, and hosting details (Firebase + Cloud Functions) \n• screenshots of existing IAM roles and network settings \n• details on how we segregate customer data and perform log retention \n\nYou will deliver: \n• polished, CASA-ready PDFs for each required document \n• editable originals (Google Docs or Word) for any future tweaks \n• a short hand-off note explaining where I should slot each file in the Partner Portal\n\nIf you’ve taken other apps with read-only scopes through CASA, mention that experience in your bid so I can move quickly.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-11-29T06:17:36+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "api_integration",
-   "score": 2,
-   "summary_ru": "Заказчик просит подготовить пакет документов по безопасности для проверки Google CASA: схемы архитектуры и потоков данных, описание шифрования, процедуры управления уязвимостями, план реагирования на инциденты, контроль доступа и опросник. Приложение использует Gmail и Drive API с read-only доступом, хостинг на Firebase и Cloud Functions. Основная задача — написание документов, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужно ли вам только написание документов, или также требуется техническая доработка приложения под требования CASA, например настройка логирования или ротации ключей?",
-    "Кто будет отвечать за заполнение опросника Security Assessment Questionnaire и подтверждение фактических настроек IAM и сети?"
-   ]
-  },
-  "found_at": "2026-11-29T06:51:53+00:00"
- },
- {
-  "id": "freelancer:40841002",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/google-ads/Google-Ads-for-Peptide-Sales",
-  "title": "Google Ads for Peptide Sales",
-  "description": "I sell research-use peptides online to Australian customers and I want a specialist who can turn Google Ads into a consistent stream of paid orders. The entire catalogue is strictly “for research purposes only,” yet it is open to any adult buyer within Australia, so the campaign must convey that wording clearly while staying within Google’s restricted-content policies for health-related products. \n\nYour role is to plan, launch and optimise a shopping/search strategy focused on maximising online sales. This includes keyword discovery around peptide names, compelling ad copy that emphasises research use, precise geographic targeting to Australia, and the tracking setup needed to tie every click to a transaction. Experience navigating Google’s policy reviews for sensitive life-science terms is essential; I cannot afford unnecessary disapprovals or account suspensions.\n\nDeliverables I need from you: \n• A complete campaign build (ad groups, keywords, negative lists, extensions and audiences) ready to go live. \n• Conversion tracking configured through Google Ads and, if required, Google Tag Manager so we can see cost-per-sale data in real time. \n• Ongoing optimisation for at least the first month—bid adjustments, search-term pruning and new creative tests—aimed at lowering the CPA while growing total revenue. \n\nIf you have run successful e-commerce campaigns for niche or regulated products before, especially in Australia, I’d like to see those results. Let me know what data access you need and how quickly you can get a compliant campaign into the market.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "AUD",
-  "posted_at": "2026-11-29T06:09:13+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 1,
-   "summary_ru": "Клиент продает пептиды «только для исследований» в Австралии и ищет специалиста по настройке и ведению Google Ads с упором на продажи, а не на разработку. Задача связана с маркетингом и рекламой в регулируемой нише, что создает высокий риск блокировок аккаунта.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Какие конкретно продукты продаются и есть ли у вас подтверждение соответствия австралийскому законодательству (TGA) для этой продукции?",
-    "Нужна ли только разработка технической части (сайт, интеграции, трекинг), или вы ищете специалиста по ведению рекламных кампаний?"
-   ]
-  },
-  "found_at": "2026-11-29T06:51:53+00:00"
- },
- {
-  "id": "freelancer:40840999",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/computer-vision/Python-Video-Frame-Extraction-Web",
-  "title": "Python Video Frame Extraction, Web Automation & LLM Summary Pipeline",
-  "description": "I am looking for a Python Developer experienced in computer vision, browser automation, and LLM integration to build a backend pipeline that processes uploaded video files and outputs structured summary reports. Full project context and specific target sites will be shared privately via chat with shortlisted candidates\n\nCore Workflow:\n\n-Video Upload & Frame Extraction: Build a simple interface (web upload or folder/cloud trigger) where I can upload MP4/MOV video files. Using OpenCV or FFmpeg, the script should automatically scan the video, detect key subjects/frames, filter out blurry shots, and save the clearest cropped images.\n\n-Automated Web Lookups: Use headless browser automation (Playwright or Puppeteer) to submit those cropped images to specific web search tools and parse the returned text/metadata.\n\n-LLM Data Synthesis: Pass the parsed results through the OpenAI API (or similar LLM) to clean up duplicates, cross-reference details, and generate a clean, structured summary report.\n\nDelivery: Output the final report to a clean dashboard, spreadsheet, or push notification (e.g., Telegram/email\n\nTo Apply, Please Include:\n\n-Brief examples of past work with OpenCV/FFmpeg, Playwright/Selenium automation, and LLM APIs.\n\n-Your estimated timeline and cost for a working MVP.\n\nThanks,",
-  "budget": 3000.0,
-  "budget_min": 1500.0,
-  "currency": "USD",
-  "posted_at": "2026-11-29T06:08:09+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "automation",
-   "api_integration",
-   "mvp"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "automation",
-   "score": 6,
-   "summary_ru": "Клиент ищет Python-разработчика для пайплайна: загрузка MP4/MOV, извлечение и фильтрация четких кадров с объектами через OpenCV/FFmpeg, автоматические поисковые запросы через Playwright и синтез результатов через LLM в структурированный отчет (дашборд, таблица или Telegram/email). Бюджет 3000 USD, целевые сайты и детали передаются в личном чате.",
-   "reply": "You need a backend that takes uploaded MP4/MOV files, pulls out sharp keyframes of the subjects, runs them through web lookups in a headless browser, and has an LLM merge the results into one clean report. I'd build it in stages. OpenCV or FFmpeg would handle frame sampling and subject detection, with a blur score (Laplacian variance) to drop soft shots and cropping around each subject. Playwright would run the lookups with a separate parser per site. An OpenAI step would dedupe and structure the output, then deliver it to a sheet or Telegram. A working MVP covering one video source and one lookup target should take about 2-3 weeks, with the rest added after your review. Which target sites are involved, and are the subjects people or objects? The answer changes both the detection approach and what lookups are appropriate.\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен бэкенд, который принимает загруженные файлы MP4/MOV, извлекает четкие ключевые кадры с объектами, выполняет поисковые запросы через headless-браузер и с помощью LLM объединяет результаты в один аккуратный отчет. Я бы делал это поэтапно. OpenCV или FFmpeg отвечали бы за выборку кадров и обнаружение объектов, с оценкой размытия (дисперсия Лапласиана) для отбрасывания мутных кадров и кропом вокруг каждого объекта. Playwright выполнял бы запросы с отдельным парсером для каждого сайта. Шаг с OpenAI убирал бы дубликаты, структурировал данные и отправлял результат в таблицу или Telegram. Рабочий MVP с одним источником видео и одним поисковым ресурсом займет примерно 2-3 недели, остальное добавим после вашей проверки. Какие целевые сайты задействованы и кто является объектами съемки: люди или предметы? От этого зависят и подход к распознаванию, и допустимость поисковых запросов.\n\nПортфолио с рабочими демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какие целевые сайты или поисковые сервисы нужны и разрешают ли их правила автоматизированные запросы?",
-    "Кто является объектами в видео: люди или предметы? И какой примерный объем видео (длительность, количество файлов в месяц)?"
-   ]
-  },
-  "found_at": "2026-11-29T06:51:53+00:00"
- },
- {
-  "id": "freelancer:40840971",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/android-app-development/Android-App-Development-Needed-EST",
-  "title": "Android App Development Needed - 29/11/2026 00:43 EST",
-  "description": "I’m looking for an experienced developer to build a mobile application for Android. The core idea is in place; now I need someone who can turn that concept into a fully functional APK that’s ready for the Play Store.\n\nHere’s what I have in mind:\n• Platform: Android only (no iOS work required). \n• Scope: end-to-end app development—including UI design that follows Material Design guidelines, back-end integration, and basic analytics setup. \n• Tech preference: Kotlin is ideal, but I’m open to Java if you can justify the choice. \n• Deliverables: source code in a Git repository, compiled APK for testing, brief setup documentation, and a hand-off call to walk me through deployment to Google Play.\n\nI will provide wireframes, a feature list, and any required API keys once we start. Your code should be clean, well-commented, and easy for another developer to pick up later. If you have examples of previous Android apps on the Play Store, please include the links—seeing your work in action helps me gauge fit quickly.\n\nLet me know your estimated timeline to reach a testable beta and any questions you have about functionality. Looking forward to collaborating with you on this project.",
-  "budget": 5000.0,
-  "budget_min": 500.0,
-  "currency": "USD",
-  "posted_at": "2026-11-29T05:58:16+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "api_integration",
-   "score": 2,
-   "summary_ru": "Заказчик ищет разработчика для создания нативного Android-приложения на Kotlin или Java с UI по Material Design, бэкендом, аналитикой и публикацией в Google Play. Услуги Якова не включают нативную мобильную разработку под Android, поэтому проект не подходит.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли заказчику веб-версия или Telegram Mini App вместо нативного Android-приложения?"
-   ]
-  },
-  "found_at": "2026-11-29T06:51:53+00:00"
  }
 ]
