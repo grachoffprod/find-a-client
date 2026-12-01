@@ -1,5 +1,313 @@
 [
  {
+  "id": "freelancer:40845622",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/api/HMRC-Tax-Services-Integration",
+  "title": "HMRC Tax Services Integration",
+  "description": "I need a skilled developer to connect software to HMRC tax services, specifically Making Tax Digital for VAT. \n\nKey requirements include:\n- Setting up and configuring the HMRC connection\n- Troubleshooting and resolving any issues, especially around VAT return data\n- Ensuring compliance with HMRC regulations\n\nIdeal skills and experience:\n- Experience with HMRC APIs\n- Familiarity with Making Tax Digital processes\n- Strong problem-solving skills\n- Background in tax-related software development\n\nPlease provide relevant experience in your bids.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "GBP",
+  "posted_at": "2026-12-01T21:52:13+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 5,
+   "summary_ru": "Нужно подключить программное обеспечение к API HMRC для Making Tax Digital for VAT: настроить соединение, исправить проблемы с отправкой данных VAT-деклараций и соблюсти требования HMRC. Бюджет 750 GBP.",
+   "reply": "You need your software connected to HMRC's Making Tax Digital for VAT API, with the connection set up, VAT return submission issues fixed, and the flow kept compliant. The main work is OAuth authorisation, submitting and retrieving VAT returns, and handling error responses so failed submissions can be traced and resent. I'd start by reviewing your current code and the failing submissions, then test the full obligations-to-submission cycle in the HMRC sandbox before anything goes live. For this scope I'd estimate 1–2 weeks, depending on how much existing code needs rework. My API integration work is at https://grachoffprod.github.io/portfolio/. I don't have a completed MTD project to show, so sandbox testing would be how I prove the flow. Two questions: what stack is the software built on, and do you already have HMRC developer credentials and sandbox access?\n\nYakov",
+   "reply_ru": "Вам нужно подключить ваше ПО к API Making Tax Digital for VAT от HMRC: настроить соединение, исправить проблемы с отправкой VAT-деклараций и сохранить соответствие требованиям. Основная работа: авторизация OAuth, отправка и получение деклараций VAT, а также обработка ошибок, чтобы неудачные отправки можно было отследить и отправить повторно. Я начну с проверки текущего кода и проблемных отправок, затем протестирую полный цикл от получения обязательств до отправки в песочнице HMRC, прежде чем что-либо запускать в работу. Для такого объёма я оцениваю срок в 1–2 недели в зависимости от того, сколько существующего кода нужно переделать. Мои работы по интеграциям с API здесь: https://grachoffprod.github.io/portfolio/. Завершённого проекта MTD у меня нет, поэтому подтвердить работу потока я планирую тестированием в песочнице. Два вопроса: на каком стеке написано ПО и есть ли у вас уже учётные данные разработчика HMRC и доступ к песочнице?\n\nYakov",
+   "questions": [
+    "На каком стеке написано ваше ПО и какие его части должны работать с HMRC?",
+    "Есть ли у вас уже учётные данные разработчика HMRC и доступ к песочнице?",
+    "Какие ошибки сейчас возникают при отправке данных VAT-деклараций?"
+   ]
+  },
+  "found_at": "2026-12-01T21:59:59+00:00"
+ },
+ {
+  "id": "freelancer:40845618",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/web-development/Freight-Dispatch-Website-Portal",
+  "title": "Freight Dispatch Website & Portal",
+  "description": "I operate a freight-dispatching business and need a clean, modern website that does three core things: explains my services, lets carriers complete all onboarding paperwork in one sitting, and gives them a simple way to send a call request so I can confirm a time to talk.\n\nForms & uploads \nCarriers must be able to fill out the Dispatch Service Authorization, Carrier Profile, W-9, and Notice of Assignment forms directly on the site (digital signature ready). During the same visit they should upload required documents—COI, MC and DOT authority letters, and the driver’s CDL or non-CDL license. Once they hit “submit” the system should email everything to me automatically while also creating a secure login where they can check progress.\n\nStatus tracking \nInside their portal the carrier sees real-time status updates, any missing items highlighted, and short messages from me until the application is approved. I need an easy way from the admin side to change those statuses and post messages.\n\nCall booking \nInstead of a live calendar, the site will show a brief form where carriers request their preferred times. I receive the request by email, choose a slot, and the system notifies them.\n\nDeliverables \n• Responsive website (desktop & mobile) with service overview pages \n• Secure carrier portal with user accounts \n• Web forms for all listed documents, including e-signature and file upload (PDF/JPG/PNG) \n• Automated email notifications to me and to the carrier \n• Admin dashboard to update application statuses and leave notes \n• Call-request form with confirmation workflow \n• Basic instructions or short video so I can manage content, statuses, and messages myself\n\nFeel free to build on WordPress with Gravity Forms, a no-code platform like Webflow plus Memberstack, or a custom stack—what matters most is reliability, security, and a friction-free user experience for my carriers.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-12-01T21:48:27+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "booking",
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "booking",
+   "score": 5,
+   "summary_ru": "Клиент занимается диспетчерскими услугами для перевозчиков и хочет сайт с описанием услуг, онлайн-формами (четыре документа с электронной подписью), загрузкой файлов (COI, MC/DOT, CDL), защищённым личным кабинетом со статусами заявок и формой запроса звонка. Бюджет 750 USD при большом объёме работ.",
+   "reply": "You need a site that explains your dispatch services and lets carriers complete the Dispatch Authorization, Carrier Profile, W-9 and Notice of Assignment forms with e-signature, upload COI, authority letters and CDL in one visit, then track their application in a secure portal. I'd build it as a custom app: responsive service pages, a login-protected portal, validated uploads (PDF/JPG/PNG), automatic emails to you and the carrier, an admin panel for statuses and notes, and a call-request flow with confirmation emails. A modern stack and AI-assisted development let me move fast. A working MVP would take about 2–3 weeks, including a short guide for managing content. Portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nTwo questions: do you already have the four forms as PDFs I should replicate, and would you prefer a built-in signature pad or an external e-sign provider?\n\nYakov",
+   "reply_ru": "Вам нужен сайт, который рассказывает о диспетчерских услугах и позволяет перевозчикам за один визит заполнить формы Dispatch Authorization, Carrier Profile, W-9 и Notice of Assignment с электронной подписью, загрузить COI, письма о праве работы (MC/DOT) и CDL, а затем отслеживать статус заявки в защищённом кабинете. Я бы сделал это как собственное приложение: адаптивные страницы услуг, личный кабинет с входом, проверку загружаемых файлов (PDF/JPG/PNG), автоматические письма вам и перевозчику, админ-панель для статусов и заметок, а также форму запроса звонка с подтверждением по email. Современный стек и разработка с ИИ-ассистентами позволяют работать быстро. Рабочий MVP займёт примерно 2–3 недели, включая короткую инструкцию по управлению контентом. Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nДва вопроса: есть ли у вас четыре формы в PDF, которые нужно воспроизвести, и что предпочтительнее: встроенная подпись или внешний сервис электронной подписи?\n\nYakov",
+   "questions": [
+    "Есть ли у вас готовые PDF-версии формы Dispatch Authorization, Carrier Profile, W-9 и Notice of Assignment, которые нужно воспроизвести на сайте?",
+    "Что предпочтительнее: встроенная подпись на сайте или внешний сервис электронной подписи (например, DocuSign или Dropbox Sign)?",
+    "Будет ли сайт размещён на вашем домене и нужна ли интеграция с существующей почтой или CRM?"
+   ]
+  },
+  "found_at": "2026-12-01T21:59:59+00:00"
+ },
+ {
+  "id": "freelancer:40845617",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/woocommerce/WooCommerce-Online-Store-for-HVAC",
+  "title": "WooCommerce Online Store for HVAC Parts Supplier (about 330 Products)",
+  "description": "About us:\nAdvanced Air Parts Pty Ltd is an HVAC air-distribution parts supplier based in Prestons, NSW. We need a simple, professional online store built on WordPress and WooCommerce.\n\nScope of work:\nWordPress and WooCommerce setup and configuration.\n\nClean, responsive, mobile-friendly design using our logo and brand colours. For layout and ease of finding products, see Airfoil: https://airfoil.com.au/\n\nSet up 13 product categories (grilles, diffusers, fans and other HVAC parts).\n\nImport about 330 products from our spreadsheet. Each product has a product code, description, size and stock quantity, and we will provide the prices. Most items are size versions of the same product, so each product should be one listing with a size variation, not separate listings.\n\nProduct search by product code and description, plus browsing by category. No brand, model or compatibility filters are needed.\n\nShopping cart and checkout with Stripe card payments and direct bank transfer.\nFlat-rate shipping, plus local pick-up from our warehouse in Prestons.\n\nAdmin panel for us to manage products, prices, stock and orders.\n\nEasy way for us to add product photos, detailed descriptions and new products ourselves later.\n\nBasic sales reporting and promotion or discount features.\n\nTesting, speed checks and deployment on our hosting.\n\nHandover guide (video or document) and 14 days of post-launch support.\n\nNot included:\nHosting, domain, premium paid plugins or licences, payment processing fees, and future integrations such as Xero or advanced shipping. We may add these later as a separate job.\n\nWhat we will provide:\nOur logo, the product spreadsheet (codes, descriptions, sizes, quantities and prices), and access to hosting.\n\nTimeline:\n2 to 3 weeks.\n\nWhen bidding, please include:\nYour fixed price for the full scope above\nYour estimated timeline\nExamples of WooCommerce stores you have built, especially ones with product variations\nBids over $750 AUD will not be considered.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "AUD",
+  "posted_at": "2026-12-01T21:46:08+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop",
+   "crm",
+   "api_integration",
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "shop",
+   "score": 5,
+   "summary_ru": "Нужно создать простой адаптивный интернет-магазин на WordPress и WooCommerce для поставщика HVAC-деталей: 13 категорий, около 330 товаров из таблицы с вариациями по размеру, поиск по коду и описанию, админка для управления и 14 дней поддержки после запуска. Бюджет ограничен 750 AUD.",
+   "reply": "You need a clean WooCommerce store for Advanced Air Parts with 13 categories and about 330 products imported from your spreadsheet. I would group the size versions of each item into one variable product, so customers see a single listing with a size selector. Search by product code and description, category browsing, and a simple admin area for prices, stock and new photos would all be included. I would set up WordPress and WooCommerce on your hosting, build a responsive theme around your logo and colours with a layout similar to Airfoil, then write an import script for the spreadsheet and test search, cart and checkout before handover. The timeline fits your 2 to 3 weeks, including the handover guide and post-launch support.\n\nDo the spreadsheet rows already list each size on its own line with the parent product code, or is that grouping something I need to define? Will you have hosting access and a domain ready before I start?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен аккуратный магазин на WooCommerce для Advanced Air Parts с 13 категориями и примерно 330 товарами из вашей таблицы. Я бы объединил размерные версии каждого изделия в один товар с вариациями, чтобы покупатель видел одну карточку с выбором размера. Поиск по коду и описанию, просмотр по категориям и простая админка для цен, остатков и новых фото входят в работу. Я бы установил WordPress и WooCommerce на ваш хостинг, сделал адаптивную тему с вашим логотипом и цветами в духе Airfoil, затем написал скрипт импорта таблицы и протестировал поиск, корзину и оформление заказа перед сдачей. Срок укладывается в 2–3 недели, включая инструкцию по передаче и поддержку после запуска.\n\nВ таблице каждый размер уже указан отдельной строкой с кодом родительского товара или эту группировку нужно определить? Будут ли у вас готовы доступ к хостингу и домен до начала работ?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "В таблице каждый размер уже указан отдельной строкой с кодом родительского товара или группировку нужно определить самостоятельно?",
+    "Будут ли у вас готовы доступ к хостингу и домен до начала работ?"
+   ]
+  },
+  "found_at": "2026-12-01T21:59:59+00:00"
+ },
+ {
+  "id": "freelancer:40845608",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/frontend-development/One-Page-Landing-Page-Coding",
+  "title": "One-Page Landing Page Coding",
+  "description": "I already have the full layout and copy approved, so I now need a developer to turn that finished design into a fast, responsive one-page website. The only action I want visitors to take is to tap the phone number and place a call—there’s no need for form submissions, databases, or other integrations.\n\nPlease code the page so it mirrors the design pixel-for-pixel, looks good on all current browsers and common screen sizes, and loads quickly. Clean, well-commented HTML, CSS, and vanilla JavaScript (or a lightweight framework if you prefer) are fine—as long as the final deliverable is easy for me to drop onto my host and go live.\n\nDeliverables\n• Fully responsive single-page site matching my design files exactly \n• Click-to-call link on the phone number that works across desktop and mobile \n• All source files (HTML, CSS, JS, images, fonts) packaged and ready for upload \n\nAcceptance criteria\n• Visual match to the supplied mock-ups at 320 px, 768 px, and 1440 px widths \n• No console errors and a Lighthouse performance score above 90 \n• Phone link dials correctly on iOS, Android, and desktop telephony apps \n\nIf you can meet these points and turn it around quickly, let’s get started right away.",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "USD",
+  "posted_at": "2026-12-01T21:39:33+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "landing",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "landing",
+   "score": 7,
+   "summary_ru": "Нужно сверстать одностраничный сайт по готовому утверждённому дизайну: адаптивный, быстрый, с кликабельным номером телефона для звонка. Форм, баз данных и интеграций не требуется.",
+   "reply": "You need a fast, responsive one-pager that matches your approved design exactly, with the phone number as the only action (tap-to-call), and no forms or backend. I'd build it with clean semantic HTML, CSS and vanilla JS, using a modern stack and AI-assisted tooling to keep the turnaround short. I'd start by mapping the mock-ups to a responsive grid, check the 320, 768 and 1440 px breakpoints against your files, then optimise images and fonts for Lighthouse above 90 and test the tel: link on iOS, Android and desktop. Estimated timeline is 2–3 days. Could you share the design files (Figma link or exported assets), and are there any animations or interactive effects beyond the static layout?\n\nYou can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен быстрый адаптивный одностраничный сайт, который точно повторяет утверждённый дизайн, где единственное действие пользователя — звонок по номеру телефона, без форм и бэкенда. Я бы сверстал его на чистом семантическом HTML, CSS и vanilla JS, используя современный стек и ИИ-ассистенты в разработке, чтобы сократить сроки. Сначала я перенесу макеты в адаптивную сетку и проверю брейкпоинты 320, 768 и 1440 px по вашим файлам, затем оптимизирую изображения и шрифты для Lighthouse выше 90 и протестирую ссылку tel: на iOS, Android и десктопе. Ориентировочный срок — 2–3 дня. Не могли бы вы прислать файлы дизайна (ссылку на Figma или экспортированные ассеты) и сообщить, нужны ли анимации или интерактивные эффекты помимо статичной верстки?\n\nЖивые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Можете прислать файлы дизайна: ссылку на Figma или экспортированные макеты и ассеты?",
+    "Нужны ли анимации или интерактивные эффекты помимо статичной верстки?"
+   ]
+  },
+  "found_at": "2026-12-01T21:59:59+00:00"
+ },
+ {
+  "id": "freelancer:40845584",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/full-stack-development/Senior-Full-Stack-Developer-Needed-40845584",
+  "title": "Senior Full-Stack Developer Needed for JOBsolutely! – SaaS Platform Development",
+  "description": "About the Project\n\nI’m the founder of JOBsolutely!, a SaaS platform currently under development for contractors and small service-based businesses. The goal is to provide businesses with one centralized platform to manage customers, jobs, estimates, invoices, payments, employees, and day-to-day operations.\n\nThe platform is already being developed, and an initial foundation is in place. I’m looking for an experienced senior full-stack developer to help review the existing codebase, continue development, strengthen the architecture and security, and help bring the platform toward a polished, production-ready release.\n\nThis is an opportunity to contribute to a growing software product from its early development stages.\n\nCurrent Technology Stack\n\nThe existing project uses:\n\n* JavaScript\n* Vite\n* Supabase\n* PostgreSQL\n* Supabase Authentication\n* HTML and CSS\n* API integrations\n\nExperience with this stack is preferred. I’m also open to recommendations when there is a clear technical reason for a change.\n\nResponsibilities\n\nThe selected developer may be responsible for:\n\n* Reviewing and understanding the existing application and codebase.\n* Continuing frontend and backend development.\n* Improving application architecture, code quality, and maintainability.\n* Developing and refining features for customers, jobs, estimates, invoices, payments, and employee management.\n* Working with Supabase, PostgreSQL, database functions, and API integrations.\n* Strengthening authentication, authorization, role-based access, and data security.\n* Ensuring proper workspace and tenant data isolation.\n* Implementing reliable server-side validation and error handling.\n* Identifying bugs, performance issues, and technical risks.\n* Preparing the application for future scaling and production deployment.\n* Providing clear documentation and organized code handoffs.\n\nRequired Skills and Experience\n\nI’m looking for someone with strong practical experience in:\n\n* Full-stack web application development.\n* JavaScript and modern frontend development.\n* Supabase and PostgreSQL.\n* SaaS application architecture.\n* Database design and optimization.\n* Authentication and authorization.\n* API development and integrations.\n* Multi-tenant applications and data isolation.\n* Application security and backend validation.\n* Git and version control.\n\nExperience with AI integrations and cross-platform mobile development is a plus, but not required for this initial position.\n\nHow I Like to Work\n\nCommunication and collaboration are important to me.\n\nI prefer working with someone who:\n\n* Communicates clearly and consistently.\n* Provides honest feedback and explains technical decisions.\n* Can work independently while keeping me informed of progress.\n* Asks questions instead of making assumptions about requirements.\n* Follows agreed-upon development milestones.\n* Documents important changes and explains what was completed.\n* Is comfortable collaborating through Upwork messages, occasional video meetings, and shared development tools.\n\nI’m actively involved in the product’s development and direction. I want a developer who can collaborate with me, offer technical recommendations, and help build the product thoughtfully rather than simply rushing through tasks.\n\nProject Structure and Payment\n\nThis is initially a paid independent-contractor opportunity.\n\nI prefer starting with a clearly defined, paid initial milestone or trial project so both sides can evaluate the working relationship. Additional work can be agreed upon through ongoing milestones or contracts.\n\nI’m interested in building a long-term professional working relationship with the right developer, but there is no requirement to commit to a long-term contract upfront.\n\nWhen Applying, Please Include\n\n1. A brief introduction and your relevant development experience.\n2. Examples of SaaS platforms or full-stack applications you’ve worked on.\n3. Your experience with Supabase and PostgreSQL.\n4. Your approach to securing multi-tenant SaaS applications.\n5. Your availability and preferred hourly rate or project-based pricing.\n\nPlease also let me know if you have experience taking an existing application from its early development stages through production launch.\n\nI’m looking for someone who takes pride in writing clean, secure, maintainable code and wants to contribute to building a quality software product.",
+  "budget": 20000.0,
+  "budget_min": 10000.0,
+  "currency": "USD",
+  "posted_at": "2026-12-01T21:17:22+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration",
+   "saas"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "saas",
+   "score": 7,
+   "summary_ru": "Основатель стартапа JOBsolutely! ищет senior full-stack разработчика для продолжения SaaS-платформы для подрядчиков и малого бизнеса на Vite, JavaScript и Supabase. Нужны аудит кода, укрепление аутентификации, ролей и изоляции данных между рабочими пространствами, а также развитие функций клиентов, заказов, смет, счетов и оплат.",
+   "reply": "You're building a multi-tenant SaaS for contractors on Vite, JavaScript and Supabase, and you need someone to review the existing codebase, tighten authentication and role-based access, and make sure each workspace's data stays isolated before you add more features like estimates, invoices and payments. My plan would start with a read-through of the repo and the Supabase schema, then a review of RLS policies and database functions against tenant boundaries. I'd deliver a written list of findings with prioritized fixes, then continue feature work in agreed milestones, with server-side validation and short handoff notes after each one. For a first milestone of this scope, I'd estimate about 2–3 weeks. Could you share read access to the repo and the Supabase schema? And is security hardening or new feature work the more urgent priority for the first milestone?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы создаёте многопользовательскую SaaS-платформу для подрядчиков на Vite, JavaScript и Supabase, и вам нужен человек, который проверит текущий код, усилит аутентификацию и ролевой доступ и убедится, что данные каждого рабочего пространства изолированы, прежде чем добавлять такие функции, как сметы, счета и оплаты. Я бы начал с изучения репозитория и схемы Supabase, затем проверил бы политики RLS и функции базы данных на соответствие границам арендаторов. Я передал бы письменный список найденных проблем с приоритетами, после чего продолжил бы разработку функций по согласованным этапам, с серверной валидацией и краткими заметками о передаче после каждого этапа. Для первого этапа такого объёма я оцениваю срок примерно в 2–3 недели. Можете ли вы предоставить доступ на чтение к репозиторию и схеме Supabase? И что важнее для первого этапа: усиление безопасности или разработка новых функций?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Можете ли вы предоставить доступ на чтение к репозиторию и схеме Supabase для первичного аудита?",
+    "Что важнее для первого этапа: усиление безопасности и изоляции данных или разработка новых функций?"
+   ]
+  },
+  "found_at": "2026-12-01T21:59:59+00:00"
+ },
+ {
+  "id": "freelancer:40845583",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/automation/AVEVA-Batch-Training-Sandbox",
+  "title": "AVEVA Batch Training & Sandbox",
+  "description": "I am an automation engineer preparing for an upcoming project involving AVEVA System Platform (Application Server / InTouch OMI) and specifically AVEVA Batch Management (formerly InBatch). I previously worked with this stack in 2022, so I am looking for a practical, hands-on refresher to get back up to speed quickly before starting the project.\n\nWhat I am looking for:\n1. Hourly 1-on-1 Coaching / Training: Live remote sessions (via Teams, Zoom, or AnyDesk) focused on practical workflows, ArchestrA IDE configuration, Batch phase logic, recipes, and integration between System Platform and Batch Management.\n2. Test Environment / VM Access: Assistance in setting up a local Virtual Machine (VMware/Hyper-V) or temporary access to a cloud sandbox environment for approximately 1 month so I can run tests and practice exercises independently. (Note: I am looking for legitimate temporary/trial/demo licensing solutions or guidance on how to obtain an official AVEVA demo/developer license for this timeframe).\n\nIdeal Candidate:\n• Proven, hands-on experience with AVEVA System Platform (2020 / 2023) and AVEVA Batch Management.\n• Ability to provide practical exercises and answer targeted technical questions.\n• Fluent in English (Italian is also a plus, though not mandatory).\nEngagement Details:\n• Format: Remote, hourly-based consulting/training.\n• Timeline: Looking to start immediately and practice over the next 30 days.\nPlease share a brief overview of your experience with AVEVA Batch Management, your hourly rate, and your availability.\nThank you!",
+  "budget": 18.0,
+  "budget_min": 12.0,
+  "currency": "EUR",
+  "posted_at": "2026-12-01T21:17:18+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "automation",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "automation",
+   "score": 2,
+   "summary_ru": "Заказчик ищет почасовое онлайн-обучение и консультации по AVEVA System Platform и AVEVA Batch Management, а также помощь с тестовой средой (VM или облачная песочница) и получением демо-лицензии на месяц. Это обучение и консалтинг, а не разработка, и у Yakov нет профиля по AVEVA.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли заказчику разработка или интеграция проекта на AVEVA, или только обучение и консультации?",
+    "Есть ли у заказчика уже официальная лицензия AVEVA или требуется помощь с её получением?"
+   ]
+  },
+  "found_at": "2026-12-01T21:59:59+00:00"
+ },
+ {
+  "id": "freelancer:40845578",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/sip/Build-Set-Auto-Dialer-System",
+  "title": "Build and Set Up an Auto Dialer System for USA PCH & Sweepstakes Leads",
+  "description": "Project: Build and Set Up an Auto Dialer System for USA PCH & Sweepstakes Leads\n\nI'm looking for an experienced VoIP developer to build, configure, and set up a functional auto-dialer system for calling USA-based PCH (Publishers Clearing House) and sweepstakes leads.\n\nThe system should be built using VICIdial/Asterisk or another suitable dialer platform and properly configured for reliable operation.\n\nProject Requirements:\n\nFull auto-dialer installation and configuration.\n\nVPS/server setup and deployment.\n\nSIP trunk integration with a suitable US calling number.\n\nOutbound calling campaign setup.\n\nLead upload, management and campaign organization.\n\nCall recording and call monitoring features.\n\nAgent dashboard and basic reporting.\n\nSetup for 1–5 agents.\n\nSupport for approximately 5–10 concurrent calls, subject to carrier and legal limits.\n\nSystem testing, basic training and handover.\n\nThe system should be stable, easy to manage and ready for operational testing.\n\nBudget: $80\nTimeline: 2 days\n\nInterested freelancers should have experience with VICIdial, Asterisk, VoIP, SIP trunking and dialer deployment.\n\nPlease message me with your experience and confirm whether you can complete the setup within the budget and timeframe.",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "USD",
+  "posted_at": "2026-12-01T21:14:30+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "api_integration",
+   "score": 1,
+   "summary_ru": "Заказчик хочет развернуть автодозвон на VICIdial/Asterisk с SIP-транком для обзвона лидов PCH и розыгрышей в США, с 1–5 операторами и 5–10 одновременными звонками. Бюджет и сроки противоречивы ($250 в карточке, $80 и 2 дня в описании), а задача связана с телефонией и массовым исходящим обзвоном, что выходит за рамки услуг и несёт высокий регуляторный риск (TCPA).",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Как вы подтверждаете, что контакты получили согласие на звонки и соблюдаются требования TCPA и правила Do Not Call?",
+    "Какой бюджет и срок действительно актуальны: $250 или $80 за 2 дня?"
+   ]
+  },
+  "found_at": "2026-12-01T21:59:59+00:00"
+ },
+ {
+  "id": "flru:5531178",
+  "source": "flru",
+  "url": "https://www.fl.ru/projects/5531178/generatsiya-trafika-i-rabota-s-konversiey-dlya-onlayn-servisa-v-b2c-v-meditsine.html",
+  "title": "Генерация трафика и работа с конверсией для онлайн сервиса в b2c в медицине",
+  "description": "Требуется специалист на ведение работ по привлечению трафика и конверсии по шагам\n- регистрации\n- оплата (сервис до 300 р в месяц)\n\nНа текущий момент имеется сам веб-сервис...",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "Tue, 01 Dec 2026 19:51:57 GMT",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "saas"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "saas",
+   "score": 2,
+   "summary_ru": "Заказчику нужен специалист по привлечению трафика и повышению конверсии (регистрации, оплата) для существующего B2C-сервиса в медицине с подпиской до 300 ₽ в месяц. Задача относится к маркетингу, а не к разработке.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли какая-либо техническая доработка сайта или только маркетинговое ведение трафика и конверсии?",
+    "Какие каналы привлечения сейчас используются или рассматриваются?"
+   ]
+  },
+  "found_at": "2026-12-01T21:59:59+00:00"
+ },
+ {
+  "id": "flru:5531190",
+  "source": "flru",
+  "url": "https://www.fl.ru/projects/5531190/odnorazovyiy-parsing-kodov-domofonov-srochno-.html",
+  "title": "одноразовый парсинг кодов домофонов срочно",
+  "description": "собрать коды домафонов по регионам я проверю их на актулаьность и после уже можно бота делать просто много написало людей",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "Tue, 01 Dec 2026 19:27:47 GMT",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "automation",
+   "score": 1,
+   "summary_ru": "Клиент просит собрать коды домофонов по регионам, проверить их на актуальность и затем сделать на их основе бота. Судя по описанию, это сбор кодов доступа к чужим подъездам, и я за такой проект не берусь.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Откуда планируется брать коды домофонов и есть ли согласие владельцев или управляющих компаний на их сбор и использование?"
+   ]
+  },
+  "found_at": "2026-12-01T21:59:59+00:00"
+ },
+ {
+  "id": "flru:5531177",
+  "source": "flru",
+  "url": "https://www.fl.ru/projects/5531177/obnovit-komponent-php-na-servere-bitriks.html",
+  "title": "Обновить компонент PHP на сервере Битрикс",
+  "description": "В админке пришло письмо что разработчики PHP выпустили обновление и нужно обновить PHP на сервере. Инструкцию прикрепили. \nИ закончилась лицензия битрикс нужно продлить",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "Tue, 01 Dec 2026 17:24:36 GMT",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "crm"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "crm",
+   "score": 2,
+   "summary_ru": "Нужно обновить версию PHP на сервере с 1С-Битрикс по инструкции от разработчиков и продлить истёкшую лицензию Битрикс. Это задача системного администрирования, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Какая версия PHP сейчас установлена и на какую её нужно обновить?",
+    "Сервер ваш собственный (VPS/выделенный) или хостинг, и есть ли у вас доступ по SSH?"
+   ]
+  },
+  "found_at": "2026-12-01T21:59:59+00:00"
+ },
+ {
   "id": "freelancer:40845543",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/nodejs/Responsive-React-Web-App",
@@ -14901,309 +15209,5 @@
    ]
   },
   "found_at": "2026-11-30T03:31:39+00:00"
- },
- {
-  "id": "freelancer:40842300",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/customer-service/Inbound-Sales-Customer-Service-40842300",
-  "title": "Inbound Sales & Customer Service Representative",
-  "description": "Inbound Sales & Customer Service Representative\n\nWe are an Australian tile and grout restoration business looking for a confident, proactive and sales-driven individual to manage incoming customer enquiries generated through our Facebook and Instagram advertising campaigns.\n\nWe need someone who can communicate naturally with Australian customers, understand their concerns, recommend appropriate services and convert enquiries into confirmed bookings.\n\nKey Responsibilities\n- Call incoming Meta leads immediately, ideally within five minutes.\n- Build rapport and understand each customer's concerns and requirements.\n- Identify opportunities to recommend our tile and grout restoration services.\n- Obtain photographs, measurements and relevant property details.\n- Provide quotations based on our established pricing structure.\n- Explain our services, benefits and expected results confidently.\n- Handle customer objections and pricing enquiries.\n- Follow up with customers who have not responded or accepted their quotations.\n- Schedule and confirm bookings.\n- Take ownership of every lead from initial enquiry through to conversion.\n\nRequirements\n- Exceptional spoken and written English.\n- Clear, fluent and natural telephone communication.\n- Previous experience in telephone sales, inbound sales or lead conversion.\n- Strong listening, persuasion and objection-handling skills.\n- Ability to think independently rather than rely entirely on scripts.\n- Confident discussing pricing and closing sales.\n- Proactive, organised and results-driven.\n- Available during Australian Eastern business hours.\n- Reliable internet connection and a quiet working environment.\n\nExperience working with Australian customers or home improvement businesses will be highly regarded.",
-  "budget": 15.0,
-  "budget_min": 8.0,
-  "currency": "AUD",
-  "posted_at": "2026-11-30T03:00:26+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "booking"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "booking",
-   "score": 1,
-   "summary_ru": "Австралийская компания по реставрации плитки и затирки ищет специалиста по телефонным продажам, который будет обрабатывать входящие заявки из Facebook и Instagram, готовить коммерческие предложения и записывать клиентов. Это работа менеджера по продажам, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли в этом проекте какая-либo разработка, например CRM, интеграция с рекламными кабинетами Meta или система онлайн-записи?"
-   ]
-  },
-  "found_at": "2026-11-30T03:31:39+00:00"
- },
- {
-  "id": "freelancer:40842263",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/website-development/Website-Toko-Online-Produk-Fisik",
-  "title": "Website Toko Online Produk Fisik",
-  "description": "Saya membutuhkan sebuah website e-commerce yang fokus menjual produk fisik—utamanya pakaian dan makanan. Tujuan utamanya adalah menghadirkan pengalaman belanja yang sederhana, cepat, dan aman bagi pelanggan Indonesia.\n\nLingkup kerja yang saya harapkan di tahap ini meliputi:\n• Perancangan UI/UX responsif (desktop & mobile) yang mencerminkan brand saya. \n• Halaman katalog produk lengkap dengan varian, filter, dan penelusuran. \n• Keranjang belanja, proses checkout, dan integrasi pembayaran populer seperti Midtrans, Xendit, atau payment gateway lain yang Anda rekomendasikan. \n• Fitur penghitungan ongkir otomatis dengan layanan kurir lokal. \n• Dashboard admin untuk pengelolaan produk, stok, promosi, serta pelacakan pesanan. \n• Modul laporan penjualan dasar. \n• Dokumentasi singkat dan sesi hand-over daring agar saya dapat mengoperasikan situs secara mandiri.\n\nTeknologi boleh menyesuaikan keahlian Anda—WooCommerce, Shopify, atau stack kustom—selama memenuhi kriteria di atas dan mudah dipelihara. Sertakan juga estimasi waktu, alur kerja, serta contoh portofolio proyek serupa.",
-  "budget": 25.0,
-  "budget_min": 15.0,
-  "currency": "USD",
-  "posted_at": "2026-11-30T02:16:28+00:00",
-  "lang": "id",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "shop",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "shop",
-   "score": 3,
-   "summary_ru": "Нужен интернет-магазин физических товаров (одежда и продукты) с адаптивным дизайном, каталогом с вариантами и фильтрами, корзиной, checkout, автоматическим расчетом доставки локальными курьерами, админ-панелью и базовыми отчетами. Бюджет 25 USD очень низкий для такого объема работ.",
-   "reply": "Hello, I understand you need an online store for physical goods (mainly clothing and food) with a responsive UI, a product catalog with variants and filters, cart and checkout, automatic shipping cost calculation with local couriers, an admin dashboard, and basic sales reports. I would build it on a modern stack with AI-assisted development, so the work moves quickly. My plan: first the responsive design and catalog, then the cart and checkout flow, then the admin panel and shipping calculation, and finally short documentation and an online handover session. For the first stage, I estimate about 1–2 weeks, depending on the final scope. Since the budget is 25 USD, we should prioritize the core features first. Live demos are available at https://grachoffprod.github.io/portfolio/\n\nQuestions:\n1. Which features are the top priority for the first stage?\n2. Roughly how many products do you plan to list, and which couriers do you want to use?\n\nYakov",
-   "reply_ru": "Здравствуйте, я понимаю задачу: нужен интернет-магазин физических товаров (в основном одежда и продукты) с адаптивным интерфейсом, каталогом с вариантами и фильтрами, корзиной и checkout, автоматическим расчетом доставки локальными курьерами, админ-панелью и базовыми отчетами о продажах. Я бы собрал его на современном стеке с помощью ИИ-ассистентов в разработке, поэтому работа идет быстро. План такой: сначала адаптивный дизайн и каталог, затем корзина и оформление заказа, потом админ-панель и расчет доставки, и в конце короткая документация и онлайн-сессия передачи проекта. На первый этап я оцениваю примерно 1–2 недели, в зависимости от итогового объема. Учитывая бюджет 25 USD, стоит сначала приоритизировать базовые функции. Живые демо доступны по ссылке: https://grachoffprod.github.io/portfolio/\n\nВопросы:\n1. Какие функции важнее всего для первого этапа?\n2. Примерно сколько товаров вы планируете размещать и какими курьерами хотите пользоваться?\n\nYakov",
-   "questions": [
-    "Какие функции важнее всего для первого этапа?",
-    "Примерно сколько товаров вы планируете размещать и какими курьерами хотите пользоваться?"
-   ]
-  },
-  "found_at": "2026-11-30T02:35:37+00:00"
- },
- {
-  "id": "freelancer:40842256",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/google-sheets/Input-Data-Excel-Akurat",
-  "title": "Input Data Excel Akurat",
-  "description": "Saya memiliki kumpulan data yang perlu segera dimasukkan ke dalam Excel atau Google Sheets dengan tingkat akurasi tinggi. Tugasnya mencakup:\n\n• Menyalin data mentah yang saya sediakan ke kolom dan baris yang tepat. \n• Memastikan ejaan, angka, serta format tanggal konsisten. \n• Menghapus entri duplikat dan menandai data yang tampak tidak valid. \n• Menyerahkan file akhir dalam format .xlsx dan link Google Sheets yang dapat saya tinjau.\n\nPrioritas saya adalah kecepatan sekaligus ketelitian. Saat melamar, mohon sertakan contoh pekerjaan sebelumnya yang menunjukkan pengalaman Anda menangani input data serupa.",
-  "budget": 25.0,
-  "budget_min": 15.0,
-  "currency": "USD",
-  "posted_at": "2026-11-30T02:14:18+00:00",
-  "lang": "id",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "automation",
-   "score": 2,
-   "summary_ru": "Клиент просит вручную перенести предоставленные сырые данные в Excel или Google Sheets, выровнять формат дат и чисел, удалить дубликаты и отметить некорректные записи. Это ручной ввод данных с бюджетом 25 USD, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Какой объём данных нужно обработать и сколько в среднем записей?",
-    "Есть ли правила, по которым определяется, что запись невалидна?"
-   ]
-  },
-  "found_at": "2026-11-30T02:35:37+00:00"
- },
- {
-  "id": "freelancer:40842259",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/content-writing/Secure-Travel-Backlink-from-your",
-  "title": "Secure DA50+ Travel Backlink from your connection",
-  "description": "I want travel agency or freelancer who has travel website clients and can help me secure backlink with their permission in exchange of high quality content legally. I need one permanent, do-follow backlink placed on a genuinely travel-focused domain that already scores 50+ in Moz DA or Ahrefs DR. \nYour site can be a blog, magazine, booking portal—anything clearly centred on travel—as long as the metric requirement is met and the link sits within fresh, contextually relevant content (not in a footer or sidebar).\n\nAfter we agree on the page you’ll publish, I’ll supply the target URL and anchor text; I’m flexible whether that’s a brand name, keyword phrase, or simple naked link. \nPlease be sure the post is crawlable, carries no sponsored/UGC tags, and remains live for at least 12 months.\n\nDeliverables (upon completion): \n• Live URL of the published piece containing my link \n• Screenshot or share-link from Ahrefs/Moz confirming DA/DR 50+ for the referring domain \n• Confirmation that the link is do-follow and indexable\n\nStrict condition:\n-Website shouldn't be generic guest posting site that allow anyone to guest post\n-Website must have 10k+ organic ranking keywords traffic \n-Website must be active, posting and prefer travel blog site\n-Backlink must be taken only legal way\n-It shouldn't be PBNs, Link farms, common guest posting sites, forum, Pdf or those stupid spreadsheet backlinks that majority of freelancer here share,\n\nI’ll release payment once the link is live and the metrics check out. If you already own or control such a travel site and can publish quickly, let’s get started.",
-  "budget": 100.0,
-  "budget_min": 10.0,
-  "currency": "USD",
-  "posted_at": "2026-11-30T02:14:17+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "booking"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "booking",
-   "score": 1,
-   "summary_ru": "Клиент ищет travel-сайт или блогера, который за контент разместит у себя один постоянный dofollow-бэклинк с DA/DR 50+. Это покупка SEO-ссылок и размещение контента, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли клиенту разработка или доработка собственного сайта, или задача только в размещении ссылок?"
-   ]
-  },
-  "found_at": "2026-11-30T02:35:37+00:00"
- },
- {
-  "id": "freelancer:40842253",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/ai-automation/Automation-for-Property-Cloud",
-  "title": "AI Automation for Property & Cloud",
-  "description": "I’m building a remote-first, part-time role focused on bringing real, day-to-day automation to both sides of my business: residential property management and the cloud services that keep our internal apps running. \n\nOn the property side, the immediate win is a system that can step in as the first line of tenant support. I need it to recognise and answer the recurring questions we receive about rent schedules, lease terms, building rules, and similar FAQs, doing so with the right tone and accuracy. If a question falls outside that scope, the workflow should route it to a human seamlessly.\n\nParallel to that, our cloud environment needs lightweight but reliable guardrails: continuous health checks, alerting, and self-healing actions where sensible. Think policy-driven monitoring rather than a noisy flood of alerts, with concise status summaries landing in Slack or email.\n\nKey deliverables \n• A tenant-facing automation (bot, NLP workflow, or similar) capable of answering rent / lease / rules questions with an expandable knowledge base. \n• Cloud-ops automation scripts or low-code workflows that monitor key services, trigger alerts, and—where safe—autonomously remediate common issues. \n• Documentation so that I can maintain, extend, and audit both tracks without digging into code every week.\n\nPreferred stack is open—Python, Node, or low-code tools like Zapier/Make/Airflow are all fine as long as they fit the job, and you’re welcome to suggest smarter options. What matters most is reliable execution, clean integration with existing systems (G-Suite, Slack, our current property portal), and clear hand-off. \n\nIf you’ve shipped similar tenant chatbots, run cloud infra automations, or enjoy wearing both hats at once, let’s talk timelines and get rolling.",
-  "budget": 25.0,
-  "budget_min": 15.0,
-  "currency": "USD",
-  "posted_at": "2026-11-30T02:09:30+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "landing",
-   "tg_bot",
-   "automation",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "automation",
-   "score": 4,
-   "summary_ru": "Заказчик хочет two-part автоматизацию: ИИ-ассистента для арендаторов, который отвечает на вопросы об аренде, договоре и правилах дома и передаёт остальное человеку, и мониторинг облачной инфраструктуры с алертами, сводками в Slack/email и безопасным авто-восстановлением. Бюджет 25 USD при большом объёме работ.",
-   "reply": "You need a tenant-facing assistant that answers questions about rent, lease terms and building rules from a knowledge base, and hands anything out of scope to a person. You also want cloud monitoring that alerts on real problems and posts short status summaries to Slack or email. I'd start with the tenant assistant, since it's the bigger daily win: a retrieval-based answer layer over your documents, an escalation rule for out-of-scope questions, and a connection to your portal or chat channel. The monitoring part would be a scheduled script or Make/Zapier flow with threshold-based alerts and a few scripted restarts. Documentation would cover setup, adding FAQ entries and reviewing the logs. A first working version of the tenant bot could take about a week, with monitoring in a second phase. Which portal and channel do tenants use today, and which cloud provider and services need monitoring?\n\nSee live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен ассистент для арендаторов, который отвечает на вопросы об аренде, условиях договора и правилах дома по базе знаний и передаёт всё, что выходит за рамки, человеку. Также нужен мониторинг облачной инфраструктуры, который сигнализирует о реальных проблемах и присылает короткие сводки в Slack или на email. Я бы начал с ассистента для арендаторов, так как это самая заметная ежедневная польза: слой ответов на основе поиска по вашим документам, правило передачи вопросов вне зоны ответственности и подключение к вашему порталу или чату. Мониторинг можно сделать как скрипт по расписанию или сценарий в Make/Zapier с алертами по порогам и несколькими скриптованными перезапусками. Документация будет покрывать настройку, добавление записей в FAQ и проверку логов. Первая рабочая версия бота для арендаторов может занять около недели, мониторинг - во второй фазе. Какими порталом и каналом арендаторы пользуются сейчас и какой облачный провайдер и какие сервисы нужно мониторить?\n\nЖивые демо смотрите в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какими порталом и каналом арендаторы пользуются сейчас?",
-    "Какой облачный провайдер и какие сервисы нужно мониторить?"
-   ]
-  },
-  "found_at": "2026-11-30T02:35:37+00:00"
- },
- {
-  "id": "freelancer:40842219",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/Website-Audit/Local-SEO-Audit-for-Driving",
-  "title": "Local SEO Audit for Driving School",
-  "description": "I own a driving school website: https://roadmastersdrivingschoolva.com/. I also have social media accounts and a Google Business Profile.\n\nI would like to understand my website’s current SEO ranking and overall performance on Google Search and Google Maps.\n\nMy competitors include:\n- https://www.drivewelldrivingschool.com/\n- https://www.novadrivingschoolva.com/\n- https://horizondrivingschool.com/\n\nThese are just a few examples; there may be other competitors in my service area.\n\nPlease conduct a thorough SEO audit of my website and compare it with my competitors. Identify the problems affecting my website’s SEO performance and explain how you would fix them.\n\nI would also like to know how long the improvements would take, how much they would cost, and what results I can realistically expect.\n\nI am looking for honest, practical recommendations based on actual findings, not generic advice or unrealistic promises. My goal is to improve my Google rankings, increase website traffic, attract more local customers, and generate more driving lesson bookings.",
-  "budget": 250.0,
-  "budget_min": 30.0,
-  "currency": "USD",
-  "posted_at": "2026-11-30T01:31:14+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "booking"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "booking",
-   "score": 2,
-   "summary_ru": "Клиент просит провести локальный SEO-аудит сайта автошколы в Google Search и Google Maps, сравнить его с конкурентами и составить план улучшений со сроками, стоимостью и прогнозом результатов. Это SEO и маркетинговая консультация, а не разработка, поэтому проект не подходит под услуги.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли клиенту техническая реализация правок на сайте, или ему нужен только аудит и рекомендации?"
-   ]
-  },
-  "found_at": "2026-11-30T01:39:40+00:00"
- },
- {
-  "id": "freelancer:40842217",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/youtube-video-editing/Video-Creator-Wanted-Programmatic",
-  "title": "**Video Ad Creator Wanted: Programmatic (Quantcast) and Google/YouTube Ads for Travel Deals**",
-  "description": "We're an Australian travel company selling hotel and holiday deals across Asia (Bali, Thailand, Vietnam, Cambodia and more). We're looking for an experienced video ad creator to make ads that run on **Quantcast** (programmatic display, online video and connected TV) and **Google** (YouTube, Demand Gen and Performance Max).\n\n**Objective**\n- Main goal: drive bookings from our hotel deal landing pages\n- Second goal: brand awareness ads\n\n**Audience**\nA general travel audience in Australia and New Zealand. The ads need to grab attention fast with great visuals, music and copy. That takes real design skill, and you'll need a track record to show it.\n\n**What you'll need to know**\nThese ads won't run in social feeds. They'll play across websites, apps, YouTube and smart TVs, so we need someone who already understands:\n- **Formats and sizes:** landscape, vertical and square versions of the same ad, and how to plan a shoot or edit so all three work\n- **Lengths:** short cutdowns (6 seconds), standard spots (15 and 30 seconds), and how the story changes at each length\n- **The first few seconds:** on YouTube, people can skip after 5 seconds, so the hook and the brand need to land early\n- **Sound on vs sound off:** TV and YouTube usually play with sound, but many web placements don't, so the ad has to work both ways\n- **Delivery specs:** export settings, file quality and the platform requirements that stop an ad being rejected, especially for TV screens\n- **Calls to action:** clear, simple CTAs that make sense when the viewer can't click, like on a TV\n\n**Skills and experience**\n- Proven experience making video ads for programmatic platforms and/or YouTube/Google Ads\n- Strong motion design, editing and music selection\n- A good feel for what works with a broad, everyday audience\n- A track record of CTAs that actually drive results\n\n**To apply, please include:**\n1. 2–3 examples of video ads you've made for YouTube, programmatic or CTV (links, not just a showreel)\n2. Results from at least one campaign, if you can share them (view rate, CTR, conversions, etc.)\n3. Short answers to these:\n - How would you change a 30-second ad to make a 6-second version?\n - What changes when the same ad runs on a smart TV versus a phone?\n - How do you make sure an ad gets through platform review the first time?\n\nWe only want people who know this type of ad inside out and can wow us. The work will be ongoing for the right person after an initial batch of ads.",
-  "budget": 25.0,
-  "budget_min": 15.0,
-  "currency": "AUD",
-  "posted_at": "2026-11-30T01:25:37+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "landing",
-   "booking"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "landing",
-   "score": 1,
-   "summary_ru": "Австралийская туристическая компания ищет специалиста по видеорекламе для Quantcast и Google/YouTube (6-, 15- и 30-секундные ролики, вертикальные и квадратные версии) с целью привлечь бронирования на лендинги с отелями. Это работа по motion-дизайну и монтажу, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли вам только видеореклама, или есть задача по разработке посадочных страниц с отелями?",
-    "Предполагается ли какая-либо техническая интеграция, например с системой бронирования?"
-   ]
-  },
-  "found_at": "2026-11-30T01:39:40+00:00"
- },
- {
-  "id": "freelancer:40842210",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/web-design/Homepage-Redesign-Interface-Upgrade",
-  "title": "Homepage Redesign & Interface Upgrade",
-  "description": "My site, https://classassignmenthelp.com, needs a fresh face and smoother feel. The first priority is a complete overhaul of the homepage design and layout so it instantly presents us as a professional and academic resource rather than a generic essay mill. Clean typography, an authoritative color palette, academic-styled iconography, and purposeful whitespace should guide every pixel.\n\nI want visitors to land, absorb our value proposition, and naturally flow toward the next step—whether that is exploring subjects, comparing service tiers, or clicking straight into the order flow. While the core functionality (assignment request forms, login, payment integrations) already exists, the interface feels dated and scattered. The new frontend has to be responsive, quick to load, and built with maintainability in mind—think semantic HTML5, accessible ARIA tags, lightweight CSS frameworks, and unobtrusive JavaScript.\n\nDeliverables\n• High-fidelity homepage mock-up (Figma, XD, or Sketch) signed off by me before coding. \n• Production-ready HTML/CSS/JS (Bootstrap 5 or equivalent is fine). \n• Smooth integration with my current PHP backend without breaking existing order logic. \n• Handover documentation describing file structure and any third-party libraries used.\n\nAcceptance criteria\nThe redesigned homepage must:\n1. Score 90+ in Google Lighthouse for performance and accessibility on desktop and mobile. \n2. Clearly highlight our academic credibility and tutoring focus. \n3. Provide an intuitive, above-the-fold path that encourages visitors to continue deeper into the site in under two clicks. \n4. Render flawlessly across Chrome, Firefox, Safari, Edge, and recent mobile browsers.\n\nIf this sounds like your specialty, show me a relevant portfolio piece or quick wireframe concept when you reply so I can see your design thinking.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-11-30T01:16:52+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 6,
-   "summary_ru": "Заказчик просит переработать главную страницу сайта классической помощи с заданиями: новый дизайн, адаптивная верстка, высокий Lighthouse-балл и интеграция с существующим PHP-бэкендом без нарушения логики заказов. Макет в Figma нужно согласовать до разработки.",
-   "reply": "You want the homepage of classassignmenthelp.com rebuilt so it reads as an academic, tutoring-focused resource, with a clear path into subjects, service tiers, and the order form, while the existing PHP order logic, login, and payment integrations stay intact. My plan is to start with the Figma mock-up for your sign-off, then build the homepage in semantic HTML5 with Bootstrap 5, keep the JavaScript minimal, and connect it to your current PHP endpoints without changing the order flow. I would target Lighthouse 90+ on mobile and desktop and test in Chrome, Firefox, Safari, and Edge. Rough timeline: about a week for the mock-up, then 1–2 weeks for coding and QA, depending on how quickly we get feedback.\n\nTwo questions: which PHP framework or template setup does the backend use, and do you have a current Lighthouse report or analytics for the homepage that I can use as a baseline?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/",
-   "reply_ru": "Вы хотите переработать главную страницу classassignmenthelp.com так, чтобы она выглядела как академический ресурс с акцентом на репетиторство, с понятным переходом к предметам, тарифам и форме заказа. При этом существующая логика заказов на PHP, вход и интеграции оплаты должны остаться без изменений. Мой план: сначала сделать макет в Figma и согласовать его с вами, затем собрать главную страницу на семантическом HTML5 с Bootstrap 5, использовать минимум JavaScript и подключить её к вашим текущим PHP-эндпоинтам, не меняя процесс заказа. Я буду ориентироваться на Lighthouse 90+ для мобильных и десктопных версий и проверять работу в Chrome, Firefox, Safari и Edge. Ориентировочные сроки: около недели на макет, затем 1–2 недели на верстку, интеграцию и тестирование, в зависимости от скорости обратной связи.\n\nДва вопроса: на каком PHP-фреймворке или шаблонизаторе построен бэкенд и есть ли у вас текущий отчёт Lighthouse или аналитика главной страницы, которые можно использовать как базовую точку?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/",
-   "questions": [
-    "На каком PHP-фреймворке или шаблонизаторе построен текущий бэкенд и какие страницы кроме главной придётся затронуть?",
-    "Есть ли текущий отчёт Lighthouse или аналитика главной страницы, которые можно использовать как исходную точку для сравнения?",
-    "Как сервис описывает свою модель работы с учащимися: консультации и разбор материалов или готовые работы для сдачи? Это важно для формулировок на сайте и для того, как будет выглядеть интерфейс заказа."
-   ]
-  },
-  "found_at": "2026-11-30T01:39:40+00:00"
- },
- {
-  "id": "kwork:3276328",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3276328",
-  "title": "Дизайн лендинга",
-  "description": "Нужен человек, который просто сверстает красивый дизайн для лендинга чтобы мой кодер потом его реализовал, тематика - детские игрушки",
-  "budget": 4000.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-11-30 04:17:42",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "landing"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "landing",
-   "score": 2,
-   "summary_ru": "Заказчик ищет исполнителя, который нарисует дизайн лендинга о детских игрушках, а потом его реализует другой разработчик. Это дизайнерская работа без разработки.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли только статичная картинка макета или также файлы для верстки?",
-    "Есть ли у вас готовый бриф по структуре лендинга и референсы по стилю?"
-   ]
-  },
-  "found_at": "2026-11-30T01:39:40+00:00"
- },
- {
-  "id": "freelancer:40842148",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/ai-automation/Part-Time-Automation-Specialist",
-  "title": "Part-Time AI Automation Specialist",
-  "description": "I oversee a growing property-management portfolio as well as several cloud-hosted applications. I need someone who can step in a few hours each week and build, test, and maintain AI-powered workflows that cover both realms—tenant-facing activities on one side and back-end cloud reliability on the other.\n\nImmediate priority lies in our cloud stack. I want streamlined automations that can watch for alerts coming from AWS CloudWatch, Azure Monitor, or similar tools, triage the signal, run a safe fix or rollback script when possible, and log everything for audit. Where an automated remedy isn’t appropriate, the workflow should escalate into Slack or Microsoft Teams with concise context so my on-call engineer can act quickly. Backups and periodic system-health sweeps must also be scheduled, verified, and reported without manual touch.\n\nOnce that foundation is steady, we will extend the same discipline to the property side—integrating our PMS, email, SMS, and possibly GPT-powered chat to handle tenant questions, maintenance triage, and rent reminders.\n\nDeliverables I’m expecting in the first phase:\n• A working automation pipeline that ingests cloud alerts, triggers incident-handling playbooks, and posts structured notifications. \n• Scheduled, self-verifying backups and nightly health checks with clear success/failure logs. \n• Documentation and hand-off instructions a non-dev team member can follow. \n• A brief roadmap outlining how we will bring tenant messaging and maintenance requests under the same automation umbrella next.\n\nYou are free to choose the stack—Python, Node, Terraform, Zapier, n8n, or another orchestration layer—so long as it is maintainable and the logic is test-driven. Security, version control (Git), and clear logging are mandatory.\n\nIf you enjoy optimizing operations with a mix of AI, scripting, and cloud best practices, let’s talk and get the first set of automations live.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-11-30T00:08:59+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "automation",
-   "score": 6,
-   "summary_ru": "Клиент ищет специалиста на частичную занятость, который построит автоматизацию для облачной инфраструктуры: приём алертов из CloudWatch и Azure Monitor, запуск безопасных скриптов исправления, логирование и эскалацию в Slack или Teams. Также нужны резервные копии и ночные проверки здоровья систем. Позже планируется подключить PMS, почту, SMS и GPT-чат для жильцов.",
-   "reply": "You need a pipeline that takes CloudWatch and Azure Monitor alerts, triages them, runs safe remedies or rollbacks when appropriate, logs every action, and escalates to Slack or Teams with concise context when a human should act. Scheduled backups and nightly health checks also need to be verified automatically. I'd start with that cloud layer: an event ingestion service in Python or Node, playbooks written as code with tests, configuration kept in Git, and structured audit logs. Notifications would include the alert, recent metrics, and the action taken. The property side (PMS, SMS, GPT chat) can follow once the foundation is stable. For the first phase (alert ingestion, two or three playbooks, backups, health checks, and handoff docs), I estimate about 2–3 weeks part-time. Which cloud accounts and monitoring tools do you use today, and which remedial actions must always require approval?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен конвейер, который принимает алерты из CloudWatch и Azure Monitor, сортирует их, при необходимости запускает безопасные исправления или откаты, логирует каждое действие и передаёт в Slack или Teams краткий контекст, если нужен человек. Также должны автоматически проверяться плановые резервные копии и ночные проверки здоровья систем. Я бы начал с облачного уровня: сервис приёма событий на Python или Node, сценарии реагирования в виде кода с тестами, конфигурация в Git и структурированные аудит-логи. Уведомления будут содержать сам алерт, свежие метрики и предпринятое действие. Сторона недвижимости (PMS, SMS, GPT-чат) может подключиться после того, как фундамент станет стабильным. На первый этап (приём алертов, два-три сценария реагирования, резервные копии, проверки здоровья и документация для передачи) я оцениваю около 2–3 недель при работе на неполной ставке. Какие облачные аккаунты и инструменты мониторинга вы используете сейчас и какие корректирующие действия всегда должны требовать одобрения?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какие облачные аккаунты и инструменты мониторинга вы используете сейчас (AWS, Azure, другие)?",
-    "Какие корректирующие действия (перезапуск, откат, изменение конфигурации) допустимы автоматически, а какие всегда требуют подтверждения?",
-    "Есть ли у вас уже Slack или Microsoft Teams и существующие процессы дежурств (on-call), которые нужно встроить в автоматизацию?"
-   ]
-  },
-  "found_at": "2026-11-30T00:43:31+00:00"
  }
 ]
