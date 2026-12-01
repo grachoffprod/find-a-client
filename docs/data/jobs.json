@@ -1,5 +1,293 @@
 [
  {
+  "id": "freelancer:40845294",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/web-development/Instagram-Linked-Shop-Website",
+  "title": "Instagram-Linked Shop Website Development -- 2",
+  "description": "I'm looking for a skilled web developer to create a simple yet engaging website for my shop. The site will feature a range of my products including coloring books, greeting cards, calendars, notebooks, sketchbooks, postcards, bookmarks, sticker sheets, and wrapping paper.\n\nKey Requirements:\n\n- Product Browsing: Customers should be able to browse through my products.\n- Instagram Integration: The website should display my latest Instagram posts and include buttons for customers to message me to order via Instagram.\n- Payment Options: Support for card payments, PayPal, and bank transfers at checkout.\n\nIdeal Skills and Experience:\n- Experience in developing e-commerce or portfolio websites.\n- Strong knowledge of Instagram API for seamless integration.\n- Familiarity with multiple payment gateways.\n- Good design sense to create an appealing, user-friendly layout.\n\nPlease provide samples of similar work.",
+  "budget": 12500.0,
+  "budget_min": 1500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-01T17:14:39+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "shop",
+   "score": 5,
+   "summary_ru": "Клиент просит сделать простой интернет-магазин-витрину для канцелярии и открыток (раскраски, открытки, календари, блокноты и т.д.) с каталогом товаров, лентой последних постов из Instagram и кнопками для заказа через директ. Бюджет небольшой (12 500 INR).",
+   "reply": "You want a simple shop site for your coloring books, cards, calendars and other stationery, with a product catalog, your latest Instagram posts on the page, and an easy way for customers to order by messaging you on Instagram. I'd build it as a fast, mobile-friendly site with a product grid, category filters and product pages, then add an Instagram feed block and an \"Order via Instagram\" button on each item. Instagram's API access has tightened recently, so I'd first confirm which feed method is reliable before committing to one. I estimate about 5–7 days for the first version, including one round of revisions. Two quick questions: how many products do you plan to list at launch, and do you already have product photos and descriptions?\n\nCheck out live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен простой сайт-магазин для раскрасок, открыток, календарей и другой канцелярии: каталог товаров, последние посты из Instagram на странице и удобный способ заказать через директ. Я бы сделал быстрый адаптивный сайт с сеткой товаров, фильтрами по категориям и страницами товаров, а затем добавил блок с лентой Instagram и кнопку «Заказать через Instagram» у каждого товара. Доступ к Instagram API в последнее время ограничили, поэтому сначала я проверю, какой способ вывода ленты надёжен, и только потом выберу решение. Ориентировочный срок первой версии: 5–7 дней, включая один раунд правок. Два быстрых вопроса: сколько товаров планируете выложить на старте и есть ли у вас готовые фото и описания?\n\nПосмотреть живые демо можно в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Сколько товаров планируете выложить на старте?",
+    "Есть ли готовые фото товаров и описания, и какой Instagram-аккаунт нужно подключить?"
+   ]
+  },
+  "found_at": "2026-12-01T17:18:06+00:00"
+ },
+ {
+  "id": "freelancer:40845290",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/api-developmet/Real-Time-GPS-Data-Push",
+  "title": "Real-Time GPS Data Push Integration",
+  "description": "3. costs low).\n4. FCI / Govt. Portal API Push: Build a reliable real-time REST/JSON API Data Push module to forward live GPS data (AIS-140 & standard devices) to FCI / Punjab Anaj Kharid portals.\n5. Ownership & Support: 100% source code, server root access, and 30 days of free post-launch support.",
+  "budget": 37500.0,
+  "budget_min": 12500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-01T17:13:58+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 6,
+   "summary_ru": "Нужно разработать модуль, который в реальном времени передает GPS-данные с трекеров (AIS-140 и стандартных устройств) через REST/JSON API в порталы FCI и Punjab Anaj Kharid. Заказчик также просит полный исходный код, root-доступ к серверу и 30 дней поддержки после запуска.",
+   "reply": "You need a module that takes live GPS pings from AIS-140 and standard trackers and pushes them over REST/JSON to the FCI and Punjab Anaj Kharid portals in near real time, with full source code and server access handed over at the end. I would build it as a small receiver service: device data comes in through a TCP/HTTP listener, gets normalized into one schema, passes through a queue with retries and deduplication, and is forwarded to each portal through its own mapping, with logging so failed pushes can be replayed. I would test against the portal sandbox on staging first, then move to your server. Rough timeline: 2–3 weeks, including the 30-day support period. Could you share the portal API documentation and tell me which device protocols beyond AIS-140 must be supported? Live demos of my work are at https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Нужен модуль, который получает живые GPS-пинги с трекеров AIS-140 и стандартных устройств и в режиме, близком к реальному времени, отправляет их через REST/JSON в порталы FCI и Punjab Anaj Kharid. В конце вы получаете полный исходный код и доступ к серверу. Я бы сделал это как небольшой сервис-приемник: данные устройств поступают через TCP/HTTP-слушатель, приводятся к единой схеме, проходят через очередь с повторами и дедупликацией и пересылаются в каждый портал по своему маппингу. Логирование позволит повторно отправить неудачные пакеты. Сначала я бы проверил все на тестовом окружении порталов, а затем перенес бы решение на ваш сервер. Ориентировочный срок: 2–3 недели, включая 30 дней поддержки. Могли бы вы передать документацию API порталов и уточнить, какие протоколы устройств, кроме AIS-140, нужно поддержать? Живые демо моих работ: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Есть ли у вас документация API порталов FCI и Punjab Anaj Kharid и доступ к тестовому окружению?",
+    "Какие протоколы устройств, помимо AIS-140, нужно поддержать и сколько трекеров планируется подключить?"
+   ]
+  },
+  "found_at": "2026-12-01T17:18:06+00:00"
+ },
+ {
+  "id": "freelancer:40845285",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/android-app-development/Cross-Platform-IPTV-Player-Development",
+  "title": "Cross-Platform IPTV Player Development",
+  "description": "I need a production-ready IPTV player that lets users load their own M3U playlists or Xtream Codes credentials—no bundled channels, strictly a BYO-content model. The app must ship on four targets: Android phones, Android TV (built with Kotlin, Jetpack Compose and Media3/ExoPlayer), plus Samsung Tizen and LG webOS using a single web codebase. \n\nI already hold active Google Play, Samsung and LG publisher accounts, so distribution pipelines should be wired for all three stores from day one.\n\nCore experience \n• First-run flow allows both QR code scanning from a phone and classic remote entry. After setup, that same phone companion must be able to add, edit or remove playlists and settings at any time. \n• Live TV, Movies and Series views with group filtering, search, favourites, continue-watching and resume across devices. \n• XMLTV EPG showing now/next, with fast in-grid navigation. \n• HLS and DASH playback, multi-audio, subtitles, full D-pad support and instant channel zapping even with libraries of 100 k+ items thanks to an on-device database. \n\nTechnical expectations \nYou should have live, store-listed titles on Android TV or Tizen/webOS—send the links so I can install them on real hardware (I test on Shield, Chromecast w/Google TV, 2022 Samsung and 2021 LG sets). Code must live in my Git repository, follow clean architecture, include unit/UI tests and arrive as signed release builds ready for store submission.\n\nDeliverables \n• Android & Android TV APK/AAB built with Kotlin + Compose + Media3 \n• Shared web app for Samsung Tizen and LG webOS, packaged and signed for each store \n• Companion phone flow for QR onboarding and ongoing source management \n• Internal test releases, final store submissions, basic documentation \n\nSend your portfolio, estimated timeline and a fixed-price quote so we can get started right away.",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "USD",
+  "posted_at": "2026-12-01T17:08:22+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "saas"
+  ],
+  "analysis": null,
+  "found_at": "2026-12-01T17:18:06+00:00"
+ },
+ {
+  "id": "freelancer:40845277",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/web-design/Modern-Cafe-Website-Design-40845277",
+  "title": "Modern Cafe Website Design -- 2",
+  "description": "Project Title: Modern Cafe Website Design and Development\n\nI am looking for a skilled and creative web developer to design and develop a modern, attractive, and professional website for my cafe.\n\nProject Requirements:\n\n- Create a clean, modern, and minimalist website design.\n- Develop an attractive homepage with cafe branding and beautiful images.\n- Create a menu page with food categories, item names, descriptions, images, and prices.\n- Develop an About Us page to introduce our cafe, story, and team.\n- Create a photo gallery showcasing our cafe interior, coffee, latte art, and signature dishes.\n- Add smooth animations and modern visual effects.\n- Ensure the website is fully responsive on mobile phones, tablets, and desktops.\n- Provide simple and user-friendly navigation.\n- Optimise images and website performance for fast loading.\n- Implement basic SEO features, including meta titles, descriptions, and image alt text.\n- Add a Google Maps section with a placeholder for our cafe location.\n- Provide an easy content management system to update menu items, prices, images, and text without coding.\n- Use WordPress, Webflow, or custom development, depending on the best solution.\n\nDesign Expectations:\n\n- Professional and elegant appearance.\n- Minimalist layouts with plenty of white space.\n- Beautiful food and beverage photography.\n- Attractive typography and suitable colours.\n- Consistent design across all pages.\n- Excellent user experience.\n\nExpected Deliverables:\n\n- Complete and functional cafe website.\n- All required pages and features.\n- Mobile-friendly responsive design.\n- SEO-friendly website structure.\n- Fast-loading and optimised pages.\n- Easy content editing options.\n- Testing and bug fixing before final delivery.\n\nFreelancer Requirements:\n\n- Good experience in website development.\n- Strong UI/UX design skills.\n- Knowledge of WordPress, Webflow, or custom development.\n- Good communication and time management.\n- Ability to complete the project within the agreed timeline.\n- Please share previous projects or portfolio examples.\n\nBudget: Open to reasonable offers.\n\nDelivery Time: Preferably within 7 days.\n\nPlease submit your proposal with your estimated price, delivery time, and relevant portfolio.\n\nI look forward to working with a talented freelancer who can create a beautiful and professional website for our cafe.",
+  "budget": 37500.0,
+  "budget_min": 12500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-01T16:59:23+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "site_template",
+   "fixes"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "site_template",
+   "score": 6,
+   "summary_ru": "Заказчику нужен современный минималистичный сайт для кафе с главной страницей, меню с ценами, страницей «О нас», фотогалереей, картой Google Maps, адаптивной вёрсткой, SEO-базой и простой CMS для редактирования без кода. Срок желательно 7 дней, бюджет 37 500 INR.",
+   "reply": "You need a minimalist cafe website with a homepage, a menu with categories and prices, an About page, a photo gallery, a Google Maps block, and a simple CMS so you can update items without coding. I would build it on WordPress or Webflow, depending on which gives you the easiest editing, with optimized images, mobile-first layouts, and meta tags and alt text for SEO. With modern tools and AI-assisted development, a full delivery within about 7 days is realistic, and I would test across devices before handover. You can see live demos at https://grachoffprod.github.io/portfolio/\n\nDo you already have the logo, brand colours, and food photos, or should I work with stock imagery for now? And do you prefer WordPress for its ecosystem or Webflow for design control?\n\nYakov",
+   "reply_ru": "Вам нужен минималистичный сайт кафе с главной страницей, меню с категориями и ценами, страницей «О нас», фотогалереей, блоком Google Maps и простой CMS, чтобы обновлять позиции без кода. Я бы сделал его на WordPress или Webflow, в зависимости от того, что удобнее для редактирования, с оптимизированными изображениями, адаптивной вёрсткой и мета-тегами и alt-текстами для SEO. С современными инструментами и разработкой с помощью ИИ полная сдача примерно за 7 дней реалистична, и перед передачей я протестирую сайт на всех устройствах. Живые демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nЕсть ли у вас уже логотип, фирменные цвета и фотографии блюд, или на первом этапе использовать стоковые изображения? И что вам ближе: WordPress из-за экосистемы или Webflow из-за контроля над дизайном?\n\nYakov",
+   "questions": [
+    "Есть ли у вас логотип, фирменные цвета и фотографии блюд и интерьера, или нужны стоковые изображения на старте?",
+    "Что вам ближе для CMS: WordPress из-за экосистемы или Webflow из-за контроля над дизайном?"
+   ]
+  },
+  "found_at": "2026-12-01T17:18:06+00:00"
+ },
+ {
+  "id": "freelancer:40845263",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/lead-generation/Full-Funnel-Attribution-Tracking",
+  "title": "Full-Funnel Attribution Tracking",
+  "description": "I run a multi-location site that lives in several GoHighLevel sub-accounts. Each location controls its own Google Ads, Meta/Facebook Ads, Bing Ads, social channels, and email automations. What I’m missing is airtight attribution.\n\nHere’s the journey I need to see, end-to-end:\n\n• A prospect clicks an organic search results Google, Meta, or Bing ad or listing profile\n• They submit a web form, place a phone call, or book online - we should trwcj detailed button and page interactions\n• Later, they may purchase in-store and that sale is logged inside ghl or a separate CRM/POS\n\nEvery touch must be stitched together so I can open any dashboard and know exactly which organic search terms, campaign, ad group, or keyword drove the revenue. If the purchase happens offline, that conversion still needs to flow back into Google Ads, GA4, Meta, and Bing as an offline event—without dropping the original UTM or click ID.\n\nTechnical expectations\n• Tag, trigger, and test everything in Google Tag Manager and GA4 (server-side or client-side—whatever keeps data intact). \n• Push GCLID, FBCLID, MSCLKID or a custom UUID into GoHighLevel and the external CRM/POS. \n• Reconcile leads and sales using email, phone, or a unique customer ID—whichever is available. \n• Automate daily offline conversion uploads or API pushes to Google, Meta, and Bing so reporting remains current.\n\nAcceptance criteria\n1. Web forms, phone calls, online bookings, and in-store sales all appear inside GA4 with the correct source/medium and campaign. \n2. Offline sales display inside Google Ads, Meta, and Bing within 24 hours and attribute back to the original ad click. \n3. Cross-checking GoHighLevel against the CRM/POS shows matching customer journeys with no orphaned leads.\n\nIf you’ve built similar full-funnel setups—especially across multiple GoHighLevel accounts—let’s talk specifics and timelines.we want a ver robust and detailed template built out that tracks many actions and retains first, second, and last attirbution details. This project should also manage the adding and removing various contacts and leads from our ads audiences and an automation to reduce spam calls.",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "USD",
+  "posted_at": "2026-12-01T16:46:57+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "crm",
+   "booking",
+   "automation",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 4,
+   "summary_ru": "Клиент с несколькими локациями в GoHighLevel хочет сквозную атрибуцию: от клика по рекламе через формы, звонки и онлайн-записи до офлайн-продаж, которые должны возвращаться в Google Ads, Meta и Bing. Также нужны управление аудиториями и автоматизация против спам-звонков. Объём большой, а бюджет всего 250 USD.",
+   "reply": "You need one attribution chain from the first ad click through forms, calls, and bookings to in-store sales, with each sale flowing back to Google, Meta, and Bing as an offline event. I'd split it into phases. First, capture GCLID, FBCLID, MSCLKID and a UUID on the first visit, and store first, last, and multi-touch UTM data in GoHighLevel custom fields. Second, set up GTM and GA4 events for forms, calls, and bookings. Third, build the offline upload pipeline that matches sales by email, phone, or customer ID and pushes daily to all three ad platforms, along with the audience sync and call filtering. The full scope across several sub-accounts is more than $250 covers, so I'd suggest starting with phase one and the offline uploads for one location, which I estimate at 2–3 weeks. You can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nWhich system holds the in-store sales, and can it send webhooks or exports? Should the spam-call filter work on GHL call tracking numbers or on a separate provider?\n\nYakov",
+   "reply_ru": "Вам нужна единая цепочка атрибуции: от первого клика по рекламе через формы, звонки и онлайн-записи до продаж в магазине, при этом каждая продажа должна возвращаться в Google, Meta и Bing как офлайн-конверсия. Я бы разбил работу на этапы. Сначала сохраняю GCLID, FBCLID, MSCLKID и UUID при первом визите и записываю первые, последние и мультитач UTM-данные в пользовательские поля GoHighLevel. Затем настраиваю события GTM и GA4 для форм, звонков и записей. Далее строю пайплайн офлайн-загрузок, который сопоставляет продажи по email, телефону или ID клиента и ежедневно отправляет данные во все три рекламные платформы, а также синхронизацию аудиторий и фильтрацию звонков. Полный объём по нескольким субаккаунтам выходит за рамки 250 USD, поэтому предлагаю начать с первого этапа и офлайн-загрузок для одной локации. По моей оценке, это 2–3 недели. Живые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nКакая система хранит продажи в магазине и может ли она отправлять вебхуки или выгрузки? Должен ли фильтр спам-звонков работать с трекинговыми номерами GHL или с отдельным провайдером?\n\nYakov",
+   "questions": [
+    "Какая CRM или POS хранит офлайн-продажи и может ли она отправлять вебхуки или выгрузки?",
+    "Фильтр спам-звонков должен работать с трекинговыми номерами GHL или с отдельным телефонным провайдером?"
+   ]
+  },
+  "found_at": "2026-12-01T17:18:06+00:00"
+ },
+ {
+  "id": "freelancer:40845258",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/database-management/Dairy-Collection-Tracker-App",
+  "title": "Dairy Collection Tracker App",
+  "description": "I need an intuitive app that both our milk-collection-center staff and the supplying farmers can use every day. The main workflow is straightforward: staff record each farmer’s delivery (volume and fat/SNF readings), the system instantly calculates payments and running balances, and both parties receive real-time updates on quantities delivered and money owed or paid.\n\nBecause accuracy and speed at the point of collection are critical, the interface must let staff enter data in a few taps, even when the connection is poor, then sync automatically once a signal returns. Farmers should see a simple dashboard of today’s delivery, cumulative monthly totals, and any outstanding balance. Push notifications or SMS alerts must go out after each collection and after each payment is posted.\n\nDeliverables\n• Cross-platform mobile app or responsive web app with separate log-ins for staff and farmers \n• Secure database with offline caching and auto-sync \n• Payment and balance engine that supports per-litre rates, quality bonuses or penalties, and retroactive adjustments \n• Automated messaging module (push/SMS/e-mail) for collection and payment summaries \n• Clean, well-commented source code and a brief deployment guide\n\nPlease let me know which tech stack you prefer and point me to past projects that show you can handle similar data-intensive, multi-user apps.",
+  "budget": 37500.0,
+  "budget_min": 12500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-01T16:41:47+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "saas"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "saas",
+   "score": 5,
+   "summary_ru": "Заказчик хочет мобильное или адаптивное веб-приложение для молочного пункта сбора: сотрудники фиксируют поставки фермеров с объёмом и показателями жирности/СОМО, система считает выплаты и балансы, а фермеры видят свои данные. Нужны офлайн-режим с автосинхронизацией, уведомления после каждого сбора и платежа, а также учёт цен за литр, надбавок и штрафов.",
+   "reply": "You need a daily-use app where collection staff log each farmer's delivery in a few taps, even with a poor connection, while farmers see their deliveries and balances in real time. I'd build it as a responsive web app (installable as a PWA) with separate staff and farmer logins, an offline queue that syncs automatically when the signal returns, and a balance engine that handles per-litre rates, fat/SNF-based bonuses or penalties, and retroactive adjustments with an audit trail. Push and email notifications would come first, with SMS added through a provider you choose. For this scope I'd estimate about 3–4 weeks for a working version, followed by the source code, comments, and a deployment guide. Two questions: do your staff mostly use Android phones or shared tablets, and is the fat/SNF pricing a fixed rate table or a formula? You can see live demos of my work here: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужно приложение для ежедневной работы: сотрудники фиксируют поставку каждого фермера в несколько касаний даже при слабом соединении, а фермеры видят свои поставки и балансы в реальном времени. Я бы сделал адаптивное веб-приложение (с возможностью установки как PWA) с раздельными входами для персонала и фермеров, офлайн-очередью, которая автоматически синхронизируется при появлении сети, и движком расчётов, который учитывает цену за литр, надбавки и штрафы по жирности/СОМО и ретроактивные корректировки с журналом изменений. Сначала я бы сделал push-уведомления и email, а SMS подключил через выбранного вами провайдера. Для такого объёма ориентировочный срок — 3–4 недели до рабочей версии, затем исходный код с комментариями и руководство по развёртыванию. Два вопроса: в основном ваш персонал работает с телефонами на Android или с общими планшетами, и цены по жирности/СОМО заданы фиксированной таблицей или формулой? Живые демо моих работ здесь: https://grachoffprod.github.io/portfolio/\n\nЯков",
+   "questions": [
+    "Персонал в основном работает с телефонами на Android или с общими планшетами?",
+    "Цены по жирности и СОМО заданы фиксированной таблицей или по формуле?"
+   ]
+  },
+  "found_at": "2026-12-01T17:18:06+00:00"
+ },
+ {
+  "id": "freelancer:40845234",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/sales/Commission-HVAC-Sales-Closer-Needed",
+  "title": "Commission HVAC Sales Closer Needed",
+  "description": "Commission-Only Sales Rep / Appointment Setter Wanted — HVAC Industry (USA)\n\nWe are TextBack Pros. We sell a \"missed-call recovery\" system to HVAC companies in the USA: when a customer call is missed, the system automatically texts the caller back within seconds, so the company does not lose the job.\n\nYOUR JOB:\n- Call HVAC companies in the Houston, Texas area from a researched list we provide\n- Speak with the owner, explain the service using our script, and close the sale (or book a short follow-up call)\n\nPAY — PLEASE READ CAREFULLY:\n- This is a 100% commission-only role. There is NO hourly pay and NO base salary.\n- You earn $374 for every closed deal (25% of the $1,497 service price).\n- Commission is paid after the client has paid and the service has been delivered. If a client refunds, the commission is reversed.\n- The budget shown for this project is the per-deal commission amount, not a fixed salary.\n\nWE PROVIDE:\n- A starting list of pre-researched Houston HVAC companies, with a one-page free diagnostic for each top prospect — more companies added as we go\n- A call script and email templates\n- Product training materials\n\nREQUIREMENTS:\n- Fluent, clear spoken English (you will speak with US business owners)\n- Experience in cold calling, appointment setting, or telesales\n- Selection is by a short mock-call recording (under 2 minutes) that we will ask you to record — no long interviews\n\nLong-term work is available if you close deals.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-12-01T16:22:18+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "landing",
+   "booking"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "booking",
+   "score": 1,
+   "summary_ru": "Вакансия комиссионного продавца/прозвонщика для HVAC-компаний в Хьюстоне: холодные звонки и продажа сервиса «возврата пропущенных звонков». Это не разработка, а телепродажи без базовой оплаты, поэтому проект не подходит.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": []
+  },
+  "found_at": "2026-12-01T17:18:06+00:00"
+ },
+ {
+  "id": "kwork:3276706",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3276706",
+  "title": "Настройка бота",
+  "description": "Нужен бот для поиска вакансий на площадках. Бот должен отслеживать новые объявления по заданным профессиям, городам и уровню зарплаты, и присылать подходящие вакансии в чат. Нужно, чтобы объявления не повторялись, а поиск выполнялся автоматически.",
+  "budget": 1500.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-12-01 19:23:10",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "tg_bot"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "tg_bot",
+   "score": 5,
+   "summary_ru": "Нужен Telegram-бот, который автоматически отслеживает новые вакансии на площадках по заданным профессиям, городам и уровню зарплаты и присылает подходящие объявления в чат без повторов. Бюджет низкий (1500 RUB), но задача ясная.",
+   "reply": "Нужен бот, который сам следит за новыми вакансиями по заданным профессиям, городам и минимальной зарплате, присылает подходящие объявления в чат и не дублирует уже отправленные. Понимаю задачу так: ядро — периодическая проверка площадок, фильтрация по параметрам и хранилище уже показанных вакансий (например, SQLite), чтобы повторов не было. Для площадок с публичным API, например hh.ru, подключу его напрямую, для остальных сделаю парсер с аккуратным расписанием запросов. Ориентировочно MVP займёт 3–4 дня, после этого можно добавить настройку фильтров прямо в боте.\n\nКакие площадки нужны в первую очередь? И как часто присылать уведомления: сразу или раз в N часов?\n\nПосмотреть живые демо можно в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Нужен бот, который сам следит за новыми вакансиями по заданным профессиям, городам и минимальной зарплате, присылает подходящие объявления в чат и не дублирует уже отправленные. Понимаю задачу так: ядро — периодическая проверка площадок, фильтрация по параметрам и хранилище уже показанных вакансий (например, SQLite), чтобы повторов не было. Для площадок с публичным API, например hh.ru, подключу его напрямую, для остальных сделаю парсер с аккуратным расписанием запросов. Ориентировочно MVP займёт 3–4 дня, после этого можно добавить настройку фильтров прямо в боте.\n\nКакие площадки нужны в первую очередь? И как часто присылать уведомления: сразу или раз в N часов?\n\nПосмотреть живые демо можно в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "На каких именно площадках нужно отслеживать вакансии в первую очередь?",
+    "Присылать уведомления сразу при появлении новой вакансии или с определённой периодичностью (например, раз в несколько часов)?"
+   ]
+  },
+  "found_at": "2026-12-01T17:18:06+00:00"
+ },
+ {
+  "id": "telegram:FreelancehuntProjects/911065",
+  "source": "telegram",
+  "url": "https://t.me/FreelancehuntProjects/911065",
+  "title": "Ищем партнеров по привлечению трафика из США",
+  "description": "Ищем партнеров по привлечению трафика из США\n💰\n 1000 UAH\n🛠\n#работа_с_клиентами\nИщем партнёра по привлечению трафика из США \nНужен трафик на сайт эскорт-услуг. Целевая аудитория — мужчины от18 до 60 лет, проживающие в США. Целевое действие —заявка на бронирование.\nЕсли у вас есть опыт работы с этой тематикой, напишите в личные сообщения. Укажите, с какими источниками трафика…",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "2026-12-01T16:51:10+00:00",
+  "lang": "ru",
+  "project_type": null,
+  "direct": true,
+  "topics": [
+   "booking"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "booking",
+   "score": 1,
+   "summary_ru": "Заказчик ищет партнёра по привлечению трафика из США на сайт эскорт-услуг с целевым действием «заявка на бронирование». Это работа по маркетингу и арбитражу трафика, а не разработка, и тема связана с эскорт-услугами.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": []
+  },
+  "found_at": "2026-12-01T17:18:06+00:00"
+ },
+ {
+  "id": "telegram:FreelancehuntProjects/911066",
+  "source": "telegram",
+  "url": "https://t.me/FreelancehuntProjects/911066",
+  "title": "Ищем партнёра по привлечению трафика из США",
+  "description": "Ищем партнёра по привлечению трафика из США\n💰\n 1000 UAH\n🛠\n#работа_с_клиентами\nИщем партнёра по привлечению трафика из США \nНужен трафик на сайт эскорт-услуг. Целевая аудитория — мужчины от18 до 60 лет, проживающие в США. Целевое действие —заявка на бронирование.\nЕсли у вас есть опыт работы с этой тематикой, напишите в личные сообщения. Укажите, с какими источниками трафика…",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "2026-12-01T16:52:25+00:00",
+  "lang": "ru",
+  "project_type": null,
+  "direct": true,
+  "topics": [
+   "booking"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "booking",
+   "score": 1,
+   "summary_ru": "Заказчик ищет партнёра по привлечению трафика из США на сайт эскорт-услуг с целью заявки на бронирование. Это закупка и маркетинг трафика, а не разработка, и тематика вызывает серьёзные сомнения.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Какая именно разработка от вас нужна, если речь идёт о сайте или системе бронирования, а не о закупке трафика?"
+   ]
+  },
+  "found_at": "2026-12-01T17:18:06+00:00"
+ },
+ {
   "id": "freelancer:40845235",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/vulkan/TikTok-Style-Filters-Overlays",
@@ -14896,315 +15184,5 @@
    ]
   },
   "found_at": "2026-11-29T20:59:05+00:00"
- },
- {
-  "id": "freelancer:40841938",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/shopify-site/Car-Enthusiast-Shopify-POD-Store",
-  "title": "Car Enthusiast Shopify POD Store Setup",
-  "description": "Only bid on the project with your final price. DO NOT put in a bid as a place holder to start negotiations\n\nWe have started a new YouTube channel “The Little Village Garage” which is a father and son show fixing, restoring and customising cars\n\nI’m building a print-on-demand Shopify store that sells clothing and accessories designed specifically for car enthusiasts. The goal is to open with a polished, conversion-ready site that feels like a true brand from day one and can scale easily once live. \n\nHere’s what needs to happen:\n\n• Theme installed and customized so the visuals, fonts, and colour palette match an automotive look and feel—bold, clean, a touch of motorsport style. \n• Print-on-demand integration (Printful, Printify, or a comparable partner) fully connected, including shipping and tax settings, so orders flow automatically. \n• An initial product line of branded T-shirts, hoodies, caps, and accessory items uploaded with mock-ups, compelling descriptions, and SEO-friendly tags. I’d like at least 50 SKUs ready for launch. \n• Collections, menus, home page banners, and product pages structured for quick navigation—from “Performance Tees” to “Track-Day Hoodies.” \n• Payment gateways, legal pages, and basic apps (reviews, email capture) configured. \n• Google Analytics, Facebook Pixel, and basic on-page SEO set up so we can start measuring traffic and conversions immediately. \n\nArtwork has been created ready for the designs \n\nAcceptance criteria \n• Store passes Shopify checklist with no critical errors. \n• Test order completes successfully end-to-end and shows up in the POD dashboard. \n• All images are high-resolution, on-brand, and load quickly. \n• Mobile and desktop views look equally sharp. \n\nOnce complete I can handle day-to-day marketing; I just need the technical and design foundation solidly in place.\n\nDomain name has been purchased ready to link to store from GoDaddy and business bank account is ready",
-  "budget": 150.0,
-  "budget_min": 75.0,
-  "currency": "USD",
-  "posted_at": "2026-11-29T20:33:28+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "shop",
-   "score": 4,
-   "summary_ru": "Нужно настроить Shopify-магазин print-on-demand одежды и аксессуаров для автолюбителей: тема в автомобильном стиле, интеграция с Printful или Printify, около 50 SKU с мокапами и SEO-тегами, коллекции, аналитика и тестовый заказ. Бюджет 150 USD для такого объёма низкий.",
-   "reply": "You need a Shopify store for a car-culture brand: a bold, motorsport-style theme, Printful or Printify connected with shipping and tax, about 50 POD products with mock-ups and SEO tags, clear collections from Performance Tees to Track-Day Hoodies, plus analytics, pixel, legal pages and a tested end-to-end order.\n\nI'd start with a clean Shopify theme, customise fonts, colours and banners, then connect the POD app so orders sync automatically. Next I'd load the catalogue in batches, set up tracking, run the Shopify checklist and place a test order. Estimated timeline is 5–7 days once I have store access and the artwork files. My fixed price for the scope as written is $150.\n\nDo you already have a Printful or Printify account with the products selected? Should I write the product descriptions, or only upload the copy you provide?\n\nLive demos are in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен магазин на Shopify для бренда автомобильной культуры: смелая тема в стиле мотоспорта, подключение Printful или Printify с настройкой доставки и налогов, около 50 товаров print-on-demand с мокапами и SEO-тегами, понятные коллекции от Performance Tees до Track-Day Hoodies, а также аналитика, пиксель, юридические страницы и проверенный сквозной тестовый заказ.\n\nЯ начну с чистой темы Shopify, настрою шрифты, цвета и баннеры, затем подключу POD-приложение, чтобы заказы синхронизировались автоматически. Далее загружу каталог партиями, настрою трекинг, пройду чеклист Shopify и оформлю тестовый заказ. Ориентировочный срок — 5–7 дней после получения доступа к магазину и файлов с артом. Моя фиксированная цена за объём, описанный в задании, — 150 USD.\n\nУ вас уже есть аккаунт Printful или Printify с выбранными товарами? Нужно ли мне писать описания товаров или только загрузить тексты, которые вы предоставите?\n\nЖивые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Есть ли у вас уже аккаунт Printful или Printify с выбранными товарами и доступ к магазину Shopify?",
-    "Нужно ли мне писать описания и SEO-теги для 50 товаров или вы предоставите готовые тексты?",
-    "Бюджет 150 USD рассчитан на весь объём, включая загрузку 50 SKU и кастомизацию темы, или часть работ можно разбить на этапы?"
-   ]
-  },
-  "found_at": "2026-11-29T20:59:05+00:00"
- },
- {
-  "id": "freelancer:40841935",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/google-ads/Drive-Daily-Lingerie-Sales",
-  "title": "Drive 10 Daily Lingerie Sales",
-  "description": "My online store specialises in lingerie, with costumes and everyday clothing as secondary lines, and I’m ready to scale sales through Google Ads. The immediate target is simple and measurable: at least ten completed check-outs every single day from shoppers in the United States and Canada. \n\nTo hit that goal I need a full-funnel Google Ads strategy—campaign build-out, compelling ad copy, smart bidding, and airtight conversion tracking—focused first on my lingerie collection. Once the numbers prove out, we can expand the same structure to the other product ranges.\n\nKey benchmarks \n• Campaign live and tracking purchases accurately \n• Daily optimisation geared toward 10+ sales/day \n• Clear reporting that shows spend, CPA, ROAS, and actionable next steps \n\nYou’ll have creative freedom on formats—Search, Shopping, Performance Max, Display—so long as the end result is consistent, profitable sales. Let’s turn clicks into lingerie customers and grow from there.",
-  "budget": 30.0,
-  "budget_min": 10.0,
-  "currency": "USD",
-  "posted_at": "2026-11-29T20:29:58+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 2,
-   "summary_ru": "Заказчику нужна настройка и ведение рекламных кампаний в Google Ads для интернет-магазина нижнего белья с целью 10+ покупок в день из США и Канады. Задача относится к performance-маркетингу, а не к разработке.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Есть ли у магазина готовый сайт и каталог, которые нужно доработать под отслеживание конверсий или интеграцию с Google?",
-    "Нужна ли только разработка (например, подключение трекинга, фидов или интеграций), или ведение рекламы тоже входит в задачу?"
-   ]
-  },
-  "found_at": "2026-11-29T20:59:05+00:00"
- },
- {
-  "id": "freelancer:40841933",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/api-integration/Recruitment-Platform-Developer-Scraping",
-  "title": "Recruitment Platform Developer/Scraping and API Integration Needed",
-  "description": "**AI-Assisted Recruitment Website Developer – Job Board Design, Upgrades, Maintenance, Scraping and API Integration**\n\nWe are seeking an experienced full-stack recruitment website developer for https://www.ngocareer.com/, an existing international NGO and UN recruitment platform.\n\nApplicants must have proven experience in both:\n\n- Recruitment website and job board design, development, customisation, upgrades, troubleshooting and maintenance.\n- Automated job scraping, recruitment API integration, XML job feeds and reusable ATS connectors.\n\nBoth areas of experience are mandatory. General website development or web scraping experience alone is insufficient.\n\nThe developer must be experienced in AI-assisted programming using tools such as Cursor, Claude Code, GitHub Copilot, OpenAI Codex or equivalent, alongside reusable open-source software to reduce development time, costs and maintenance requirements.\n\nWe require a recruitment technology specialist who can work independently with minimal supervision, recommend appropriate technical solutions and undertake future recruitment website upgrades and maintenance.\n\nThe project will be fixed-price and milestone-based, with potential opportunities for long-term collaboration.\n\n**If interested, please provide:**\n\n1. Links to recruitment websites or job boards you have designed, developed, upgraded or maintained.\n2. Examples of automated job scraping and recruitment API integrations you have completed.\n3. AI-assisted programming tools and open-source technologies you use to reduce development costs.\n\nThe full project description and technical specifications will be sent to shortlisted candidates.\n\nThank you.",
-  "budget": 1500.0,
-  "budget_min": 750.0,
-  "currency": "GBP",
-  "posted_at": "2026-11-29T20:24:54+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "automation",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "automation",
-   "score": 5,
-   "summary_ru": "Заказчик ищет full-stack разработчика для сайта ngocareer.com (платформа вакансий для НКО и ООН): нужны скрейпинг вакансий, интеграции с API рекрутинговых систем и ATS, XML-фиды и поддержка сайта. Бюджет 1500 GBP, оплата по этапам; обязателен опыт работы с job board.",
-   "reply": "You're looking for someone to extend the job board on ngocareer.com: scrape postings from several sources, connect recruitment APIs and ATS systems, publish XML feeds, and keep the site maintained. I build scrapers, parsers and API integrations, so I'd start with an audit of the current site and the data sources to choose a stack that's easy to maintain. The scrapers and connectors would be modular and documented, with logging and retries, so they're quick to fix when a source changes. I'd split the work into milestones: audit and architecture first, then the scraping pipeline, then the ATS connectors and XML feed. A working scraper for the first source could be ready in about a week, and the full scope in roughly 3–4 weeks depending on the number of sources.\n\nWhich job sources and ATS platforms need to be connected? And do you have access to the current codebase and hosting?\n\nFor live demos of my automation and API integration work, see https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен человек, который доработает доску вакансий на ngocareer.com: будет собирать вакансии из нескольких источников, подключать API рекрутинговых систем и ATS, публиковать XML-фиды и поддерживать сайт. Я делаю скрейперы, парсеры и API-интеграции, поэтому начну с аудита текущего сайта и источников данных, чтобы выбрать стек, который легко поддерживать. Скрейперы и коннекторы будут модульными и задокументированными, с логированием и повторными попытками, так что их быстро можно починить, если источник изменится. Работу я разбил бы на этапы: сначала аудит и архитектура, затем конвейер сбора данных, затем ATS-коннекторы и XML-фид. Рабочий скрейпер для первого источника можно сделать примерно за неделю, а весь объём примерно за 3–4 недели в зависимости от числа источников.\n\nКакие источники вакансий и ATS нужно подключить? И есть ли у вас доступ к текущему коду и хостингу?\n\nЖивые демо моих работ по автоматизации и API-интеграциям: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какие источники вакансий и какие ATS-системы нужно подключить?",
-    "Есть ли у вас доступ к текущему коду сайта и хостингу, и на каком стеке он написан?"
-   ]
-  },
-  "found_at": "2026-11-29T20:59:05+00:00"
- },
- {
-  "id": "freelancer:40841922",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/testing-qa/Comprehensive-Manual-Commerce-Site",
-  "title": "Comprehensive Manual E-Commerce Site Testing",
-  "description": "I need a careful pair of human eyes—not automation—to run through every corner of my e-commerce site and tell me exactly where the experience breaks down. The areas that matter most are the shopping cart and checkout flow, customer account creation / login / password recovery, plus all product-browsing elements such as search, filters, and navigation. \n\nThe site must be exercised on desktop and laptop browsers, common mobile phones, and tablets to be sure the behaviour stays consistent everywhere. \n\nPlease document each issue you find with clear reproduction steps and a screenshot (video is a bonus but not required), and keep a simple pass-or-fail checklist so I can track overall coverage at a glance.\n\nDeliverables \n• Full bug list with screenshots and step-by-step reproduction instructions \n• Consolidated checklist indicating pass or fail for every feature you tested \n\nI will verify the report by replaying a sample of your steps, so make them detailed enough for someone else to follow. Let’s make sure shoppers can complete their purchase smoothly on any device.",
-  "budget": 1500.0,
-  "budget_min": 600.0,
-  "currency": "INR",
-  "posted_at": "2026-11-29T20:10:56+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop",
-   "automation"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 2,
-   "summary_ru": "Заказчик ищет ручное тестирование интернет-магазина: корзина, оформление заказа, регистрация и вход, поиск и фильтры на десктопе, телефонах и планшетах, с отчётом о багах и чек-листом. Это QA-услуга, а не разработка, и автоматизация прямо исключена.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Есть ли у заказчика готовый набор сценариев или он ожидает, что их составит исполнитель?",
-    "Какой объём устройств и браузеров нужно покрыть и есть ли список приоритетных?"
-   ]
-  },
-  "found_at": "2026-11-29T20:59:05+00:00"
- },
- {
-  "id": "flru:5530973",
-  "source": "flru",
-  "url": "https://www.fl.ru/projects/5530973/sparsit-mnogo-tovarov-na-ozon.html",
-  "title": "Спарсить много товаров на Озон",
-  "description": "Есть 1 500 000 китайских магазинов на озон нужно пройтись скриптом по этим магазинам, понять есть ли у них футболки если есть в отдельную базу. потом те у которых есть футболки...",
-  "budget": 1000.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "Sun, 29 Nov 2026 20:36:39 GMT",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "automation",
-   "score": 3,
-   "summary_ru": "Нужен скрипт, который пройдёт по примерно 1,5 млн китайских магазинов на Ozon, проверит наличие футболок и сохранит подходящие магазины в отдельную базу. Бюджет 1000 ₽ заметно не соответствует объёму работ.",
-   "reply": "Правильно понимаю задачу: нужно обойти список из примерно 1,5 млн китайских магазинов на Ozon, проверить в каждом наличие футболок и сохранить подходящие в отдельную базу. Напишу скрипт на Python с асинхронными запросами, прокси, повторными попытками и сохранением прогресса, чтобы его можно было остановить и продолжить с места остановки. Результаты буду складывать в SQLite или PostgreSQL. При таком объёме важны ограничения площадки и прокси, поэтому сначала сделаю пилот на 1–2 тысячах магазинов и оценю скорость. Ориентировочно пилот займёт 2–3 дня, полный скрипт с базой ещё 3–4 дня.\n\nУ вас уже есть список ID или ссылок на магазины, или его нужно собрать самостоятельно? И по какому признаку считать, что футболки есть: по названию товара, категории или результатам поиска?\n\nПримеры живых демо есть в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Правильно понимаю задачу: нужно обойти список из примерно 1,5 млн китайских магазинов на Ozon, проверить в каждом наличие футболок и сохранить подходящие в отдельную базу. Напишу скрипт на Python с асинхронными запросами, прокси, повторными попытками и сохранением прогресса, чтобы его можно было остановить и продолжить с места остановки. Результаты буду складывать в SQLite или PostgreSQL. При таком объёме важны ограничения площадки и прокси, поэтому сначала сделаю пилот на 1–2 тысячах магазинов и оценю скорость. Ориентировочно пилот займёт 2–3 дня, полный скрипт с базой ещё 3–4 дня.\n\nУ вас уже есть список ID или ссылок на магазины, или его нужно собрать самостоятельно? И по какому признаку считать, что футболки есть: по названию товара, категории или результатам поиска?\n\nПримеры живых демо есть в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "У вас уже есть список ID или ссылок на магазины, или его нужно собрать самостоятельно?",
-    "По какому признаку считать, что у магазина есть футболки: по названию товара, категории или результатам поиска?",
-    "В каком формате нужна итоговая база и кто будет ею пользоваться?"
-   ]
-  },
-  "found_at": "2026-11-29T20:59:05+00:00"
- },
- {
-  "id": "kwork:3276312",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3276312",
-  "title": "Одностраничник на таплинк. Доработака",
-  "description": "нужно провести апгрейд, доработать, настроить сайт. Нужны рекомендации. Планирую запустить рекламу яндекс директ",
-  "budget": 5000.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-11-29 23:23:13",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "landing",
-   "fixes"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "fixes",
-   "score": 4,
-   "summary_ru": "Нужно доработать и настроить одностраничный сайт на Taplink, а также дать рекомендации перед запуском рекламы в Яндекс Директ. Бюджет 5000 ₽, задача описана кратко.",
-   "reply": "Вам нужно обновить одностраничный сайт на Taplink: доработать блоки, настроить его и дать рекомендации перед запуском рекламы в Яндекс Директ. Сначала я проверю текущую страницу: скорость загрузки, мобильную версию, структуру блоков, формы заявок и подключённую аналитику, и составлю короткий список правок. Затем внесу изменения в конструкторе Taplink и проверю, что заявки доходят до вас. Ориентировочно это 1–3 дня при вашем бюджете. Какие блоки нужно изменить в первую очередь и будет ли у меня доступ к редактированию страницы?\n\nПримеры работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужно обновить одностраничный сайт на Taplink: доработать блоки, настроить его и дать рекомендации перед запуском рекламы в Яндекс Директ. Сначала я проверю текущую страницу: скорость загрузки, мобильную версию, структуру блоков, формы заявок и подключённую аналитику, и составлю короткий список правок. Затем внесу изменения в конструкторе Taplink и проверю, что заявки доходят до вас. Ориентировочно это 1–3 дня при вашем бюджете. Какие блоки нужно изменить в первую очередь и будет ли у меня доступ к редактированию страницы?\n\nПримеры работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какие конкретно блоки или разделы сайта нужно доработать и что сейчас в них не устраивает?",
-    "Будет ли у меня доступ к редактированию страницы в Taplink и есть ли уже подключённая аналитика или форма заявок?"
-   ]
-  },
-  "found_at": "2026-11-29T20:59:05+00:00"
- },
- {
-  "id": "freelancer:40841902",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/api-integration/Real-Time-Cricket-Scores-App",
-  "title": "Real-Time Cricket Scores App",
-  "description": "I need an app that delivers live cricket scores with true ball-by-ball commentary so fans never miss a moment. The feed has to refresh instantly and display runs, wickets, overs, and key text updates in real time, whether the user is on Wi-Fi or mobile data. \n\nA clean, lightweight interface is essential—scoreboard, recent overs, and a simple commentary stream are the core screens. I am open to building the data layer on top of an existing cricket API if you have a favorite; otherwise, suggest one with good coverage and low latency. While the first release focuses on live scores, I would like the architecture to leave room for future additions such as full player statistics or fixture alerts, so please keep the codebase modular.\n\nPlease outline:\n• Your recommended tech stack (mobile framework, backend, and real-time update method). \n• How you will handle high-frequency polling or push updates without draining battery. \n• A brief plan for testing match simulations to prove the speed and accuracy of updates.\n\nSource code, build instructions, and a short hand-off document will complete the project.",
-  "budget": 37500.0,
-  "budget_min": 12500.0,
-  "currency": "INR",
-  "posted_at": "2026-11-29T19:45:43+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 6,
-   "summary_ru": "Нужно мобильное приложение с живыми результатами крикета и пошаговой текстовой трансляцией (ball-by-ball), которое мгновенно обновляется по Wi-Fi и мобильной сети. Заказчик хочет модульную архитектуру под будущие функции, а также план тестирования скорости и точности обновлений на симуляциях матчей.",
-   "reply": "You want a cross-platform cricket app with a live, ball-by-ball feed that updates instantly on Wi-Fi and mobile data, plus a clean scoreboard, recent overs, and a commentary stream, built modular so stats and fixture alerts can be added later. I would use React Native (Expo) for the app and a small Node.js backend that consumes a cricket data API and pushes changes over WebSockets, with SSE or polling as a fallback and automatic reconnection. For battery, the client subscribes only while a match screen is open, and the server sends incremental updates instead of full snapshots. For testing, I will build a simulator that replays recorded matches at accelerated speed and logs end-to-end latency and event ordering. A working first version with the core screens should take about 3 weeks. Which formats matter most (T20, ODI, Test), and do you have an API provider in mind?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужно кроссплатформенное приложение для крикета с живой лентой ball-by-ball, которая мгновенно обновляется по Wi-Fi и мобильной сети, а также с понятным табло, последними оверами и потоком комментариев. Архитектуру сделаю модульной, чтобы позже можно было добавить статистику и уведомления о матчах. Для приложения я бы использовал React Native (Expo), а для бэкенда небольшой сервис на Node.js, который получает данные из cricket API и отправляет изменения через WebSockets, с SSE или polling в качестве запасного варианта и автоматическим переподключением. Чтобы не расходовать батарею, клиент подписывается только пока открыт экран матча, а сервер отправляет только изменения, а не полные снимки данных. Для тестирования я сделаю симулятор, который воспроизводит записанные матчи с ускорением и фиксирует задержку от источника до экрана и порядок событий. Рабочая первая версия с основными экранами займёт примерно 3 недели. Какие форматы матчей важнее всего (T20, ODI, Test) и есть ли у вас предпочтительный провайдер API?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какие форматы матчей нужны в первую очередь: T20, ODI или Test?",
-    "Есть ли у вас предпочтительный провайдер cricket API или выбирать источник данных нужно самостоятельно?"
-   ]
-  },
-  "found_at": "2026-11-29T20:02:45+00:00"
- },
- {
-  "id": "freelancer:40841890",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/api-integration/Meta-WhatsApp-Embedded-Signup-Setup",
-  "title": "Meta WhatsApp Embedded Signup Setup",
-  "description": "Meta WhatsApp Business Platform setup for a multi-product SaaS company (Tech Provider + Embedded Signup)\n\nAbout us\nWe are a SaaS company . We build business software for many industries, and all our products run under one company and one Meta Business account:\n\nSalon, software (bookings, POS, clients)\nRestaurant software (POS, captain app, kitchen display)\nRetail and e-commerce software (shops, supermarkets, distributors, online stores)\nMore products are coming. The setup must work for all of them, not just one.\n\nWhat we want\nEach of our customers (a salon, restaurant, shop and so on) should be able to click \"Connect WhatsApp\" inside our software, go through Meta's Embedded Signup, and connect their own WhatsApp Business number in minutes. Our software then sends official messages for them: booking confirmations, reminders, invoices and receipts, order status, feedback requests, and opt-in marketing. Each customer pays Meta directly with their own card. \n\nScope (end to end)\n\nBusiness verification: guide us through verifying our company in Meta Business Manager. We upload the documents ourselves.\nOne Meta Developer App under our Business Manager, built to serve all our products. Set up the WhatsApp product, webhooks, and the required permissions (whatsapp_business_management, whatsapp_business_messaging, and business_management if needed).\nTech Provider onboarding so that Embedded Signup works for our customers.\nEmbedded Signup configuration: the config ID, and a clear technical handover for our developers:\nthe Facebook JS SDK snippet\nthe code-to-token exchange\nsubscribing each customer's WABA to our app\nphone number registration\nwebhook verification and the signature check\nWebhook design advice: one webhook endpoint that routes events to the right product and customer. Advise us how to handle many products under one app.\nApp Review: write the use-case and permission justifications and the screencast script, submit, and handle any rejections until approved. Our developers build the in-app flow; you tell us exactly what the reviewer must see.\nMessage templates: draft about 15 utility templates in English and Arabic that pass Meta approval:\nSalon: booking confirmation, reminder, receipt, feedback\nRestaurant: order confirmation, order ready, reservation reminder\nRetail: order placed, shipped or out for delivery, invoice, payment reminder\nService jobs: job received, job ready for pickup, quote or estimate\nAlso a few marketing templates (offers, birthday) with correct opt-in wording.\n\nNot included\n\nCoding. Our own team writes all the code.\nAccess to our servers or source code. It's not needed.\n\nRequirements\n\nProven experience: at least one app approved for Embedded Signup / Tech Provider. Please share examples.\nStrong knowledge of the WhatsApp Cloud API.\n\nHow we work\n\nEverything is created under our Meta Business account. We stay the owner.\nYou get limited partner or employee access only, never our personal login.\nFixed price with milestones:\n(1) verification, app and config done\n(2) App Review approved\n(3) templates approved and handover document delivered\n\nIn your bid, please include: your past Tech Provider or Embedded Signup work, a fixed price, a timeline, and what you need from us.",
-  "budget": 12500.0,
-  "budget_min": 1500.0,
-  "currency": "INR",
-  "posted_at": "2026-11-29T19:29:19+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop",
-   "booking",
-   "api_integration",
-   "saas"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "api_integration",
-   "score": 2,
-   "summary_ru": "Заказчик ищет консультанта для настройки Meta WhatsApp Business Platform: верификация бизнеса, Embedded Signup / Tech Provider, проверка App Review и подготовка шаблонов сообщений. Код пишет их команда, а бюджет составляет около 12 500 INR, что мало для такого объёма.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли вам разработка или только консультация и документация? В описании указано, что код пишет ваша команда.",
-    "Есть ли у исполнителя подтверждённый опыт Tech Provider / Embedded Signup, который требуется в заявке?"
-   ]
-  },
-  "found_at": "2026-11-29T20:02:45+00:00"
- },
- {
-  "id": "freelancer:40841887",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/ebook-design/Ebook-Layout-Sales-Page",
-  "title": "Ebook Layout & Sales Page",
-  "description": "I have the complete manuscript ready in a Word document and now need it transformed into a polished, reader-friendly ebook along with a high-converting sales page. \n\nFor the ebook itself, I want clean, modern formatting, consistent typography, a professional front cover, and a layout that reads smoothly on desktop, tablet, and mobile. A linked table of contents, styled pull-quotes, and subtle graphic touches that match the book’s theme will be appreciated. I will supply the raw text and any brand colours or images you need; you bring the design expertise and deliver the finished PDF (and an EPUB version if possible).\n\nOnce the ebook looks great, I’ll need a persuasive sales page. The copy should highlight the key benefits, handle objections, and close with a clear call-to-action that connects to my payment link. Visually, the page should echo the ebook’s style so the whole funnel feels seamless. I plan to drive Facebook ads traffic to this page, so please keep load speed and mobile responsiveness in mind.\n\nDeliverables \n• Final formatted ebook (PDF + EPUB) with cover \n• Editable source files (InDesign or Canva) \n• Sales page copy in a Google Doc \n• Page design mock-up (Figma, XD, or direct HTML/CSS) ready for my developer to publish \n\nI’ll provide prompt feedback on drafts and am happy to jump on a quick call if you need brand details or audience insights. If you have samples of previous ebook layouts or high-converting landing pages, feel free to share them so I can see your style. Looking forward to seeing how you can bring both the book and the page to life.",
-  "budget": 1500.0,
-  "budget_min": 600.0,
-  "currency": "INR",
-  "posted_at": "2026-11-29T19:22:46+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "landing"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "landing",
-   "score": 2,
-   "summary_ru": "Заказчик просит сверстать готовый текст электронной книги в PDF и EPUB с обложкой, а также написать продающий текст и сделать макет страницы для рекламы в Facebook. Основная часть работы — дизайн и копирайтинг, разработка занимает небольшую долю.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли только верстка и макет страницы, или вам также требуется полноценная HTML/CSS-реализация лендинга с адаптивом и оптимизацией скорости?",
-    "Будете ли вы сами писать продающие тексты, или они должны быть написаны исполнителем?"
-   ]
-  },
-  "found_at": "2026-11-29T20:02:45+00:00"
- },
- {
-  "id": "freelancer:40841884",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/php/PHP-Portal-Updates-Revenue-Sharing",
-  "title": "PHP Portal Updates & Revenue Sharing",
-  "description": "PHP Website Maintenance, Minor Updates & Payment Integration – SVCSM\n\nProject Type: Existing Website Maintenance, Minor Updates & Integration\nWebsite: SVCSM – Swami Vivekananda Computer Saksharta Mission\nBudget: ₹4,000 Fixed (Maximum)\nPlatform: Existing PHP Website, Admin Panel, State Coordinator Panel & District Coordinator Panel\n\nProject Overview\n\nWe are looking for an experienced PHP developer to complete a list of pending minor updates, corrections, referral mapping and payment/revenue-sharing integrations on our existing website.\n\nThe website, Admin Panel, State Coordinator Panel and District Coordinator Panel are already developed. This project primarily involves updating, integrating, synchronizing and fixing existing functionalities. No major redevelopment or new panel development is required.\n\nScope of Work\n\n1. CAPTCHA & Form Number Integration\n\n- Integrate CAPTCHA on relevant forms.\n- Generate automatic unique Form Numbers after successful payment.\n- Display Form Numbers in the existing portal and Admin Panel.\n\n2. Admin & Franchise Updates\n\n- Franchise Category View/Edit functionality.\n- Dummy data cleanup without affecting genuine records.\n- Franchise scheme updates.\n- Course/category mapping and Admin-side course management.\n\n3. Website Updates\n\n- Restore Profile/Organization Profile functionality.\n- Restore Profile Document functionality.\n- Minor homepage improvements.\n- Update Skill India/NSDC/accreditation logos.\n- Update Director/CEO photos.\n- Update University certificate template.\n- Remove unnecessary Digital Seva Portal display.\n- Fix Photo Gallery functionality.\n\n4. State Coordinator Panel Integration\n\n- Refine existing district allocation and mapping.\n- DC, Franchise and Student mapping.\n- Registration and payment data synchronization.\n- Reports and hierarchy-based access restrictions.\n\n5. District Coordinator Panel Integration\n\n- District-wise Franchise Centre mapping.\n- Student registration synchronization.\n- Payment and form purchase records.\n- Royalty and revenue-sharing records.\n\n6. Referral Mapping\n\n- DC applications should map to the respective State Coordinator referral code or Head Office code if no SC is available.\n- Franchise applications should map according to the applicable DC referral code and SC/DC hierarchy.\n- Ensure proper hierarchy and referral synchronization.\n\n7. Revenue Sharing & Payment Integration\n\nIntegrate the following predefined sharing rules:\n\n- DC Joining Fee: ₹15,000 + GST – SC sharing 25% on the base fee, excluding GST.\n- Franchise Fee: SC 25% if no DC is appointed; otherwise DC 15% + SC 10%.\n- If SC is not appointed: DC 25% on applicable Franchise Fee.\n- Student Registration: SC 5% and DC 10% on the applicable sharing/royalty calculation base.\n- Form Purchase: SC 10% and DC 15%.\n\n8. Sharing Records & Synchronization\n\n- Automatic sharing calculation.\n- Transaction-wise and monthly sharing records.\n- Pending/Approved/Paid sharing status.\n- Correct hierarchy-based mapping.\n- Prevention of duplicate sharing entries.\n- Basic testing and final corrections.\n\nWork-wise Budget Allocation\n\nWork Section| Budget\nCAPTCHA & Form Number Integration| ₹400\nAdmin & Franchise Updates| ₹450\nCourse/Category Mapping| ₹400\nProfile, Organization Profile, Documents & Homepage| ₹500\nLogos, Photos, University Template & Digital Seva Removal| ₹400\nPhoto Gallery & Minor Corrections| ₹250\nState Coordinator Panel Integration| ₹450\nDistrict Coordinator Panel Integration| ₹350\nReferral Mapping Integration| ₹300\nRevenue Sharing & Payment Integration| ₹350\nSharing Ledger, Testing & Final Corrections| ₹150\nTotal Maximum Fixed Budget| ₹4,000\n\nImportant Conditions\n\n- The existing website, code, database and panels must be utilized wherever possible.\n- No major redevelopment or new panel development is required.\n- The developer must review the existing system before implementation.\n- Basic testing of the implemented functionalities is mandatory.\n- All listed work must be completed within the agreed fixed budget.\n- No additional charges for the above-listed scope without prior approval.\n- The developer must provide a completion timeline before starting.\n\nPlease apply only if you can complete the above scope within the maximum fixed budget of ₹4,000.\n\nPlease share your relevant PHP experience, estimated completion time and confirmation of the fixed-budget scope before starting.",
-  "budget": 12500.0,
-  "budget_min": 1500.0,
-  "currency": "INR",
-  "posted_at": "2026-11-29T19:20:29+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "crm",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "crm",
-   "score": 3,
-   "summary_ru": "Доработка существующего PHP-сайта и трёх панелей (админ, координатора штата, координатора округа): генерация номеров форм после оплаты, восстановление профилей, реферальная привязка по иерархии SC/DC и правила распределения выручки с журналом статусов. Бюджет указан как 12 500 INR, но в описании фиксированная сумма до ₹4 000, а объём работ большой.",
-   "reply": "You need the existing PHP site and its three panels (admin, state coordinator, district coordinator) fixed and synced: form numbers after payment, restored profile and document pages, referral mapping up the SC/DC hierarchy, and revenue-sharing rules with a ledger showing pending, approved and paid status. I would start by reviewing the current code and database so genuine records aren't touched, then work through the sections in priority order, and test the sharing logic and duplicate prevention before handover. For this scope I estimate about 2–3 weeks. Could you confirm whether the ₹4,000 fixed figure or the 12,500 INR listed budget is the real one, and which sections are most urgent? You can see my work with live demos at https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужно доработать существующий PHP-сайт и три его панели (админ, координатор штата, координатор округа): генерацию номеров форм после оплаты, восстановление страниц профиля и документов, реферальную привязку по иерархии SC/DC и правила распределения выручки с журналом статусов (ожидает, одобрено, выплачено). Я бы начал с изучения текущего кода и базы, чтобы не затронуть реальные записи, затем выполнял разделы по приоритету и перед сдачей проверил бы логику распределения и защиту от дублей. Для такого объёма я оцениваю срок примерно в 2–3 недели. Подскажите, какая сумма актуальна: фиксированные ₹4 000 из описания или 12 500 INR из поля бюджета, и какие разделы наиболее срочные? Мои работы с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какая сумма актуальна: фиксированные ₹4 000 из описания или 12 500 INR из поля бюджета?",
-    "Какие разделы работ наиболее срочные и с чего начать?"
-   ]
-  },
-  "found_at": "2026-11-29T20:02:45+00:00"
  }
 ]
