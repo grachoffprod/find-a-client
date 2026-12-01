@@ -1,5 +1,211 @@
 [
  {
+  "id": "freelancer:40843315",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/shopify-site/Shopify-App-Week-Long-Usability",
+  "title": "Shopify App Week-Long Usability Feedback",
+  "description": "I’ve just launched a brand-new Shopify app and need a handful of store owners or experienced to put it through its paces for 1 or 2 full weeks. Your main mission is to tell me how smoothly the app slots into everyday store management, with a special focus on ease of setup and daily use through a feedback comment.\n\nDuring the weeks I’d like you to:\n• Install the app, connect it to your store, and note anything that feels good. \n• Explore the features. \n• Provide your feedback as comment.\n\nIf you hit a snag or something seems confusing, just message me right away and we’ll talk it through together but optional.\n\nDeliverables at the end :\n1. Provide your positive feedback as comment on shopify. \n\nThat’s it.",
+  "budget": 30.0,
+  "budget_min": 10.0,
+  "currency": "USD",
+  "posted_at": "2026-11-30T15:04:25+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "shop",
+   "score": 1,
+   "summary_ru": "Заказчик ищет владельцев магазинов Shopify, которые бесплатно протестируют его новое приложение в течение 1–2 недель и оставят положительный отзыв. Это тестирование юзабилити, а не разработка, поэтому проект не подходит под услуги.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": []
+  },
+  "found_at": "2026-12-01T03:09:05+00:00"
+ },
+ {
+  "id": "freelancer:40843309",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/docker/Dockerize-AWS-Deploy-App",
+  "title": "Dockerize & AWS Deploy App",
+  "description": "I have a small, static HTML web application that I want containerised and running on AWS. Once live, visitors will reach it through the EC2 public address—no custom domain required. \n\nHere is the workflow I have in mind.\n\n• Containerisation & Local Orchestration \n - Write a concise Dockerfile and a docker-compose file so I can spin the stack up locally in one command.\n\n• Source Control & CI/CD \n - Push the code and all infra files to a fresh GitHub repository laid out clearly. \n - Configure a GitHub Actions workflow that builds the image, pushes it to ECR (or Docker Hub if simpler), then redeploys the EC2 host automatically on every push to main.\n\n• AWS Deployment \n - Provision or reuse a single EC2 instance, set up the required IAM roles and an S3 bucket if the pipeline or the app needs object storage. \n - Expose the container via the instance’s public IP; security groups should allow HTTP/HTTPS traffic. \n\n• Monitoring & Logging \n - Wire basic CloudWatch metrics and log shipping. If you can spin up a lightweight Prometheus + Grafana pair just as quickly, even better—use whichever is faster to maintain. \n\n• Documentation & Handover \n - Write a short, plain-English README that walks me through the architecture, the CI pipeline and the key AWS resources. \n - At the end, walk me through the setup on a brief screen-share so I can take over future updates with confidence.\n\nYou should be comfortable with Docker, AWS (EC2, IAM, CloudWatch), and GitHub Actions, and able to communicate clearly in English. I’m a technical PM, so concise explanations and clean repo history matter more to me than fancy slide decks. \n\nIf this sounds straightforward, let’s get started—once the pipeline runs end-to-end and the README checks out, I’ll consider the project complete.",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "USD",
+  "posted_at": "2026-11-30T15:02:39+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "saas"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "saas",
+   "score": 5,
+   "summary_ru": "Нужно упаковать небольшое статическое HTML-приложение в Docker, настроить деплой на один EC2 через ECR или Docker Hub с GitHub Actions при каждом пуше в main, добавить базовый мониторинг CloudWatch и README с передачей через созвон. Бюджет 250 USD при таком объёме работ низкий.",
+   "reply": "You need a small static site containerised with a one-command local setup, plus a GitHub Actions pipeline that builds the image, pushes it to ECR, and redeploys a single EC2 instance on every push to main. I'd use a lightweight web server image, scope the IAM roles to the minimum required, and open only ports 80 and 443 in the security group. Logs and metrics would go to CloudWatch, and I'd add Prometheus and Grafana only if they stay light enough to maintain. Using modern tooling and AI-assisted development, I can usually get a setup like this running end-to-end in about 3 days, including the README and a screen-share handover. Two quick questions: do you already have an AWS account and an EC2 instance, and is the app purely static files with no backend or database? Portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Нужно упаковать небольшое статическое сайт-приложение в контейнер с запуском локально одной командой, а также настроить GitHub Actions, который собирает образ, отправляет его в ECR и перезапускает один EC2 при каждом пуше в main. Я бы использовал лёгкий веб-сервер в образе, ограничил IAM-роли минимально необходимыми и открыл в security group только порты 80 и 443. Логи и метрики пойдут в CloudWatch, а Prometheus и Grafana добавлю только если их будет легко поддерживать. При использовании современных инструментов и ИИ-ассистентов такую настройку обычно можно поднять от начала до конца примерно за 3 дня, включая README и созвон с передачей проекта. Два быстрых вопроса: есть ли у вас уже аккаунт AWS и EC2-инстанс, и является ли приложение только статическими файлами без бэкенда и базы данных? Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Есть ли у вас уже аккаунт AWS и EC2-инстанс, или их нужно создавать с нуля?",
+    "Приложение состоит только из статических файлов или есть бэкенд, база данных или хранение файлов в S3?"
+   ]
+  },
+  "found_at": "2026-12-01T03:09:05+00:00"
+ },
+ {
+  "id": "freelancer:40844120",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/web-development/Animated-Digital-Invitation-Website",
+  "title": "Animated Digital Invitation Website",
+  "description": "# FREELANCE WEBSITE DEVELOPMENT PROPOSAL\n## Animated Digital Invitation – One Page Website\n\n**Project Budget:** ₹1,000 \n**Delivery Timeline:** 3 Days \n**Project Type:** Single-page responsive invitation website\n\n### 1. Project Overview\n\nWe are looking for a freelance web developer to design and develop a beautiful, modern and animated one-page invitation website inspired by video-style digital invitations.\n\nThe website should provide an attractive invitation experience with smooth animations, creative typography, background visuals, and an engaging presentation suitable for sharing with friends and family through WhatsApp and social media.\n\n**Reference Design:** \nhttps://www.instagram.com/reel/Df_QJsJo3oM/\n\n### 2. Required Website Features\n\n**A. Invitation Landing Page**\n- Attractive full-screen opening section.\n- Animated invitation reveal.\n- Premium typography and creative layouts.\n- Background images, video or visual effects.\n- Smooth scrolling and transitions.\n\n**B. Invitation Information**\n- Host/family names.\n- Event title and invitation message.\n- Event date and time.\n- Venue and complete address.\n- Google Maps location link.\n- Contact details.\n\n**C. Interactive Features**\n- RSVP button through WhatsApp.\n- Add-to-calendar link.\n- Background music option (if supplied).\n- Mobile-friendly sharing experience.\n- Smooth animations and interactive buttons.\n\n### 3. Technical Requirements\n\nPreferred technologies:\n- HTML5\n- CSS3\n- JavaScript\n- Bootstrap (optional)\n- GSAP / animation libraries (optional)\n\nThe developer can suggest alternative technologies if they help achieve the required design within the budget.\n\n### 4. Responsive Design\n\nThe website must work properly on:\n- Android mobile devices.\n- iPhones.\n- Tablets.\n- Desktop and laptop screens.\n\nMobile-first design is particularly important because most invitation recipients will open the link on WhatsApp.\n\n### 5. Project Deliverables\n\n1. Complete one-page invitation website.\n2. Responsive mobile and desktop layout.\n3. Smooth animations and transitions.\n4. Functional RSVP and location buttons.\n5. Source code and website files.\n6. Basic deployment assistance.\n\n### 6. Budget & Timeline\n\n| Particulars | Details |\n|---|---|\n| Total project budget | ₹1,000 |\n| Delivery deadline | Within 3 days |\n| Website pages | 1 |\n| Revisions | 1 minor revision |\n| Hosting/domain | Separate, if required |\n\n### 7. Developer Responsibilities\n\n- Follow the supplied reference design.\n- Maintain professional design quality.\n- Ensure mobile responsiveness.\n- Test all links and interactive elements.\n- Complete delivery within the agreed timeline.\n- Provide the complete source code.\n\n### 8. Client Responsibilities\n\n- Provide invitation content and names.\n- Share event date, time and venue.\n- Provide photographs, videos and music, if required.\n- Review the design and provide feedback promptly.\n\n### 9. Important Conditions\n\n- The project budget is fixed at ₹1,000.\n- Delivery is required within 3 calendar days after receiving all content.\n- Any additional pages or major functionality will be quoted separately.\n- Domain registration",
+  "budget": 1500.0,
+  "budget_min": 600.0,
+  "currency": "INR",
+  "posted_at": "2026-12-01T03:00:34+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "landing"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "landing",
+   "score": 4,
+   "summary_ru": "Нужен одностраничный адаптивный сайт-приглашение с анимированным полноэкранным вступлением, данными о событии, ссылкой на карту, RSVP через WhatsApp и добавлением в календарь. Срок 3 дня, бюджет 1500 INR (в описании указано ₹1,000).",
+   "reply": "You need a single-page animated invitation site: a full-screen opening reveal, names, date and venue with a Maps link, a WhatsApp RSVP button, add-to-calendar, and optional background music, all mobile-first since guests will open it from WhatsApp. I would build it in HTML, CSS and vanilla JS, using GSAP for the reveal and scroll transitions, so the page stays light and loads quickly on Android phones. I would test on real device sizes and include one revision round. Realistic timeline is 3 days after I receive all content, including deployment to a static host. Two questions: which reference elements (colours, fonts, background photos or video) should I match, and is the ₹1,000 in the description the same budget as the 1,500 INR on the listing? Live demos are at https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен одностраничный анимированный сайт-приглашение: полноэкранное вступление с эффектом появления, имена, дата и место с ссылкой на карту, кнопка RSVP через WhatsApp, добавление в календарь и фоновая музыка по желанию. Всё делается в первую очередь под мобильные устройства, так как гости будут открывать ссылку из WhatsApp. Я бы сделал сайт на HTML, CSS и чистом JS, а для появления и переходов при прокрутке использовал GSAP, чтобы страница была лёгкой и быстро открывалась на Android. Проверил бы на реальных размерах экранов и включил один раунд правок. Реалистичный срок — 3 дня после получения всех материалов, включая публикацию на статический хостинг. Два вопроса: какие элементы референса (цвета, шрифты, фоновые фото или видео) нужно повторить и совпадает ли бюджет ₹1,000 из описания с 1 500 INR, указанными в объявлении? Живые демо здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какие элементы референса (цвета, шрифты, фоновые фото или видео) нужно повторить на сайте?",
+    "Совпадает ли бюджет ₹1,000 из описания с 1 500 INR, указанными в объявлении?"
+   ]
+  },
+  "found_at": "2026-12-01T03:09:05+00:00"
+ },
+ {
+  "id": "freelancer:40844108",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/zapier/Zapier-Email-Action-Update",
+  "title": "Zapier Email Action Update",
+  "description": "I have an existing Zapier automation that already fires correctly at the trigger stage, but I need an expert to refine what happens afterward. The action I’m after is straightforward: once the trigger fires, the Zap must send out a clear, reliably formatted email notification. \n\nKey details you should know: \n• The trigger step is working; your focus is the action that follows. \n• The chosen notification method is Email, so please be comfortable setting up Zapier’s native Email, Gmail, or any SMTP by Zapier options as needed. \n• Filters or paths aren’t in scope right now—just the post-trigger email logic. \n\nWhat I expect from you: \n1. Configure the email action so it pulls the correct data from the trigger step. \n2. Test end-to-end to confirm the email fires every time the trigger does. \n3. Hand over a short note or Loom walkthrough showing the updated steps so I can maintain it later. \n\nI’d love to work with a freelancer based in the Philippines, as the rest of our small team is there and it makes collaboration simpler. If you’ve handled similar Zapier email-notification jobs before and can jump in quickly, let’s get this wrapped up.",
+  "budget": 30.0,
+  "budget_min": 10.0,
+  "currency": "USD",
+  "posted_at": "2026-12-01T02:47:55+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "automation",
+   "score": 5,
+   "summary_ru": "Нужно настроить действие Zapier после уже работающего триггера: отправка понятного, единообразно оформленного email-уведомления с корректными данными из триггера, с end-to-end тестированием и короткой инструкцией для команды. Бюджет небольшой (30 USD).",
+   "reply": "You need the action step after your working trigger to send a clean, consistently formatted email every time the Zap fires, with the right trigger data mapped in. I'd set this up with Zapier's Email by Zapier or Gmail action, map the fields from the trigger, build a simple template with a clear subject and body, then run several end-to-end tests to confirm an email goes out on every trigger run. I'd also record a short Loom walkthrough so your team can maintain it later. For a job this scope, I can likely finish within a day. Which fields should appear in the email, and who are the recipients? Also, which app is the trigger coming from?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Нужно, чтобы действие после уже работающего триггера отправляло понятное, единообразно оформленное email-уведомление при каждом срабатывании Zap, с правильно подставленными данными из триггера. Я бы настроил это через Email by Zapier или действие Gmail, сопоставил поля из триггера, сделал простой шаблон с понятной темой и текстом, а затем провёл несколько end-to-end тестов, чтобы убедиться, что письмо уходит при каждом срабатывании триггера. Также записал бы короткое видео в Loom, чтобы ваша команда могла поддерживать настройку самостоятельно. Для такого объёма работы, скорее всего, уложусь в один день. Какие поля должны быть в письме и кто получатели? И из какого приложения приходит триггер?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какие поля из триггера должны попадать в письмо и в каком формате их нужно показывать?",
+    "Кто получатели письма: фиксированный адрес или адрес, который берётся из данных триггера?",
+    "Из какого приложения приходит триггер и есть ли у вас доступ к Zap для настройки?"
+   ]
+  },
+  "found_at": "2026-12-01T03:09:05+00:00"
+ },
+ {
+  "id": "freelancer:40844095",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/zoho/Zoho-Inventory-Xero-Shopify-Integration",
+  "title": "Zoho Inventory Xero Shopify Integration Expert",
+  "description": "We’re an Australian business selling physical products through Shopify and directly through Zoho Inventory. We use Zoho Inventory to manage stock and Xero for accounting. The systems are connected, and we’re looking for someone to audit the setup, fix the remaining issues and show our team how to manage it confidently.\n\nSome sales invoices are reaching Xero correctly. We’ve also seen cases where the invoice syncs but the payment or inventory cost journal fails. On the purchasing side, we need to confirm how supplier bills and payments should flow through, including bills in GBP and payments made from an AUD account.\n\nWhat we need help with:\n- Review the Shopify → Zoho Inventory → Xero workflow and document which records should sync in each direction.\n- Check account mappings for sales, shipping, discounts, inventory, cost of goods sold and payment clearing.\n- Fix the causes of failed sales payments, supplier bills, bill payments and inventory journals. Review the historical exceptions and show us how to resolve them without duplicate entries.\n- Check the Australian GST and multicurrency setup, and show us how to reconcile Shopify payouts, including fees, against bank deposits.\n- Test and document three scenarios: a paid Shopify sale, a sale entered directly in Zoho, and a foreign-currency supplier bill with its payment.\n- Give us a short written guide and a recorded walkthrough for our team covering day-to-day tasks and what to check when a sync fails.",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "AUD",
+  "posted_at": "2026-12-01T02:29:48+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 4,
+   "summary_ru": "Австралийский бизнес продаёт товары через Shopify и напрямую через Zoho Inventory, с учётом в Xero. Нужно проаудировать интеграцию, исправить сбои синхронизации платежей, закупочных счетов и инвентарных проводок, проверить GST и мультивалютность, а также подготовить инструкцию и видео для команды. Бюджет 250 AUD для такого объёма низкий.",
+   "reply": "Your setup sounds more like a sync problem than something that needs a rebuild: invoices are flowing, but payment and inventory cost journals are failing, and GBP bills paid from an AUD account need a clear rule. I'd start by documenting which records sync in each direction (Shopify → Zoho Inventory → Xero) and checking the account mappings for sales, shipping, discounts, COGS, inventory and clearing. Then I'd work through the failed entries to fix the root causes without creating duplicates, and run your three test scenarios. GST and multicurrency handling would be documented along the way. I estimate about 1–2 weeks depending on access. The 250 AUD budget may be tight for the full scope including the recorded walkthrough, so we can discuss priorities. Could you share read-only access or an export of the failed sync logs and the chart of accounts? Which Xero account is currently used for Shopify payment clearing?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Похоже, у вас скорее проблема синхронизации, чем необходимость всё переделывать: счета доходят, но проводки по оплатам и себестоимости запасов падают, а закупочные счета в GBP, оплачиваемые с AUD-счёта, требуют чёткого правила. Я бы начал с документирования того, какие записи синхронизируются в каждом направлении (Shopify → Zoho Inventory → Xero), и проверил сопоставление счетов для продаж, доставки, скидок, COGS, запасов и клиринга. Затем я разобрал бы упавшие записи, устранил первопричины без создания дубликатов и прогнал три тестовых сценария. Обработка GST и мультивалютности будет задокументирована по ходу работы. Ориентировочный срок — 1–2 недели в зависимости от доступа. Бюджет 250 AUD может быть тесноват для полного объёма, включая видеоинструкцию, поэтому можем обсудить приоритеты. Не могли бы вы предоставить доступ только для чтения или выгрузку логов ошибок синхронизации и плана счетов? Какой счёт Xero сейчас используется для клиринга платежей Shopify?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Можете предоставить доступ только для чтения или выгрузку логов ошибок синхронизации и плана счетов?",
+    "Какой счёт Xero сейчас используется для клиринга платежей Shopify?"
+   ]
+  },
+  "found_at": "2026-12-01T03:09:05+00:00"
+ },
+ {
+  "id": "freelancer:40844075",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/accounting/Bantuan-Perhitungan-Akuntansi-Tugas-40844075",
+  "title": "Bantuan Perhitungan Akuntansi Tugas -- 2",
+  "description": "Saya sedang menyelesaikan tugas yang memerlukan perhitungan akuntansi dan keuangan secara tepat. Fokus utama saya adalah mendapatkan angka yang akurat lengkap dengan penjelasan metode, rumus, serta ringkasan hasil sehingga bisa langsung saya masukkan ke laporan tugas akhir.\n\nRuang lingkup pekerjaan:\n• Melakukan perhitungan akuntansi atau keuangan sesuai data mentah yang saya sediakan (neraca saldo, transaksi, atau tabel biaya). \n• Menjelaskan langkah dan rumus yang digunakan agar mudah saya pahami dan salin ke dokumen laporan. \n• Menyediakan output dalam file Excel atau Google Sheets, beserta ringkasan naratif singkat (maks. 1-2 halaman) untuk dimasukkan ke laporan.\n\nSaya membutuhkan hasil yang rapi, bebas kesalahan hitung, dan dikirim tepat waktu. Jika Anda terbiasa dengan Excel, Google Sheets, atau software akuntansi lain, itu nilai tambah. Silakan ajukan dengan contoh singkat pengalaman mengerjakan tugas serupa.",
+  "budget": 25.0,
+  "budget_min": 15.0,
+  "currency": "USD",
+  "posted_at": "2026-12-01T02:28:02+00:00",
+  "lang": "id",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "automation",
+   "score": 1,
+   "summary_ru": "Клиент просит помочь с бухгалтерскими и финансовыми расчетами для студенческого задания: нужны точные цифры, пояснения формул и краткая текстовая сводка в Excel или Google Sheets. Это ручной расчет и учебная помощь, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли здесь разработка каких-либо инструментов или это только ручной расчет данных для задания?",
+    "Какой объем данных и сколько расчетных таблиц требуется?"
+   ]
+  },
+  "found_at": "2026-12-01T03:09:05+00:00"
+ },
+ {
+  "id": "freelancer:40844073",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/accounting/Bantuan-Perhitungan-Akuntansi-Tugas",
+  "title": "Bantuan Perhitungan Akuntansi Tugas",
+  "description": "Saya sedang menyelesaikan tugas yang memerlukan perhitungan akuntansi dan keuangan secara tepat. Fokus utama saya adalah mendapatkan angka yang akurat lengkap dengan penjelasan metode, rumus, serta ringkasan hasil sehingga bisa langsung saya masukkan ke laporan tugas akhir.\n\nRuang lingkup pekerjaan:\n• Melakukan perhitungan akuntansi atau keuangan sesuai data mentah yang saya sediakan (neraca saldo, transaksi, atau tabel biaya). \n• Menjelaskan langkah dan rumus yang digunakan agar mudah saya pahami dan salin ke dokumen laporan. \n• Menyediakan output dalam file Excel atau Google Sheets, beserta ringkasan naratif singkat (maks. 1-2 halaman) untuk dimasukkan ke laporan.\n\nSaya membutuhkan hasil yang rapi, bebas kesalahan hitung, dan dikirim tepat waktu. Jika Anda terbiasa dengan Excel, Google Sheets, atau software akuntansi lain, itu nilai tambah. Silakan ajukan dengan contoh singkat pengalaman mengerjakan tugas serupa.",
+  "budget": 25.0,
+  "budget_min": 15.0,
+  "currency": "USD",
+  "posted_at": "2026-12-01T02:27:51+00:00",
+  "lang": "id",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "automation",
+   "score": 2,
+   "summary_ru": "Клиент просит выполнить бухгалтерские и финансовые расчёты для студенческого задания или ВКР по готовым данным и подготовить Excel/Google Sheets с пояснениями и краткой текстовой частью. Это не разработка ПО, а ручная аналитическая работа.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": []
+  },
+  "found_at": "2026-12-01T03:09:05+00:00"
+ },
+ {
   "id": "freelancer:40844039",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/woocommerce/Experienced-WordPress-WooCommerce-40844039",
@@ -14997,215 +15203,5 @@
    ]
   },
   "found_at": "2026-11-29T04:03:39+00:00"
- },
- {
-  "id": "freelancer:40840828",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/3d-printing/Miniature-Pendant-Casting-Specialist",
-  "title": "Miniature Pendant Casting Specialist Needed",
-  "description": "Hello, I have an STL file for a highly detailed miniature pendant, with a finished size of approximately ½ inch (12.7 mm).\n\nI am looking for a specialist who can preserve the fine details of the sculpture during casting.\n\nCould you please confirm:\n\nDo you handle extremely small, intricate miniature jewellery casting?\nCan you cast directly from a high-resolution castable resin/wax pattern printed from my STL?\nCan you support 25–35 micron or finer printing, if required?\nWill you review the STL for minimum feature thickness and casting feasibility before proceeding?\nCan you cast the piece in silver or gold with minimal loss of fine details?\nDo you have examples of miniature castings of similar size and complexity?\nCan you provide a prototype or test casting before the final piece?\n\nThe pendant is only 12.7 mm in size, so preserving the miniature sculptural details is my highest priority, rather than simply completing a standard jewellery casting.\n\nPlease let me know if you can undertake this project and deliver the final product/results.",
-  "budget": 12500.0,
-  "budget_min": 1500.0,
-  "currency": "INR",
-  "posted_at": "2026-11-29T03:34:37+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "mvp"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "mvp",
-   "score": 1,
-   "summary_ru": "Заказчик ищет мастера по литью миниатюрного кулона (около 12,7 мм) из серебра или золота с сохранением мелких деталей. Это физическое ювелирное производство, а не разработка ПО.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Есть ли в проекте задача по разработке ПО, например сайт или конфигуратор для заказа кулонов, или нужно только литьё?"
-   ]
-  },
-  "found_at": "2026-11-29T04:03:39+00:00"
- },
- {
-  "id": "freelancer:40840819",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/seo-writing/Warm-Personal-Blog-Storytelling",
-  "title": "Warm Personal Blog Storytelling",
-  "description": "I keep a small personal blog and want my everyday moments and memories turned into inviting stories that feel like a relaxed chat with a friend. The focus is on personal experiences, written in a warm, conversational tone that draws readers in without sounding salesy or formal.\n\nHere is how I see the workflow: I’ll pass you voice notes, rough outlines, or short bullet points about travels, family anecdotes, or simple life reflections. You’ll shape them into polished posts, add smooth transitions, a catchy headline, and light SEO touches (keywords, meta description, slug suggestions) so the piece is ready to publish on WordPress.\n\nQuality matters more than strict length, but most articles land in the 800–1,000-word range. One round of edits after my review is plenty; just return the final draft in Google Docs or Markdown so I can copy it straight into my site.\n\nIf this sounds like a good fit, let me know your process and any similar work you’ve done.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-11-29T03:26:06+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "site_template",
-   "score": 1,
-   "summary_ru": "Клиент ищет автора для написания личных блог-постов на английском: превращение голосовых заметок и набросков в тёплые истории с SEO-элементами для WordPress, объём 800–1000 слов. Это копирайтинг, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли клиенту какая-либо техническая работа с сайтом WordPress, или требуется только текст?"
-   ]
-  },
-  "found_at": "2026-11-29T04:03:39+00:00"
- },
- {
-  "id": "freelancer:40840811",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/go-high-level/Secure-GHL-Forms-Supabase-CRM",
-  "title": "Secure GHL Forms to Supabase CRM",
-  "description": "Project Overview\n\nWe are looking for an experienced, reliable and trustworthy developer to integrate website forms with our existing custom-built CRM.\n\nThe website operates under a single domain and has been built using GoHighLevel (GHL) AI Studio. Our CRM is a custom-built platform using GHL Ai Studio, Supabase as its backend database.\n\nThe objective is to ensure that when a potential client submits a form on the website, their details are automatically transferred into the CRM, creating a new contact or updating an existing contact where appropriate.\n\nScope of Work\n\n- Review the existing website forms and CRM database structure.\n- Connect all relevant website enquiry forms directly to the CRM.\n- Automatically create contacts in Supabase upon successful form submission.\n- Implement duplicate contact detection and prevention.\n- Ensure all form fields are correctly mapped to the relevant CRM fields.\n- Capture lead source, enquiry type and submission date.\n- Implement secure API connections and appropriate authentication.\n- Implement error handling and logging for failed submissions.\n- Thoroughly test all forms across desktop and mobile devices.\n- Provide documentation explaining how the integration works and how future forms can be connected.\n- I want the form submission's to also be sent into GHL where communication automations will fire.\n\nRequired Experience\n\n- GoHighLevel (GHL).\n- GHL AI Studio.\n- Supabase and PostgreSQL.\n- REST APIs and webhooks.\n- Edge Functions and backend development.\n- Database security and Row Level Security (RLS).\n- Custom CRM integrations.\n- JavaScript and TypeScript.\n\nSecurity and Expectations\n\nAs this project operates within the financial services industry, data security, privacy and confidentiality are extremely important.\n\nWe require a developer who:\n\n- Follows industry best practices for security and development.\n- Does not expose sensitive credentials or API keys.\n- Does not compromise existing database security policies.\n- Does not modify unrelated CRM functionality without prior approval.\n- Produces clean, maintainable and well-documented work.\n- Communicates clearly and provides regular progress updates.\n- Is comfortable having their work independently reviewed.\n\nAll work must be thoroughly tested before being deployed into the live environment.\n\nOngoing Opportunity\n\nWe are looking to establish a long-term working relationship with a trustworthy developer. We have ongoing requirements for CRM development, website integrations, automation, maintenance and future feature development across multiple projects.\n\nWhen Applying\n\nPlease provide:\n\n- Details of your experience with GHL and Supabase.\n- Examples of similar integrations you have completed.\n- Your proposed approach to completing this project.\n- Your estimated completion time and fixed-price quote.\n\nPlease only apply if you have genuine hands-on experience with the required technologies and can confidently deliver a secure, reliable and professional solution.",
-  "budget": 100.0,
-  "budget_min": 50.0,
-  "currency": "AUD",
-  "posted_at": "2026-11-29T03:10:43+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "crm",
-   "automation",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 4,
-   "summary_ru": "Нужно подключить формы заявок на сайте, созданном в GoHighLevel AI Studio, к кастомной CRM на Supabase: автоматически создавать и обновлять контакты, исключать дубликаты, сохранять источник, тип заявки и дату, логировать ошибки и дополнительно передавать заявки в GHL для автоматизаций. Бюджет 100 AUD при таком объёме работ низкий, а клиент требует реального опыта с GHL и Supabase, которого в профиле нет.",
-   "reply": "You want each website enquiry to create or update a contact in your Supabase CRM and also reach GHL so its communication automations fire, with duplicate prevention, correct field mapping, secure keys and error logging. My approach would be a Supabase Edge Function that validates each submission, normalises the fields, upserts the contact by email or phone, and stores lead source, enquiry type and submission date. The front end would only call this function, so no API keys sit in the browser, and the same payload would be forwarded to GHL via its API or webhook. Failed submissions would be logged and retried, and I'd document how new forms connect. For a first working version I'd estimate about 1–2 weeks, with the final timeline set after I review your form setup and table schema. Could you share the current contacts table structure, and whether you use a GHL private integration token or an inbound webhook? You can see live demos of my work at https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужно, чтобы каждая заявка с сайта создавала или обновляла контакт в вашей CRM на Supabase и одновременно попадала в GHL, чтобы сработали коммуникационные автоматизации. При этом важны защита от дубликатов, корректное сопоставление полей, безопасное хранение ключей и логирование ошибок. Мой подход: Edge Function в Supabase проверяет каждую заявку, нормализует поля, обновляет или создаёт контакт по email или телефону и сохраняет источник лида, тип обращения и дату отправки. Фронтенд будет обращаться только к этой функции, поэтому API-ключи не окажутся в браузере. Тот же payload будет передаваться в GHL через API или вебхук. Неудачные отправки будут логироваться и повторяться, а я задокументирую, как подключать новые формы. Для первой рабочей версии ориентировочный срок — 1–2 недели, окончательные сроки определю после просмотра настроек форм и структуры таблиц. Не могли бы вы прислать текущую структуру таблицы контактов и сказать, используете ли вы приватный токен интеграции GHL или входящий вебхук? Живые демо моих работ: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Можете прислать текущую структуру таблицы контактов в Supabase и список полей форм на сайте?",
-    "Какой способ подключения к GHL вы планируете: приватный токен интеграции через API или входящий вебхук?"
-   ]
-  },
-  "found_at": "2026-11-29T04:03:39+00:00"
- },
- {
-  "id": "freelancer:40840791",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/ux-research/User-Focused-Product-Design-Overhaul",
-  "title": "User-Focused Product Design Overhaul",
-  "description": "My current product works, but customers tell me they feel lost and take longer than they should to reach their goals. The single objective of this project is to redesign every touch-point so that the experience feels obvious, intuitive, and friction-free. \n\nYou will start by reviewing the existing screens, features, and user feedback that I will share. From there, create a clear UX strategy that shortens steps, removes cognitive load, and guides the user naturally from start to finish while respecting the brand’s visual language. Modern design principles, accessibility best practices, and mobile-first thinking are all expected to be woven into the solution.\n\nDeliverables \n• Audit summary highlighting current usability pain points \n• Revised user flows and low-fidelity wireframes \n• High-fidelity mock-ups (Figma, Sketch, or Adobe XD) with component styles defined \n• Clickable prototype ready for quick stakeholder testing \n• Handoff package containing assets and interaction specs for developers \n\nFinal work will be accepted when the new prototype shows a clearly simplified journey and can be followed without explanation by someone who has never seen the product before.",
-  "budget": 37500.0,
-  "budget_min": 12500.0,
-  "currency": "INR",
-  "posted_at": "2026-11-29T02:28:27+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "mvp"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "mvp",
-   "score": 2,
-   "summary_ru": "Клиент просит переработать UX/UI существующего продукта: аудит юзабилити, пользовательские сценарии, wireframes, high-fidelity макеты в Figma/Sketch/Adobe XD, кликабельный прототип и handoff-пакет. Это проектирование интерфейсов, а не разработка, поэтому под услуги Yakova не подходит.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли также программная реализация редизайна в вашем текущем продукте или только дизайн и прототип?",
-    "Какой стек используется в продукте и есть ли доступ к кодовой базе для доработки?"
-   ]
-  },
-  "found_at": "2026-11-29T03:08:06+00:00"
- },
- {
-  "id": "freelancer:40840787",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/image-processing/Family-Photo-Merge-40840787",
-  "title": "Family Photo Merge",
-  "description": "I'm looking to create a single, natural-looking family picture by merging four different family photos.\n\nRequirements:\n- Everyone should appear together in one cohesive image.\n- Use an outdoor background, like a park or garden.\n- Select a suitable original photo for background and main setting based on best lighting, space, or clarity.\n\nIdeal Skills and Experience:\n- Proficiency in photo editing software (e.g., Photoshop).\n- Experience in photo merging and background integration.\n- Strong eye for lighting and composition.",
-  "budget": 250.0,
-  "budget_min": 30.0,
-  "currency": "USD",
-  "posted_at": "2026-11-29T02:25:50+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "api_integration",
-   "score": 1,
-   "summary_ru": "Заказчик просит объединить четыре семейных фото в одно естественно выглядящее групповое изображение на фоне парка или сада. Это ручная фотообработка, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли только обработка изображения или также какой-либо программный инструмент или автоматизация для этого?",
-    "Сколько исходных фотографий и людей на каждом снимке, и есть ли требования к разрешению итогового файла?"
-   ]
-  },
-  "found_at": "2026-11-29T03:08:06+00:00"
- },
- {
-  "id": "freelancer:40840783",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/financial-analysis/Australian-Accountant-for-Urgent",
-  "title": "Australian Accountant for Urgent Insurance Review",
-  "description": "We are seeking an experienced accountant to assist an Australian Pty Ltd company with an urgent insurance underwriting review.\n\nWe need one complete package of signed financial statements, supporting reconciliations and an explanatory accountant’s report.\n\nThe work includes:\n\n* Preparing/finalising FY2026 financial statements with FY2025 comparative figures.\n* Reconciling opening retained earnings/accumulated losses between financial years.\n* Reviewing the clearance of directors’/related-party loans and the resulting reduction in liabilities, with supporting ledger entries and documentation.\n* Reconciling revenue and costs project by project, including supply-only product sales and construction contracts.\n* Checking the treatment of materials, subcontractors, direct labour, work in progress, progress claims and customer deposits.\n* Reviewing original bank statements against the accounting records and identifying discrepancies.\n* Reviewing supplied ATO account records.\n* Preparing a signed explanatory report addressing the insurer’s specific questions and submitting the final package directly from the accountant’s business email address.\n\nAll figures must reconcile to underlying records. Any errors or missing information must be clearly identified and discussed.\n\nAustralian CA/CPA qualifications and experience with construction or supply businesses are preferred. Please identify the accountant who will personally review and sign the work, their professional body and membership number, and any relevant Australian tax-agent registration.\n\nPlease include in your proposal:\n\n1. Your experience with similar insurance or financial verification reviews.\n2. A fixed-fee quote, including exactly what is covered.\n3. Your earliest commencement date and realistic completion timeframe.\n4. The documents you need from us.\n\nThe proposed accountant’s credentials and scope will need to be confirmed as acceptable to the insurer before appointment.\n\nConfidentiality is essential. Company details, financial records and the insurer’s correspondence will be shared privately with shortlisted applicants.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "AUD",
-  "posted_at": "2026-11-29T02:09:34+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "booking"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "booking",
-   "score": 1,
-   "summary_ru": "Заказчик из Австралии ищет бухгалтера (CA/CPA) для срочной проверки финансовой отчётности Pty Ltd для страховщика: подготовка и сверка отчётов FY2026, банковских выписок, данных ATO и подписанный пояснительный отчёт. Это бухгалтерская и аудиторская работа, а не разработка ПО.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Есть ли в проекте задачи по разработке, например системы учёта или автоматизации сверки банковских выписок с записями?",
-    "Какой объём данных и в каком формате предоставляются выписки и бухгалтерские записи?"
-   ]
-  },
-  "found_at": "2026-11-29T02:12:12+00:00"
- },
- {
-  "id": "freelancer:40840760",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/business-consultant/Bantu-Saya-Menghasilkan-Uang-Cepat",
-  "title": "Bantu Saya Menghasilkan Uang Cepat",
-  "description": "Saya membutuhkan panduan praktis dan langsung dapat diterapkan untuk mulai menghasilkan uang secara pribadi secepat mungkin. \nPrioritas saya adalah solusi yang: \n• Dapat dijalankan segera—tanpa proses perizinan panjang atau modal besar. \n• Memanfaatkan keahlian umum (misalnya menulis, desain dasar, pemasaran online) atau sumber daya yang mudah saya akses. \n• Mencakup langkah-demi-langkah yang jelas, perkiraan waktu masing-masing langkah, serta target pendapatan realistis. \n\nDeliverable yang saya harapkan: \n1. Dokumen rencana aksi ringkas (maks. 5 halaman) berisi 2–3 strategi utama, lengkap dengan to-do list harian. \n2. Daftar alat atau platform yang perlu saya gunakan (contoh: marketplace freelance, e-commerce, media sosial). \n3. Sesi konsultasi singkat melalui chat atau video (±30 menit) untuk menjawab pertanyaan dan memastikan saya siap mengeksekusi. \n\nIni proyek pribadi, jadi semua ide harus bisa dijalankan individu tanpa tim besar. Waktu pengerjaan saya butuh SEGERA; mohon kirimkan rencana awal dalam 48 jam setelah dipilih. \n\nSaat melamar, tolong sertakan contoh keberhasilan Anda membantu orang lain meraih pendapatan cepat, serta garis besar metode yang akan Anda usulkan.",
-  "budget": 5000000.0,
-  "budget_min": 5000000.0,
-  "currency": "INR",
-  "posted_at": "2026-11-29T01:33:10+00:00",
-  "lang": "id",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 1,
-   "summary_ru": "Заказчик просит консультацию и готовый план действий, как быстро начать зарабатывать самостоятельно: документ на 5 страниц, список инструментов и 30-минутный созвон. Это не разработка, поэтому проект не подходит под услуги.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Есть ли в задаче техническая часть, например сайт, бот или сервис, который нужно создать или доработать?",
-    "Нужна ли только консультация и план, или заказчику нужен какой-то продукт?"
-   ]
-  },
-  "found_at": "2026-11-29T02:12:12+00:00"
  }
 ]
