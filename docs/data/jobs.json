@@ -1,5 +1,191 @@
 [
  {
+  "id": "freelancer:40845417",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/blockchain/Flash-USDT-Token-Script-Development",
+  "title": "Flash USDT Token Script Development",
+  "description": "I want to turn my outline for a Flash-style USDT token script into a clear, build-ready solution. The work starts with firming up the exact functional and security requirements, then moves straight into coding a compact, well-documented script that can be deployed and tested on the appropriate blockchain network (ERC-20 or equivalent).\n\nHere is what I need from you:\n\n• A concise technical requirements document that captures the full transaction flow, edge-case handling, and safety checks. \n• The complete, commented source code for the script, written in a language that cleanly integrates with common wallet libraries. \n• Step-by-step instructions to deploy and test the script on a public testnet, including any config files or helper utilities. \n• A short verification report confirming that each requirement in the spec is met, plus notes on how to extend the script for production use.\n\nSolid experience with token contracts, Web3 libraries, and wallet integration is essential. Clear communication is just as important—I’ll be reviewing each milestone as we go, and I expect straightforward explanations of every design choice. If you can take a rough concept and return a polished, secure implementation, let’s get started.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-12-01T19:07:34+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "api_integration",
+   "score": 1,
+   "summary_ru": "Клиент просит разработать скрипт «Flash USDT» для токена ERC-20: технические требования, код, развертывание в тестовой сети и отчет. Судя по описанию, это имитация USDT, которая показывает баланс без реальных средств, а такие схемы используются для мошенничества. Проект не подходит.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Может ли клиент объяснить, как работает токен и какие реальные активы за ним стоят?"
+   ]
+  },
+  "found_at": "2026-12-01T19:11:00+00:00"
+ },
+ {
+  "id": "freelancer:40845381",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/elementor/Fix-WordPress-Links-Elementor-Blocks",
+  "title": "Fix WordPress Links and Elementor Blocks",
+  "description": "Need wordpress person to do small changes in already build website.\nLike some page connectivity problem\nSmall block need to be made with help of elemenator on home page\nBroken link problem",
+  "budget": 1500.0,
+  "budget_min": 600.0,
+  "currency": "INR",
+  "posted_at": "2026-12-01T18:27:23+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "site_template",
+   "score": 5,
+   "summary_ru": "Нужно исправить битые ссылки и проблемы со связями между страницами на готовом сайте WordPress и добавить небольшой блок на главную страницу через Elementor. Бюджет низкий (1500 INR), задача небольшая, но описание неконкретное.",
+   "reply": "From your brief, there are two things to fix on your WordPress site: some pages aren't linking correctly, including a few broken links, and a small new block needs to be added to the home page with Elementor. I'd start by auditing the site to find every broken link, then correct or redirect each one. After that I'd build the home page block so it matches the existing design and stays easy for you to edit. For a job this size I'd estimate 1–2 days, including a quick check on mobile. Could you send the list of pages with the problem and describe what the home page block should show? You can see my live demos at https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Судя по описанию, на вашем сайте WordPress нужно исправить две вещи: некоторые страницы некорректно связаны между собой, включая несколько битых ссылок, а на главную страницу нужно добавить небольшой новый блок через Elementor. Я начну с аудита сайта, чтобы найти все битые ссылки, и затем исправлю или перенаправлю каждую из них. После этого сделаю блок на главной странице так, чтобы он соответствовал текущему дизайну и оставался удобным для редактирования. Для задачи такого размера оценка составляет 1–2 дня, включая проверку на мобильных устройствах. Пришлите, пожалуйста, список страниц с проблемой и опишите, что должен показывать блок на главной. Примеры моих живых демо: https://grachoffprod.github.io/portfolio/\n\nЯков",
+   "questions": [
+    "Какие страницы сайта затронуты проблемой со ссылками и есть ли список битых ссылок?",
+    "Что должен показывать новый блок на главной странице: текст, изображения, кнопки или что-то ещё?",
+    "Будет ли у меня доступ к админке WordPress и Elementor для внесения изменений?"
+   ]
+  },
+  "found_at": "2026-12-01T19:11:00+00:00"
+ },
+ {
+  "id": "freelancer:40845377",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/api/Polymarket-Crypto-Trading-Bot-Signals",
+  "title": "Polymarket & Crypto Trading Bot Signals",
+  "description": "I’m building an automation layer that watches both Polymarket and the major crypto exchanges, decides when a trade looks attractive, then pings me for approval before any order is actually sent. The core need is a bot that can connect to Polymarket’s API alongside exchange REST/WebSocket endpoints such as Binance or Kraken, ingest real-time order-book data, apply my rule set, and deliver a clear “buy / sell” signal via Telegram, Discord, or email.\n\nYou’ll handle the full pipeline: data collection, strategy logic, risk checks, and the notification mechanism. I should be able to tweak parameters (markets, thresholds, position sizes) from a simple config file or lightweight web UI. Once I green-light a signal, the system must be ready to place the trade instantly, so the architecture should already hold authenticated keys and prepared order templates in memory.\n\nKey deliverables\n• Production-ready bot that runs 24/7 on a Linux VPS \n• Integration with Polymarket API plus at least one leading crypto exchange API \n• Modular strategy engine coded in Python or Node.js (open to your preference) \n• Secure approval flow that routes signals to my preferred channel and executes only after my confirmation \n• Clear documentation and a short video walkthrough showing setup, config, and everyday use\n\nClean, well-commented code and test coverage are essential acceptance criteria; I want to extend this project as new markets open, so readability matters as much as raw performance.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-12-01T18:26:09+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "automation",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "automation",
+   "score": 4,
+   "summary_ru": "Заказчик хочет 24/7 бота на Linux VPS, который отслеживает рынки Polymarket и крупной биржи (Binance или Kraken), анализирует стакан по своим правилам и присылает сигналы buy/sell в Telegram, Discord или на email. Сделки выполняются только после его подтверждения. В работе также нужны конфиг-управление, риск-проверки, документация, тесты и видеоинструкция.",
+   "reply": "You want a 24/7 service that watches Polymarket and a major exchange like Binance or Kraken, checks live order-book data against your rules, and sends buy/sell signals to Telegram or Discord. Nothing goes out until you approve it. I'd build this in Python with separate connectors for Polymarket and the exchange, a strategy module driven by a config file, risk checks (position limits, max exposure), and an approval layer that keeps authenticated clients and order templates ready in memory and sends an order only after your confirmation. The code will be modular and covered by tests, with documentation and a short video walkthrough. A first version with one market and one exchange should take about 2–3 weeks, and new markets can be added later.\n\nWhich entry and exit conditions do you want the strategy to use, and do you have a preferred exchange?\n\nYou can see live demos of my work at https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен сервис, который работает 24/7, отслеживает Polymarket и крупную биржу вроде Binance или Kraken, проверяет стакан по вашим правилам и присылает сигналы buy/sell в Telegram или Discord. Ничего не отправляется без вашего подтверждения. Я бы сделал это на Python: отдельные коннекторы для Polymarket и биржи, модуль стратегии с настройкой через конфиг, риск-проверки (лимиты позиции, максимальная экспозиция) и слой подтверждения, который держит авторизованные клиенты и шаблоны ордеров в памяти и отправляет ордер только после вашего одобрения. Код будет модульным и покрыт тестами, с документацией и коротким видео-обзором. Первая версия с одним рынком и одной биржей займёт примерно 2–3 недели, новые рынки можно добавлять позже.\n\nКакие условия входа и выхода должна использовать стратегия и есть ли предпочтительная биржа?\n\nЖивые демо моих работ: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какие условия входа и выхода (пороги, индикаторы, правила стакана) должна использовать стратегия?",
+    "Какую биржу вы предпочитаете: Binance, Kraken или другую?",
+    "Какие рынки Polymarket нужно отслеживать в первой версии?"
+   ]
+  },
+  "found_at": "2026-12-01T19:11:00+00:00"
+ },
+ {
+  "id": "freelancer:40845374",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/api-developmet/WordPress-Mobile-Content-API-Setup",
+  "title": "WordPress Mobile Content API Setup ONLY USA",
+  "description": "I’m looking for a junior-level WordPress developer to prepare a clean, well-documented API that lets a future mobile app (Android and iPhone) pull public content from my site. \n\nScope \n• Expose posts, pages, and category data through the existing WordPress REST API or a lightweight custom plugin—whichever keeps maintenance simple. \n• Return JSON that a React Native or Flutter team can consume immediately. \n• Include key fields such as title, excerpt, featured image URL, full content, slug, author name, category names, and publication date. \n• Handle pagination and basic search/filter parameters (by category, keyword, or slug). \n• Restrict everything to public content only; no login, authentication, or user-specific data is required. \n\nWhat I’ll need from you \n1. Clear installation steps (functions.php snippets, plugin files, or composer instructions). \n2. Sample endpoint list with example curl or Postman calls. \n3. Brief notes on CORS settings and any security headers you add. \n4. Confirmation that the API outputs correctly on both Android and iPhone simulators (I can help test if you supply the URLs). \n\nNice to have (but not mandatory) \n• Simple caching suggestion to keep response times low. \n• Advice on future expansion to authenticated endpoints when we’re ready. \n\nIf you’ve already tinkered with WP REST routes or written small plugins, this task should be straightforward. Share a short note on a similar API you’ve built, and let’s get started.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-12-01T18:21:10+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration",
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 7,
+   "summary_ru": "Клиент хочет подготовить публичный API на WordPress (через REST API или небольшой плагин), который отдаёт посты, страницы и категории в JSON для мобильного приложения на React Native или Flutter. Нужны пагинация, поиск по категории, ключевому слову и слагу, CORS, инструкция по установке и примеры запросов. Бюджет 750 USD, в заголовке указано «ONLY USA».",
+   "reply": "You need a read-only API layer on your WordPress site that serves posts, pages and categories as clean JSON to a React Native or Flutter app, with pagination and filtering by category, keyword and slug, and no authentication. I'd build it on the core REST API with a small custom plugin that shapes the response (title, excerpt, featured image URL, full content, slug, author, category names, date), add caching with transients, and set CORS and security headers in one place. You'd receive the plugin files, install steps, a Postman collection with curl examples, and notes on the headers used. I estimate 3–5 days, including testing on Android and iOS simulators if you share the URLs. Two questions: is the site self-hosted or on WordPress.com, and do you have a staging copy I can test on?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Нужен слой API только для чтения на вашем сайте WordPress, который отдаёт посты, страницы и категории в виде чистого JSON для приложения на React Native или Flutter, с пагинацией и фильтрацией по категории, ключевому слову и слагу, без аутентификации. Я бы сделал это на основе стандартного REST API с небольшим собственным плагином, который формирует ответ (заголовок, выдержка, URL изображения, полный текст, слаг, автор, названия категорий, дата), добавил кеширование через transients и настроил CORS и заголовки безопасности в одном месте. Вы получите файлы плагина, инструкцию по установке, коллекцию Postman с примерами curl и описание используемых заголовков. Оцениваю срок в 3–5 дней, включая тестирование в симуляторах Android и iOS, если вы пришлёте ссылки. Два вопроса: сайт самостоятельно размещён или на WordPress.com, и есть ли у вас тестовая копия (staging), на которой я могу проверить?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Сайт самостоятельно размещён на хостинге или работает на WordPress.com?",
+    "Есть ли у вас тестовая копия сайта (staging), на которой можно проверить API до запуска?",
+    "Что означает «ONLY USA» в заголовке: ограничение по стране исполнителя или по аудитории приложения?"
+   ]
+  },
+  "found_at": "2026-12-01T19:11:00+00:00"
+ },
+ {
+  "id": "freelancer:40845359",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/ai-automation/Generated-Social-Posts",
+  "title": "AI Generated Social Posts",
+  "description": "I want to streamline my social-media workflow by letting an AI draft the copy for each post before I polish and publish. The goal is a repeatable process—whether that ends up as a prompt library, a lightweight script, or a no-code automation—that takes a short brief or a link to my site and returns platform-ready text complete with on-brand tone, suggested hashtags, and the right character counts. \n\nThe focus is words only; graphic design and scheduling can wait for a later phase. I’ll share brand-voice notes and sample posts once we start so the system can mirror my style. It should be able to output variants tailored to the main networks (Facebook, Instagram, LinkedIn, X/Threads) in one run, making it easy for me to choose what to publish. \n\nDeliverables \n• A working prompt set, script, or automation I can run myself \n• Ten sample posts generated from my test brief to confirm quality \n• A concise walkthrough (video or PDF) showing how to reuse the setup \n\nAcceptance criteria \n• Copy sounds natural, fits platform limits, and aligns with the voice samples I provide \n• The entire process can be repeated by someone non-technical without additional coding",
+  "budget": 37500.0,
+  "budget_min": 12500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-01T18:20:07+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "automation",
+   "score": 6,
+   "summary_ru": "Нужна повторяемая система, которая по короткому брифу или ссылке на сайт генерирует тексты постов для Facebook, Instagram, LinkedIn и X/Threads с учетом тона бренда, хештегов и лимитов символов. Результат должен запускаться без программирования. Входит набор промптов или скрипт, 10 тестовых постов и видеоинструкция.",
+   "reply": "You want a repeatable way to turn a short brief or your site link into platform-ready posts for Facebook, Instagram, LinkedIn and X/Threads in a single run. I'd build it as a structured prompt set with rules for each network (length, tone, hashtags), plus a small script or a no-code flow in Make or n8n that takes the brief, calls an LLM and returns all variants in a sheet. Your brand-voice notes and sample posts would go into a reference block the prompts reuse, so the output stays consistent. The deliverables would be the working setup, the ten test posts from your brief and a short video walkthrough. I can have a first version within about 4–5 days after receiving your voice samples. Two questions: would you rather run it from Google Sheets, Notion or a simple form, and should the site-link option pull the page text automatically? You can see live demos of similar work here: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен повторяемый способ превращать короткий бриф или ссылку на сайт в готовые посты для Facebook, Instagram, LinkedIn и X/Threads за один запуск. Я бы сделал структурированный набор промптов с правилами для каждой сети (длина, тон, хештеги), а также небольшой скрипт или no-code сценарий в Make или n8n, который принимает бриф, вызывает LLM и возвращает все варианты в таблицу. Ваши заметки о голосе бренда и примеры постов попадут в справочный блок, который используют промпты, чтобы тексты оставались в одном стиле. В результате вы получите рабочую систему, десять тестовых постов по вашему брифу и короткую видеоинструкцию. Первую версию могу подготовить примерно за 4–5 дней после получения ваших примеров. Два вопроса: удобнее ли запускать систему из Google Sheets, Notion или простой формы, и нужно ли, чтобы для варианта со ссылкой текст страницы подтягивался автоматически? Живые демо похожих работ здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Удобнее ли запускать систему из Google Sheets, Notion или простой формы?",
+    "Нужно ли, чтобы для варианта со ссылкой текст сайта подтягивался автоматически?"
+   ]
+  },
+  "found_at": "2026-12-01T19:11:00+00:00"
+ },
+ {
+  "id": "freelancer:40845371",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/cms/Appointment-Ready-Business-Website",
+  "title": "Appointment-Ready Business Website",
+  "description": "I need a modern, professional website that showcases my business services and, most importantly, lets visitors book appointments with me directly online. Whether you start from scratch or refresh my current site, the finished product must look polished on desktop and mobile, load quickly, and guide users smoothly from learning about what I do to locking in a time on my calendar.\n\nI am open to the platform you feel suits the job best—WordPress, Webflow, or another CMS—as long as the back-end is easy for me to update and the booking system is fully integrated (calendar sync, automated confirmations, and optional payment collection). Clean UI, intuitive navigation, and strong on-page SEO are also essential because I plan to amplify the site later through social media marketing.\n\nDeliverables I will review before sign-off:\n• High-fidelity design mock-up for approval \n• Fully developed, responsive site migrated to my domain \n• Built-in appointment scheduler tested end to end \n• Brief handover guide so I can manage content and bookings myself\n\nPlease share one or two relevant live sites you have built that feature appointment booking, mention the stack you prefer for this project, and outline your estimated timeline from kickoff to launch.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-12-01T18:16:42+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "booking",
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "booking",
+   "score": 6,
+   "summary_ru": "Клиенту нужен современный адаптивный сайт-визитка для его услуг с встроенной онлайн-записью: синхронизация с календарём, автоматические подтверждения, простое управление контентом. Бюджет 750 USD, сроки не указаны.",
+   "reply": "You want a polished, fast site where visitors can move from reading about your services to booking a time without friction, with the calendar synced and confirmations sent automatically. I would start with a high-fidelity mock-up for your approval, then build a responsive site on a stack that keeps content and bookings easy for you to manage, and test the scheduler end to end before migrating to your domain. Estimated timeline: about 2–3 weeks from kickoff to launch, depending on how many services and calendars need to be connected. Could you tell me how many services and staff calendars you need to schedule, and which calendar tool you use now? You can see my work with live demos here: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен аккуратный и быстрый сайт, где посетитель может перейти от описания услуг к записи на удобное время без лишних шагов, а календарь синхронизирован и подтверждения отправляются автоматически. Я начну с макета в высокой детализации на ваше утверждение, затем сделаю адаптивный сайт на стеке, в котором вам будет просто управлять контентом и записями, и протестирую запись от начала до конца перед переносом на ваш домен. Ориентировочный срок: около 2–3 недель от старта до запуска, в зависимости от количества услуг и календарей, которые нужно подключить. Не могли бы вы сказать, сколько услуг и календарей сотрудников нужно вести и каким календарём вы пользуетесь сейчас? Мои работы с живыми демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Сколько услуг и календарей сотрудников нужно подключить к записи?",
+    "Каким календарём вы пользуетесь сейчас (Google Calendar, Outlook, другой)?",
+    "Какая платформа используется для текущего сайта и есть ли доступ к домену?"
+   ]
+  },
+  "found_at": "2026-12-01T19:11:00+00:00"
+ },
+ {
   "id": "freelancer:40845361",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/administrative-support/Office-Receptionist-Office-Support",
@@ -15011,183 +15197,5 @@
    ]
   },
   "found_at": "2026-11-29T23:46:56+00:00"
- },
- {
-  "id": "freelancer:40842081",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/facebook-ads/Media-Buyer-Ecommerce-Ads",
-  "title": "Media Buyer Ecommerce Ads",
-  "description": "Sto cercando un professionista che gestisca le campagne pubblicitarie per il lancio del mio nuovo e-commerce, partendo da Meta Ads (Facebook e Instagram). L’obiettivo è chiaro: generare vendite dirette sul sito fin dal day-one.\n\nChe cosa mi aspetto da te\n• Analisi di mercato e del pubblico per individuare le leve d’acquisto più efficaci. \n• Proposta di una strategia media completa, con budget consigliato e suddivisione per fasi. \n• Set-up degli account pubblicitari, pixel e conversion API, con controllo del tracciamento. \n• Ideazione, scrittura copy e lancio delle campagne su Facebook e Instagram; in un secondo momento potremo valutare anche TikTok Ads o Google Ads se utili alla scalabilità. \n• Monitoraggio quotidiano, ottimizzazioni (creatives, audience, bid), A/B test continui. \n• Reportistica periodica chiara: KPI principali, insight e azioni correttive. \n• Allineamento costante con il reparto creativo per asset statici e video.\n\nCondizioni di collaborazione\n• Lavoro 100 % da remoto e su base progetto. \n• Il budget ads è finanziato direttamente dal cliente; nessuna anticipazione richiesta. \n• Compenso da concordare in base a complessità e volume di spesa. \n• Non garantisco un numero minimo di incarichi né uno stipendio fisso: la collaborazione si rinnova sulle performance.\n\nCome candidarti\nScrivimi in privato allegando:\n— portfolio o case study con ROAS e budget gestiti; \n— riferimenti verificabili; \n— tariffario (fisso, % sulla spesa o ibrido); \n— eventuali certificazioni Meta o Google.\n\nSono pronto a partire appena trovo il professionista giusto.",
-  "budget": 250.0,
-  "budget_min": 30.0,
-  "currency": "EUR",
-  "posted_at": "2026-11-29T23:04:51+00:00",
-  "lang": "it",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 2,
-   "summary_ru": "Клиент ищет фрилансера для ведения рекламных кампаний в Meta Ads (Facebook и Instagram) под запуск нового интернет-магазина, с оплатой по проекту или проценту от рекламного бюджета. Это маркетинговая услуга (media buying), а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли какая-либо техническая работа на сайте, например настройка пикселя, Conversion API или интеграция с аналитикой?",
-    "Планируется ли доработка самого интернет-магазина или он уже готов?"
-   ]
-  },
-  "found_at": "2026-11-29T23:46:56+00:00"
- },
- {
-  "id": "freelancer:40842074",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/shopify-site/Elevate-Luxury-Skincare-Shopify-Store",
-  "title": "Elevate Luxury Skincare Shopify Store E'lore LLC",
-  "description": "I have an almost-finished Shopify store for E’LORE, my premium, fragrance-free face & hand cream aimed at women 45–60. The final push is to give it the refined, high-end European look and feel that matches our message, “Still You. Always Beautiful.”\n\nPriority pages \n• Homepage and brand-story sections must instantly convey luxury through typography, photography, and subtle motion. \n• The product page needs an elegant waitlist module so visitors can join the waitlist and receive launch updates. Seamless integration with email (Klaviyo or similar) is essential.\n\nI’ve already loaded basic copy, images, and an airless-pump product mock-up; you’ll refine layout, adjust Liquid/HTML/CSS, optimise for mobile, and ensure the store flows beautifully from first scroll to waitlist signup.\n\nDeliverables \n• Fully styled, responsive homepage, brand story, and product page ready for launch waitlist \n• Connected waitlist form that captures email + first name to my email platform and triggers a confirmation message \n• Final QA to make sure fonts, colours, and spacing are consistent across desktop and mobile\n\nShow me your relevant experience with luxury or beauty Shopify builds—screenshots or live links are perfect. Strong work here will lead to two additional product launches slated for 2027.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-11-29T23:04:08+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "shop",
-   "score": 6,
-   "summary_ru": "Доработка почти готового Shopify-магазина премиального безароматного крема для женщин 45–60 лет: стильная адаптивная вёрстка главной страницы, истории бренда и страницы товара, а также форма листа ожидания с email и именем, подключённая к Klaviyo с письмом-подтверждением.",
-   "reply": "You want the existing Shopify store to feel like a premium European brand, with a waitlist on the product page that captures email and first name into Klaviyo and sends a confirmation. I'd work in three steps: tighten the typography, spacing and colour system so it stays consistent on desktop and mobile, rebuild the homepage and brand-story sections with restrained motion, then build the waitlist module with a Klaviyo list subscription and a confirmation email flow. I use modern front-end tooling and AI-assisted development, so I can keep the timeline tight: roughly 7–10 days for the full scope, including a QA pass at the end. Two questions: do you already have a Klaviyo list set up for the waitlist, and do you have the brand font files and colour palette I should use? You can see my live demos here: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вы хотите, чтобы существующий магазин на Shopify выглядел как премиальный европейский бренд, а на странице товара был лист ожидания, который собирает email и имя в Klaviyo и отправляет письмо-подтверждение. Я бы работал в три этапа: выровнял типографику, отступы и цветовую систему, чтобы они были одинаковыми на десктопе и мобильных, переработал главную страницу и раздел с историей бренда со сдержанной анимацией, а затем сделал модуль листа ожидания с подпиской на список в Klaviyo и цепочкой писем-подтверждений. Я использую современные инструменты фронтенда и разработку с помощью ИИ-ассистентов, поэтому могу уложиться в сроки: примерно 7–10 дней на весь объём, включая финальную проверку качества. Два вопроса: есть ли у вас уже настроенный список в Klaviyo для листа ожидания и есть ли файлы шрифтов и палитра бренда, которые мне нужно использовать? Мои живые демо здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Есть ли уже настроенный список в Klaviyo для листа ожидания?",
-    "Есть ли файлы шрифтов и палитра бренда, которые нужно использовать в дизайне?"
-   ]
-  },
-  "found_at": "2026-11-29T23:46:56+00:00"
- },
- {
-  "id": "freelancer:40842078",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/product-research/Specialista-Ricerca-Prodotti-Sourcing",
-  "title": "Specialista Ricerca Prodotti e Sourcing",
-  "description": "Gestisco diversi store in dropshipping e desidero collaborare con un esperto capace di individuare nuove opportunità di vendita sul mercato Europa. Mi serve un supporto end-to-end: dalla ricerca del prodotto all’elaborazione di proposte commerciali complete, pronte per essere mostrate ai miei clienti B2C e B2B.\n\nCosa farai\n• Analizzare trend e domanda, monitorando concorrenza e pricing.\n• Cercare fornitori affidabili in Europa, negoziando costi, tempi di spedizione e condizioni di pagamento.\n• Valutare margini e break-even per ogni articolo.\n• Preparare proposte commerciali dettagliate che includano scheda prodotto, dati di mercato, stima dei costi logistici e suggerimenti di positioning.\n\nAmbito categorie\nSono aperto a casa & cucina, bellezza & benessere, accessori tech ed elettronica: la priorità verrà stabilita di volta in volta in base alle richieste del cliente.\n\nModalità e compenso\nLavoro 100 % da remoto. Concordiamo il pagamento per singolo progetto; non sono previsti anticipi né stipendi fissi.\n\nCandidatura\nSe hai esperienza in product research per e-commerce europei, inviami:\n• breve presentazione personale\n• case study rilevanti o referenze\n• tempistiche tipiche e tariffa per progetto\n\nCerco una collaborazione continuativa, orientata ai risultati e alla massima trasparenza nei dati forniti.",
-  "budget": 250.0,
-  "budget_min": 30.0,
-  "currency": "EUR",
-  "posted_at": "2026-11-29T23:03:29+00:00",
-  "lang": "it",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 2,
-   "summary_ru": "Заказчик ищет специалиста по поиску товаров и сорсингу для дропшиппинг-магазинов в Европе: анализ трендов, поиск поставщиков, расчёт маржи и подготовка коммерческих предложений. Это консалтинг и исследовательская работа, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужны ли вам какие-либо технические работы, например, интеграция поставщиков или парсинг каталогов для ваших магазинов?",
-    "Какой объём исследований требуется на один проект и как часто?"
-   ]
-  },
-  "found_at": "2026-11-29T23:46:56+00:00"
- },
- {
-  "id": "freelancer:40842075",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/shopify-development/Esperto-Shopify-Store-Personalizzati",
-  "title": "Esperto Shopify Store Personalizzati",
-  "description": "Sto cercando un partner esperto nello sviluppo di store Shopify che possa affiancarmi sia nella creazione di nuovi negozi da zero sia nel miglioramento di store già online. \n\nCosa mi serve di solito \n• Realizzazione completa dello shop: grafica, inserimento prodotti con descrizioni mirate, configurazione pagamenti, domini e spedizioni. \n• Implementazione di automazioni marketing e ottimizzazione SEO di base, con un occhio attento alle conversioni. \n• Design sempre personalizzato in base all’identità del marchio del cliente, evitando soluzioni “taglia-e-incolla”. \n• Supporto tecnico e piccole manutenzioni post-lancio quando necessario. \n\nCome lavoriamo \nTutto il lavoro è da remoto. Definiamo insieme tempistiche e compenso per ogni progetto; non c’è uno stipendio fisso né un numero minimo di incarichi garantito. \n\nCosa inviare in candidatura \n– Portfolio dei migliori store Shopify realizzati o ottimizzati. \n– Indicazione della tua disponibilità (ore/settimana o progetti al mese). \n– Fascia di tariffa preferita per uno store completo e per eventuali interventi di upgrade. \n\nSe sei un professionista proattivo, capace di unire design, funzionalità e conversione in un’unica esperienza e-commerce, sono felice di collaborare a lungo termine.",
-  "budget": 250.0,
-  "budget_min": 30.0,
-  "currency": "EUR",
-  "posted_at": "2026-11-29T23:00:48+00:00",
-  "lang": "it",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "shop",
-   "score": 4,
-   "summary_ru": "Клиент ищет долгосрочного партнёра для создания интернет-магазина на Shopify с нуля или доработки действующего: дизайн под бренд, наполнение каталога, базовое SEO, маркетинговые автоматизации и поддержка после запуска. Бюджет 250 EUR на весь проект, а поиск партнёра на постоянной основе без гарантированного объёма работы.",
-   "reply": "Ho letto il brief: cerchi un partner per creare uno store da zero o migliorare uno shop già online, con design su misura per il brand, catalogo, SEO di base e supporto dopo il lancio. Sviluppo e-commerce personalizzati con stack moderni e assistenti IA, quindi posso rispettare tempistiche strette. Il mio approccio: partire da identità del marchio e obiettivi di conversione, poi struttura delle pagine e design, sviluppo, test su mobile e lancio. Per uno store completo stimo 2–3 settimane, a seconda del numero di prodotti e delle integrazioni. Il mio lavoro è su e-commerce custom, non su Shopify in modo specifico, quindi va chiarito se la piattaforma è vincolante.\n\nDue domande: lo store deve essere obbligatoriamente su Shopify? Quanti prodotti e quali integrazioni (marketing, spedizioni) sono previsti?\n\nPer vedere i lavori con demo dal vivo: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Я прочитал бриф: вы ищете партнёра, чтобы создать магазин с нуля или улучшить уже работающий, с дизайном под бренд, каталогом, базовым SEO и поддержкой после запуска. Разрабатываю индивидуальные интернет-магазины на современном стеке с использованием ИИ-ассистентов, поэтому могу уложиться в сжатые сроки. Мой подход: начать с идентичности бренда и целей по конверсии, затем структура страниц и дизайн, разработка, тестирование на мобильных и запуск. Для полноценного магазина оцениваю 2–3 недели, в зависимости от количества товаров и интеграций. Моя работа связана с индивидуальными интернет-магазинами, а не с Shopify как таковым, поэтому нужно уточнить, обязательна ли эта платформа.\n\nДва вопроса: магазин обязательно должен быть на Shopify? Сколько товаров и какие интеграции (маркетинг, доставка) предусмотрены?\n\nПосмотреть работы с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Магазин обязательно должен быть на Shopify или допустимо индивидуальное решение?",
-    "Сколько товаров нужно загрузить и какие интеграции (маркетинг, доставка, CRM) требуются?",
-    "Вы планируете разовый запуск или регулярные доработки после него?"
-   ]
-  },
-  "found_at": "2026-11-29T23:46:56+00:00"
- },
- {
-  "id": "freelancer:40842058",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/seo-writing/Conversion-Focused-Booking-Copy",
-  "title": "Conversion-Focused Booking Copy",
-  "description": "I need persuasive website copy that turns visitors into confirmed appointments. The focus is sales-oriented messaging for my service pages and a dedicated landing page, written to guide readers smoothly from first glance to clicking “Book Now.” Clear benefits, credible proof points, and a confident tone are essential, and every section should end with a strong call to action that makes booking feel like the natural next step. \n\nI’ll supply basic brand information, service details, and any testimonials you can weave in. You’ll craft the headlines, sub-headers, body copy, and micro-copy for buttons or short prompts, all optimized for readability and conversion. If you work with proven frameworks such as PAS or AIDA, even better—use whatever structure best communicates value and urgency without sounding pushy. \n\nDeliverables \n• Conversion-driven copy for one main landing page and up to three individual service sections \n• Button and form prompts that reinforce the single goal: book an appointment \n• A short style guide summarizing tone, key phrases, and next-step suggestions so future updates stay consistent \n\nI’m happy to answer quick questions about target audience or brand voice along the way. Once the pages read smoothly, motivate, and feel unmistakably “us,” the project is done.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-11-29T22:46:44+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "landing",
-   "booking"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "booking",
-   "score": 2,
-   "summary_ru": "Заказчик ищет копирайтера для продающих текстов на сайте записи: главная посадочная страница, до трёх сервисных разделов, кнопки и формы, а также гайд по стилю. Это работа с текстами и маркетингом, а не разработка, поэтому под услуги Yakova она не подходит.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": []
-  },
-  "found_at": "2026-11-29T22:51:07+00:00"
- },
- {
-  "id": "freelancer:40842034",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/google-ads/Specjalista-Ads-SEO-sklepu",
-  "title": "Specjalista Ads i SEO sklepu",
-  "description": "Prowadzę sklep internetowy i chcę znacząco zwiększyć sprzedaż. Szukam jednej osoby – nie agencji – która przejmie pełną opiekę nad reklamami oraz pozycjonowaniem.\n\nZakres działań\n• Google Ads: przygotowanie i optymalizacja kampanii produktowych, search oraz remarketingu, z naciskiem na produkty o najwyższej marży. \n• Facebook i Instagram Ads: tworzenie zestawów reklam dopasowanych do lejka sprzedażowego, testy kreacji oraz grup odbiorców. \n• SEO: dobór słów kluczowych, optymalizacja treści i link building, aby regularnie podnosić widoczność organiczną najbardziej rentownych kategorii. \n\nCele i oczekiwania\n• Priorytetem jest wzrost przychodów ze sklepu przy zachowaniu rentowności kampanii. \n• Chcę widzieć klarowne raporty z wynikami i rekomendacjami optymalizacji. \n• Strategia ma obejmować zarówno szybkie działania performance, jak i systematyczną pracę nad SEO. \n\nWarunki współpracy\n• Bezpośredni kontakt ze mną – zależy mi na elastyczności i szybkich iteracjach. \n• Rozliczenie godzinowe lub za wyznaczone etapy, do ustalenia. \n• Start możliwy od zaraz; mile widziane wcześniejsze case studies z e-commerce. \n\nJeśli masz doświadczenie w jednoczesnym prowadzeniu Google Ads, kampanii social media i SEO dla sklepów internetowych oraz potrafisz dowozić wyniki sprzedażowe, zgłoś się z krótkim opisem swoich sukcesów.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-11-29T22:24:04+00:00",
-  "lang": "pl",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 2,
-   "summary_ru": "Владелец интернет-магазина ищет одного специалиста для ведения Google Ads, Facebook/Instagram Ads и SEO с регулярной отчётностью. Это маркетинговая работа по продвижению, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": []
-  },
-  "found_at": "2026-11-29T22:51:07+00:00"
  }
 ]
