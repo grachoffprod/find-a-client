@@ -1,5 +1,130 @@
 [
  {
+  "id": "freelancer:40843934",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/microsoft-graph/Senior-Microsoft-Google-Workspace-Email",
+  "title": "Senior Microsoft 365 & Google Workspace Email API Expert – Fixed Price Troubleshooting",
+  "description": "Senior Microsoft 365 & Google Workspace Email API Expert – Fixed Price Troubleshooting\n\nWe are looking for an experienced email infrastructure engineer to diagnose and resolve delivery problems in an existing, fully developed email application.\n\nThis is a fixed-price troubleshooting project, not an hourly contract or a software development project.\n\nOUR EXISTING INFRASTRUCTURE\n- Self-hosted Go application running on a UK VPS.\n- Docker, PostgreSQL and Redis.\n- Google Workspace Business Starter.\n- Microsoft Exchange Online Plan 1.\n- Multiple verified company-owned domains.\n- Direct Gmail API and Microsoft Graph integration.\n- Delegated OAuth with automatic token refresh.\n- Cloudflare and Domeneshop DNS.\n- SPF, DKIM and DMARC configured.\n\nThe application is already developed. We do not need a replacement platform.\n\nTHE PROBLEM\nSome emails arrive in the inbox, some arrive in spam, and some Microsoft Graph submissions fail after being accepted by the API.\n\nMicrosoft returns:\n550 5.7.708 – Service unavailable. Access denied, traffic not accepted from this IP. AS(7910).\n\nWe have examples where Outlook webmail successfully delivers a complete HTML email, while a plain-text message submitted through Microsoft Graph fails.\n\nThe problem has been reproduced independently of our application using Microsoft Graph PowerShell.\n\nWe have already collected:\n- Original email headers.\n- Microsoft Message Trace results.\n- PowerShell diagnostics.\n- DNS configuration audits.\n- Google Workspace and Microsoft 365 configuration reports.\n- Independent technical research reports.\n\nWe need an expert who can review the evidence, identify the actual problem and recommend or implement the correct remediation.\n\nREQUIRED EXPERTISE\nYou must have practical experience with:\n- Microsoft Exchange Online and Entra ID.\n- Microsoft Graph email integration.\n- Exchange Online PowerShell.\n- Microsoft outbound delivery restrictions.\n- Google Workspace and Gmail API.\n- OAuth 2.0 authentication.\n- SPF, DKIM and DMARC.\n- Email transport diagnostics and NDR analysis.\n\nSCOPE OF WORK\n1. Review our existing Microsoft 365 and Google Workspace configurations.\n2. Review the relevant OAuth and API sending architecture.\n3. Identify configuration differences and possible technical errors.\n4. Determine the cause of the Microsoft delivery rejection, or establish exactly what requires Microsoft intervention.\n5. Identify the causes of inconsistent inbox and spam placement where evidence permits.\n6. Recommend and implement approved corrections.\n7. Perform controlled verification tests using our own test mailboxes.\n8. Provide a short technical report explaining the findings, changes and remaining limitations.\n\nWe are not looking for domain rotation, artificial warm-up, spam-filter manipulation or another sending platform.\n\nCOMMERCIAL TERMS\n- Fixed-price project only.\n- Milestone 1: Technical diagnosis with documented evidence.\n- Milestone 2: Approved corrections and verification.\n- No additional work or costs without prior approval.\n- No unnecessary changes to our existing infrastructure.\n\nMANDATORY APPLICATION QUESTIONS\nTo be considered, please answer these four questions:\n1. Have you personally resolved Microsoft Exchange Online error 550 5.7.708 AS(7910)? Describe one actual case and its resolution.\n2. What would you investigate when Outlook webmail delivers successfully but Microsoft Graph accepts the submission and Exchange subsequently rejects it?\n3. Which three diagnostic checks would you perform first?\n4. What is your total fixed price and expected completion time?\n\nStart your proposal with the words GRAPH DIAGNOSTICS.\n\nGeneric proposals, agency sales messages and applications that do not answer these questions will not be considered.\nPlease apply only if you can personally perform the technical work.",
+  "budget": 250.0,
+  "budget_min": 249.0,
+  "currency": "USD",
+  "posted_at": "2026-12-01T00:05:24+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 3,
+   "summary_ru": "Нужно диагностировать отказы доставки писем в существующем Go-приложении, которое отправляет через Microsoft Graph и Gmail API. Microsoft отклоняет часть писем ошибкой 550 5.7.708 AS(7910), а часть уходит в спам. Фиксированная цена, требуется глубокая экспертиза Exchange Online.",
+   "reply": "GRAPH DIAGNOSTICS: The key detail is that a plain-text message fails through Graph while Outlook webmail delivers an HTML message from the same domain. That suggests the cause is in the sending path (the IP the VPS presents, tenant outbound restrictions, or how the app authenticates and submits), not only the content. I would start by comparing the Graph submission with the webmail one at header level, checking Exchange Message Trace and the tenant's outbound and connector settings, and confirming which IP Microsoft actually sees. I estimate Milestone 1 (diagnosis with written evidence) at 3–4 days, and Milestone 2 (approved fixes and verification) at 2–3 days more. I have not personally resolved error 550 5.7.708 AS(7910), so I won't claim a case for it. Could you confirm whether the VPS IP is dedicated, and whether any outbound connector is configured in Exchange Online?\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\nYakov",
+   "reply_ru": "GRAPH DIAGNOSTICS: Ключевая деталь в том, что простое текстовое письмо не проходит через Graph, а HTML-письмо из веб-интерфейса Outlook с того же домена доставляется. Это указывает на причину в пути отправки (IP, с которого VPS обращается к Microsoft, ограничения исходящей почты в tenant или способ аутентификации и отправки в приложении), а не только на содержимое. Я бы начал со сравнения отправки через Graph и через webmail на уровне заголовков, проверки Exchange Message Trace и настроек исходящей почты и коннекторов tenant, а также подтверждения того, какой IP реально видит Microsoft. Оцениваю Milestone 1 (диагностика с письменными доказательствами) в 3–4 дня, Milestone 2 (согласованные исправления и проверка) ещё в 2–3 дня. Я лично не решал ошибку 550 5.7.708 AS(7910), поэтому не буду заявлять такой кейс. Не могли бы вы подтвердить, выделенный ли IP у VPS и настроен ли в Exchange Online какой-либо исходящий коннектор?\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\nYakov",
+   "questions": [
+    "Выделенный ли IP у VPS или он общий с другими сервисами?",
+    "Настроен ли в Exchange Online исходящий коннектор или ограничения исходящей почты для этого tenant?",
+    "Есть ли у вас полные заголовки успешного HTML-письма из webmail и неуспешного письма через Graph для сравнения?"
+   ]
+  },
+  "found_at": "2026-12-01T00:20:43+00:00"
+ },
+ {
+  "id": "freelancer:40843913",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/web-design/Hero-Gym-High-Converting-Landing",
+  "title": "Hero Gym High-Converting Landing Page",
+  "description": "I’m ready to launch a one-page website that turns visitors into subscribers for Hero Gym. The design language must feel powerful—think bold, dark tones with high contrast accents that echo our “train like a hero” mindset—yet stay clean and fully responsive across mobile, tablet, and desktop.\n\nCore content\nThe page will open with a full-width hero section featuring a punchy headline and a prominent “Join Now” call-to-action. Below that, I need space for our story, the services and group classes we run, clear subscription plans with pricing, a carousel of trainers, and a branches section.\n\nTechnology & functionality\nPlease build everything with hand-coded HTML, CSS, and JavaScript—no page builders. Subtle scroll effects or micro-animations are welcome as long as they don’t slow the site. I’ll supply the logo, copy, trainer photos, pricing tables, and branch information; you simply plug them in.\n\nDeliverables\n• Fully responsive landing page (HTML, CSS, JS)\n• Live URL where I can review the finished page\n• All project files in a neatly organised folder structure\n\nWhen you send your proposal, include links to at least two comparable landing pages you’ve produced, your price, and how quickly you can turn this around once assets arrive.",
+  "budget": 3.0,
+  "budget_min": 2.0,
+  "currency": "USD",
+  "posted_at": "2026-11-30T23:42:05+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "landing"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "landing",
+   "score": 2,
+   "summary_ru": "Нужно сверстать одностраничный лендинг для фитнес-клуба Hero Gym с тёмным дизайном, адаптивной вёрсткой, блоками услуг, абонементов, тренеров и филиалов на чистом HTML, CSS и JS. Бюджет очень низкий (3 USD).",
+   "reply": "Hi, I read your brief: a one-page, hand-coded HTML/CSS/JS site for Hero Gym with a bold dark hero section, services and classes, subscription pricing, a trainer carousel, and branch info, all fully responsive. I'd build it from scratch without page builders, using a modern stack and AI-assisted tooling, so the turnaround is short: roughly 3–4 days after I receive your logo, copy, photos, and pricing. Subtle scroll animations can stay lightweight so the page loads fast. Two questions: do you need a contact form or a link to an external booking or subscription system, and should the trainer carousel be swipeable on mobile? You can see live demos here: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Здравствуйте, я изучил ваше задание: одностраничный сайт для Hero Gym, написанный вручную на HTML, CSS и JS, с тёмным хедером, блоками услуг и занятий, абонементами, каруселью тренеров и информацией о филиалах, полностью адаптивный. Я бы делал его без конструкторов, с использованием современного стека и ИИ-инструментов, поэтому сроки короткие: примерно 3–4 дня после получения логотипа, текстов, фото и цен. Плавные анимации при прокрутке будут лёгкими, чтобы страница быстро загружалась. Два вопроса: нужна ли контактная форма или ссылка на внешнюю систему записи и абонементов, и должна ли карусель тренеров листаться свайпом на мобильных? Живые демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Нужна ли контактная форма или ссылка на внешнюю систему записи и абонементов?",
+    "Должна ли карусель тренеров листаться свайпом на мобильных устройствах?"
+   ]
+  },
+  "found_at": "2026-12-01T00:20:43+00:00"
+ },
+ {
+  "id": "freelancer:40843912",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/python/Trading-Application-developer-needed",
+  "title": "Trading Application developer needed",
+  "description": "I need a solid Python script that connects to my Brokers account through the official API, automates live order execution, and performs the data analysis I normally run by hand. \nHere’s the flow I have in mind:\n\nI have code for zerodha broking account, that need to modifyed in mstock broker account\n\nAutomate Options:(choose by tickbox)\n1.Turning candle Buy(Red-Green)\n2.Live Candle Price Jump(Live 10Mins)\n3.Day candle (i will explain)\n\nAcceptance criteria \n–I dont know coding, if you insatll and run sucessfull then hire and release payment\n– Budget:Rs.900 for all work there is no negotiaion on price in any way(expect more price dont waste your text)\n– if you show result with your talent, I give good review it is asset, if you have previously done similar projects and can show a portfolio or examples of your work.",
+  "budget": 1500.0,
+  "budget_min": 600.0,
+  "currency": "INR",
+  "posted_at": "2026-11-30T23:41:53+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "automation",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 3,
+   "summary_ru": "Клиент хочет адаптировать существующий Python-скрипт для Zerodha под брокера mStock через официальный API, чтобы автоматически выставлять ордера по трём сценариям (красно-зелёные свечи, резкий скачок цены за 10 минут, дневная свеча) и выполнять анализ данных. Бюджет низкий (1500 INR), требования размыты, а торговля реальными деньгами несёт риски.",
+   "reply": "You need your existing Zerodha script adapted to run on mStock's API, so it can place live orders based on the three tick-box strategies: red/green candle reversal, a 10-minute live price jump, and a day-candle rule you'll describe. My plan is to first port the connection and order layer to mStock, then add each strategy as a selectable option, and test everything in dry-run mode with logged simulated orders before any real trades go out. I can deliver a working version with a simple install and run guide in about 3–4 days, once the day-candle rules are clear. Could you share the Zerodha code and the exact conditions for the day-candle strategy? Should the script place orders fully automatically, or ask for confirmation first?\nSee live demos in my portfolio: https://grachoffprod.github.io/portfolio/\nYakov",
+   "reply_ru": "Вам нужно адаптировать ваш существующий скрипт для Zerodha под API брокера mStock, чтобы он выставлял реальные ордера по трём стратегиям с чекбоксами: разворот по красно-зелёным свечам, резкий скачок цены за 10 минут и правило по дневной свече, которое вы опишете. Я бы сначала перенёс слой подключения и выставления ордеров на mStock, затем добавил бы каждую стратегию как отдельную опцию и протестировал всё в режиме dry-run с логированием симулированных ордеров, прежде чем подключать реальные сделки. Рабочую версию с простой инструкцией по установке и запуску я могу сделать примерно за 3–4 дня, как только будут понятны правила для дневной свечи. Не могли бы вы прислать код для Zerodha и точные условия стратегии по дневной свече? Скрипт должен выставлять ордера полностью автоматически или сначала запрашивать подтверждение?\nПосмотреть живые демо можно в моём портфолио: https://grachoffprod.github.io/portfolio/\nYakov",
+   "questions": [
+    "Какие точные условия у стратегии по дневной свече (вход, выход, стоп-лосс, объём позиции)?",
+    "Скрипт должен выставлять ордера полностью автоматически или запрашивать подтверждение перед каждой сделкой?",
+    "Есть ли доступ к API mStock и тестовый/paper-режим, чтобы проверить работу без реальных денег?"
+   ]
+  },
+  "found_at": "2026-12-01T00:20:43+00:00"
+ },
+ {
+  "id": "freelancer:40843826",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/html/WKP-WEB-SITE",
+  "title": "WKP WEB SITE",
+  "description": "I already organised all copy, images, and structure in a PowerPoint file and used AI to create an early draft of the site inside my WordPress account at HostGator. Now I want a professional pass that turns that rough build into a polished, client-ready website that can actively sell my services online.\n\nHere is what I need: \n• Refine the existing pages with clean, responsive design that reflects the content supplied in the PPTX. \n• Set up a simple yet reliable way for visitors to browse my list of services and either book or request them online—whatever plugin or custom form you prefer, as long as it is easy for me to update later. \n• Configure secure checkout/payment (Stripe or PayPal are both fine) for any services that should be paid in advance. \n• Optimise speed, SEO basics, and cross-device display. \n• Connect everything to my HostGator domain and push the site live once I approve the final draft.\n\nI will provide: \n– The current WordPress login on HostGator \n– All text, visuals, and site map in PPTX (and raw files if needed) \n– Prompt feedback on design, layout, and functionality\n\nDelivery is complete when the site is live, pages look crisp on desktop and mobile, service booking/request flow works end-to-end, and I can manage content without touching code. Please send a brief outline of your approach and timeframe along with your quote.",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "USD",
+  "posted_at": "2026-11-30T23:32:41+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "booking",
+   "api_integration",
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "booking",
+   "score": 6,
+   "summary_ru": "Доработка черновика сайта на WordPress (HostGator), созданного с помощью ИИ: адаптивный дизайн по готовому PPTX, форма записи или заявки на услуги, которую заказчик сможет редактировать без кода, оптимизация скорости и SEO, запуск на домене. Бюджет 250 USD.",
+   "reply": "You already have the copy, visuals, and a rough AI-built draft on HostGator, so the job is turning that into a clean, responsive site where clients can browse your services and book or request them easily. My plan: rework the existing WordPress pages to match your PPTX layout, add a booking or request form tied to your service list so you can add or edit services from the dashboard, test everything on desktop and mobile, optimise speed and basic SEO, and push the site live on your domain once you approve the draft. I estimate about 7 to 10 days, depending on the number of pages. Before I start, how many pages and services are in the PPTX, and do you want clients to pick a time slot or just send a request? Recent work with live demos is at https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "У вас уже есть тексты, визуалы и черновик сайта на HostGator, созданный с помощью ИИ, так что задача в том, чтобы превратить его в аккуратный адаптивный сайт, где клиенты смогут просматривать услуги и легко записываться или оставлять заявку. Мой план: доработать существующие страницы WordPress под макет из PPTX, добавить форму записи или заявки, связанную со списком услуг, чтобы вы могли добавлять и редактировать услуги из панели управления, протестировать всё на десктопе и мобильных устройствах, оптимизировать скорость и базовое SEO, а после вашего одобрения запустить сайт на вашем домене. Оценка: около 7–10 дней, в зависимости от количества страниц. Прежде чем начать, уточню: сколько страниц и услуг в PPTX и нужно ли клиентам выбирать время или достаточно отправить заявку? Примеры работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nЯков",
+   "questions": [
+    "Сколько страниц и услуг указано в PPTX и есть ли отдельная карта сайта?",
+    "Клиентам нужно выбирать конкретное время записи или достаточно отправить заявку, которую вы обработаете вручную?"
+   ]
+  },
+  "found_at": "2026-12-01T00:20:43+00:00"
+ },
+ {
   "id": "freelancer:40843874",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/app-designer/Senior-Designer-for-Premium-Products",
@@ -15076,126 +15201,6 @@
    "questions": [
     "Дизайн есть в Figma или только в изображениях и PDF?",
     "Какой номер WhatsApp и какие соцсети нужно подключить к кнопкам?"
-   ]
-  },
-  "found_at": "2026-11-29T00:19:41+00:00"
- },
- {
-  "id": "freelancer:40840706",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/adobe-photoshop/Product-Image-Background-Removal",
-  "title": "Product Image Background Removal",
-  "description": "I have a batch of product and social-media pictures that need clean, professional background removal. The goal is to deliver crisp, high-resolution files ready for immediate use across our online store and campaign posts.\n\nHere is what I need from you: \n• Precise background removal or replacement while keeping all product edges sharp and natural. \n• Final images supplied in high-res PNG (transparent) plus the layered PSD or equivalent editable file. \n• Work that is completely original—no automated filters that leave visible halos. \n• Smooth, prompt communication and willingness to handle a couple of small tweaks if something is slightly off.\n\nYour portfolio should show comparable e-commerce or social content edits, ideally completed in Adobe Photoshop or a similar professional tool. If this sounds like your everyday work, let me know how quickly you can turn the set around and any questions you still have.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-11-28T23:59:16+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 1,
-   "summary_ru": "Заказчик ищет исполнителя для ручного удаления фона и обработки партии товарных фото в Photoshop с выдачей PNG и PSD. Это графическая обработка изображений, а не разработка, поэтому проект не подходит под услуги.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли только обработка фото без разработки каких-либо сервисов или интеграций?",
-    "Сколько изображений в партии и какой общий срок сдачи?"
-   ]
-  },
-  "found_at": "2026-11-29T00:19:41+00:00"
- },
- {
-  "id": "freelancer:40840707",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/api-integration/Indeed-Zoho-Recruit-Integration",
-  "title": "Indeed–Zoho Recruit Integration",
-  "description": "1. Zoho Recruit & Indeed Integration\n\n- Confirmation once the Zoho Recruit Standard plan is active, along with the number of user licenses purchased.\n- Access to your Indeed employer account (you can add me as a user).\n- Confirmation of which Indeed jobs you'd like to sync with Zoho Recruit and how far back we should import existing applications. The optimarion should be everytime someone applies in indeed it goes to Zoho recruit \n\n1. Invoice Template Setup\n\n- Your company logo, business name, address, phone number, email address, and GST number.\n- Payment terms and payment instructions you'd like displayed on the invoices.\n- Details of what each invoice line should include (worker name, hours, rate, job site, PO number, etc.).\n\n1. Email Configuration\n\n- The email address you'd like to send invoices from.\n- Access to your domain's DNS settings (e.g., GoDaddy) so I can add the necessary records for email authentication.\n\nZoho books training again.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "CAD",
-  "posted_at": "2026-11-28T23:56:47+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 6,
-   "summary_ru": "Нужно настроить автоматическую синхронизацию откликов с Indeed в Zoho Recruit, импортировать историю откликов, а также настроить шаблон инвойсов и отправку писем в Zoho Books с DNS-записями для почты. Бюджет 750 CAD; часть задачи (обучение Zoho Books) выходит за рамки интеграции.",
-   "reply": "You want every new Indeed application to land in Zoho Recruit automatically, with past applications from a chosen date imported once. The core work is the Indeed-to-Zoho link. I'd first check whether Zoho Recruit's native Indeed connector covers your jobs. If it doesn't, I'd build a small integration that receives application data and creates candidates and job openings in Zoho Recruit through its API, plus a one-time backfill script for historical records. Estimated timeline: about a week for the sync, then 2–3 days for the invoice template and email setup. Zoho Books training would be a separate session.\n\nAre you already on the Zoho Recruit Standard plan, and which Indeed jobs need syncing? Should the Zoho Books training be included in the 750 CAD budget, or scoped separately?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вы хотите, чтобы каждый новый отклик с Indeed автоматически попадал в Zoho Recruit, а отклики за выбранный период были импортированы один раз. Основная задача — связка Indeed с Zoho. Сначала я проверю, покрывает ли нативный коннектор Indeed в Zoho Recruit ваши вакансии. Если нет, я сделаю небольшую интеграцию, которая получает данные об откликах и через API Zoho Recruit создаёт кандидатов и вакансии, плюс разовый скрипт для импорта истории. Ориентировочный срок: около недели на синхронизацию, затем 2–3 дня на шаблон инвойсов и настройку почты. Обучение по Zoho Books будет отдельной сессией.\n\nУ вас уже подключён тариф Zoho Recruit Standard и какие вакансии Indeed нужно синхронизировать? Должно ли обучение по Zoho Books входить в бюджет 750 CAD или его стоит обсудить отдельно?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "У вас уже подключён тариф Zoho Recruit Standard и сколько лицензий, и какие вакансии Indeed нужно синхронизировать?",
-    "Должно ли обучение по Zoho Books входить в бюджет 750 CAD или его стоит обсудить отдельно?"
-   ]
-  },
-  "found_at": "2026-11-29T00:19:41+00:00"
- },
- {
-  "id": "freelancer:40840701",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/advertising/High-Converting-Landing-Page-Copy",
-  "title": "High-Converting Landing Page Copy",
-  "description": "I’m overhauling a key landing page and need sharp, persuasive website copy that pushes visitors to take action and reach out. The goal is simple: more enquiries, more sales.\n\nYou’ll work from a short brief that outlines my offer, target audience, and any existing messaging. From there, craft a compelling headline, sub-headline, benefit-driven body copy, trust-building elements, and a clear call-to-action that all flow naturally together. A light SEO touch is welcome so long as it doesn’t dilute the sales focus.\n\nDeliverables\n• One finished landing-page copy draft in Google Doc or Word format \n• Up to two revision rounds to nail tone, structure, and conversion angle\n\nIf you’re experienced in marketing copy and love turning browsers into buyers, I’m eager to read your proposal and past samples.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-11-28T23:47:55+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "landing"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "landing",
-   "score": 1,
-   "summary_ru": "Клиент ищет копирайтера для переработки текста главной посадочной страницы: заголовок, подзаголовок, продающий текст и призыв к действию, плюс немного SEO. Нужен готовый документ и до двух раундов правок. Это маркетинговое написание текстов, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужны ли вам только тексты для существующей страницы или также её вёрстка и сборка?",
-    "Есть ли у вас уже готовый бриф и примеры текстов, которые нравятся?"
-   ]
-  },
-  "found_at": "2026-11-29T00:19:41+00:00"
- },
- {
-  "id": "freelancer:40840692",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/blog-writing/Beginner-How-Blog-Articles-40840692",
-  "title": "Beginner How-To Blog Articles",
-  "description": "Every article on my blog is designed to guide absolute beginners through a new skill, tool, or workflow—no prior knowledge assumed. Your job is to transform each assigned topic into a clear, friendly how-to that walks readers step by step so they can try the process on their own as soon as they finish reading. \n\nI’ll provide the subject, a rough outline, and any reference links; you flesh it out into an engaging post that hits roughly 1,000–1,200 words, backed by simple explanations, examples, and practical tips. Tone should stay encouraging and jargon-free, yet still precise enough that a reader genuinely learns something they can immediately apply. \n\nCore acceptance criteria \n• 100 % original writing (Copyscape-clean) \n• Logical, sequential instructions that a novice can follow without guessing \n• Clear sub-headings, numbered or bulleted steps where needed, and a short takeaway section that reiterates what to do next \n• Natural integration of provided keywords for SEO without sounding forced \n\nTurnaround is one article to start; if the fit is right, this can roll into a steady stream of topics each month.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-11-28T23:42:23+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "api_integration",
-   "score": 1,
-   "summary_ru": "Заказчик ищет копирайтера для серии статей в блог: пошаговые инструкции для новичков объёмом 1000–1200 слов с SEO-ключевыми словами. Это написание текстов, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли в рамках этой работы какая-либо техническая часть, например интеграция с CMS или настройка блога?",
-    "Какой объём работ планируется в месяц, если сотрудничество продолжится?"
    ]
   },
   "found_at": "2026-11-29T00:19:41+00:00"
