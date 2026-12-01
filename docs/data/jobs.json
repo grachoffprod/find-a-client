@@ -1,5 +1,279 @@
 [
  {
+  "id": "freelancer:40845687",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/api-integration/Automate-Rent-Collection-Workflow",
+  "title": "Automate Rent Collection Workflow",
+  "description": "I need help turning a very manual rent-collection process into a streamlined, self-running system. At the moment every reminder, payment confirmation, and monthly report lives in a patchwork of spreadsheets and email threads. My goal is to have tenant reminders go out automatically, payments post back to a central ledger in real time, and month-end summaries generate themselves—no copy-and-paste, no double entry.\n\nScope\n• Design and build an automated workflow that sends rent reminders, logs incoming payments, and produces clear, exportable reports. \n• Integrate the solution with my current stack (Google Sheets, Gmail, and other basic cloud tools). If you feel Stripe, QuickBooks, or a lightweight database would simplify things, outline how you would weave them in. \n• Layer in sensible AI where it adds value—for example, smart email replies or anomaly detection on late payments—without over-engineering.\n\nDeliverables\n1. A working automation (scripts, bots, or no-code flows) that can be triggered on a schedule and on payment events. \n2. A single source of truth for payment data, with dashboards or pivot views I can share with stakeholders. \n3. Documentation and a brief hand-off video so future updates don’t require starting from scratch.\n\nAcceptance Criteria\n• Reminders reach every tenant three days before due date and again on the day itself. \n• Payment status in the master sheet updates within five minutes of confirmation. \n• Monthly report matches the ledger totals with zero manual edits.\n\nThis is a remote, long-term role and I’m happy to keep you on for continuous improvements once the first milestone is live. If you’ve automated similar property-management tasks, tell me how you approached them and which tools you used.",
+  "budget": 25.0,
+  "budget_min": 15.0,
+  "currency": "USD",
+  "posted_at": "2026-12-01T23:52:12+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "automation",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "automation",
+   "score": 3,
+   "summary_ru": "Заказчику нужна автоматизация сбора арендной платы: автоматические напоминания жильцам за 3 дня и в день платежа, запись платежей в единый реестр в Google Sheets в режиме почти реального времени и автоматические ежемесячные отчеты без ручного ввода. Бюджет 25 USD явно не соответствует объему работ.",
+   "reply": "You want rent reminders to go out automatically three days before and on the due date, payments to post to one ledger within minutes, and month-end reports that need no manual edits. I would build this on Google Sheets as the single source of truth, with Apps Script sending scheduled Gmail reminders and a trigger that updates payment status when a confirmation arrives. Reports would be formula-driven pivot views, so totals always match the ledger. A first working version covering reminders and the ledger could be ready in about a week, with reports and documentation after that. Two questions: how do payment confirmations reach you right now (email notifications from a specific sender, or a bank export)? And roughly how many tenants are we talking about? You can see live demos of my work here: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужно, чтобы напоминания о аренде автоматически уходили за 3 дня до срока и в день платежа, оплаты попадали в единый реестр в течение нескольких минут, а ежемесячные отчеты формировались без ручных правок. Я бы построил это на Google Sheets как единственном источнике данных: Apps Script отправлял бы напоминания через Gmail по расписанию, а триггер обновлял бы статус оплаты при поступлении подтверждения. Отчеты были бы сводными таблицами на формулах, поэтому итоги всегда совпадали бы с реестром. Первая рабочая версия с напоминаниями и реестром может быть готова примерно за неделю, отчеты и документация - после этого. Два вопроса: как сейчас к вам приходят подтверждения оплат (уведомления на почту с конкретного адреса или банковская выписка)? И примерно сколько жильцов нужно охватить? Живые демо моих работ здесь: https://grachoffprod.github.io/portfolio/\n\nЯков",
+   "questions": [
+    "Как сейчас приходят подтверждения оплат: уведомления на почту с конкретного адреса, банковская выписка или что-то другое?",
+    "Сколько жильцов нужно охватить и есть ли у вас уже таблица с данными о договорах и датах платежей?"
+   ]
+  },
+  "found_at": "2026-12-01T23:52:59+00:00"
+ },
+ {
+  "id": "freelancer:40845741",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/google-sheets/Entri-Data-Kontak-Dari-PDF",
+  "title": "Entri Data Kontak Dari PDF",
+  "description": "Saya membutuhkan bantuan untuk menyalin dan merapikan data pelanggan yang saat ini tersimpan dalam dokumen PDF dan gambar hasil scan. Tugas utama Anda:\n\n• Menyalin setiap nama, alamat, nomor telepon, dan alamat email secara akurat ke template Excel atau Google Sheets yang sudah saya sediakan. \n• Memastikan konsistensi format—huruf kapital, penulisan nomor telepon, serta e-mail harus seragam. \n• Menandai catatan yang tidak terbaca atau meragukan agar mudah saya periksa ulang. \n\nSaya akan mengirim folder berisi semua file PDF/gambar beserta panduan kolom. Kerahasiaan data pelanggan wajib dijaga; file hanya digunakan untuk keperluan entri ini. \n\nHasil yang saya harapkan: \n1. Spreadsheet lengkap dengan seluruh kontak terinput rapi dan validasi dasar selesai. \n2. Laporan singkat berisi jumlah baris yang diproses dan catatan masalah (jika ada). \n\nKeahlian yang membantu: ketelitian tinggi, pengalaman dengan Excel atau Google Sheets, serta kemampuan menggunakan alat OCR sederhana untuk mempercepat proses. Saya terbuka berdiskusi mengenai waktu pengerjaan terbaik Anda.",
+  "budget": 25.0,
+  "budget_min": 15.0,
+  "currency": "USD",
+  "posted_at": "2026-12-01T23:50:21+00:00",
+  "lang": "id",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "automation",
+   "score": 2,
+   "summary_ru": "Заказчик ищет исполнителя для ручного переноса контактов (имена, адреса, телефоны, email) из PDF и отсканированных изображений в Excel или Google Sheets с приведением данных к единому формату. Это разовая задача по data entry, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Сколько примерно файлов и строк контактов нужно перенести?",
+    "Нужен ли вам только перенос вручную или также скрипт/OCR-пайплайн, который автоматизирует извлечение данных из сканов?"
+   ]
+  },
+  "found_at": "2026-12-01T23:52:59+00:00"
+ },
+ {
+  "id": "freelancer:40845726",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/cold-calling/English-Cold-Caller-Distressed-Homes",
+  "title": "English Cold Caller – Distressed Homes",
+  "description": "I need a confident cold-caller with clear, fluent English to speak directly with homeowners who are behind on their mortgage. Your sole objective on every call is to guide these owners—especially those with vacant or otherwise distressed properties—toward selling their home to us.\n\nYou’ll be working from my contact list, following a simple framework that keeps the conversation focused on their situation, property condition, and timeline to sell. Because many of these owners are in a sensitive spot, a warm yet professional tone is crucial; pauses, fillers, or heavy accents that might confuse the listener won’t work for this campaign.\n\nCore expectations \n• Place outbound calls during U.S. business hours (dialer provided). \n• Qualify the homeowner’s willingness and urgency to sell. \n• Record basic property details and motivations in the CRM immediately after each call. \n• Secure permission for a follow-up appointment with my acquisitions team whenever the seller shows interest.\n\nWhen you reply, let me know your daily calling capacity and a brief voice sample or recording link so I can confirm diction and clarity. I’m ready to start as soon as I find the right voice for these homeowners.",
+  "budget": 8.0,
+  "budget_min": 2.0,
+  "currency": "USD",
+  "posted_at": "2026-12-01T23:33:41+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "crm",
+   "booking"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "crm",
+   "score": 1,
+   "summary_ru": "Заказчик ищет оператора холодных звонков на английском языке, чтобы обзванивать владельцев домов с просроченной ипотекой и убеждать их продать недвижимость. Это работа по телемаркетингу, а не разработка, и в ней нужны голос и дикция, а не программирование.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": []
+  },
+  "found_at": "2026-12-01T23:52:59+00:00"
+ },
+ {
+  "id": "freelancer:40845719",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/woocommerce/Hidden-NMI-Auto-Subscription-Integration",
+  "title": "Hidden NMI Auto-Subscription Integration",
+  "description": "I need my WordPress store to hand off each completed sale to NMI so that a subscription profile is created behind the scenes. Shoppers should never see a “subscribe” option before or during checkout; the whole process must remain invisible until the order is successfully paid.\n\nHere’s how I picture the flow:\n\n1. Customer buys any product as usual.\n2. Once payment clears, your code or plugin fires a call to NMI and opens a recurring billing profile automatically.\n3. The rebill schedule is custom—​I’ll log in and trigger charges when I’m ready, so the system can’t be locked to fixed monthly or yearly intervals.\n4. Nothing about the subscription appears on product pages, carts, or checkout; only I can view and manage it from the admin side.\n\nYou’re welcome to use an existing NMI/WordPress gateway, a custom WooCommerce extension, or straight API work—​whatever achieves a seamless, invisible setup with clear documentation. I’ll consider the job complete when:\n\n• A test transaction on my staging site creates the hidden subscription exactly as described. \n• I can manually run a rebill from the NMI dashboard and see the charge tied to the original customer. \n• The solution is migrated to production and you’ve handed me concise setup notes for future reference.\n\nIf you’ve tackled NMI recurring billing on WordPress before, that’s a plus. Let me know your approach and timeframe, and we’ll get started.",
+  "budget": 45.0,
+  "budget_min": 40.0,
+  "currency": "USD",
+  "posted_at": "2026-12-01T23:24:27+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop",
+   "api_integration",
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "api_integration",
+   "score": 1,
+   "summary_ru": "Клиент хочет, чтобы при каждой оплате в WordPress-магазине скрыто создавалась рекуррентная подписка в NMI с произвольным графиком списаний, которые запускает сам владелец, а покупатель ничего не видит и не соглашается. Это скрытые регулярные списания без согласия покупателя, что нарушает правила платёжных систем и законы о защите прав потребителей.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Покупатель будет явно видеть и принимать условия регулярных списаний до оплаты?"
+   ]
+  },
+  "found_at": "2026-12-01T23:52:59+00:00"
+ },
+ {
+  "id": "freelancer:40845715",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/ai-app-development/Multimedia-Editing-SaaS-Platform",
+  "title": "AI Multimedia Editing SaaS Platform",
+  "description": "I am looking for an experienced full-stack developer to build a complete, professional, and fully automated AI-powered audio, video, and image editing SaaS website from scratch.\n\nCustomers must be able to upload, edit, enhance, restore, generate, and download multimedia files directly through the website without installing external software.\n\nRequired features:\n\n- Professional online audio and video editors.\n- AI audio mastering, equalization, noise reduction, and vocal separation.\n- AI video enhancement to HD, Full HD, and 4K.\n- Restoration of vintage videos, VHS recordings, and old audio recordings.\n- AI video and image generation, colorization, and photo restoration.\n- Before-and-after quality comparison.\n- Free demonstration limited to 30 seconds, without professional-quality downloads.\n- Secure customer accounts and automatic monthly subscriptions.\n- Complete administration dashboard.\n- English and Spanish language support.\n- Modern, responsive, professional website design.\n\nMonthly membership plans:\n\n- Basic: $5.99/month.\n- Professional: $19.99/month.\n- Premium: $29.99/month.\n\nAll recurring customer payments must be deposited directly into my PayPal Business account.\n\nLow-cost AI integration:\n\nThe freelancer must research, select, and integrate the best affordable professional AI technologies, prioritizing commercially permitted open-source models and low-cost APIs.\n\nTotal monthly AI expenses, including licenses, API usage, and GPU processing, must not exceed $100. Automatic spending controls and processing limits are mandatory.\n\nHosting, domain, database, and cloud storage expenses must be quoted separately. Initial storage target: 1 TB, with support for files up to 2 GB, subject to provider limitations.\n\nComplete turnkey delivery:\n\nThe freelancer must handle everything, including website design, development, AI integrations, professional editors, PayPal integration, hosting configuration, security, testing, and final deployment.\n\nI must receive full ownership of the custom source code, administrator access, technical documentation, and all associated accounts.\n\nFixed project budget: USD 300.\n\nThe full payment will be released in a single transaction through Freelancer's escrow system only after the agreed project is completely finished, tested, approved, deployed, and fully operational.\n\nNo advance payment releases, partial payment releases, or mandatory monthly payments to the freelancer.\n\nA 90-day technical warranty is requested.\n\nPlease provide your proposed technologies, estimated monthly operating costs, realistic AI processing capacity, delivery time, previous experience, and any technical limitations.\n\nOnly apply if you can deliver a functional turnkey solution within the stated budget. Any limitations or proposed alternatives must be disclosed and approved before starting development.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-12-01T23:17:59+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration",
+   "saas"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "saas",
+   "score": 3,
+   "summary_ru": "Клиент хочет создать с нуля веб-SaaS для обработки аудио, видео и изображений с помощью ИИ: редакторы, восстановление и генерация, подписки через PayPal, админ-панель и поддержка английского и испанского языков. Бюджет в описании указан как $300, в заголовке как $750, а объём работ очень большой для такого бюджета.",
+   "reply": "You want a browser-based SaaS where users upload audio, video and images, run AI enhancement, restoration and generation, and manage PayPal monthly plans, with an admin panel and EN/ES support. That is a large scope, so I would split it into phases. Phase one: the core upload, process and download pipeline with one audio and one video editor, PayPal subscriptions and the 30-second free demo. Phase two: the AI tools, before-and-after comparison, admin dashboard and localization. I would build on a modern stack with a job queue for GPU tasks, S3-compatible storage, and open-source or pay-per-use models with hard spending caps. Phase one would take about 3-4 weeks, and the full scope depends on the phases. Could you confirm whether the budget is $300 or $750? Should the AI models run self-hosted, or are pay-per-use APIs acceptable?\n\nFull portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен веб-SaaS, где пользователи загружают аудио, видео и изображения, запускают ИИ-улучшение, восстановление и генерацию, а также управляют ежемесячными подписками через PayPal. Нужны админ-панель и поддержка английского и испанского языков. Объём большой, поэтому я бы разбил проект на этапы. Первый этап: основной конвейер загрузки, обработки и скачивания с одним аудио- и одним видеоредактором, подписки PayPal и бесплатная демо-версия на 30 секунд. Второй этап: ИИ-инструменты, сравнение «до и после», админ-панель и локализация. Я бы строил решение на современном стеке с очередью задач для GPU, S3-совместимым хранилищем и открытыми или платными по использованию моделями с жёсткими лимитами расходов. Первый этап займёт около 3–4 недель, полный объём зависит от этапов. Подскажите, пожалуйста, бюджет $300 или $750? Модели ИИ должны работать на вашем сервере или подойдут API с оплатой по использованию?\n\nПолное портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Бюджет в описании указан как $300, а в заголовке как $750. Какая сумма актуальна?",
+    "Модели ИИ должны работать на вашем сервере (self-hosted) или подойдут API с оплатой по использованию в пределах $100 в месяц?",
+    "Можно ли разбить проект на этапы и начать с первого, где базовый редактор, подписки PayPal и демо-версия?"
+   ]
+  },
+  "found_at": "2026-12-01T23:52:59+00:00"
+ },
+ {
+  "id": "freelancer:40845705",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/research/Everyday-Impact-Article",
+  "title": "AI’s Everyday Impact Article",
+  "description": "I need a well-researched, clearly written article that explains how artificial intelligence shapes our daily work life. The piece is meant for the general public, so the language must stay simple and engaging while still being accurate.\n\nScope\n• Length around 1,000–1,200 words \n• Focus exclusively on “Work and jobs” ­— hiring, day-to-day tasks, productivity tools, new roles created, and the skills people now need \n• Include at least three concrete, real-world examples (e.g., chatbots in customer service, AI-driven scheduling, predictive maintenance on factory floors) \n• Cite reputable sources and link to them inline\n\nStyle\n• Conversational tone that keeps jargon to a minimum \n• Smooth flow with clear headings and sub-headings \n• No hype: explain benefits, acknowledge challenges, but stay informative rather than promotional\n\nDeliverables\n1. Final article in editable Google Doc or Word format \n2. A short, 2–3 sentence meta description summarizing the piece \n3. Reference list with working URLs\n\nTimeline\nI’m aiming to review a solid first draft within five days of project start and finalize the article within a week.\n\nIf you have writing samples on technology or future-of-work topics, please share them when you bid.",
+  "budget": 25.0,
+  "budget_min": 15.0,
+  "currency": "USD",
+  "posted_at": "2026-12-01T23:09:51+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "tg_bot"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "tg_bot",
+   "score": 1,
+   "summary_ru": "Заказчик ищет автора для статьи на 1000–1200 слов о том, как ИИ меняет рабочую жизнь людей: найм, повседневные задачи, инструменты продуктивности и новые профессии. Это написание текста, а не разработка, поэтому проект не подходит под услуги.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": []
+  },
+  "found_at": "2026-12-01T23:52:59+00:00"
+ },
+ {
+  "id": "freelancer:40845696",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/web-development/Site-servation-services-ligne",
+  "title": "Site réservation services en ligne",
+  "description": "Je souhaite mettre en place un site web qui me permette de vendre mes services directement en ligne. \nChaque prestation aura sa propre page détaillée : description claire, tarif affiché, visuels éventuels et un bouton d’achat bien visible. \n\nFonctionnalités attendues \n• Intégration d’un module de paiement sécurisé (par carte bancaire ; Stripe ou équivalent) afin que le client règle le service au moment de la commande. \n• Gestion simple des contenus : je dois pouvoir ajouter, modifier ou retirer un service sans passer par un développeur (WordPress + WooCommerce, Webflow E-commerce ou toute solution open-source fiable). \n• Tableau de bord pour suivre les commandes, télécharger les factures et mettre à jour les statuts. \n• Site responsive optimisé pour mobile, desktop et tablette. \n• Mise en conformité de base (mentions légales, politique de confidentialité, cookies). \n\nLivrables \n1. Site fonctionnel mis en ligne sur mon hébergement. \n2. Configuration complète du moyen de paiement et test d’une transaction réelle. \n3. Guide rapide ou courte session de prise en main pour que je gère moi-même les services par la suite. \n\nJe fournis textes, tarifs et images. Votre rôle : architecture du site, design harmonieux, développement et mise en production. \nMerci de préciser votre approche technique et un délai estimé.",
+  "budget": 25.0,
+  "budget_min": 15.0,
+  "currency": "USD",
+  "posted_at": "2026-12-01T23:04:00+00:00",
+  "lang": "fr",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "shop",
+   "api_integration",
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "shop",
+   "score": 3,
+   "summary_ru": "Клиент хочет сайт для продажи своих услуг онлайн: отдельная страница на каждую услугу с ценой и кнопкой покупки, простое управление контентом без разработчика, панель заказов с фактурами и адаптивный дизайн. Бюджет 25 USD явно не соответствует объёму задачи.",
+   "reply": "You want a site where each service has its own detailed page with a price and a clear buy button, and where you can add or change services yourself, track orders and download invoices. I would build this on WordPress with WooCommerce: a catalogue you can edit from the admin panel, a responsive theme for mobile, tablet and desktop, basic legal pages (legal notice, privacy policy, cookies), and an orders dashboard with invoice download. I would finish with a short walkthrough so you can manage it alone. Rough estimate: about 4 to 5 days for the first version, depending on the number of services. How many services do you plan to launch with, and do you already have hosting with WordPress access?\n\nLive demos are in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы хотите сайт, где у каждой услуги есть своя подробная страница с ценой и понятной кнопкой покупки, и где можно самостоятельно добавлять или менять услуги, отслеживать заказы и скачивать фактуры. Я бы сделал это на WordPress с WooCommerce: каталог, который редактируется из админ-панели, адаптивная тема для мобильных, планшетов и десктопа, базовые юридические страницы (правовая информация, политика конфиденциальности, cookies) и панель заказов со скачиванием фактур. В конце провёл бы короткое обучение, чтобы вы могли управлять сайтом сами. Ориентировочная оценка: около 4–5 дней на первую версию, в зависимости от количества услуг. С какими услугами планируете запуск и есть ли у вас хостинг с доступом к WordPress?\n\nЖивые демо есть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Сколько услуг планируете выставить на сайт при запуске?",
+    "Есть ли у вас уже хостинг с доступом к WordPress или нужно подбирать его с нуля?",
+    "Входит ли в бюджет 25 USD весь описанный функционал или вы готовы обсудить этапы и стоимость?"
+   ]
+  },
+  "found_at": "2026-12-01T23:52:59+00:00"
+ },
+ {
+  "id": "freelancer:40845692",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/keyword-research/Global-Website-Visibility-Campaign",
+  "title": "Global Website Visibility Campaign",
+  "description": "I have just launched a new website and need it to surface prominently in search results across the United States, Canada, the United Kingdom, and the rest of Europe. The single success metric is simple: visitors from those regions must feel compelled to reach out through our quote or booking form.\n\nWhat I’m looking for\n• Strategic keyword research tailored to each target country, including search-volume analysis and intent mapping. \n• On-page optimisation of core pages—titles, meta descriptions, headings, image alt text, internal linking, and site speed tweaks—so every element supports the contact-us goal. \n• Off-page authority building: quality backlinks, guest posts, and relevant directory or citation placements that make sense for US, Canadian, UK, and European audiences. \n• Clear analytics setup (Google Analytics 4, Search Console) plus monthly performance reports that track ranking gains, organic traffic, and completed contact/booking actions. \n• Practical recommendations on any quick-win technical fixes that could hinder visibility (e.g., mobile usability, Core Web Vitals).\n\nTarget audience\nThe site must resonate with individuals, SMEs, and large enterprises alike, so keyword sets and messaging should reflect both B2C and B2B intent without diluting focus.\n\nTimeline & collaboration\nI’m ready to start immediately and will be responsive with access to the CMS, existing content, and brand guidelines. Ideally, the initial optimisation phase is completed within four weeks, followed by ongoing refinement and link-building for the first quarter.\n\nDeliverables will be reviewed against agreed keyword benchmarks and conversion metrics. If you have a proven track record of elevating new domains in multiple Western markets, I’d like to hear how you’d tackle this campaign.",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "EUR",
+  "posted_at": "2026-12-01T23:02:04+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "booking"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "booking",
+   "score": 2,
+   "summary_ru": "Заказчик хочет вывести новый сайт в топ поисковой выдачи в США, Канаде, Великобритании и Европе: исследование ключевых слов, оптимизация страниц, линкбилдинг, настройка GA4 и Search Console и ежемесячные отчёты. Основная задача — маркетинговая SEO-кампания, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Есть ли у вас задачи по доработке самого сайта, например, создание формы заявки или интеграция с CRM, или нужна только SEO-кампания?",
+    "Какой CMS используется на сайте и есть ли к нему доступ для технических правок?"
+   ]
+  },
+  "found_at": "2026-12-01T23:52:59+00:00"
+ },
+ {
+  "id": "telegram:FreelancehuntProjects/911081",
+  "source": "telegram",
+  "url": "https://t.me/FreelancehuntProjects/911081",
+  "title": "Требуется специалист BAS для диагностики и доработки существующего скрипта",
+  "description": "Требуется специалист BAS для диагностики и доработки существующего скрипта\n🛠\n#python\nИщу опытного разработчика Browser Automation Studio (BAS).\nНа удалённом сервере уже установлен BAS и находится готовый рабочий проект автоматизации регистрации и работы с электронной почтой.\nСкрипт сталкивается с ошибками при регистрации.\nНеобходимо разобраться в причинах нестабильной работы и…",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "2026-12-01T23:25:53+00:00",
+  "lang": "ru",
+  "project_type": null,
+  "direct": true,
+  "topics": [
+   "automation",
+   "fixes"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "fixes",
+   "score": 5,
+   "summary_ru": "Нужно диагностировать и доработать готовый проект автоматизации регистрации и работы с почтой в Browser Automation Studio на удалённом сервере, так как регистрация работает нестабильно и выдаёт ошибки. Бюджет не указан, описание обрезано.",
+   "reply": "Здравствуйте! Нужно найти причины нестабильной регистрации в готовом проекте BAS на удалённом сервере и довести его до рабочего состояния. Обычно начинаю с логов и сценария: смотрю, на каком шаге падает регистрация (поля формы, капча, таймауты, блокировки по IP или почте), затем исправляю проблемные блоки и проверяю проект на нескольких прогонах. Ориентировочно диагностика займёт 1–2 дня, доработка и проверка ещё 2–4 дня, точнее скажу после просмотра проекта. Оплату можно через USDT (TRC20 / TON) или другой удобный способ.\n\nКакие именно ошибки выдаёт скрипт и есть ли доступ к логам и самому проекту? Какие сервисы регистрации задействованы?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Здравствуйте! Нужно найти причины нестабильной регистрации в готовом проекте BAS на удалённом сервере и довести его до рабочего состояния. Обычно начинаю с логов и сценария: смотрю, на каком шаге падает регистрация (поля формы, капча, таймауты, блокировки по IP или почте), затем исправляю проблемные блоки и проверяю проект на нескольких прогонах. Ориентировочно диагностика займёт 1–2 дня, доработка и проверка ещё 2–4 дня, точнее скажу после просмотра проекта. Оплату можно через USDT (TRC20 / TON) или другой удобный способ.\n\nКакие именно ошибки выдаёт скрипт и есть ли доступ к логам и самому проекту? Какие сервисы регистрации задействованы?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какие именно ошибки выдаёт скрипт на этапе регистрации и есть ли логи?",
+    "Есть ли доступ к проекту и серверу с BAS, и какие сервисы регистрации и почты используются?",
+    "Что входит в «работу с электронной почтой» и какой бюджет и сроки вы рассматриваете?"
+   ]
+  },
+  "found_at": "2026-12-01T23:52:59+00:00"
+ },
+ {
   "id": "freelancer:40845683",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/cold-calling/Cold-Caller-Appointment-Setter-40845683",
@@ -14935,274 +15209,5 @@
    ]
   },
   "found_at": "2026-11-30T05:23:55+00:00"
- },
- {
-  "id": "freelancer:40842413",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/graphic-design/Trust-Building-Service-Website",
-  "title": "Trust Building Service Website",
-  "description": "I need a clean, responsive small-business site that clearly explains what my company does and builds credibility with new visitors. The structure is straightforward:\n\n• Home – concise value statement and visual hook \n• About Us – story, values, team highlights to create trust \n• Services – clear descriptions, benefits, and calls-to-action \n• Contact – a form that lets visitors book an appointment or consultation (name, email, phone, preferred date/time, message)\n\nPlease develop it on a platform that is easy for me to update later—WordPress, Webflow, or similar are all fine as long as I can edit text, swap images, and add blog posts without touching code. Fast loading, mobile-first layout, and basic on-page SEO (titles, meta descriptions, alt tags) are essential so people can actually find us.\n\nDesign tone: professional yet friendly, matching our brand colors (I will supply the palette and logo). Stock imagery is acceptable if it feels authentic; otherwise advise on affordable custom photos.\n\nDeliverables:\n• Fully functional four-page website deployed on my hosting \n• Appointment-booking contact form tested and sending to my email \n• One brief hand-off guide (PDF or video) showing me how to update content\n\nThe project is complete once the site is live, the form works flawlessly, and I can log in to make edits on my own.",
-  "budget": 37500.0,
-  "budget_min": 12500.0,
-  "currency": "INR",
-  "posted_at": "2026-11-30T04:48:11+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "booking",
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "booking",
-   "score": 6,
-   "summary_ru": "Клиенту нужен сайт-визитка из четырёх страниц для малого бизнеса с адаптивной вёрсткой, SEO-основами и формой записи на консультацию, которая отправляет заявки на почту. Сайт должен быть удобен для самостоятельного редактирования на WordPress или Webflow.",
-   "reply": "You need a four-page small-business site that explains your services and gives new visitors reasons to trust you, with an appointment form that sends requests straight to your inbox. I would build it on WordPress or Webflow so you can edit text, swap images and publish blog posts without touching code. Every page would be mobile-first and fast, with proper titles, meta descriptions and alt text. I would test the booking form end to end before handover and record a short guide showing you how to make updates. Using a modern stack and AI-assisted development, I expect the full build, including deployment to your hosting, to take about 5–7 days once I have your palette and logo. Which platform do you prefer, and do you already have hosting that supports it?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен четырёхстраничный сайт для малого бизнеса, который объясняет, что вы предлагаете, и даёт новым посетителям повод вам доверять, а также форма записи, которая отправляет заявки прямо на вашу почту. Я бы сделал его на WordPress или Webflow, чтобы вы могли редактировать тексты, менять изображения и публиковать статьи в блоге без работы с кодом. Каждая страница будет адаптивной и быстрой, с корректными заголовками, мета-описаниями и alt-текстами. Перед сдачей я протестирую форму записи от начала до конца и запишу короткое руководство, которое покажет, как обновлять контент. Используя современный стек и разработку с помощью ИИ-ассистентов, я ожидаю, что полная сборка, включая размещение на вашем хостинге, займёт около 5–7 дней после получения палитры и логотипа. Какую платформу вы предпочитаете и есть ли у вас хостинг, который её поддерживает?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какую платформу вы предпочитаете: WordPress или Webflow, и есть ли у вас хостинг, который её поддерживает?",
-    "Уже есть ли у вас логотип и фирменная палитра, и нужны ли вам фотографии или подойдут стоковые изображения?"
-   ]
-  },
-  "found_at": "2026-11-30T05:23:55+00:00"
- },
- {
-  "id": "freelancer:40842421",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/claude-code/Claude-Code-GitHub-tutor-for",
-  "title": "Claude Code + GitHub tutor for a beginner: 60-min Zoom session, evenings after 9 PM CT (Hindi OK)",
-  "description": "TITLE:\nClaude Code + GitHub tutor for a beginner: 60-min Zoom session, evenings after 9 PM CT (Hindi OK)\n\nDESCRIPTION:\nI'm a healthcare professional and small business owner with no coding background. I want to build a simple app for my clinic: upload a patient treatment plan PDF, then show a plain-language explanation (English and Spanish), the cost, and a patient financing link. I'll hire a developer later, but first I want to learn to build a rough prototype myself using Claude Code.\n\nI'm looking for a patient, hands-on tutor for one 60-minute Zoom session. If it goes well, I'll book more sessions.\n\nIn the session, I want to:\n1. Install and set up Claude Code on my Mac, step by step, with me doing the typing.\n2. Learn GitHub basics: create a repo, save versions, undo mistakes, and share code with a developer later.\n3. Learn how to give Claude Code good instructions (CLAUDE.md, planning first, small steps) instead of just chatting.\n4. Build a tiny working demo together: upload a sample PDF and get a simple summary page.\n5. Learn how to run and preview it, and share a simple demo link.\n6. Get a short roadmap: what I can build myself vs. what needs a professional developer (security, patient privacy, connecting to clinic software).\n\nRequirements:\n- Hands-on experience with Claude Code and GitHub. Please share an example project.\n- English or Hindi is fine. Must be patient with beginners.\n- Available after 9:00 PM US Central Time (8:30 AM IST or later).\n\nDeliverables:\n- A 60-minute live Zoom session, screen-shared, with me hands-on.\n- The session recording sent to me afterward.\n- A short written summary: commands we used, next steps and resources.\n\nBudget: $40 maximum for the 60-minute session.\n\nPlease answer in your proposal:\n1. Describe a project you built with Claude Code.\n2. How would you structure 60 minutes for a total beginner?\n3. Your availability this week after 9 PM CT?\n\nSample data only; no real patient information will be shared.",
-  "budget": 250.0,
-  "budget_min": 30.0,
-  "currency": "USD",
-  "posted_at": "2026-11-30T04:41:14+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "mvp"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "mvp",
-   "score": 1,
-   "summary_ru": "Клиент без опыта в программировании ищет наставника на одну 60-минутную сессию в Zoom, чтобы научиться работать с Claude Code и GitHub и собрать простой прототип для клиники. Это обучение, а не разработка проекта, и бюджет составляет $40.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": []
-  },
-  "found_at": "2026-11-30T05:23:55+00:00"
- },
- {
-  "id": "freelancer:40842418",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/woocommerce/Custom-Commerce-Website-Build-40842418",
-  "title": "Custom E-Commerce Website Build",
-  "description": "I’m launching an online store for physical goods that will be shipped to customers, and I need the full website built from the ground up. The shop has to feel modern, load quickly on mobile, and guide visitors smoothly from browsing to checkout.\n\nCore shopper experience \n• Robust search and layered filtering so visitors can zero-in on items fast. \n• Secure account creation with dashboards where buyers can view, track, and manage their orders. \n• Verified product-review capability to build trust and drive repeat sales. \n• Delivery and local pickup options shown clearly at checkout, with real-time shipping rates where possible.\n\nCheckout & payments \nPlease integrate credit/debit card processing (Stripe or similar), PayPal or equivalent wallets, and a cash-on-delivery / pay-at-pickup option. Each method must settle correctly in the order management panel and trigger confirmation emails.\n\nBack-office essentials \nAn admin area that lets me add or edit products, manage inventory, create coupons, and export order data is mandatory. Automatic tax calculations and basic analytics would be a bonus.\n\nTech stack \nI’m flexible—WooCommerce, Shopify, or a custom Laravel / React build all work as long as the result meets the above needs and is easy for a non-developer to maintain. Suggest the best fit and any premium plugins or themes you recommend (licensing costs are fine; just flag them upfront).\n\nLaunch & hand-off \nBefore we go live, I’ll need end-to-end testing, speed optimisation, and a quick hand-over session or screen-share so I’m comfortable running daily operations.\n\nIf you’ve proven e-commerce work in your portfolio and can hit these marks, let’s talk about timelines and milestones.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "CAD",
-  "posted_at": "2026-11-30T04:38:25+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "shop",
-   "score": 4,
-   "summary_ru": "Нужно с нуля создать интернет-магазин физических товаров с поиском и фильтрами, аккаунтами покупателей с отслеживанием заказов, проверенными отзывами, доставкой и самовывозом при оформлении и админкой для товаров, остатков, купонов и выгрузки заказов. Бюджет 750 CAD явно не покрывает полный объём.",
-   "reply": "You're launching a store for physical goods that needs fast filtering, buyer accounts with order tracking, verified reviews, delivery and pickup options at checkout, and an admin area for products, inventory, coupons and order exports. I'd build it on a modern React and Node stack, or Laravel if you'd rather stay closer to a WooCommerce-style setup, and use AI-assisted development to keep the timeline short. A realistic plan is to start with the catalog, search, filters and admin panel, then add accounts and checkout, and finish with testing, speed optimisation and a hand-over call. The 750 CAD budget covers only part of this scope, so we should agree on which features are must-haves for launch and split the rest into later milestones. Which features are essential for day one, and do you already have a hosting or platform preference? You can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вы запускаете магазин физических товаров, которому нужны быстрые фильтры, аккаунты покупателей с отслеживанием заказов, проверенные отзывы, варианты доставки и самовывоза при оформлении и админка для товаров, остатков, купонов и выгрузки заказов. Я бы сделал это на современном стеке React и Node либо на Laravel, если хотите ближе к WooCommerce, и использовал ИИ-ассистенты в разработке, чтобы сократить сроки. Разумный план: сначала каталог, поиск, фильтры и админка, затем аккаунты и оформление заказа, а в конце тестирование, оптимизация скорости и созвон для передачи проекта. Бюджет 750 CAD покрывает только часть этого объёма, поэтому стоит согласовать, какие функции нужны к запуску, а остальное вынести в следующие этапы. Какие функции обязательны на старте и есть ли у вас предпочтение по хостингу или платформе? Живые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какие функции обязательны к запуску, а какие можно сделать на следующих этапах?",
-    "Есть ли у вас предпочтение по платформе (WooCommerce, Shopify или собственная разработка) и хостингу?"
-   ]
-  },
-  "found_at": "2026-11-30T05:23:55+00:00"
- },
- {
-  "id": "freelancer:40842408",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/artificial-intelligence/SENIOR-MACHINE-LEARNING-ENGINEER-40842408",
-  "title": "SENIOR MACHINE LEARNING ENGINEER",
-  "description": "JOB DESCRIPTION: SENIOR MACHINE LEARNING ENGINEER (DOCUMENT INTELLIGENCE & AGENTIC WORKFLOWS)\nJob type: Full-time\nLocation: Remote\n\nOverview\nWe are a fast-growing scale-up providing enterprise operational intelligence software. Our flagship product combines multi-agent AI architectures with human-in-the-loop workflows to automate complex enterprise bottlenecks, including unstructured document extraction, contract compliance audits, RFP response generation, and multi-step cross-system reconciliation.\n\nWe are seeking a seasoned Senior Machine Learning / AI Engineer to spearhead the design, evaluation, and production deployment of autonomous AI agents and intelligent document pipelines integrated into enterprise cloud backends.\n\nResponsibilities\nArchitect, build, and deploy end-to-end Machine Learning pipelines specialized in multi-format document understanding, optical character recognition (OCR), layout analysis, and contextual text extraction.\n\nDesign and implement state-of-the-art document processing architectures combining Transformer-based models, multimodal representations, and modern vision-language models (VLMs) for unstructured and semi-structured documents (e.g., invoices, contracts, identity documents, complex enterprise forms).\n\nBuild production-ready Agentic AI workflows and Human-in-the-Loop decision systems to automate business operations, document verification, and cross-system data synchronization.\n\nImplement robust information extraction pipelines leveraging Large Language Models (LLMs), fine-tuned open-source models, advanced Retrieval-Augmented Generation (RAG), and vector databases.\n\nDevelop structured schema generation and validation layers (e.g., Pydantic, Instructor, Outlines) to guarantee deterministic, validated JSON/typed outputs from probabilistic ML/LLM models.\n\nSet up evaluation frameworks, confidence scoring mechanisms, and observability metrics (e.g., precision, recall, OCR character error rates, hallucination detection) for continuous model monitoring in production.\n\nPackage, optimize, and deploy ML models and inference endpoints on cloud infrastructure (AWS/GCP) using containerization (Docker, Kubernetes) ensuring low latency, high throughput, and cost-efficient GPU/CPU utilization.\n\nCollaborate closely with software engineering, product, and operations teams to translate complex business workflows into scalable ML systems.\n\nRequirements\n5+ years of production experience as a Machine Learning Engineer, Applied AI Scientist, or Data Scientist with a focus on NLP, Computer Vision, or Document AI.\n\nDemonstrated hands-on track record building and deploying production-grade Document Processing or Document Information Extraction systems.\n\nStrong proficiency in Python and deep learning frameworks (PyTorch or TensorFlow), alongside ML engineering tools (Hugging Face Transformers, spaCy, scikit-learn).\n\nIn-depth practical knowledge of OCR and visual document understanding tools and architectures (e.g., LayoutLM, Donut, Tesseract, PaddleOCR, AWS Textract, Azure Document Intelligence).\n\nHands-on experience integrating modern LLM APIs and deploying open-source models (e.g., Llama 3, Mistral, Qwen) using frameworks such as LangChain, LlamaIndex, LiteLLM, vLLM, or Ollama.\n\nStrong expertise with Vector Databases (e.g., Qdrant, Pinecone, Weaviate, Pgvector) and advanced RAG techniques (hybrid search, semantic chunking, re-ranking, metadata filtering).\n\nProven ability to enforce strict JSON/schema outputs and implement automated validation pipelines.\n\nSolid software engineering fundamentals: REST APIs (FastAPI/Flask), asynchronous programming, Git, CI/CD, and Docker containerization.\n\nProfessional English communication skills (written and spoken), comfortable working directly in an international distributed team.\n\nNice to Have\nExperience designing multi-agent systems and stateful workflow orchestration (e.g., LangGraph, AutoGen, CrewAI, Temporal).\n\nFamiliarity with AWS ecosystem (SageMaker, Lambda, S3, ECS/EKS) or GCP AI Platform.\nExperience with model quantization, LoRA/QLoRA fine-tuning, and inference optimization (TensorRT-LLM, ONNX Runtime).\n\nPrior background working with enterprise software workflows, ERP/CRM data integrations, or compliance auditing systems.",
-  "budget": 25.0,
-  "budget_min": 15.0,
-  "currency": "USD",
-  "posted_at": "2026-11-30T04:29:35+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "crm",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "api_integration",
-   "score": 1,
-   "summary_ru": "Вакансия на полную занятость (штатный Senior ML/AI Engineer) для разработки систем обработки документов и агентных AI-воркфлоу в компании, удалённо. Это найм, а не проектная разработка, и бюджет 25 USD не соответствует такой позиции.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли разовая проектная разработка, или речь только о штатном найме?"
-   ]
-  },
-  "found_at": "2026-11-30T05:23:55+00:00"
- },
- {
-  "id": "kwork:3276335",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3276335",
-  "title": "Дизайн сайта",
-  "description": "Нужен с опытом работы веб дизайнер для доработки сайта. Есть запрос на конкретный вид учитывая конкурентов. ТЗ не сложно.",
-  "budget": 2500.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-11-30 08:10:18",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "fixes"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "fixes",
-   "score": 2,
-   "summary_ru": "Клиент ищет веб-дизайнера для доработки сайта по конкретному визуальному запросу с учётом конкурентов. Бюджет 2500 ₽, задача в первую очередь дизайнерская.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли только визуальная часть (макеты, стили), или также вёрстка и правки кода на сайте?",
-    "Какой сайт и на каком стеке он сделан, и есть ли доступ к исходникам?"
-   ]
-  },
-  "found_at": "2026-11-30T05:23:55+00:00"
- },
- {
-  "id": "kwork:3276333",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3276333",
-  "title": "Срочно наполнить готовый сайт готовым материалом",
-  "description": "всем привет. надо срочно наполнить сайт на CMS Wordpress данными текста и картинок, также имеется необходимость привести 1 блок в другой визуальный стиль. \nВсе текстовые материалы для сайта есть в готовом виде, с распределением по тематическим разделам и подразделам. \nВаша задача — грамотно организовать их размещение на страницах, используя визуальную иерархию, заголовки, подзаголовки, смысловые блоки, фотографии и другие элементы оформления. \nДопускается разделение больших текстов на несколько визуальных блоков без нарушения последовательности и логики повествования. \n2. Структура разделов \nКаждый основной раздел сайта должен иметь собственную страницу, на которой размещаются: \n* Название раздела и краткое вводное описание. \n* Перечень входящих в него подразделов. \n* Краткие анонсы подразделов с тематическими изображениями. \n* Кнопки «Узнать больше» для перехода к полному содержанию. \nНапример, раздел «История эвенков» включает подразделы «Народ», «Уклад жизни», «Образование». На основной странице пользователь видит их краткие описания, а при переходе получает полный текст соответствующего подраздела.",
-  "budget": 3500.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-11-30 08:06:56",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "site_template",
-   "score": 5,
-   "summary_ru": "Нужно срочно наполнить существующий сайт на WordPress готовыми текстами и изображениями по разделам и подразделам, создать страницы разделов с анонсами и кнопками «Узнать больше» и перевести один блок в другой визуальный стиль.",
-   "reply": "Нужно наполнить сайт на WordPress готовыми текстами и изображениями, разложив их по разделам и подразделам: у каждого раздела будет своя страница с вводным описанием, списком подразделов, анонсами с картинками и кнопками «Узнать больше», а один блок нужно перевести в другой визуальный стиль. Сделаю это с опорой на заголовки, смысловые блоки и единообразные отступы, сохраняя порядок и логику текстов. Структуру разделов и шаблон анонсов настрою один раз, дальше буду переносить материалы по готовой схеме. Ориентировочный срок — 1–2 дня, в зависимости от объёма материалов и количества страниц. Чтобы не переделывать, уточню два момента: какой конструктор используется на сайте (Elementor, Gutenberg или другой) и сколько всего разделов и подразделов нужно разместить. Примеры моих работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Нужно наполнить сайт на WordPress готовыми текстами и изображениями, разложив их по разделам и подразделам: у каждого раздела будет своя страница с вводным описанием, списком подразделов, анонсами с картинками и кнопками «Узнать больше», а один блок нужно перевести в другой визуальный стиль. Сделаю это с опорой на заголовки, смысловые блоки и единообразные отступы, сохраняя порядок и логику текстов. Структуру разделов и шаблон анонсов настрою один раз, дальше буду переносить материалы по готовой схеме. Ориентировочный срок — 1–2 дня, в зависимости от объёма материалов и количества страниц. Чтобы не переделывать, уточню два момента: какой конструктор используется на сайте (Elementor, Gutenberg или другой) и сколько всего разделов и подразделов нужно разместить. Примеры моих работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какой конструктор или редактор используется на сайте: Elementor, Gutenberg или другой?",
-    "Сколько всего основных разделов и подразделов нужно разместить и есть ли готовые изображения для каждого из них?"
-   ]
-  },
-  "found_at": "2026-11-30T05:23:55+00:00"
- },
- {
-  "id": "kwork:3276327",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3276327",
-  "title": "Связка сайтов, YouTube,Telegram (кросспостинг+редирект)",
-  "description": "Задача: Объединить текущие площадки эксперта (нумерология и коучинг) в единую автоматизированную воронку, чтобы контент публиковался один раз и расходился по всем ресурсам, ведя трафик в Telegram. \nИсходные ресурсы (ссылки и доступы предоставлю выбранному исполнителю): \n 2 домена на разных хостингах (основной сайт + дополнительный домен) \n YouTube-канал (основной фокус на рост) \n Telegram-канал и группа \n 2 бизнес-страницы в синей соцсети с буквой F + аккаунт в соцсети с фото и короткими видео (и текстовая ветка при ней) \nЧто нужно сделать: \n1. Навести порядок с сайтами: проверить оба хостинга, определить основной сайт, настроить 301-редирект со второго домена и проверить SSL. \n2. Настроить автопубликацию постов (через Make / n8n / Albato / плагины CMS), чтобы пост из Telegram или основной страницы с буквой F автоматически выходил в блог сайта и дублировался во вторую страницу и соцсеть с фото. \n3. Настроить авто-дублирование вертикальных роликов (YouTube Shorts) в остальные соцсети. \n4. Записать короткую видеоинструкцию (5–10 мин), как пользоваться связкой.",
-  "budget": 25000.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-11-30 07:32:43",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "automation",
-   "score": 5,
-   "summary_ru": "Нужно связать сайты, YouTube, Telegram и две страницы Facebook с аккаунтом в соцсети с фото: настроить редиректы и SSL, автопубликацию постов и дублирование Shorts, а также записать видеоинструкцию. Бюджет 25 000 ₽ при широком охвате площадок выглядит низковатым.",
-   "reply": "Вы хотите, чтобы один пост из Telegram или со страницы в Facebook автоматически попадал в блог сайта, на вторую страницу и в соцсеть с фото, а вертикальные ролики дублировались в остальные сети. Сначала я проверю оба хостинга, определю основной домен, настрою 301-редирект и SSL. Затем соберу сценарии в Make или n8n с триггерами на новые посты Telegram и YouTube. Для Facebook и Instagram заранее проверю права на бизнес-страницы, так как публикация через API требует настроенного доступа. Ориентировочный срок 5–7 рабочих дней, видеоинструкцию запишу в конце.\n\nКакие соцсети, кроме Telegram, Facebook и YouTube, нужно охватить, и на какой CMS работает основной сайт?\n\nПосмотреть похожие автоматизации с живыми демо можно в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вы хотите, чтобы один пост из Telegram или со страницы в Facebook автоматически попадал в блог сайта, на вторую страницу и в соцсеть с фото, а вертикальные ролики дублировались в остальные сети. Сначала я проверю оба хостинга, определю основной домен, настрою 301-редирект и SSL. Затем соберу сценарии в Make или n8n с триггерами на новые посты Telegram и YouTube. Для Facebook и Instagram заранее проверю права на бизнес-страницы, так как публикация через API требует настроенного доступа. Ориентировочный срок 5–7 рабочих дней, видеоинструкцию запишу в конце.\n\nКакие соцсети, кроме Telegram, Facebook и YouTube, нужно охватить, и на какой CMS работает основной сайт?\n\nПосмотреть похожие автоматизации с живыми демо можно в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какие соцсети, кроме Telegram, Facebook и YouTube, нужно охватить для дублирования коротких роликов?",
-    "На какой CMS или конструкторе работает основной сайт и какой хостинг используется для второго домена?"
-   ]
-  },
-  "found_at": "2026-11-30T05:23:55+00:00"
- },
- {
-  "id": "kwork:3276325",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3276325",
-  "title": "Сайт агрегатор ИИ-моделей",
-  "description": "Проект - агрегатор нейросетей, который даёт доступ ко множеству сторонних ИИ-моделей через единый аккаунт/интерфейс и через собственный API с оплатой в рублях. Проект не срочный и ограничений по времени нет, поэтому прошу указывать реально нужное время с запасом. Последовательность работы Вы выбираете для себя сами. \nВ основе SaaS преимущественно готовые открытые решения - LibreChat, new-api, LiteLLM, Better Auth, но с доработками и дополнительным функционалом. НЕ обязательные пункты (интеграция с доской, проверка файлов и функционал публикации сайта) ТЗ подсвечены жёлтой заливкой, поэтому к рассмотрению принимаются и предложения и без этих пунктов. \nВ основе UI остаётся тот же LibreChat с доработками под дополнительные функции и более приятные анимации. Единый стиль должен быть по всему проекту. Кворк предусматривает создание полностью готового решения, в т.ч. главной страницы проекта, страницы со списком доступных моделей и ценами, страницы \"О продукте\", мини-блога, страниц с настройками для клиента и админ-панелью. Документация для пользователей будет на базе Mintlify - её писать не нужно. Основные аспекты прописаны в ТЗ - оно большое, но чётко описывает ключевые моменты. \nОтдельное внимание требуется уделить оптимизации и базовой безопасности, так как по умолчанию LibreChat не самый быстрый в части загрузки длинных чатов. Внедрение скелетонов и ленивой загрузки обязательно. Требуется поддержка нескольких языков интерфейса",
-  "budget": 55000.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-11-30 07:30:53",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "crm",
-   "api_integration",
-   "saas",
-   "fixes"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "saas",
-   "score": 4,
-   "summary_ru": "Нужен агрегатор ИИ-моделей с единым интерфейсом и API на базе LibreChat, new-api, LiteLLM и Better Auth. В объём входят лендинг, страница с моделями и ценами, блог, админ-панель, мультиязычность и оптимизация длинных чатов. Бюджет 55 000 ₽ небольшой для такого объёма.",
-   "reply": "Вы хотите собрать агрегатор ИИ-моделей: единый интерфейс и API к сторонним нейросетям на базе LibreChat, new-api, LiteLLM и Better Auth, с лендингом, страницей тарифов, блогом, админкой, мультиязычностью и оптимизацией длинных чатов. Сначала подниму базовый стек и авторизацию, затем доработаю UI и админ-панель, а после займусь скелетонами, ленивой загрузкой и локализацией. Полный объём при таком бюджете я бы делил на этапы и начинал с ядра: ориентировочно 2–3 месяца с запасом, точнее скажу после разбора ТЗ. Какие блоки обязательны для первого релиза и есть ли уже выбранные провайдеры моделей? Посмотреть живые демо можно в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вы хотите собрать агрегатор ИИ-моделей: единый интерфейс и API к сторонним нейросетям на базе LibreChat, new-api, LiteLLM и Better Auth, с лендингом, страницей тарифов, блогом, админкой, мультиязычностью и оптимизацией длинных чатов. Сначала подниму базовый стек и авторизацию, затем доработаю UI и админ-панель, а после займусь скелетонами, ленивой загрузкой и локализацией. Полный объём при таком бюджете я бы делил на этапы и начинал с ядра: ориентировочно 2–3 месяца с запасом, точнее скажу после разбора ТЗ. Какие блоки обязательны для первого релиза и есть ли уже выбранные провайдеры моделей? Посмотреть живые демо можно в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какие блоки из ТЗ обязательны для первого релиза, а какие можно вынести на следующие этапы?",
-    "Есть ли уже выбранные провайдеры ИИ-моделей, которые нужно подключить, или их подбор входит в задачу?"
-   ]
-  },
-  "found_at": "2026-11-30T05:23:55+00:00"
- },
- {
-  "id": "freelancer:40842374",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/data-analysis/Clean-Inventory-Spreadsheet",
-  "title": "Clean Up Inventory Spreadsheet",
-  "description": "I have an existing product inventory spreadsheet that’s grown messy over time. What I need now is a thoroughly cleaned and well-organized file that I can trust for day-to-day use. Your main focus will be removing every duplicate entry and fixing inconsistent product names so each SKU appears once, spelled and formatted the same way throughout. \n\nThe file will be delivered back to me in Excel or Google Sheets—whichever you prefer—as long as the data remains fully editable. Please preserve all original columns, but feel free to add helper columns or use formulas/PivotTables during the cleanup; I only ask that the final hand-off contains a single, tidy sheet ready for immediate use. \n\nTo help me choose quickly, include samples or screenshots of past spreadsheet cleanup work showing before-and-after results. That’s the only application material I need. \n\nAcceptance criteria \n• Zero duplicate product rows \n• Consistent, corrected product names and SKUs \n• No data loss in quantity, price, or other existing fields \n• Final spreadsheet delivered in .xlsx or Sheets link, clearly labeled “Cleaned”",
-  "budget": 37500.0,
-  "budget_min": 12500.0,
-  "currency": "INR",
-  "posted_at": "2026-11-30T04:20:06+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "automation",
-   "score": 3,
-   "summary_ru": "Заказчик просит вручную почистить существующую таблицу с товарами: удалить дубликаты, исправить названия и SKU, сохранив все данные и колонки. По сути это разовая обработка данных в Excel или Google Sheets, а не разработка, поэтому под услуги не подходит.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": []
-  },
-  "found_at": "2026-11-30T04:27:17+00:00"
  }
 ]
