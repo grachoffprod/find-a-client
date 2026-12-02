@@ -1,5 +1,96 @@
 [
  {
+  "id": "freelancer:40845760",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/python/Telegram-PocketOption-Auto-Trading-Bot",
+  "title": "Telegram-to-PocketOption Auto Trading Bot",
+  "description": "I need an automated trading bot that listens to a designated Telegram channel and, the moment a new signal arrives, places the trade automatically in Pocket Option. Every signal will always include the asset, trade direction, expiry time, and trade amount, so the parser can be built around that fixed structure. Speed is crucial; the trade should be sent to Pocket Option with minimal delay and without any requirement for manual confirmation.\n\nConnection to Pocket Option can be handled in whichever way proves most stable—an official API if one is available, or a robust browser-automation/session approach. What matters is that the bot logs in securely, submits the trade with the correct parameters, confirms success or failure, and keeps the session alive throughout active trading hours.\n\nCore expectations\n• Continuous monitoring of the Telegram channel\n• Accurate extraction of asset, direction, expiry, and amount\n• Immediate execution of the order in my Pocket Option account\n• Error handling and simple logs or Telegram feedback when a trade is placed, skipped, or fails\n• A short setup guide so I can run the bot on my own machine or VPS (Python preferred but open to strong alternatives)\n\nThe project is complete once I can start the script, see the “connected” status, and watch at least five live signals flow from Telegram into successful Pocket Option trades without manual intervention.",
+  "budget": 37500.0,
+  "budget_min": 12500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-02T00:10:14+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "automation",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "automation",
+   "score": 3,
+   "summary_ru": "Нужен бот, который читает сигналы из Telegram-канала (актив, направление, экспирация, сумма) и без подтверждения открывает сделку в Pocket Option с минимальной задержкой, с логами и уведомлениями в Telegram. Официального публичного торгового API у платформы нет, поэтому главный риск связан с способом подключения и условиями сервиса.",
+   "reply": "You need a bot that reads fixed-format signals from a Telegram channel (asset, direction, expiry, amount) and places the matching trade on Pocket Option right away, with logs and Telegram feedback on each result. The Telegram side is straightforward: a Telethon listener, a strict parser with validation, and a status and logging module. The Pocket Option side is the riskier part, since the platform doesn't offer a public trading API, so I'd first confirm which connection method is stable and allowed under their terms. I'd build and test on a demo account first, then set up the live version on your machine or VPS with a short guide. Rough timeline: 5–7 days for a first working version, depending on the execution layer.\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nDo you have a demo account I can test on, and have you already picked a connection method for Pocket Option?\n\nYakov",
+   "reply_ru": "Вам нужен бот, который читает сигналы фиксированного формата из Telegram-канала (актив, направление, экспирация, сумма) и сразу открывает соответствующую сделку в Pocket Option, с логами и уведомлениями в Telegram по каждому результату. Telegram-часть простая: слушатель на Telethon, строгий парсер с валидацией и модуль статусов и логов. Сложнее часть с Pocket Option: у платформы нет публичного торгового API, поэтому сначала я бы проверил, какой способ подключения стабилен и допустим по их условиям. Сначала тестирую на демо-счёте, затем настраиваю боевую версию на вашей машине или VPS с коротким руководством. Ориентировочный срок: 5–7 дней на первую рабочую версию, в зависимости от слоя исполнения.\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nЕсть ли у вас демо-счёт для тестов и выбран ли уже способ подключения к Pocket Option?\n\nYakov",
+   "questions": [
+    "Есть ли у вас демо-счёт Pocket Option, на котором можно протестировать бота до запуска на реальном счёте?",
+    "Какой способ подключения к Pocket Option вы предпочитаете или уже пробовали, и известно ли вам, что платформа не предоставляет публичного торгового API?",
+    "Вы понимаете, что автоматизация торговли через неофициальные способы может нарушать условия сервиса и привести к блокировке аккаунта?"
+   ]
+  },
+  "found_at": "2026-12-02T00:49:22+00:00"
+ },
+ {
+  "id": "freelancer:40845750",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/data-entry/WordPress-Post-Blogger-Draft-Post",
+  "title": "WordPress Post to Blogger Draft Post Migration",
+  "description": "I have roughly 100 published posts on my WordPress site, PrimePassages.com, that I want to move to a Blogger site. I want them to be moved in batches of ten at a time—into draft posts in my Blogger site at primepassages.blogspot.com. Each post needs to arrive as a Blogger draft so I can review, tweak, and publish at my own pace; you will therefore work only with draft-level access that I’ll grant to the blog.\n\nExactly what I need copied \n• Everything the public sees on the live WordPress post: title, body text, headings, internal and external links, embedded iframes, images, galleries, block quotes, embedded media, and any visible comments. \n• Comments should appear beneath the main content in a clearly labeled “Comments” section so I can decide later whether to keep or delete them. \n• Original publish dates must be retained so the timeline stays intact, but all drafts should show a single Blogger author name that I’ll specify.\n\nFormatting & media handling \nImages and other media should be uploaded directly into Blogger; it won't be acceptable to hot-link to image files back at WordPress or any external source. All links inside the post should remain functional, pointing wherever they do now. HTML formatting, bold/italic emphasis, lists, and spacing need to look the same once the draft is rendered in Blogger’s preview.\n\nWorkflow & batches \n1. Move the first batch of 10 posts. \n2. Wait for my approval or notes. \n3. If the job is done well, continue batch by batch until all are complete.\n\nDeliverable \n• Batches on ten fully formatted Blogger drafts, each reflecting the criteria above.\n\nTools you’ll likely use include a WordPress xml export file if desired, Blogger draft editor, and basic HTML cleanup utilities. Accuracy and attention to completeness and formatting detail will be the key factors for acceptance.\n\nThere is no rush. It would be great to get two batches per week completed in the coming weeks.\n\nI prefer a fixed price per batch of ten posts. My budget is $10/batch.\n\nI am open to alternative workflow proposals if they save work an $.\n\nI will not respond to messages unless they are requests for clarification or they include a fixed price quote per batch and a an estimate of days per batch.",
+  "budget": 30.0,
+  "budget_min": 10.0,
+  "currency": "USD",
+  "posted_at": "2026-12-02T00:04:14+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "site_template",
+   "score": 2,
+   "summary_ru": "Клиент хочет перенести около 100 опубликованных постов с WordPress на Blogger пачками по 10 черновиков, с сохранением оформления, медиа, ссылок и дат, за $10 за пачку. По сути это ручной перенос контента с низким бюджетом, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Клиент готов предоставить XML-экспорт из WordPress, или переносить нужно вручную со страниц сайта?",
+    "Какой общий бюджет и срок заказчик рассматривает, если учесть, что $10 за пачку из 10 постов — это около $1 за пост?"
+   ]
+  },
+  "found_at": "2026-12-02T00:49:22+00:00"
+ },
+ {
+  "id": "freelancer:40845729",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/business-consultant/Commission-only-Appointment-Setters",
+  "title": "Commission-only Appointment Setters & Closers – Business Consulting (40% commission)",
+  "description": "I'm looking for people to sell my business consulting plans in the online business / digital marketing space.\n\nRole: appointment setter or closer (affiliates welcome too).\nPay: 40% on every confirmed sale, commission-only, paid 14 days after the sale (refund window).\nOffers: Base Plan €247 (~€99 commission), Action Plan €497 best seller (~€199), Intensive Plan €997 (~€399).\nNiche: online business, digital marketing, entrepreneurs.\nWhat you get: your own tracking link and direct support from me.\nWhat I'm looking for: consistent, honest people with some experience. No fees, no MLM, nothing to pay to start.\n\nInterested? Send me a message here with a short intro, the channels you use, and a recent result if you have one. I reply to everyone.",
+  "budget": 30.0,
+  "budget_min": 8.0,
+  "currency": "EUR",
+  "posted_at": "2026-12-01T23:59:38+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "booking"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "booking",
+   "score": 1,
+   "summary_ru": "Комиссионная работа без оплаты: нужно продавать консалтинговые планы для онлайн-бизнеса и диджитал-маркетинга за 40% с каждой продажи. Это поиск продавцов или аффилиатов, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Есть ли в этом предложении какая-либо разработка, например создание трекинговой ссылки или сайта для продаж, или речь только о продажах?"
+   ]
+  },
+  "found_at": "2026-12-02T00:49:22+00:00"
+ },
+ {
   "id": "freelancer:40845687",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/api-integration/Automate-Rent-Collection-Workflow",
@@ -15116,96 +15207,6 @@
    "questions": [
     "Какой именно CRM вы используете и разрешает ли он пользовательские скрипты или доступ по API?",
     "Сколько менеджеров и контактов должны охватывать напоминания?"
-   ]
-  },
-  "found_at": "2026-11-30T05:23:55+00:00"
- },
- {
-  "id": "freelancer:40842458",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/shopify-development/Finish-Shopify-Website-Design",
-  "title": "Finish Shopify Website Design",
-  "description": "My Shopify store is live but the visual side still feels half-done. I already mapped out a complete design system—fonts, colours, section layouts, even mobile states—yet I simply can’t spare the hours to build it out properly in Shopify.\n\nThe priority is a polished, conversion-focused front end. That means taking my existing design files and translating them, section by section, into liquid templates, theme settings, and custom CSS where needed. Core scope:\n\n• Homepage with an intuitive mega-menu style navigation \n• Product and collection templates that follow the approved layout, including dynamic metafield blocks and upsell areas \n• About, Contact, and the full suite of policy pages styled to match the rest of the site\n\nEverything must remain fully responsive, fast-loading, and editable through the theme customiser so my team can tweak copy or images without touching code.\n\nDeliverables will be reviewed on a staging theme before we publish, and I’ll supply Figma links plus brand assets the moment we start. If you’re comfortable working with Shopify Online Store 2.0, liquid, JSON templates, and standard SEO best practices, this should be a straightforward build.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-11-30T05:12:20+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "shop",
-   "score": 7,
-   "summary_ru": "Клиенту нужно перенести готовую дизайн-систему в тему Shopify: главную страницу с мега-меню, шаблоны товаров и коллекций с метафилдами и апсейлами, а также страницы «О нас», контактов и политик. Все должно быть адаптивным, быстрым и редактируемым через кастомайзер темы.",
-   "reply": "You have a finished design system and need it turned into a working Shopify Online Store 2.0 theme: a homepage with mega-menu navigation, product and collection templates with metafield blocks and upsells, and styled About, Contact and policy pages. I'd start by reviewing your Figma files and brand assets, then build section by section using Liquid and JSON templates, with theme settings so your team can change copy and images from the customiser without touching code. Each section gets checked at mobile, tablet and desktop widths, and I'd keep performance in mind throughout (lean CSS, optimised images, minimal scripts). My rough estimate is 2–3 weeks for the core templates on staging, followed by a review round before publishing. Two questions: do you use any Shopify apps for reviews or upsells that the templates need to connect to, and which product metafields are already defined?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "У вас готова дизайн-система, и нужно превратить её в рабочую тему Shopify Online Store 2.0: главную страницу с мега-меню, шаблоны товаров и коллекций с блоками метафилдов и апсейлами, а также оформленные страницы «О нас», контактов и политик. Я начну с просмотра ваших файлов Figma и брендовых материалов, затем буду собирать секцию за секцией на Liquid и JSON-шаблонах, с настройками темы, чтобы ваша команда могла менять тексты и изображения через кастомайзер без правки кода. Каждую секцию проверю на мобильной, планшетной и десктопной ширине, а производительность буду учитывать на всех этапах (компактный CSS, оптимизированные изображения, минимум скриптов). Ориентировочный срок: 2–3 недели на основные шаблоны на staging, затем раунд проверки перед публикацией. Два вопроса: используете ли вы приложения Shopify для отзывов или апсейлов, к которым шаблоны должны подключаться, и какие метафилды для товаров уже настроены?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Используете ли вы приложения Shopify для отзывов или апсейлов, к которым шаблоны должны подключаться?",
-    "Какие метафилды для товаров уже настроены в магазине?"
-   ]
-  },
-  "found_at": "2026-11-30T05:23:55+00:00"
- },
- {
-  "id": "freelancer:40842453",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/affiliate-marketing/Affiliate-Promoters-Wanted-Earn-40842453",
-  "title": "Affiliate Promoters Wanted — Earn 20% Commission on Completed Orders (AI Services Studio)",
-  "description": "5S HQ (Five S LLC, a US AI automation & consulting studio) is recruiting a small number of promoters for its Partner Programme.\n\nWHAT YOU PROMOTE\nFixed-price AI and operations services for small businesses: automation Sprints from $250, Builds from $600, monthly retainers from $499. Full programme terms: https://5shq.com/partner-programme.html\n\nWHAT YOU EARN\n- Up to 20% of COLLECTED fees on verified orders from buyers you introduce who close directly with us (10% on standard partner introductions).\n- Commission is calculated on money we have actually received from the client — never on clicks, leads, quotes or \"orders placed\".\n- Commission becomes payable 30 days after the client's payment clears and the order is completed without dispute, refund or chargeback, and is paid monthly after that.\n\nHOW IT WORKS\n1. Apply here, then complete the Partner Portal application and e-sign the partner agreement (partners.5shq.com).\n2. You receive a UNIQUE tracking link and a UNIQUE promoter code. No code, no commission — this protects you when two promoters claim the same buyer.\n3. Register every introduction with your link/code. A W-9 (or W-8 if outside the US) must be on file before your first payout.\n\nPROBATION\nYour first 3 orders are reviewed manually before commission is confirmed (buyer reality check: account, geography, order pattern). After 3 clean orders, reviews become spot checks.\n\nNON-NEGOTIABLE TERMS — read before bidding\n- NO self-orders, and no orders from your household, employees or connected accounts.\n- NO fake orders, incentivised orders, click farms or bought traffic.\n- NO paid, incentivised or requested reviews — ever. Anyone offering \"orders with 5-star reviews\" will be reported, not hired.\n- NO spam, no false earnings or capability claims in our name.\n- You MUST disclose, clearly, that you earn commission whenever you promote us (FTC requirement).\n- Refunds, chargebacks or fraud claw back the matching commission. Breaching any term ends the arrangement immediately and forfeits unpaid commission earned through the breach.\n- Government / public-sector work is excluded from this programme entirely.\n\nWHO SHOULD BID\nPeople with a real audience or network of US small-business owners: community organisers, creators, bookkeepers, consultants, agency owners. Tell us in your bid: (1) your audience/network and its size, (2) how you would promote us in your first 30 days, (3) one example of something you have promoted before. Generic copy-paste bids will be ignored.",
-  "budget": 30.0,
-  "budget_min": 10.0,
-  "currency": "USD",
-  "posted_at": "2026-11-30T05:05:54+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "automation",
-   "score": 1,
-   "summary_ru": "Предложение стать промоутером партнёрской программы AI-студии 5S HQ с комиссией до 20% от собранных платежей. Это маркетинг и продвижение, а не разработка, поэтому проект не подходит.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Есть ли в этом предложении задача по разработке, например интеграция партнёрского портала или трекинг-ссылок, или нужна только реферальная активность?",
-    "Предполагается ли какая-либо техническая работа с порталом partners.5shq.com или это только регистрация и продвижение?"
-   ]
-  },
-  "found_at": "2026-11-30T05:23:55+00:00"
- },
- {
-  "id": "freelancer:40842433",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/c-programming/Bank-Account-Management-Prototype",
-  "title": "C Bank Account Management Prototype",
-  "description": "I need a small, menu-driven C program that simulates a simple bank or billing system. The core requirement is the ability to create new customer accounts, view them, update their details, and delete them—all stored only in memory for the current session (no files or databases).\n\nPlease code in standard C11 or later, keeping compilation smooth with gcc/clang on Linux. A clean, well-commented main.c is perfect; additional headers or source files are welcome if the structure benefits clarity.\n\nDeliverables: \n• Compilable source code \n• Short README explaining menus, data structures, and how to build/run \n\nThe project is straightforward, so concise, readable code and basic input validation will be valued over elaborate persistence layers.",
-  "budget": 25.0,
-  "budget_min": 15.0,
-  "currency": "USD",
-  "posted_at": "2026-11-30T05:00:18+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "mvp"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "mvp",
-   "score": 3,
-   "summary_ru": "Нужна небольшая консольная программа на C11 с меню для управления клиентскими аккаунтами в памяти: создание, просмотр, редактирование и удаление, с базовой валидацией ввода и README. Бюджет низкий (25 USD), а задача больше похожа на учебную, чем на коммерческий проект.",
-   "reply": "You need a small C11 console app that manages customer accounts entirely in memory: create, list, update and delete, with a menu loop and basic input validation, plus a short README. I would split it into a few clean files (account model, storage on a dynamic array, menu and input handling) so it stays readable, compile without warnings under gcc and clang with -std=c11 -Wall -Wextra, and comment the code throughout. For a project this size I can deliver the source and README within 1–2 days. Before I start, two quick questions: which fields should each account have (for example ID, name, email, balance), and should deleting an account ask for confirmation? You can see my live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Нужна небольшая консольная программа на C11, которая управляет клиентскими аккаунтами полностью в памяти: создание, просмотр, редактирование и удаление, с циклом меню, базовой валидацией ввода и коротким README. Я бы разделил её на несколько аккуратных файлов (модель аккаунта, хранилище на динамическом массиве, меню и обработка ввода), чтобы код оставался читаемым, компилировался без предупреждений в gcc и clang с -std=c11 -Wall -Wextra и был прокомментирован. Для проекта такого размера исходники и README можно сдать за 1–2 дня. Перед стартом два вопроса: какие поля должны быть у каждого аккаунта (например, ID, имя, email, баланс) и нужно ли запрашивать подтверждение при удалении? Живые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какие поля должны быть у каждого аккаунта (например, ID, имя, email, баланс)?",
-    "Нужно ли запрашивать подтверждение при удалении аккаунта?"
    ]
   },
   "found_at": "2026-11-30T05:23:55+00:00"
