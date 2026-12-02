@@ -1,5 +1,254 @@
 [
  {
+  "id": "freelancer:40846298",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/python/NSE-Options-Flip-Bot-Development",
+  "title": "NSE Options Flip Bot Development",
+  "description": "Project TitlePython Positional Options Trading Bot (Zerodha Kite API) – Dynamic PE/CE Flip, Partial-Fill Chase, PIN-Locked Live Edits & AWS DeploymentProject DescriptionOverviewI am looking for an experienced Python algorithmic trading developer to build, deploy, and test a positional, rule-based options selling and dynamic reversal system for Indian markets (NSE F&O) using Zerodha Kite Connect API.The bot must support running multiple underlyings simultaneously (minimum 2 to 5 independent slots), persist overnight positional trades safely via database state + morning broker reconciliation, enforce PIN + confirmation dialogs for any parameter changes during active trades, and be deployed on my AWS Lightsail (Ubuntu Linux, Mumbai region) server with a Static IP.1. User-Configurable Parameters & PIN-Protected Dashboard (Streamlit)I must be able to configure, monitor, and control each underlying independently from a clean web dashboard:Underlying Instrument: Any NSE Index or Stock — selectable between Spot, Current-Month Futures, or Next-Month Futures (e.g., NIFTY FUT, BANKNIFTY SPOT, RELIANCE FUT).Reference Level (Trigger Price): e.g., 24000Chart Timeframe: Flexible selection from 5-second up to Monthly (5s, 15s, 30s, 1m, 3m, 5m, 15m, 30m, 1h, Daily, Monthly). Default: 3-min.Initial Target Option Premium: Starting option price to sell (e.g., 145).Original Profit Target Premium: Target exit price for the active short option (e.g., 97).Monthly Expiry Cutoff Date: Editable date setting per instrument (default: 11th of the month).Position Sizing: Number of lots / quantity per trade.Execution Mode: Paper Trading Mode (live tick simulation) vs. Live NRML Order Execution.Mandatory Security Guardrail for Mid-Trade Parameter Changes:Any attempt to modify Reference Level, Watched Instrument (Spot / Current Fut / Next Fut), Timeframe, Target Premium, Cutoff Day, Lots, or Paper/Live Mode while an engine/trade is active must:Require entering a 4–6 digit Security PIN.Display a Confirmation Box clearly showing Old Value vs. New Value before saving.Record every parameter change in a permanent Audit Log with exact timestamp, field changed, old value, and new value.Apply the updated reference level/instrument cleanly from the next candle close without disrupting any existing open option leg.2. Core Trading & Positional Strategy LogicA. Strict Candle-Close & Gap-Open RuleEntry and flip conditions must evaluate strictly on exchange-aligned candle close (e.g., 09:18:00 IST for the first 3-minute bar of the session).Regardless of whether the market opens with a gap above or below the Reference Level at 09:15 AM, the bot must wait for the first selected timeframe candle to close before placing an order.B. Monthly Expiry Selection RuleOn or before Cutoff Date ($\\le$ configured day, e.g., 11th): Select contracts from the Current Month's Monthly Expiry.After Cutoff Date ($>$ configured day, e.g., 11th): Select contracts from the Next Month's Monthly Expiry.Applies at initial entry and on every subsequent flip.C. Initial Entry & Dynamic PE $\\leftrightarrow$ CE Flip LogicInitial Bullish Entry (Candle Close $>$ Reference Level): Scan the active expiry's Put (PE) option chain and SELL the strike whose LTP is nearest to the Initial Target Premium (145).Initial Bearish Entry (Candle Close $$ Reference Level).D. Profit Target Exit & Manual StandbyTarget Hit: The instant the active short option's live tick LTP drops to or below the Original Profit Target (97), immediately BUY to cover to book profit.Standby State: Once the target is hit, that underlying's cycle ends and moves to Standby until I manually click Re-Arm (protected by PIN confirmation) on the dashboard.3. Order Execution, Partial-Fill Chase & Risk Safeguards3-Stage Order Execution (Partial-Fill Chase):Stage 1: Place NRML Limit order at current LTP.Stage 2 (30-Second Chase): If the full quantity or a partial quantity (e.g., out of 1,000 qty) remains unfilled after 30 seconds, fetch live 5-level market depth (kite.quote()) and modify the pending order to the 3rd Best Ask (for BUY cover) or 3rd Best Bid (for SELL entry).Stage 3: If still pending after 15 more seconds, apply a protective sweep limit buffer so flips and target exits never remain half-executed.Partial-Fill Quantity Rule: On flips, size the reverse leg strictly based on the actual filled quantity of the covered leg.Positional Overnight Persistence & Morning/EOD Reconciliation:Store active legs, exact entry fill prices, and target levels in an SQLite database so state survives overnight restarts or server reboots.Morning Sync & EOD Check: Every morning after daily Kite login, automatically reconcile internal database state against live Zerodha kite.positions() (NRML) so the bot resumes cleanly from where it left off. Perform an End-of-Day (03:35 PM) reconciliation check as well.Pre-Order Margin & Manual Controls:Check available Zerodha margin (kite.margins()) before placing any entry or flip sell order and alert if margin is insufficient.Display live MTM P&L per underlying and total portfolio MTM on the dashboard.Include Per-Instrument Square-Off + global Emergency Kill Switch (Square-Off All & Halt) buttons (with PIN confirmation).4. Telegram Bot Alerts & Health WatchdogTrade & Parameter Alerts: Instant Telegram notifications for every initial entry, PE $\\leftrightarrow$ CE flip (showing exact fill prices), target exit, and PIN-authorized mid-trade setting change.Algo Health Watchdog: Automated Telegram alert if:The bot process stops, crashes, or loses WebSocket connection for more than 30 seconds.Daily Zerodha access token is missing/expired after 09:05 AM.An open positional option is within 2 days of monthly expiry.Daily EOD Summary (03:40 PM): Automated Telegram report with open positional legs, realized/unrealized MTM, and broker reconciliation status.5. Server Deployment, 60–72 Hr Live Paper Test & DeliverablesDual-Mode Portability: Must run cleanly on both my Windows laptop and my AWS Lightsail (Ubuntu Linux, Mumbai region) server with Static IP (configured as an auto-restarting systemd service; live orders strictly routed through the whitelisted Static IP per SEBI/NSE rules).60–72 Hours Live-Market Testing: Minimum 3 full trading sessions (~60–72 hours elapsed including overnight carry-overs) of monitored Paper Trading on the live server to verify candle closes, flips, partial-fill chasing, PIN-locked live edits, morning position reconciliation, and Telegram health alerts before switching to Live mode.Full Source Code Handover: Complete, unencrypted .py source files + setup & daily login documentation.",
+  "budget": 12500.0,
+  "budget_min": 1500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-02T07:15:23+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "tg_bot",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 5,
+   "summary_ru": "Заказчик ищет Python-разработчика для системы позиционной торговли опционами NSE через Zerodha Kite Connect: 2–5 независимых слотов, вход и перевороты по закрытию свечей, докупка частично исполненных ордеров, дашборд на Streamlit с PIN-защитой и аудит-логом, развертывание на AWS Lightsail. Бюджет 12 500 INR заметно ниже объема работ.",
+   "reply": "You need a Python engine on top of Kite Connect that runs 2–5 independent positional option slots, with candle-close entries, PE/CE flips, a three-stage partial-fill chase, a PIN-protected Streamlit dashboard with an audit log, and deployment on a Lightsail server with a static IP. I would build it in phases: first the Kite session, tick handling, candle aggregation and paper trading, then the per-slot state machine with database persistence and morning reconciliation, then the dashboard, and finally live NRML execution and AWS deployment. Paper mode could be ready in about 7–10 days, and the full system in roughly 3–4 weeks. Given the budget, I suggest agreeing on that phased scope up front. Do you already have a Kite Connect subscription and app credentials? And should the 5-level depth chase cancel and replace the order, or modify it in place?\n\nYou can see live demos of my work here: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен Python-движок поверх Kite Connect, который ведет 2–5 независимых позиционных слотов с опционами: входы по закрытию свечей, перевороты PE/CE, трехэтапную докупку частично исполненных ордеров, дашборд на Streamlit с защитой PIN и журналом аудита, а также развертывание на сервере Lightsail со статическим IP. Я бы делал систему поэтапно: сначала сессия Kite, обработка тиков, агрегация свечей и бумажная торговля, затем машина состояний для каждого слота с сохранением в базе данных и утренней сверкой с брокером, потом дашборд и наконец живое исполнение NRML и развертывание на AWS. Бумажный режим может быть готов примерно за 7–10 дней, вся система за 3–4 недели. С учетом бюджета предлагаю заранее согласовать такой поэтапный объем. У вас уже есть подписка на Kite Connect и учетные данные приложения? И должна ли докупка по глубине из 5 уровней отменять и заменять ордер или изменять его на месте?\n\nЖивые демо моих работ здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "У вас уже есть подписка на Kite Connect и учетные данные приложения?",
+    "Должна ли докупка по глубине из 5 уровней отменять и заменять ордер или изменять его на месте?",
+    "Какой объем работ входит в бюджет 12 500 INR: только бумажный режим или сразу и живая торговля, и развертывание на AWS?"
+   ]
+  },
+  "found_at": "2026-12-02T07:23:31+00:00"
+ },
+ {
+  "id": "freelancer:40846294",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/web-design/Build-Local-Service-Info-Site",
+  "title": "Build Local Service Info Site",
+  "description": "I’m launching a website for my local service business—think cleaning, repairs, or beauty—and I need a developer who can translate the essentials of what I do into a clean, responsive site.\n\nGoal \nThe site’s sole purpose is to inform visitors about my services. There’s no e-commerce or booking engine required; clarity, speed, and mobile-friendly design matter most.\n\nKey content that must be easy to locate: \n• Services and prices \n• Contact details and the exact service area I cover \n\nScope of work \n– Design and develop a modern, lightweight site (WordPress, Webflow, or a similarly intuitive CMS is fine; suggest what you’re fastest with). \n– Create core pages—Home, Services & Pricing, About, and Contact/Service Area—with space for future customer reviews. \n– Optimise for SEO basics (metadata, alt tags, clean URLs) so local customers can find me. \n– Ensure fast loading times and clear calls-to-action for phone and email. \n– Hand off with a brief walkthrough so I can update text or prices on my own.\n\nIf you have a portfolio of similar local-service projects, I’d love to see it. Let’s keep this straightforward and launch-ready.",
+  "budget": 300.0,
+  "budget_min": 10.0,
+  "currency": "USD",
+  "posted_at": "2026-12-02T07:15:18+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop",
+   "booking",
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "site_template",
+   "score": 6,
+   "summary_ru": "Сайт-визитка для местного сервиса (уборка, ремонт, красота) с услугами и ценами, контактами, описанием зоны обслуживания, базовым SEO и местом для будущих отзывов. Заказчик хочет, чтобы обновлять тексты и цены мог сам.",
+   "reply": "You need a lightweight, multi-page info site for a local service business: Home, Services & Pricing, About, and Contact/Service Area, with clear phone and email buttons, SEO basics, and space for reviews later. I'd build it on a fast modern CMS so prices and text are easy to edit, then add metadata, alt tags, clean URLs and a responsive mobile layout. Realistic timeline is about 5–7 days once I have your content, including a short walkthrough so you can update prices yourself. Two quick questions: do you already have a logo, photos and a finished list of services with prices, and which cities or districts make up your service area? You can see live demos here: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен лёгкий многостраничный информационный сайт для местного сервиса: Главная, Услуги и цены, О нас, Контакты и зона обслуживания, с понятными кнопками для звонка и email, базовым SEO и местом для отзывов в будущем. Я бы сделал его на быстрой современной CMS, чтобы цены и тексты легко редактировались, и добавил метаданные, alt-теги, понятные URL и адаптивную мобильную верстку. Реалистичный срок — около 5–7 дней после получения контента, включая короткое обучение, чтобы вы сами могли менять цены. Два быстрых вопроса: есть ли у вас уже логотип, фотографии и готовый список услуг с ценами, и какие города или районы входят в зону обслуживания? Живые демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Есть ли у вас уже логотип, фотографии и готовый список услуг с ценами?",
+    "Какие города или районы входят в зону обслуживания?"
+   ]
+  },
+  "found_at": "2026-12-02T07:23:31+00:00"
+ },
+ {
+  "id": "freelancer:40846277",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/web-development/Professional-Freelancer-Proposal",
+  "title": "Professional Freelancer Proposal Template",
+  "description": "Hi CV Infotech team,\n\nI read your project brief for [project name], and it is the kind of work we do every day. I'd like to explain why you can choose us with confidence.\n\nWhy clients choose us\n\n14 years on Freelancer.com, and it is our only sales channel. We have delivered 500+ projects with a 5.0 rating across 500+ reviews, and 23% of clients hire us again. CV Infotech's project would get our full attention, not the overflow from an agency spread across ten platforms.\nThe same people from start to finish. You will work directly with Akash (our CTO) and Shubham or Divya (client relationship leads). There are no account handoffs and no rotating project managers.\nA 100% in-house team with no outsourcing. We build every project as if we will maintain it three years from now, because often we do. Some clients have stayed with us since 2012.\nHonest advice. If your project doesn't need custom development, we will tell you before you spend the money.\n\nWhat we can build for you\n\nShopify, WooCommerce, WordPress, and multivendor marketplaces, including custom themes and plugins, security, and maintenance\nCustom software and SaaS platforms in React, Next.js, Node.js, Laravel, and more, built to hand off cleanly\nAI products such as ChatGPT, Claude, and Gemini integrations, chatbots, voice agents, and workflow automation\nPayments, CRM, and email integrations, including Stripe, PayPal, HubSpot, and Twilio\n\nFor your project, I would start with [one specific suggestion tied to their brief]. I'm happy to share relevant examples from our past work [add a link or two].\n\nCould we have a short call, or could you reply with [one or two questions about their requirements]? I'll then send a clear plan, timeline, and fixed quote.\n\nBest regards,\nSumit Bhowmick",
+  "budget": 1250.0,
+  "budget_min": 750.0,
+  "currency": "INR",
+  "posted_at": "2026-12-02T07:02:59+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "shop",
+   "tg_bot",
+   "crm",
+   "automation",
+   "api_integration",
+   "saas",
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "site_template",
+   "score": 1,
+   "summary_ru": "Это не реальное техническое задание, а готовый текст коммерческого предложения другой студии с незаполненными плейсхолдерами ([project name], [one specific suggestion]). Конкретного проекта, функций и требований нет.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Есть ли у заказчика реальное описание проекта с задачами и требованиями?",
+    "Какой именно продукт нужен: сайт, магазин, бот, интеграция или что-то другое?"
+   ]
+  },
+  "found_at": "2026-12-02T07:23:31+00:00"
+ },
+ {
+  "id": "freelancer:40846264",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/data-scraping/News-Websites-Data-Scraper-Needed",
+  "title": "News Websites Data Scraper Needed",
+  "description": "I need a tidy dataset that lists every business name, street address, and phone number mentioned on a group of news websites. I will supply the exact sites once we start. The job is straightforward: crawl each page, detect the contact blocks, pull the three fields, and place them into a single, well-structured CSV (or Excel if you prefer). \n\nPython with BeautifulSoup, Scrapy, or similar tools is fine as long as the final file is clean and deduplicated. Before delivery please spot-check for missing fields and strip any non-business phone numbers. \n\nAcceptance criteria \n• All target sites fully covered \n• Columns: business_name | address | phone \n• Zero duplicates, <1 % blank cells in required columns \n\nOnce the dataset passes a quick manual audit, the project is done.",
+  "budget": 1250.0,
+  "budget_min": 750.0,
+  "currency": "INR",
+  "posted_at": "2026-12-02T06:50:44+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "automation",
+   "score": 4,
+   "summary_ru": "Нужно собрать с новостных сайтов список компаний (название, адрес, телефон) в один чистый дедуплицированный CSV или Excel, отфильтровав небизнес-номера. Бюджет очень низкий, а список сайтов пока не назван.",
+   "reply": "You need a deduplicated CSV of business names, addresses and phone numbers pulled from a set of news sites, with non-business numbers filtered out. I would crawl each target page with Python (requests plus BeautifulSoup, or Scrapy if the site list is large), detect contact blocks with selectors and patterns, normalize the phone and address fields, then dedupe and run a blank-cell check before delivery. Once I have the site list, I can send a sample within a day and the full dataset within a few days. Could you share the list of sites and roughly how many pages each one has? Also, do any of the sites require a login or block automated access? You can see my work at https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен дедуплицированный CSV с названиями компаний, адресами и телефонами, собранными с набора новостных сайтов, с отфильтрованными небизнес-номерами. Я бы обходил каждую целевую страницу на Python (requests с BeautifulSoup или Scrapy, если сайтов много), находил блоки с контактами по селекторам и шаблонам, нормализовал телефоны и адреса, а затем удалял дубликаты и проверял пустые ячейки перед сдачей. Как только будет список сайтов, могу отправить образец в течение дня и полный датасет через несколько дней. Не могли бы вы прислать список сайтов и примерное количество страниц на каждом? Также есть ли сайты, которые требуют авторизации или блокируют автоматический доступ? Мои работы с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какой список сайтов и примерно сколько страниц на каждом?",
+    "Требуют ли какие-то сайты авторизации или блокируют автоматический доступ?"
+   ]
+  },
+  "found_at": "2026-12-02T07:23:31+00:00"
+ },
+ {
+  "id": "freelancer:40846260",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/customer-service/Spain-Based-Virtual-Assistant",
+  "title": "Spain-Based Virtual Assistant",
+  "description": "Resido y trabajo en España y busco a otra persona ubicada también en territorio español para que me ayude a mantener al día la atención al cliente, la agenda y la parte administrativa de mi negocio. Todo el soporte será únicamente en español: correos electrónicos, llamadas entrantes y salientes, chats y, cuando haga falta, mensajería instantánea.\n\nLa parte telefónica se centra casi exclusivamente en responder dudas y consultas habituales de nuestros clientes; no hay venta agresiva ni campañas frías. Necesito a alguien que hable claro, con acento neutro, y que pueda mantener un tono cordial y profesional en cada interacción.\n\nAdemás de las llamadas, tendrás que:\n\n• Revisar y contestar el buzón de correo general, filtrando la información relevante y escalando solo lo imprescindible. \n• Gestionar la agenda: concertar, mover o cancelar citas y recordatorios con la antelación adecuada. \n• Elaborar y archivar documentos sencillos, introducir datos en hojas de cálculo y generar facturas puntuales usando nuestro software online.\n\nTrabajo con herramientas muy comunes (Google Workspace, Calendly, WhatsApp Business y un pequeño CRM en la nube), por lo que ganarás tiempo si ya las dominas. Aun así, dispongo de manuales y acceso remoto para ponerte al día durante la primera semana.\n\nEntrego credenciales y protocolos claramente documentados; el objetivo es que puedas tomar el control operativo sin interrupciones al cabo de pocos días. Si tienes disponibilidad inmediata, buena conexión a internet y puedes emitir facturas españolas, me encantará contar contigo.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-12-02T06:50:04+00:00",
+  "lang": "es",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "crm"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "crm",
+   "score": 1,
+   "summary_ru": "Нужен виртуальный ассистент в Испании для поддержки клиентов на испанском языке: ответы на звонки и письма, ведение календаря и простой административной работы. Это не разработка, а найм на операционную работу.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": []
+  },
+  "found_at": "2026-12-02T07:23:31+00:00"
+ },
+ {
+  "id": "freelancer:40846257",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/digital-marketing/Lead-Generating-Digital-Marketing-40846257",
+  "title": "Lead-Generating Digital Marketing Campaign",
+  "description": "I’m ready to ramp up inbound enquiries and I need a marketer who can turn clicks into phone or message conversations. The strategy will centre on three proven channels—paid social campaigns, Google Search ads, and a tightly segmented email nurture sequence—working together to keep the phone ringing.\n\nHere’s what success looks like for me:\n• Campaigns built and launched on Facebook/Instagram (and any other social platforms you recommend), Google Ads, plus a responsive email workflow. \n• Clear, persuasive creative and ad copy that steers prospects toward calling or messaging my business. \n• Conversion tracking and concise weekly reports so I can see which ads, keywords, and emails are producing the most qualified leads. \n• Ongoing optimisation: you’ll adjust bids, audiences, and subject lines to lower acquisition cost and lift enquiry volume.\n\nI have existing brand assets and a responsive site; you’ll just need to integrate tracking and set up any landing pages you deem necessary. If you’re confident with Meta Ads Manager, Google Ads, popular email tools, and data-driven A/B testing, let’s talk about timelines and the first round of creatives.",
+  "budget": 75.0,
+  "budget_min": 50.0,
+  "currency": "SGD",
+  "posted_at": "2026-12-02T06:49:18+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "landing"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "landing",
+   "score": 1,
+   "summary_ru": "Заказчик ищет маркетолога для запуска рекламных кампаний в Facebook/Instagram, Google Ads и email-рассылок с целью увеличить количество звонков и сообщений. Это маркетинговая услуга, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли здесь какая-либо разработка, например лендинг или интеграция трекинга, или заказчику нужен только маркетинг?"
+   ]
+  },
+  "found_at": "2026-12-02T07:23:31+00:00"
+ },
+ {
+  "id": "freelancer:40846248",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/web-design/Dream-book-Sales-Funnel",
+  "title": "Dream E-book Sales Funnel",
+  "description": "I’ve written an e-book called “How to Interpret Your Dreams” and now need a complete sales engine around it. The priority is a high-converting sales page hosted on my own domain or a dedicated landing page platform. Visitors must be able to purchase and instantly download the PDF, so please include an integrated payment/checkout flow (Stripe, PayPal or a comparable secure option) and an automated file-delivery setup.\n\nAlongside the page itself, I’d like a cohesive set of promotional materials—think headline-driven banner graphics, scroll-stopping social posts, and a short but persuasive email sequence I can plug into my list provider. All assets should share a consistent visual style that aligns with the book’s current cover and the reflective, slightly mystical tone of dream interpretation.\n\nCopy on the page should walk readers from curiosity (“What did my dream mean?”) to trusting that this e-book will give them straightforward techniques to decode symbols, recurring themes, and lucid dream experiences. Social proof placeholders, a succinct author bio, and a clear money-back guarantee section will help reinforce credibility and boost conversion rates.\n\nPlease outline the tools you’ll use (e.g., WordPress + Elementor, Webflow, ClickFunnels, Figma, Photoshop, Mailchimp) and supply a concise timeline with checkpoints for draft copy, visual mock-ups, payment testing, and final launch. On delivery I’ll need:\n\n• Live, mobile-responsive sales page with functioning checkout and file delivery \n• Editable source files for all graphics \n• Final copy in Word/Google Docs \n• Email sequence ready for import \n\nIf you have a proven track record building digital-product funnels, I’m eager to review your samples and get started right away.",
+  "budget": 30.0,
+  "budget_min": 10.0,
+  "currency": "USD",
+  "posted_at": "2026-12-02T06:41:14+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "landing",
+   "api_integration",
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "landing",
+   "score": 3,
+   "summary_ru": "Клиент хочет продающую лендинг-страницу для своей электронной книги о толковании снов с платёжным чекаутом (Stripe/PayPal) и автоматической выдачей PDF после оплаты. Помимо этого он просит баннеры, посты для соцсетей и email-последовательность, что выходит за рамки разработки. Бюджет 30 USD очень низкий для такого объёма.",
+   "reply": "You need a sales page for your dream-interpretation e-book with a working checkout (Stripe or PayPal) and automatic PDF delivery right after purchase. I would build this as a mobile-responsive landing page on your domain and connect the payment webhook so the file is sent instantly. Banner graphics, social posts and the email sequence fall outside what I build, so those would need a separate designer or copywriter. Timeline: about 3–4 days for the page, checkout and delivery, then a day for payment testing and launch. Could you share your domain and hosting setup, and do you already have the PDF and a Stripe or PayPal account? You can see live demos here: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужна продающая страница для электронной книги о толковании снов с рабочим чекаутом (Stripe или PayPal) и автоматической выдачей PDF сразу после оплаты. Я бы сделал это как адаптивный лендинг на вашем домене и подключил вебхук оплаты, чтобы файл отправлялся мгновенно. Баннеры, посты для соцсетей и email-последовательность не входят в то, что я делаю, поэтому для них понадобится отдельный дизайнер или копирайтер. Сроки: примерно 3–4 дня на страницу, чекаут и выдачу файла, затем день на тестирование платежей и запуск. Не могли бы вы рассказать о домене и хостинге, а также есть ли у вас уже PDF и аккаунт Stripe или PayPal? Живые демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nЯков",
+   "questions": [
+    "Какой у вас домен и хостинг, и где вы планируете разместить страницу?",
+    "Готов ли уже PDF-файл книги и есть ли аккаунт Stripe или PayPal?"
+   ]
+  },
+  "found_at": "2026-12-02T07:23:31+00:00"
+ },
+ {
+  "id": "kwork:3276796",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3276796",
+  "title": "Диагностика и SEO оптимизация сайта на тильде",
+  "description": "Экспресс-аудит и исправление критичных ошибок \nПроверить robots.txt, sitemap.xml, canonical, дубли, ЧПУ, базовую скорость, meta-теги. \nРезультат: список найденных проблем с приоритетом. Критичные ошибки, исправимые в рамках стандартного функционала Tilda без переработки дизайна и контента, — исправить по согласованию. Для остального — дать рекомендации. \nБазовая SEO-настройка 10 страниц \nПроверить и скорректировать Title, Description, H1, ALT. Дать рекомендации по тексту без написания нового контента. \nРезультат: внесённые правки в админке Tilda. \nПодбор запросов для главной страницы \nСобрать 20–25 релевантных запросов с частотностью, дать рекомендации по использованию в тексте и meta-тегах. \nРезультат: список запросов и краткие рекомендации. \nТехнические файлы и итоговый отчёт \nПроверить/скорректировать robots.txt и sitemap.xml, проверить SSL и зеркала. Подготовить краткий отчёт (1–2 страницы): что сделано, что изменено, рекомендации по дальнейшему развитию. \nРезультат: файлы настроены или даны инструкции; отчёт предоставлен.",
+  "budget": 2500.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-12-02 10:06:05",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "landing",
+   "crm"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "landing",
+   "score": 2,
+   "summary_ru": "Нужен SEO-аудит сайта на Tilda с исправлением технических ошибок, базовой SEO-настройкой 10 страниц, подбором 20–25 запросов для главной и итоговым отчётом. Основная часть работы относится к SEO и маркетингу, а не к разработке, при этом бюджет 2500 ₽ слишком мал для такого объёма.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Какой объём правок нужен на каждой из 10 страниц и есть ли уже готовые тексты для Title, Description и H1?",
+    "Нужны ли доработки функционала сайта на Tilda (например, блоки, интеграции или скрипты), или только настройки в админке?"
+   ]
+  },
+  "found_at": "2026-12-02T07:23:31+00:00"
+ },
+ {
   "id": "freelancer:40846222",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/laravel/Build-Custom-Laravel-CMS-Platform",
@@ -14991,243 +15240,5 @@
    ]
   },
   "found_at": "2026-11-30T10:08:10+00:00"
- },
- {
-  "id": "telegram:theyseeku/40931",
-  "source": "telegram",
-  "url": "https://t.me/theyseeku/40931",
-  "title": "UGC креатор/Лицо бренда fashion",
-  "description": "UGC креатор/Лицо бренда fashion\nот 80 000 ₽\nЗим (ИП Хорикова Ксения Александровна)\nZEEM — бренд джинсов. Четыре года назад начали с нуля. Сегодня мы стабильный e-commerce бизнес с оборотом 110+ млн ₽ в месяц, топ-позиции на Wildberries. Мы не перекупы, у нас свой склад, отлаженные поставки и чёткий операционный контур. Формируем пр...\nОткликнуться: \nhttps://finder.work/vacancies/38315137",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "2026-11-30T09:30:00+00:00",
-  "lang": "ru",
-  "project_type": null,
-  "direct": true,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 1,
-   "summary_ru": "Вакансия на роль UGC-креатора или лица бренда для fashion-компании ZEEM (джинсы, маркетплейсы). Это контентная и маркетинговая работа, а не разработка, поэтому не подходит.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужно ли в этой роли что-либо разрабатывать, например сайт или интернет-магазин, или речь только о создании контента?"
-   ]
-  },
-  "found_at": "2026-11-30T10:08:10+00:00"
- },
- {
-  "id": "freelancer:40842794",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/api-developmet/Wants-Remove-some-skills-add",
-  "title": "Wants Remove some skills and add some skills",
-  "description": "In the profile section of my mobile app, users can currently tag only 20 skills. Once the twentieth is picked, the selector simply stops accepting any new choice without showing an error, and no further skill can be stored. \n\nI need this cap lifted so the picker allows and persists additional skills—at least the 21st and beyond—exactly as it handles the first twenty. Whether the limit sits in the UI logic, an API validation rule, or the database schema, pinpoint it, adjust it, and verify that nothing else breaks in the process.\n\nDeliverables \n• Updated source code (client & server if applicable) with the limit removed or raised. \n• Brief change log explaining where the constraint was found and how it was addressed. \n• A build or test flight showing a user successfully adding and saving more than 20 skills. \n\nAcceptance criteria \n• A test account can add, save, and reload at least 50 skills without errors. \n• Existing skills remain intact; no regression in profile editing or syncing. \n\nThe sooner I can see a working build, the better.",
-  "budget": 1500.0,
-  "budget_min": 600.0,
-  "currency": "INR",
-  "posted_at": "2026-11-30T08:55:27+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 4,
-   "summary_ru": "Нужно снять ограничение в 20 навыков в профиле мобильного приложения, чтобы выбор, сохранение и загрузка 21+ навыков работали так же, как для первых двадцати, без регрессий в редактировании и синхронизации профиля.",
-   "reply": "You need the 20-skill cap removed from the profile picker so skills beyond the twentieth are accepted, saved and reloaded just like the first ones, without breaking profile editing or sync. My first step would be to trace where the limit lives: the UI selector, an API validation rule, or a database constraint. Once I find it, I'd lift it, make sure the picker shows a clear message if any real limit remains, and test adding and reloading 50+ skills on a test account while checking that existing skills stay intact. With a modern stack and AI-assisted development, I can deliver a first working build and a short change log within about 1–2 days, depending on how the code is structured. Could you share the stack (React Native, Flutter, native) and whether the backend is yours or third-party? You can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Нужно снять ограничение в 20 навыков в селекторе профиля, чтобы навыки сверх двадцатого принимались, сохранялись и загружались так же, как первые, не ломая редактирование профиля и синхронизацию. Для начала я бы нашёл, где находится ограничение: в логике интерфейса, в правиле валидации API или в ограничении базы данных. Когда найду, сниму его, добавлю понятное сообщение, если какой-то лимит всё же останется, и протестирую добавление и загрузку 50+ навыков на тестовом аккаунте, проверив, что существующие навыки не пострадали. С современным стеком и ИИ-ассистентами я могу подготовить первую рабочую сборку и короткий отчёт об изменениях примерно за 1–2 дня, в зависимости от структуры кода. Не могли бы вы сообщить стек (React Native, Flutter, нативный) и то, является ли бэкенд вашим или сторонним? Живые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какой стек у приложения (React Native, Flutter, нативный) и где хранятся навыки: на вашем сервере или в стороннем сервисе?",
-    "Есть ли доступ к репозиторию и тестовому аккаунт для проверки?"
-   ]
-  },
-  "found_at": "2026-11-30T09:11:37+00:00"
- },
- {
-  "id": "freelancer:40842784",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/ai-automation/Professional-Draft-Generator",
-  "title": "Professional IG & FB Draft Generator",
-  "description": "I need an AI-powered workflow that reliably produces Instagram and Facebook posts written in a professional, informative style. For every piece of content the agent creates, I want three elements bundled together: a polished caption, a short set of high-impact hashtags, and a clear image idea that guides the designer or stock-photo search. \n\nI’m platform-agnostic on the tooling—as long as the solution is repeatable. You might build a prompt-engineered ChatGPT script, a lightweight Python app that calls the OpenAI API, or another approach you trust; what matters is that I can trigger it, feed it basic inputs about my weekly topic or promotion, and receive ready-to-review drafts in minutes.\n\nDeliverables I’m expecting: \n• The working AI script or automation with any required setup files \n• Documentation that shows me how to run, tweak, and scale the prompts \n• An initial batch of 20 example posts so I can judge tone, hashtag research, and image guidance \n\nIf you have experience fine-tuning prompt templates for social media or integrating with scheduling tools like Buffer or Hootsuite, let me know—it could be the next phase of the project.",
-  "budget": 36.0,
-  "budget_min": 36.0,
-  "currency": "EUR",
-  "posted_at": "2026-11-30T08:52:28+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "automation",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "automation",
-   "score": 4,
-   "summary_ru": "Заказчик хочет повторяемый AI-workflow, который по теме или промо генерирует черновики постов для Instagram и Facebook: текст, хэштеги и идею изображения. Нужны рабочий скрипт, документация и 20 примеров постов. Бюджет низкий для такого объёма.",
-   "reply": "You want a repeatable workflow that turns a weekly topic or promo brief into ready-to-review Instagram and Facebook drafts, each with a caption, hashtags, and an image idea. I'd build it as a small Python app that calls the OpenAI API: a config file with brand voice and prompt templates, a simple CLI for entering topic inputs, and structured JSON output so every draft follows the same format. I use modern tooling and AI assistants in development, so the core script, setup notes, prompt-tuning guide, and the first batch of 20 posts could be ready in about 2 days. Two questions: which language and brand voice should the drafts follow, and will you provide the OpenAI API key or should I set it up with mine? You can see live demos at https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен повторяемый workflow, который превращает тему недели или бриф по промо в готовые к проверке черновики постов для Instagram и Facebook: текст, хэштеги и идею изображения. Я бы сделал небольшое Python-приложение, которое вызывает OpenAI API: конфиг с голосом бренда и шаблонами промптов, простой CLI для ввода тем и структурированный JSON-вывод, чтобы все черновики были в одном формате. В разработке я использую современный стек и ИИ-ассистентов, поэтому основной скрипт, инструкцию по настройке, гайд по доработке промптов и первую партию из 20 постов можно подготовить примерно за 2 дня. Два вопроса: на каком языке и в каком стиле должны быть посты и кто предоставит ключ OpenAI API, вы или я настрою его на своём? Живые демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "На каком языке и в каком стиле бренда должны быть посты?",
-    "Кто предоставит ключ OpenAI API: вы или нужно настроить его на стороне исполнителя?",
-    "Какие платформы для планирования (Buffer, Hootsuite) нужны на следующем этапе?"
-   ]
-  },
-  "found_at": "2026-11-30T09:11:37+00:00"
- },
- {
-  "id": "freelancer:40842778",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/backend-development/Build-Multiplayer-Social-Deduction-Game-40842778",
-  "title": "Build 2D Multiplayer Social Deduction Game -- 2",
-  "description": "2D Multiplayer Mobile Game Development – Game Development Companies & Agencies Only\n\nWe are seeking an experienced game development company or agency to develop a 2D multiplayer social deduction game inspired by Werewolf (Mafia), combining real-time voice communication, strategic gameplay, social interaction and in-game monetisation.\n\nThe project requires a team with strong technical expertise in multiplayer game development, backend architecture and third-party SDK integration.\n\nProject Scope\n\n- Cross-platform development for iOS and Android.\n- Multiple game modes and role-based gameplay mechanics.\n- Real-time multiplayer synchronisation.\n- Real-time voice chat using Agora SDK.\n- Game lobby, room management and matchmaking.\n- Spectator system and text communication.\n- Social features, including friends, private messaging and clubs.\n- Virtual currencies, gifting, inventory and in-app purchases.\n- Player progression and reward systems.\n- User-generated content and content moderation.\n- Administrative dashboard and player management.\n\nTechnical Expectations\n\n- Secure, server-authoritative game architecture.\n- Reliable game-state synchronisation and reconnection mechanisms.\n- Scalable and cost-efficient backend infrastructure.\n- Initial capacity of approximately 100 concurrent users, with future scalability.\n- Clean, maintainable and modular source code.\n- Effective utilisation of existing frameworks, SDKs and reusable components to minimise development costs.\n\nUI designs, visual references and a detailed Product Requirements Document (PRD) will be provided for further review.\n\nBudget & Payment Terms\n\n- Maximum budget: USD 3,000\n- Fixed-price contract.\n- Milestone-based payments through Freelancer.com.\n- Payments released upon successful completion and acceptance of agreed milestones.\n- No upfront or advance payments.\n- Full source code, project assets and intellectual property rights must be transferred upon completion.\n\nApplicant Requirements\n\nThis opportunity is exclusively open to established game development companies and agencies. Individual freelancers will not be considered.\n\nInterested companies must provide:\n\n- Company introduction and official website.\n- Portfolio of their most notable and technically complex game development projects.\n- Demonstrated experience in real-time multiplayer game development.\n- Experience with backend development and voice communication integration.\n- Proposed technology stack, development approach and estimated timeline.\n\nWe are looking for a reliable development partner with strong technical capabilities, transparent communication and the potential for long-term collaboration, including future updates, maintenance and feature expansion.\n\nPlease apply only if your company possesses the relevant expertise and is comfortable working within the stated budget and payment terms.",
-  "budget": 10000.0,
-  "budget_min": 5000.0,
-  "currency": "NZD",
-  "posted_at": "2026-11-30T08:46:27+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "api_integration",
-   "score": 2,
-   "summary_ru": "Заказчик ищет студию или агентство для разработки 2D-мультиплеерной мобильной игры в духе Mafia/Werewolf с голосовым чатом на Agora, соцфункциями и внутриигровой монетизацией. Бюджет до 3000 USD, фиксированная цена, индивидуальные фрилансеры не рассматриваются.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Рассматривает ли заказчик проекты только от компаний, или возможно сотрудничество с отдельным разработчиком в составе команды?",
-    "Есть ли у заказчика уже готовый PRD и дизайн, и насколько жёстко ограничение бюджета в 3000 USD для объёма, описанного в ТЗ?"
-   ]
-  },
-  "found_at": "2026-11-30T09:11:37+00:00"
- },
- {
-  "id": "freelancer:40842774",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/telemarketing/Telugu-Telecaller-Customer-Follow",
-  "title": "Telugu Telecaller - Customer Follow-Up Calling - Daily 1Hour",
-  "description": "మా వద్ద తెలుగు మాట్లాడే కస్టమర్లు నిరంతరం ఉన్నారు. మా సేవలతో వారిని ఎల్లప్పుడూ అనుసంధానమై ఉంచడానికి, మర్యాదపూర్వకంగా మరియు స్నేహపూర్వకంగా ఫాలో-అప్ కాల్స్ చేసే ఫ్రీలాన్సర్ మాకు కావాలి.\nచేయాల్సిన పని చాలా సులభం మరియు స్పష్టంగా ఉంటుంది:\n• ఇప్పటికే ఉన్న కస్టమర్లకు ఫాలో-అప్ కాల్స్ చేయడం.\n• వారికి ఉన్న చిన్నపాటి సందేహాలకు సమాధానాలు ఇవ్వడం.\n• మేము ఇదివరకే చర్చించిన తదుపరి దశలను (next steps) వారికి గుర్తు చేయడం.\n• వారి అభిప్రాయాలను (feedback) నోట్ చేసుకోవడం, తద్వారా వారి అకౌంట్లను ఎటువంటి ఆటంకం లేకుండా నిర్వహించవచ్చు.\nఇది ఒక పార్ట్-టైమ్ అసైన్‌మెంట్ కాబట్టి, మీ ఇతర పనులకు ఆటంకం కలగకుండా సులభంగా చేసుకోవచ్చు. కస్టమర్ల జాబితా (list), మాట్లాడాల్సిన ముఖ్య అంశాలు (talking points), మరియు మీ నోట్స్ నేరుగా సిస్టమ్‌లో ఎంటర్ చేయడానికి మా CRM పై ఒక చిన్న శిక్షణ (onboarding) నేనే అందిస్తాను.\nమీకు కావాల్సినవి:\n• మంచి ఫోన్ కనెక్షన్.\n• మాట్లాడటానికి నిశ్శబ్దమైన ప్రదేశం.\n• తెలుగులో అనర్గళంగా, మర్యాదపూర్వకంగా మాట్లాడే నైపుణ్యం.\nఅదనపు ప్రయోజనం:\nఫోన్ కాల్స్ ద్వారా మా సేవలతో జరిగే సేల్స్‌పై కమిషన్ (Commission) కూడా ఇవ్వబడుతుంది.\n\nDaily Task of 1 Hour Only.",
-  "budget": 12500.0,
-  "budget_min": 1500.0,
-  "currency": "INR",
-  "posted_at": "2026-11-30T08:42:27+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "crm"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "crm",
-   "score": 1,
-   "summary_ru": "Клиент ищет фрилансера на ежедневные 1-часовые звонки по телефону клиентам на телугу: напоминания о следующих шагах, ответы на вопросы и запись отзывов, с комиссией от продаж. Это работа телемаркетолога, а не разработка, поэтому проект не подходит.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": []
-  },
-  "found_at": "2026-11-30T09:11:37+00:00"
- },
- {
-  "id": "freelancer:40842746",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/telemarketing/Telugu-Customer-Follow-Calls",
-  "title": "Telugu Telecaller - Customer Follow-Up Calls",
-  "description": "మా వద్ద తెలుగు మాట్లాడే కస్టమర్లు నిరంతరం ఉన్నారు. మా సేవలతో వారిని ఎల్లప్పుడూ అనుసంధానమై ఉంచడానికి, మర్యాదపూర్వకంగా మరియు స్నేహపూర్వకంగా ఫాలో-అప్ కాల్స్ చేసే ఫ్రీలాన్సర్ మాకు కావాలి.\nచేయాల్సిన పని చాలా సులభం మరియు స్పష్టంగా ఉంటుంది:\n• ఇప్పటికే ఉన్న కస్టమర్లకు ఫాలో-అప్ కాల్స్ చేయడం.\n• వారికి ఉన్న చిన్నపాటి సందేహాలకు సమాధానాలు ఇవ్వడం.\n• మేము ఇదివరకే చర్చించిన తదుపరి దశలను (next steps) వారికి గుర్తు చేయడం.\n• వారి అభిప్రాయాలను (feedback) నోట్ చేసుకోవడం, తద్వారా వారి అకౌంట్లను ఎటువంటి ఆటంకం లేకుండా నిర్వహించవచ్చు.\nఇది ఒక పార్ట్-టైమ్ అసైన్‌మెంట్ కాబట్టి, మీ ఇతర పనులకు ఆటంకం కలగకుండా సులభంగా చేసుకోవచ్చు. కస్టమర్ల జాబితా (list), మాట్లాడాల్సిన ముఖ్య అంశాలు (talking points), మరియు మీ నోట్స్ నేరుగా సిస్టమ్‌లో ఎంటర్ చేయడానికి మా CRM పై ఒక చిన్న శిక్షణ (onboarding) నేనే అందిస్తాను.\nమీకు కావాల్సినవి:\n• మంచి ఫోన్ కనెక్షన్.\n• మాట్లాడటానికి నిశ్శబ్దమైన ప్రదేశం.\n• తెలుగులో అనర్గళంగా, మర్యాదపూర్వకంగా మాట్లాడే నైపుణ్యం.\nఅదనపు ప్రయోజనం:\nఫోన్ కాల్స్ ద్వారా మా సేవలతో జరిగే సేల్స్‌పై కమిషన్ (Commission) కూడా ఇవ్వబడుతుంది.\n\nDaily Task of 1 Hour Only.",
-  "budget": 12500.0,
-  "budget_min": 1500.0,
-  "currency": "INR",
-  "posted_at": "2026-11-30T08:41:44+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "crm"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "crm",
-   "score": 1,
-   "summary_ru": "Нужен фрилансер для ежедневных звонков существующим клиентам на телугу: ответы на вопросы, напоминание о следующих шагах и запись обратной связи, около 1 часа в день, с комиссией с продаж. Это телемаркетинг и работа по звонкам, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужны ли для этой работы технические навыки или CRM-настройка, или это только звонки и заметки в существующей системе?",
-    "Какой объём клиентов и какой график звонков предполагается?"
-   ]
-  },
-  "found_at": "2026-11-30T09:11:37+00:00"
- },
- {
-  "id": "freelancer:40842771",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/content-writing/Boost-Shopify-Trust-Flow",
-  "title": "Boost Shopify Trust Flow 40+",
-  "description": "My Shopify store’s current Trust Flow sits below where I need it to be, and I want it lifted to 40+ through authoritative guest posts on domains carrying a DA of 60 or higher. The links should point exclusively to my homepage. A balanced mix of niche-relevant blogs and broader high-authority sites is ideal; both must look natural and add real editorial value, not sponsored-link farms.\n\nBecause most of my customers are in Egypt, placements on sites with a solid Egyptian readership (or at least demonstrable reach into that market) will be prioritised. Content can be in English or Arabic as long as it feels native to the host site’s audience.\n\nDeliverables \n• Live guest posts on DA 60+ domains (mix of niche + general) \n• Dofollow homepage link in each article, using varied, brand-safe anchor text \n• A spreadsheet with URL, DA, published date, and screenshot proof of each post \n• Posts to remain indexed and live for a minimum of 12 months \n\nAcceptance criteria \n– Trust Flow measurement (Majestic) shows 40+ within a reasonable indexing window \n– All links meet the DA threshold and pass basic quality checks (no PBNs, spam scores low) \n– Content is original, contextually relevant, and not labelled as sponsored or advertorial where possible \n\nI’ll release milestones once each batch is verified live and the Trust Flow uplift is confirmed.",
-  "budget": 250.0,
-  "budget_min": 30.0,
-  "currency": "USD",
-  "posted_at": "2026-11-30T08:41:33+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 1,
-   "summary_ru": "Клиент хочет поднять Trust Flow своего Shopify-магазина до 40+ через гостевые статьи с dofollow-ссылками на главной странице на сайтах с DA 60+, с акцентом на египетскую аудиторию. Это задача по линкбилдингу и контент-маркетингу, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Есть ли в задаче какая-то техническая работа на сайте, например доработка магазина, интеграции или скрипты, или нужны только гостевые публикации?",
-    "Какой бюджет и сроки заложены на весь проект, а не только на 250 USD?"
-   ]
-  },
-  "found_at": "2026-11-30T09:11:37+00:00"
- },
- {
-  "id": "freelancer:40842764",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/facebook-ads/City-Targeted-Meta-Ads-Leads",
-  "title": "City-Targeted Meta Ads Leads, Ads creating and running",
-  "description": "I need a Meta (Facebook & Instagram) ads specialist to design and run a lead-generation campaign that pushes prospects in my chosen city straight into a WhatsApp or Messenger chat with me. The service I’m promoting is e-commerce website development, so the ads must clearly speak to business owners who are ready to move online or upgrade their current store.\n\nHere is what I expect:\n\n• Campaign architecture built inside my Business Manager, including the right objective (Leads) and a click-to-WhatsApp/Messenger CTA. \n• Audience targeting narrowed to the specific city/area I’ll provide, with look-alikes or interest stacks if that improves performance. \n• Thumb-stopping creatives and concise copy focused on the pain points and benefits of professional e-commerce development. \n• Ongoing optimisation—budget pacing, A/B testing, creative refreshes, and audience refinements—to keep cost-per-lead low. \n• Weekly performance summary (reach, CTR, CPL, and any recommendations).\n\nPixel/CAPI setup is already in place, but you can tweak if needed. Share examples of similar lead campaigns you’ve managed and outline how quickly you can launch once assets are approved.",
-  "budget": 1500.0,
-  "budget_min": 600.0,
-  "currency": "INR",
-  "posted_at": "2026-11-30T08:36:50+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 2,
-   "summary_ru": "Нужен специалист по Meta Ads, который настроит и будет вести кампанию на лиды в Facebook и Instagram с переходом в WhatsApp или Messenger для продвижения разработки интернет-магазинов в выбранном городе. Задача маркетинговая, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли только настройка и ведение рекламы, или заказчик ожидает также разработку посадочной страницы или сайта?",
-    "Какой город или регион является целевым для кампании?"
-   ]
-  },
-  "found_at": "2026-11-30T09:11:37+00:00"
  }
 ]
