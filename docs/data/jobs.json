@@ -1,5 +1,458 @@
 [
  {
+  "id": "freelancer:40846887",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/ai-chatbot/Build-Mock-Test-Platform",
+  "title": "Build AI Mock Test Platform",
+  "description": "I want to integrate a complete online Mock Test System into my existing website (FSOInsider.com), similar to the actual computer-based examinations conducted for government competitive exams. Students should be able to log in, access mock tests, attempt MCQs with a timer, navigate between questions, mark questions for review, change answers, and submit the test. The system should automatically calculate scores based on correct/incorrect answers, negative marking, and generate detailed results. An admin panel should allow me to create tests, upload questions in bulk (Excel/CSV), add answer keys and explanations, and manage test duration and marking schemes. Additionally, I want an AI-powered learning assistant where students can view explanations for every question after submitting the test and interact with AI to ask follow-up questions, clarify doubts, understand concepts, explore related topics, and get additional exam-relevant information. The system should be mobile-friendly, secure, scalable, and integrated with my existing student login and website infrastructure.",
+  "budget": 12500.0,
+  "budget_min": 1500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-02T13:55:02+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "crm"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "crm",
+   "score": 4,
+   "summary_ru": "Нужно добавить на сайт FSOInsider.com модуль онлайн-тестов в формате госэкзаменов: таймер, вопросы с отметкой для проверки, подсчёт баллов с негативной разметкой, админка с загрузкой вопросов из Excel/CSV и AI-помощник для разбора ответов. Бюджет низкий для такого объёма.",
+   "reply": "You want a full mock test module inside FSOInsider.com: timed MCQs with review marking, scoring with negative marking, a bulk-upload admin panel, and an AI assistant that explains each question after submission, all tied to your existing student login. I'd start with the core flow (test engine, scoring, admin with CSV/Excel import, detailed results) and add the AI assistant as a second phase so you have a working test system early. With a modern stack and AI-assisted development, phase one would take about 3–4 weeks. Portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен полноценный модуль пробных тестов на FSOInsider.com: тесты с таймером и выбором ответа, возможность отмечать вопросы для проверки, подсчёт баллов с учётом штрафов за неверные ответы, админка с массовой загрузкой вопросов из Excel/CSV и AI-помощник, который объясняет каждый вопрос после сдачи, и всё это на основе вашей текущей системы входа для студентов. Я бы начал с основного функционала (движок тестов, подсчёт баллов, админка с импортом CSV/Excel, подробные результаты), а AI-помощник добавил бы вторым этапом, чтобы вы раньше получили работающую систему тестирования. При современном стеке и разработке с ИИ-ассистентами первый этап займёт примерно 3–4 недели. Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какая система входа используется на сайте сейчас (собственные аккаунты, Google или другая платформа) и можно ли получить доступ к API или базе для интеграции?",
+    "Вопросы и ответы уже готовы или их нужно будет подготовить отдельно?"
+   ]
+  },
+  "found_at": "2026-12-02T14:01:59+00:00"
+ },
+ {
+  "id": "freelancer:40846868",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/react-native/Business-Booking-App-with-Chat",
+  "title": "Business Booking App with Chat",
+  "description": "The goal is to build a mobile application that streamlines everyday bookings and task management for small-to-mid sized businesses while also giving users a built-in way to talk to each other through private or group messages. \n\nCore flow \nUsers create or log in to an account, schedule or assign work, track its status, and receive real-time updates. Inside the same app they can open a conversation thread, send direct messages, or spin up a group chat tied to a particular job so nothing gets lost in email. \n\nPlatform & tech \nWhether you prefer React Native, Flutter, Swift/Kotlin, or another modern stack, the end result needs to run smoothly on current iOS and Android devices. A lightweight, secure backend (Firebase, Supabase, Node, or similar) that can scale with usage and handle push notifications is expected. \n\nDeliverables \n• Production-ready iOS and Android builds \n• Source code with clear comments and README for local setup \n• Simple admin or dashboard view for monitoring bookings and user messages \n• Post-launch support window to fix any critical bugs found in real use \n\nAcceptance criteria \n1. A user can create, edit, and cancel a booking or task. \n2. Push notifications fire instantly for any change assigned to that user. \n3. Messaging supports one-to-one and group threads with unread counts. \n4. All data is encrypted in transit and at rest. \n\nFeel free to recommend additional UX improvements or libraries that could speed development without locking us into vendor-specific services.",
+  "budget": 1250.0,
+  "budget_min": 750.0,
+  "currency": "INR",
+  "posted_at": "2026-12-02T13:42:32+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "booking"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "booking",
+   "score": 3,
+   "summary_ru": "Заказчик хочет мобильное приложение для бронирования и управления задачами для малого и среднего бизнеса с личными и групповыми чатами, push-уведомлениями, админ-панелью и сборками для iOS и Android. Бюджет 1250 INR очень мал для такого объёма.",
+   "reply": "You want a booking and task app for small businesses, where users can create, edit, and cancel bookings, get instant push alerts on changes, and chat one-to-one or in group threads with unread counts. I'd start with an MVP built as a responsive web app (PWA) on Supabase for auth, realtime data, and push notifications. That way one codebase works on both iOS and Android without separate native builds. The core booking flow and chat would come first, then the admin view. With AI-assisted development, I estimate about 2–3 weeks for the MVP.\n\nWould a home-screen-installable PWA work for your users, or do you need store-published native apps? Are you open to launching only the core booking and messaging in phase one, given the current budget?\n\nFor live demos of my work, see https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужно приложение для бронирования и управления задачами для малого бизнеса: пользователи создают, редактируют и отменяют записи, получают мгновенные push-уведомления об изменениях и общаются в личных и групповых чатах со счётчиками непрочитанных сообщений. Я бы начал с MVP в виде адаптивного веб-приложения (PWA) на Supabase для авторизации, данных в реальном времени и push-уведомлений. Так одна кодовая база будет работать и на iOS, и на Android без отдельных нативных сборок. Сначала сделаю основной поток бронирования и чат, затем админ-панель. С учётом ИИ-ассистентов в разработке оцениваю MVP примерно в 2–3 недели.\n\nПодойдёт ли вашим пользователям PWA, которое устанавливается на главный экран, или нужны приложения, опубликованные в сторах? Готовы ли запустить на первом этапе только основное бронирование и переписку, учитывая текущий бюджет?\n\nЖивые демо моих работ: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Подойдёт ли вашим пользователям PWA, которое устанавливается на главный экран, или нужны приложения в App Store и Google Play?",
+    "Готовы ли запустить первый этап только с основным бронированием и перепиской, учитывая бюджет 1250 INR?"
+   ]
+  },
+  "found_at": "2026-12-02T14:01:59+00:00"
+ },
+ {
+  "id": "freelancer:40846869",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/academic-writing/Academic-Editing-for-Thesis",
+  "title": "Academic Editing for EE Thesis",
+  "description": "My doctoral thesis in Electrical Engineering—focused on power systems and renewable-energy integration—now needs a comprehensive editorial pass. The full manuscript, including references and appendices, is ready for review. I want every page polished for language, clarity, sentence structure and cross-chapter consistency while preserving all technical terminology, numerical data and citations exactly as written. \n\nKey expectations \n• Manual editing only, with Track Changes left visible so I can study every revision. \n• English usage should match the style already employed in the document rather than forcing British or American conventions. \n• No content may be shared or discussed outside this project; strict confidentiality is essential. \n\nA background in electrical engineering—or at minimum, demonstrated experience editing peer-reviewed scientific work—will help you recognise and maintain discipline-specific phrasing. When you reply, please include: \n1. Your fee for the complete edit. \n2. An estimated turnaround time. \n3. A brief sample (200–300 words) showing how you would improve technical prose while safeguarding meaning. \n\nI will supply the thesis in Word format as soon as we agree on terms and look forward to collaborating with a meticulous academic editor who can lift the writing without altering its scientific integrity.",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "USD",
+  "posted_at": "2026-12-02T13:42:23+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "api_integration",
+   "score": 1,
+   "summary_ru": "Клиент ищет редактора для ручной вычитки докторской диссертации по электротехнике: правка языка, ясности и согласованности глав с сохранением терминов, данных и ссылок. Это академическое редактирование, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли только языковая вычитка, или также требуется проверка структуры и логики глав?",
+    "Есть ли у вас требования к формату Track Changes или к сроку сдачи?"
+   ]
+  },
+  "found_at": "2026-12-02T14:01:59+00:00"
+ },
+ {
+  "id": "freelancer:40846866",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/react-native/Appointment-Booking-Mobile-App",
+  "title": "Appointment Booking Mobile App",
+  "description": "I want a mobile app that lets customers book their own appointments without needing staff assistance. The core of the project is the end-to-end booking flow: choosing a service, selecting a time slot, confirming the reservation, and receiving an in-app and email confirmation. \n\nThe build can be native or cross-platform—React Native, Flutter, Swift/Kotlin—whatever you are most comfortable with, as long as the final APK/IPA runs smoothly on current iOS and Android versions. A lightweight backend (Firebase, Supabase, or a small REST API with Node, Django, etc.) should store appointment data securely and keep it in sync when users modify or cancel a booking. \n\nDeliverables \n• Fully coded mobile app with branded UI/UX for customer self-service booking \n• Backend/database setup with endpoints or SDK calls to create, read, update, and delete appointments \n• Simple admin access (web dashboard or API docs) so I can view and manage reservations \n• Push/email notification hooks for confirmations and reminders \n• Build files and source code with clear setup instructions \n\nOnce the app installs and an appointment can be booked end-to-end on both iOS and Android test devices, the job is complete. \n And payment gateway",
+  "budget": 1250.0,
+  "budget_min": 750.0,
+  "currency": "INR",
+  "posted_at": "2026-12-02T13:40:17+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "booking",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "booking",
+   "score": 3,
+   "summary_ru": "Заказчик хочет мобильное приложение для самостоятельной записи клиентов: выбор услуги, слота и подтверждение брони с уведомлениями в приложении и на email, а также бэкенд и простая админка для управления записями. Бюджет низкий (1250 INR) при большом объеме работ для iOS и Android.",
+   "reply": "You want customers to pick a service, choose a free time slot, and confirm a booking inside a mobile app, with in-app and email confirmations, plus an admin view to manage reservations. I'd build it cross-platform (React Native or Flutter) on a lightweight backend such as Supabase, with create/read/update/delete endpoints, reminder hooks, and a simple admin dashboard so it runs smoothly on current iOS and Android. I'd start with the end-to-end booking flow as the first milestone, then add notifications and admin, which should take about 2–3 weeks for a working build on both platforms. How many services and staff schedules do you need to handle, and do you have a preference between React Native and Flutter? Live demos are in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужно, чтобы клиенты в мобильном приложении выбирали услугу, свободный слот и подтверждали запись, с уведомлениями в приложении и на email, а также админка для управления бронированиями. Я бы сделал кроссплатформенное приложение (React Native или Flutter) с лёгким бэкендом, например Supabase, с эндпоинтами создания, чтения, обновления и удаления записей, хуками для напоминаний и простой админ-панелью, чтобы всё стабильно работало на актуальных iOS и Android. Первым этапом я бы сделал сквозной сценарий записи, затем уведомления и админку; на рабочую сборку под обе платформы уйдёт примерно 2–3 недели. Сколько услуг и графиков сотрудников нужно вести и есть ли предпочтение между React Native и Flutter? Живые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Сколько услуг и графиков сотрудников нужно поддерживать в первой версии?",
+    "Есть ли предпочтение между React Native и Flutter, или выбор стека за мной?"
+   ]
+  },
+  "found_at": "2026-12-02T14:01:59+00:00"
+ },
+ {
+  "id": "freelancer:40846861",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/facebook-api/Verified-with-WhatsApp-API",
+  "title": "Verified FB BM with WhatsApp API",
+  "description": "I need a fully verified Facebook Business Manager that already has an approved WhatsApp Business API and a daily messaging tier of 2,000. The account will be used specifically for marketing and promotional broadcasts, so the messaging limit must be active from day one, not pending an appeal or additional Meta review.\n\nWhat I expect from you \n• Transfer of ownership or partner access to the Business Manager with the active WhatsApp number already connected. \n• Proof that the 2 K/day tier is live (screenshot of “Tier 2,000” in WhatsApp Manager, or similar). \n• Step-by-step guidance on a clean handover so my team can start sending campaigns immediately through our existing software or Meta’s cloud API. \n• A short post-handover window for questions in case Meta flags anything during the first broadcast.\n\nIf you are a Meta-certified partner or have successfully supplied similar BMs, please outline your process and expected timeline.",
+  "budget": 37500.0,
+  "budget_min": 12500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-02T13:36:24+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "api_integration",
+   "score": 1,
+   "summary_ru": "Заказчик хочет получить готовый верифицированный Facebook Business Manager с подключённым WhatsApp Business API и лимитом 2000 сообщений в день для массовых маркетинговых рассылок, без ожидания проверки Meta. Это передача или продажа аккаунта с обходом ограничений платформы, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Есть ли у заказчика собственный бизнес-аккаунт Meta и подтверждённый номер WhatsApp Business?",
+    "Нужна ли разработка интеграции WhatsApp Cloud API с вашей CRM или сервисом рассылок?"
+   ]
+  },
+  "found_at": "2026-12-02T14:01:59+00:00"
+ },
+ {
+  "id": "freelancer:40846845",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/react-native/Pay-Publish-Mobile-App",
+  "title": "Pay-to-Publish Ad Mobile App",
+  "description": "I want a mobile application that lets small businesses register, design or upload their posters, pay, and then have me activate their adverts on social media platforms and selected partner websites.\n\nRegistration & Verification \nThe sign-up screen must capture name, business name, phone number and email address. An OTP or email link should verify the account before the user can move on.\n\nPoster Creation & Upload \nAfter registering, the customer either uploads a ready-made poster (JPG, PNG or PDF) or designs one inside the app with a simple drag-and-drop canvas. Until payment is confirmed, every file sits in a “pending” state and is invisible to the public.\n\nPayment Flow \nBefore an advert can go live, the user must pay by card or online payment link. Once the gateway reports success I need immediate alerts by email, SMS, WhatsApp and in-app push, and the customer must receive the same confirmation. No advert should publish until the funds have cleared into my bank account.\n\nAd Placement & Duration \nInside the payment screen the user chooses where the advert should run—social media platforms and any websites I connect—and for how long. Your code must look up my price table, calculate the total, and display it clearly before checkout.\n\nAdmin Dashboard \nOn the web I need a dashboard to view new registrations, artwork awaiting payment, transaction status and a one-click control to launch the media buy once the money is in. The dashboard should also let me resend notifications or issue refunds if required.\n\nPreferred Stack & Integrations \nI’m flexible on technology—Flutter, React Native or native builds are all acceptable—so long as the final product ships for both Android and iOS. Integrate: \n• Payment gateway (Stripe, Paystack, Flutterwave or similar) \n• Firebase or equivalent for OTP and push notifications \n• Facebook/Instagram Marketing API plus any web-ad APIs I add later \n• WhatsApp Business API and SMTP/SMS services for messaging\n\nDeliverables \n• Android & iOS apps, ready for store submission \n• Web-based admin panel \n• Secure backend and database \n• Full source code with deployment guide \n• Brief user manual for both customer and admin sides\n\nAcceptance Criteria \n1. A poster cannot be published unless payment status is “successful”. \n2. Both owner and customer receive email, SMS, WhatsApp and push notifications on payment success. \n3. Ads can be switched on or off per channel from the admin panel. \n4. All collected user data is stored securely and can be exported on demand.\n\nIf you can deliver a smooth, end-to-end flow as described above, let’s talk. \nThere will also be strict terms and conditions for advertisements no poster or ads will be publish by admin of it violate the terms and conditions no sensitive or harmful posters and adds will run thats will immediately remove by the admin or the app my remove it self for any red flags.",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "USD",
+  "posted_at": "2026-12-02T13:20:32+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "crm",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 5,
+   "summary_ru": "Клиент хочет мобильное приложение (Android и iOS) для малого бизнеса: регистрация с OTP, загрузка или создание постера, оплата и публикация рекламы после подтверждения платежа. Также нужны веб-админка для запуска медиазакупок, уведомления и возвраты, а также интеграции с соцсетями, WhatsApp и SMTP/SMS. Бюджет не указан, а объём работ большой.",
+   "reply": "You need a mobile app where small businesses register with OTP verification, upload or build a poster, and only get it published once payment clears. You also want a web admin panel to launch media buys, resend notifications, and issue refunds. I would build the apps in Flutter or React Native so one codebase ships to both Android and iOS. The backend would keep every poster in a pending state until the payment webhook confirms success, and ad placement would be driven by your price table with per-channel on/off switches in the admin. Given the scope, I estimate about 6–8 weeks for an MVP, split into milestones so you can test each part as it's delivered. Two questions: which social platforms and partner sites do you want at launch, and do you already have the price table in a spreadsheet or should it be managed inside the admin panel?\n\nSee live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужно мобильное приложение, где малый бизнес регистрируется с подтверждением через OTP, загружает или создаёт постер и получает публикацию только после того, как платёж поступил. Также нужна веб-админка для запуска медиазакупок, повторной отправки уведомлений и оформления возвратов. Я бы сделал приложения на Flutter или React Native, чтобы одна кодовая база работала и на Android, и на iOS. Бэкенд держал бы каждый постер в статусе «ожидает» до подтверждения платежа через webhook, а размещение рекламы строилось бы на вашей таблице цен с переключателями включения и выключения по каналам в админке. С учётом объёма я оцениваю MVP примерно в 6–8 недель, с разбивкой на этапы, чтобы вы могли тестировать каждую часть по мере готовности. Два вопроса: какие соцсети и партнёрские сайты нужны на старте, и есть ли у вас таблица цен в виде файла или её стоит вести прямо в админке?\n\nПосмотреть живые демо можно в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какие соцсети и партнёрские сайты нужны на старте, а какие могут быть добавлены позже?",
+    "Есть ли у вас таблица цен в виде файла или её нужно вести прямо в админке?"
+   ]
+  },
+  "found_at": "2026-12-02T14:01:59+00:00"
+ },
+ {
+  "id": "freelancer:40846838",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/administrative-support/Remote-Fractional-Executive-Assistant",
+  "title": "Remote Fractional Executive Assistant | Kup of Joy Associates",
+  "description": "I run Kup of Joy Associates, a consulting and leadership development firm that helps organizations grow revenue, strengthen operations, and develop their leaders. My work includes executive coaching, leadership workshops, retreats, and strategic consulting. I’m looking for an independent contractor who can take ownership of scheduling, support live virtual workshops, and help turn my rough notes into polished client materials.\n\n- **Own scheduling and make it easier.** Each Monday, review the week ahead, resolve conflicts, follow up on confirmations, and handle routine changes directly with clients. You’ll have access to Outlook and Calendly, including client-specific booking links. I’d welcome your ideas for syncing calendars, simplifying booking rules, and making it easier for clients to schedule time with me.\n- **Support Zoom workshops before and during the session.** Set up meetings, test settings, and confirm recording and AI Companion settings where appropriate. For scheduled workshops, join as co-host to manage breakout rooms, polls, and chat, and troubleshoot participant issues so I can focus on facilitating.\n- **Create client materials.** Turn my notes and outlines into polished PowerPoint decks, proposals, and brochures. Use Kup of Joy templates and approved AI tools where helpful, and bring your own judgment to the finished draft.\n- **Coordinate occasional projects.** For a website refresh, for example, gather copy and images, coordinate with a designer, and keep decisions and deadlines moving.\n\nThis is a **remote independent contractor engagement starting at $1,000 per month**, with potential for the scope and monthly budget to grow quickly as client work expands. We’ll agree on response windows during Central Time business hours and schedule live workshop coverage in advance.\n\nIf you’ve supported a consultant, executive, or small business owner, I’d like to hear from you. Please share your availability, earliest start date, and a brief example of how you improved a scheduling workflow or supported a live virtual workshop. Include one deck or proposal you helped produce. A redacted sample is fine.",
+  "budget": 50.0,
+  "budget_min": 25.0,
+  "currency": "USD",
+  "posted_at": "2026-12-02T13:14:30+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "booking"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "booking",
+   "score": 2,
+   "summary_ru": "Удалённый фрилансер-ассистент руководителя на постоянной основе (от $1000/мес): ведение расписания и Calendly/Outlook, поддержка Zoom-вебинаров как со-хоста, подготовка презентаций PowerPoint и координация проектов. Это операционная ассистентская работа, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли здесь именно разработка (например, интеграция Calendly с другими системами или кастомный модуль записи), или речь только о ведении расписания и подготовке материалов?"
+   ]
+  },
+  "found_at": "2026-12-02T14:01:59+00:00"
+ },
+ {
+  "id": "freelancer:40846734",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/api-integration/commerce-Site-With-Shipping",
+  "title": "E-commerce Site With Shipping",
+  "description": "I need a full-featured online store where customers can browse physical products, add them to a cart, and complete a secure checkout. Because every item ships out from my location, the site must automatically calculate shipping costs based on each customer’s address, display real-time order tracking inside the customer account area, and offer a “Local Pickup” option at checkout.\n\nA clean, mobile-responsive design is essential; I want the catalogue, cart, and checkout flows to feel fast and intuitive. I am open to Shopify, WooCommerce, or another widely supported platform as long as it lets me manage inventory, coupons, and basic SEO without touching code.\n\nDeliverables\n• Live e-commerce website on my domain, fully responsive \n• Product templates and category pages ready for me to duplicate \n• Integrated carrier APIs that: \n – calculate location-based shipping rates in the cart/checkout \n – generate tracking numbers customers can see in their account and in email notifications \n• Toggleable Local Pickup option showing correct pickup instructions \n• Admin documentation (short PDF or screen-recorded walk-through) covering how to add products, fulfill orders, and update shipping rules\n\nAcceptance criteria: shipping rates must reflect carrier quotes for at least three test addresses, tracking links must redirect correctly to the carrier site, and the Local Pickup option must bypass shipping charges.\n\nPlease outline your proposed platform, any recommended apps or plugins, estimated timeframe, and examples of similar stores you have built.",
+  "budget": 2500.0,
+  "budget_min": 2500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-02T13:10:43+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "shop"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "shop",
+   "score": 3,
+   "summary_ru": "Заказчик ищет интернет-магазин на своём домене с расчётом доставки по адресу через API перевозчиков, отслеживанием заказов в личном кабинете и опцией самовывоза без наценки за доставку. Бюджет 2500 INR очень низкий для такого объёма работ.",
+   "reply": "You need a store on your own domain where shipping rates come from carrier quotes for each address, tracking appears in the customer account, and Local Pickup skips shipping charges. I would build it on Shopify or WooCommerce, whichever connects best to your carriers, starting from a responsive theme with product and category templates you can duplicate. Carrier rates and tracking would go through an existing shipping app, or a small custom API integration if the apps don't cover your carriers. I would also set up inventory, coupons and SEO fields so you can manage them without code, and record a short walkthrough covering products, fulfilment and shipping rules. Rough timeline is 2–3 weeks depending on the carriers. Which carriers do you ship with, and do you already have a domain and platform account? Portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен магазин на вашем домене, где стоимость доставки рассчитывается по тарифам перевозчиков для каждого адреса, трекинг отображается в личном кабинете клиента, а самовывоз не облагается стоимостью доставки. Я бы сделал это на Shopify или WooCommerce, в зависимости от того, какая платформа лучше подключается к вашим перевозчикам, и начал бы с адаптивной темы с шаблонами товаров и категорий, которые можно дублировать. Тарифы и трекинг подключил бы через готовое приложение для доставки или, если оно не поддерживает ваших перевозчиков, через небольшую собственную интеграцию по API. Также настрою склад, купоны и SEO-поля, чтобы вы могли всем управлять без кода, и запишу короткое видео-руководство по добавлению товаров, обработке заказов и правилам доставки. Ориентировочный срок — 2–3 недели в зависимости от перевозчиков. Какими перевозчиками вы пользуетесь и есть ли у вас уже домен и аккаунт на платформе? Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "С какими перевозчиками вы работаете и есть ли у них API или готовые интеграции?",
+    "Есть ли у вас уже домен и аккаунт на Shopify или WooCommerce?"
+   ]
+  },
+  "found_at": "2026-12-02T14:01:59+00:00"
+ },
+ {
+  "id": "freelancer:40846833",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/web-development/Add-Pages-WordPress-Site",
+  "title": "Add Pages to WordPress Site",
+  "description": "I’m expanding my existing WordPress site and need an experienced developer to slot in four to six new pages without breaking the current look and feel. The new sections will cover a mix of service / product information. \n\nAll copy and images will be supplied, so your focus is purely on clean page creation, accurate styling, and smooth integration into the existing menu structure. Every page should mirror the site’s present layout, typography, colours, and responsive behaviour so a casual visitor can’t tell where the old content ends and the new begins.\n\nDeliverables \n• Up to 6 fully built WordPress pages (service / product x 3-4, About/Team x 1-2) \n• Menu and internal links updated to include the new pages \n• Consistent styling verified across desktop, tablet, and mobile \n\nOnce each page has been published and cross-checked, I’ll sign off right away. Let me know your turnaround time and any questions you have about accessing the site or theme files.",
+  "budget": 250.0,
+  "budget_min": 20.0,
+  "currency": "GBP",
+  "posted_at": "2026-12-02T13:08:34+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration",
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "site_template",
+   "score": 6,
+   "summary_ru": "Нужно добавить 4–6 новых страниц (услуги/продукты и «О нас/команда») в существующий сайт на WordPress, чтобы они полностью совпадали по дизайну, типографике, цветам и адаптивности, а также обновить меню и внутренние ссылки. Все тексты и изображения заказчик предоставит сам. Бюджет 250 GBP.",
+   "reply": "You need four to six new pages added to your WordPress site so they match the existing layout, typography, colours and responsive behaviour, with the menu and internal links updated to include them. I'd start by inspecting the current theme and page builder so the new pages reuse the same components and styles and don't look bolted on. I'd build each page from your supplied copy and images, then check desktop, tablet and mobile before publishing, and leave everything ready for your cross-check. For this scope I'd estimate about 3–5 working days.\n\nYou can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nTwo questions: do you use a page builder such as Elementor, or the default block editor? And can I work on a staging copy of the site first?\n\nYakov",
+   "reply_ru": "Нужно добавить в ваш сайт на WordPress четыре–шесть новых страниц так, чтобы они совпадали по макету, типографике, цветам и адаптивности, а также обновить меню и внутренние ссылки. Я начну с изучения текущей темы и конструктора страниц, чтобы новые страницы использовали те же компоненты и стили и не выглядели как вставка. Каждую страницу я соберу из ваших текстов и изображений, проверю на десктопе, планшете и мобильном перед публикацией и подготовлю всё к вашей проверке. Для такого объёма я оцениваю срок примерно в 3–5 рабочих дней.\n\nЖивые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nДва вопроса: вы используете конструктор страниц, например Elementor, или стандартный блочный редактор? И могу ли я сначала работать с тестовой копией сайта?\n\nYakov",
+   "questions": [
+    "Какой конструктор страниц используется на сайте: Elementor, другой page builder или стандартный блочный редактор WordPress?",
+    "Можно ли сначала работать с тестовой копией (staging) сайта, чтобы не затрагивать текущую версию?"
+   ]
+  },
+  "found_at": "2026-12-02T14:01:59+00:00"
+ },
+ {
+  "id": "hn:50728622",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=50728622",
+  "title": "Tuneping | Growth hackers / affiliates (commission only) | REMOTE, worldwide | Part-time | https://tuneping.com",
+  "description": "Tuneping keeps a live index of what tens of thousands of internet radio stations are playing, read from the title line each station publishes, never the audio. It sells two kinds of plans: API plans for developers building radio apps, bots and dashboards on now-playing data, play history and wishlist alerts, and Airplay plans for artists, labels and promoters who want to see which stations played their songs, when and where.\nYou get up to 30% of every subscription you bring in, through your own promo code and checkout link.\nI'm looking for people who reach either side: developers (newsletters, video channels, communities, music-tech builders) or musicians, labels, promoters and radio people. No spam, and don't oversell: plays come from what stations publish, so Tuneping isn't official airplay monitoring and doesn't fingerprint audio.\nTo apply: email hello@tuneping.com with the subject \"Affiliate\", a link to your channel and which side you'd reach.",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "2026-12-02T13:12:25.000Z",
+  "lang": "en",
+  "project_type": null,
+  "direct": true,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "api_integration",
+   "score": 1,
+   "summary_ru": "Affiliate-программа сервиса Tuneping, который отслеживает эфиры интернет-радиостанций и продаёт API и Airplay-подписки. Исполнителю предлагают до 30% комиссии за привлечённых клиентов, разработки в описании нет.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Есть ли в этом предложении какая-либо задача по разработке, или речь только о партнёрской программе с комиссией?"
+   ]
+  },
+  "found_at": "2026-12-02T14:01:59+00:00"
+ },
+ {
+  "id": "kwork:3276886",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3276886",
+  "title": "Нужна помощь с изображениями и видео в вордпресс",
+  "description": "Кворк отлично подойдёт для тех исполнителей, у которых ещё не было заказов. \nНужна помощь с изображениями на сайте в вод пресс (некорректно отображаются) и по возможности разместить видео на сайте(как слайдшоу). Файлы, код предоставлю.",
+  "budget": 500.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-12-02 16:29:19",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "site_template",
+   "score": 4,
+   "summary_ru": "Нужно исправить некорректное отображение изображений на сайте на WordPress и по возможности добавить видео в виде слайдшоу. Заказчик предоставит файлы и код. Бюджет небольшой (500 ₽), задача описана расплывчато.",
+   "reply": "Вижу задачу так: на WordPress-сайте некорректно выводятся изображения, и нужно также встроить видео в виде слайдшоу. Сначала изучу присланные файлы и код, найду причину проблемы с картинками (размеры, пути, CSS или настройки темы) и исправлю её. Затем реализую слайдшоу с видео, чтобы оно корректно работало на десктопе и мобильных устройствах. Ориентировочный срок — 1–2 дня. Подскажите, пожалуйста, какая тема и какие плагины установлены на сайте, и где хранятся видео: на сервере или на YouTube/Vimeo?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вижу задачу так: на WordPress-сайте некорректно выводятся изображения, и нужно также встроить видео в виде слайдшоу. Сначала изучу присланные файлы и код, найду причину проблемы с картинками (размеры, пути, CSS или настройки темы) и исправлю её. Затем реализую слайдшоу с видео, чтобы оно корректно работало на десктопе и мобильных устройствах. Ориентировочный срок — 1–2 дня. Подскажите, пожалуйста, какая тема и какие плагины установлены на сайте, и где хранятся видео: на сервере или на YouTube/Vimeo?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какая тема WordPress и какие плагины установлены на сайте?",
+    "Где хранятся видео: на сервере сайта или на YouTube/Vimeo?",
+    "Как именно изображения отображаются некорректно: обрезаются, растягиваются или не загружаются вообще?"
+   ]
+  },
+  "found_at": "2026-12-02T14:01:59+00:00"
+ },
+ {
+  "id": "freelance_ru:17052",
+  "source": "freelance_ru",
+  "url": "https://freelance.ru/task/view/17052",
+  "title": "Оформить на меня банковскую карту не в россии",
+  "description": "Офрмить карту и передать на неё доступ через приложение банка вашей республики где нет санкций и можно приобрести к примеру софт из за рубежа через их платёжные системы.",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "02.12.2026 16:47",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "api_integration",
+   "score": 1,
+   "summary_ru": "Клиент просит оформить на его имя банковскую карту в другой стране и передать доступ к ней, чтобы оплачивать зарубежный софт через платёжные системы обхода санкций. Это не задача по разработке, а схема, которая связана с рисками нарушения законодательства.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Есть ли в вашем запросе задача по разработке, например интеграция с платёжным API или сервисом, которую можно обсудить?"
+   ]
+  },
+  "found_at": "2026-12-02T14:01:59+00:00"
+ },
+ {
+  "id": "telegram:FreelancehuntProjects/911105",
+  "source": "telegram",
+  "url": "https://t.me/FreelancehuntProjects/911105",
+  "title": "SEO та GOOGLE просування інтернет-магазину",
+  "description": "SEO та GOOGLE просування інтернет-магазину\n💰\n 1000 UAH\n🛠\n#контекстная_реклама\n#поисковое_продвижение_seo\nШукаємо SEO-спеціаліста для просування інтернет-магазину на OpenCart та запуску реклами GoogleЗавдання: комплексне просування інтернет-магазину в Google, налаштування та запуск рекламних кампаній Google Ads.Шукаємо досвідченого SEO-фахівця або команду спеціалістів для подальшого розвитку та…",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "2026-12-02T13:16:09+00:00",
+  "lang": "ru",
+  "project_type": null,
+  "direct": true,
+  "topics": [
+   "shop"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "shop",
+   "score": 2,
+   "summary_ru": "Клиент ищет SEO-специалиста для продвижения интернет-магазина на OpenCart в Google и настройки рекламных кампаний Google Ads. Бюджет 1000 UAH. Это маркетинговая услуга, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли также техническая доработка самого магазина на OpenCart, например скорости загрузки или структуры URL?",
+    "Какой объём работ и срок вы закладываете под бюджет 1000 UAH?"
+   ]
+  },
+  "found_at": "2026-12-02T14:01:59+00:00"
+ },
+ {
+  "id": "telegram:FreelancehuntProjects/911106",
+  "source": "telegram",
+  "url": "https://t.me/FreelancehuntProjects/911106",
+  "title": "Створення бота для пошуку запитів в Threads",
+  "description": "Створення бота для пошуку запитів в Threads\n💰\n 3000 UAH\n🛠\n#разработка_ботов\nПотрібно створити бота, який буде збирати запити за ключовими словами з Threads\nОсновний функціонал:  Автоматичний пошук публічних дописів інших користувачів Threads за заданими ключовими словами.  Тематика пошуку — резидентські візи в ОАЕ та суміжні запити.  Пошук трьома мовами: українською,…",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "2026-12-02T13:32:16+00:00",
+  "lang": "ru",
+  "project_type": null,
+  "direct": true,
+  "topics": [
+   "tg_bot"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "tg_bot",
+   "score": 5,
+   "summary_ru": "Заказчик хочет Telegram-бота, который будет автоматически искать публичные посты в Threads по ключевым словам о резидентских визах в ОАЭ и смежных темах на украинском, русском и английском. Бюджет 3000 UAH, это небольшой бюджет при сложности интеграции с Threads.",
+   "reply": "Потрібен бот, який у Telegram збиратиме публічні дописи Threads за ключовими словами про резидентські візи в ОАЕ та суміжні запити трьома мовами. Розумію задачу так: бот за розкладом виконує пошук, відсіює дублікати й надсилає нові знахідки в чат із посиланнями та коротким фрагментом тексту. Для пошуку варто спершу перевірити можливості офіційного Threads API, а якщо доступ обмежений, підберемо інший надійний підхід. Орієнтовний термін для базової версії з пошуком, фільтрацією та сповіщеннями — 5–7 днів. Оплату можна обговорити, зокрема USDT (TRC20/TON) або інший зручний спосіб.\n\nПитання: чи є у вас доступ до Threads API або акаунт Meta для розробника? І як часто має запускатися пошук та в якому форматі отримувати результати: повідомлення в чат чи таблицю?\n\nПортфоліо з живими демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Нужен бот, который в Telegram будет собирать публичные посты Threads по ключевым словам о резидентских визах в ОАЭ и смежных запросах на трёх языках. Понимаю задачу так: бот по расписанию выполняет поиск, отсеивает дубликаты и присылает новые находки в чат со ссылками и коротким фрагментом текста. Для поиска стоит сначала проверить возможности официального Threads API, а если доступ ограничен, подберём другой надёжный подход. Ориентировочный срок для базовой версии с поиском, фильтрацией и уведомлениями — 5–7 дней. Оплату можно обсудить, в том числе USDT (TRC20/TON) или другой удобный способ.\n\nВопросы: есть ли у вас доступ к Threads API или аккаунт Meta для разработчика? И как часто должен запускаться поиск и в каком формате получать результаты: сообщения в чат или таблицу?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Есть ли у вас доступ к Threads API или аккаунт Meta для разработчика?",
+    "Как часто должен запускаться поиск и в каком формате получать результаты: сообщения в Telegram или таблица?",
+    "Какой полный список языков и ключевых слов нужен для поиска?"
+   ]
+  },
+  "found_at": "2026-12-02T14:01:59+00:00"
+ },
+ {
+  "id": "telegram:FreelancehuntProjects/911107",
+  "source": "telegram",
+  "url": "https://t.me/FreelancehuntProjects/911107",
+  "title": "Розробити телеграм бота для нагадування, і підняти сервер",
+  "description": "Розробити телеграм бота для нагадування, і підняти сервер\n💰\n 1000 UAH\n🛠\n#разработка_ботов\nБудь ласка ознайомтесь із технічним завданням, якщо виникатимуть додаткові запитання готовий відповісти.",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "2026-12-02T13:35:06+00:00",
+  "lang": "ru",
+  "project_type": null,
+  "direct": true,
+  "topics": [
+   "tg_bot"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "tg_bot",
+   "score": 4,
+   "summary_ru": "Клиент хочет разработать Telegram-бота для напоминаний и поднять для него сервер. Бюджет 1000 UAH (около $25), ТЗ упомянуто, но в описании не приложено.",
+   "reply": "Вітаю! Правильно розумію, що потрібно створити Telegram-бота, який надсилатиме користувачам нагадування у заданий час, і налаштувати сервер, щоб бот працював постійно. Пропоную написати бота на Python (aiogram) з базою даних для збереження нагадувань і планувальником, а розгорнути його на VPS через Docker з автоматичним перезапуском. Орієнтовний термін — 3–5 днів після отримання ТЗ. Оплату можна зробити в USDT (TRC20 / TON) або іншим зручним способом, обговоримо. Підкажіть, будь ласка: чи потрібні повторювані нагадування (щодня, щотижня) і які часові пояси враховувати? І чи є вже сервер, чи його потрібно орендувати та налаштувати з нуля?\n\nПереглянути живі демо можна тут: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Здравствуйте! Правильно понимаю, что нужно создать Telegram-бота, который будет отправлять пользователям напоминания в заданное время, и настроить сервер, чтобы бот работал постоянно. Предлагаю написать бота на Python (aiogram) с базой данных для хранения напоминаний и планировщиком, а развернуть его на VPS через Docker с автоматическим перезапуском. Ориентировочный срок — 3–5 дней после получения ТЗ. Оплату можно сделать в USDT (TRC20 / TON) или another удобным способом, обсудим. Подскажите, пожалуйста: нужны ли повторяющиеся напоминания (ежедневно, еженедельно) и какие часовые пояса учитывать? И есть ли уже сервер, или его нужно арендовать и настроить с нуля?\n\nПосмотреть живые демо можно здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Нужны ли повторяющиеся напоминания (ежедневно, еженедельно) и какие часовые пояса нужно учитывать?",
+    "Есть ли уже сервер, или его нужно арендовать и настроить с нуля?",
+    "Можете прислать ТЗ, о котором говорится в описании? В тексте его нет."
+   ]
+  },
+  "found_at": "2026-12-02T14:01:59+00:00"
+ },
+ {
   "id": "freelancer:40846827",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/adobe-lightroom/Professional-Product-Photography-40846827",
@@ -14758,470 +15211,5 @@
    ]
   },
   "found_at": "2026-11-30T16:47:34+00:00"
- },
- {
-  "id": "flru:5531071",
-  "source": "flru",
-  "url": "https://www.fl.ru/projects/5531071/nastroyka-formyi-obratnoy-svyazi--amocrm.html",
-  "title": "Настройка формы обратной связи + AMOCRM",
-  "description": "На сайте (modx) есть формы (работают через formit), которые отправляют сообщения в AmoCRM.\nТакже на этом сайте есть Telegram-бот и MAX-бот на отдельной странице, в которые...",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "Mon, 30 Nov 2026 15:54:40 GMT",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "crm"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "crm",
-   "score": 7,
-   "summary_ru": "На сайте на MODX формы через FormIt отправляют заявки в AmoCRM. Нужно настроить и доработать эту связку, а также подключить к CRM Telegram-бот и MAX-бот. Описание обрезано, поэтому часть требований пока неизвестна.",
-   "reply": "Судя по описанию, нужно связать формы на сайте (MODX, FormIt) и два бота, Telegram и MAX, с AmoCRM, чтобы все заявки попадали в CRM в нужном виде. Я бы сделал отправку через API AmoCRM: создание контакта и сделки с нужными полями, пометку источника для каждого канала, обработку ошибок и повторную отправку, если CRM временно недоступна. Ботам подключу обработку через webhook, которая будет писать в ту же CRM. По срокам ориентировочно 3–5 рабочих дней после получения доступа. Уточните, пожалуйста: есть ли доступ к админке MODX и AmoCRM, и какие поля должны попадать в сделку?\n\nПосмотреть похожие работы с живыми демо можно здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Судя по описанию, нужно связать формы на сайте (MODX, FormIt) и два бота, Telegram и MAX, с AmoCRM, чтобы все заявки попадали в CRM в нужном виде. Я бы сделал отправку через API AmoCRM: создание контакта и сделки с нужными полями, пометку источника для каждого канала, обработку ошибок и повторную отправку, если CRM временно недоступна. Ботам подключу обработку через webhook, которая будет писать в ту же CRM. По срокам ориентировочно 3–5 рабочих дней после получения доступа. Уточните, пожалуйста: есть ли доступ к админке MODX и AmoCRM, и какие поля должны попадать в сделку?\n\nПосмотреть похожие работы с живыми демо можно здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Есть ли доступ к админке MODX и к аккаунту AmoCRM, и какая сейчас схема отправки заявок?",
-    "Какие поля должны попадать в сделку и контакт в AmoCRM для форм и для каждого бота?",
-    "Что именно должны делать Telegram-бот и MAX-бот: только передавать заявки в CRM или ещё и отвечать пользователям?"
-   ]
-  },
-  "found_at": "2026-11-30T16:47:34+00:00"
- },
- {
-  "id": "kwork:3276491",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3276491",
-  "title": "Приводи клиентов на IT-разработку — зарабатывай",
-  "description": "Предлагаю оплачиваемое сотрудничество по поиску потенциальных заказчиков для веб-студии. \nНаша специализация: \n- Разработка сайтов и лендингов. \n- Создание интернет-магазинов. \n- Разработка мобильных приложений. \n- Создание Telegram-ботов и Mini Apps. \nЧто входит в работу: \n- Поиск потенциальных заказчиков. \n- Выявление заинтересованных компаний и предпринимателей. \n- Сбор контактной информации. \n- Передача информации о потенциальных клиентах. \nОплата производится за согласованный объём выполненной работы. \nЕсли вы занимаетесь поиском клиентов, лидогенерацией или привлечением заказчиков, будем рады сотрудничеству.",
-  "budget": 500.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-11-30 19:27:16",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "landing",
-   "shop",
-   "mini_app"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "landing",
-   "score": 2,
-   "summary_ru": "Веб-студия предлагает оплачиваемое сотрудничество по поиску потенциальных заказчиков: выявление компаний, сбор контактов и передача лидов. Это лидогенерация, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Есть ли в задании какие-то задачи по самой разработке сайтов или ботов, или речь только о поиске клиентов?",
-    "Как именно рассчитывается оплата за «согласованный объём работы» и сколько лидов ожидается за 500 рублей?"
-   ]
-  },
-  "found_at": "2026-11-30T16:47:34+00:00"
- },
- {
-  "id": "kwork:3276492",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3276492",
-  "title": "Видеоклип (слайд шоу) на юбилей близкому человеку",
-  "description": "Необходимо собрать клип из фото и видеофрагмента, положить аудио дорожку. \nПрототип ролика, а также тайминг есть. \nДлина ролика около 3 минут 50 секунд.",
-  "budget": 5000.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-11-30 19:16:53",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "mvp"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "mvp",
-   "score": 1,
-   "summary_ru": "Заказчику нужно смонтировать видеоклип-слайд-шоу длиной около 3 минут 50 секунд на юбилей из фото и видеофрагмента с готовым прототипом и таймингом. Это видеомонтаж, а не разработка ПО.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Какой формат и разрешение итогового видео нужны?",
-    "Предоставите ли вы исходные фото, видеофрагмент и аудиодорожку в готовом виде?"
-   ]
-  },
-  "found_at": "2026-11-30T16:47:34+00:00"
- },
- {
-  "id": "freelancer:40843380",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/google-ads/Trucking-Google-Presence-Ads",
-  "title": "Trucking Google Presence & Ads",
-  "description": "I run a U.S.-based trucking company and need an immediate tune-up of everything Google touches—our Business Profile, site tagging, and Google Ads. My first priority is showing up higher in local and map searches. At the same time, I want every ad dollar pointing squarely at truck drivers who are actively looking for jobs, with tracking in place so I can see exactly which clicks turn into calls, form fills, or applications.\n\nHere’s what I expect: \n\n• Full audit and clean-up of our Google Business Profile: correct categories, NAP consistency, optimized description, fresh photos, and a plan to drive reviews. \n• Installation or validation of GA4 and Google Tag Manager, setting up conversion events for calls, quote requests, and driver applications. \n• Deep review of our current Google Ads account, followed by campaign restructuring or creation focused on “truck drivers looking for jobs” keywords, audiences, and locations. Ad copy, extensions, negative keywords, and bidding strategies should all support that goal. \n• A simple dashboard or weekly report that shows rankings in the local pack and which ads, keywords, and landing pages generate leads. \n\nCompletion is needed ASAP, so please outline how quickly you can begin and the milestones you’ll hit along the way. If you’ve lifted other transportation or logistics firms in local search and recruitment ads, that track record will stand out.",
-  "budget": 250.0,
-  "budget_min": 30.0,
-  "currency": "USD",
-  "posted_at": "2026-11-30T15:49:14+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "landing"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "landing",
-   "score": 2,
-   "summary_ru": "Заказчик — американская транспортная компания — просит провести аудит и настройку Google Business Profile, установить GA4 и Google Tag Manager с конверсиями, перестроить рекламный аккаунт Google Ads на поиск водителей и сделать еженедельный отчёт. Основная часть работы относится к маркетингу и рекламе, а не к разработке.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли только настройка GA4 и GTM или также разработка дашборда/отчёта с нуля?",
-    "Есть ли у компании доступ к текущему аккаунту Google Ads и сайту для проверки тегов?"
-   ]
-  },
-  "found_at": "2026-11-30T15:50:23+00:00"
- },
- {
-  "id": "freelancer:40843350",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/android/Social-Messaging-App-Clone-EST",
-  "title": "Social Messaging App Clone - 30/11/2026 10:32 EST",
-  "description": "I’ve been using a social-messaging app that I absolutely love, and I want to create my own version with a fresh identity. The goal is to build a similar app from the ground up and pay special attention to the “getting started” experience so new users immediately understand the key features.\n\nHere’s what I need:\n• A brief technical roadmap that outlines architecture choices, recommended tech stack (e.g., React Native or Flutter, Firebase or AWS Amplify), and milestone sequencing \n• Wireframes or low-fidelity mock-ups that capture onboarding screens, core chat/feed views, and feature-discovery tips \n• An MVP build that lets users sign up, create a profile, start one-to-one or group chats, share images, and receive push notifications \n• Clean, well-commented source code plus a short hand-off guide so I can continue iterating after launch\n\nI’m open to suggestions on the best frameworks and third-party APIs, as long as they keep future scaling in mind. If you’ve shipped messaging or social apps before, I’ll value any insights you can share about optimizing onboarding and highlighting hidden features early.\n\nPlease include links to any comparable projects you’ve delivered and mention the primary language or framework you’d like to use so I can review and give quick feedback.",
-  "budget": 37500.0,
-  "budget_min": 12500.0,
-  "currency": "INR",
-  "posted_at": "2026-11-30T15:44:36+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "mvp"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "mvp",
-   "score": 4,
-   "summary_ru": "Нужен MVP мессенджера-клона с регистрацией, профилями, чатами 1:1 и групповыми, отправкой изображений и push-уведомлениями, а также техническая дорожная карта, wireframes и исходный код с инструкцией по передаче. Бюджет низкий для такого объёма.",
-   "reply": "You want a messaging MVP with a strong first-run experience: sign-up, profiles, 1:1 and group chats, image sharing, and push notifications. I'd build it as a cross-platform app with React Native (Expo), using Firebase Auth for sign-up, Firestore for real-time messages, Cloud Storage for images, and FCM for push. The work would start with the roadmap and low-fidelity wireframes for onboarding and chat views, then move to the core chat flow, then notifications and onboarding tips, with commented code and a short hand-off guide. For this scope I estimate about 3–4 weeks. Two questions: do you need both iOS and Android at launch, or one platform first? And what group size should the MVP support?\nSee live demos in my portfolio: https://grachoffprod.github.io/portfolio/\nYakov",
-   "reply_ru": "Вам нужен MVP мессенджера с продуманным первым запуском: регистрация, профили, чаты 1:1 и групповые, отправка изображений и push-уведомления. Я бы сделал кроссплатформенное приложение на React Native (Expo): Firebase Auth для регистрации, Firestore для сообщений в реальном времени, Cloud Storage для изображений и FCM для push. Работа начинается с дорожной карты и low-fidelity wireframes для онбординга и экранов чата, затем основной поток чатов, затем уведомления и подсказки для онбординга, с комментированным кодом и коротким руководством по передаче. Для такого объёма я оцениваю срок примерно в 3–4 недели. Два вопроса: нужны ли iOS и Android сразу или сначала одна платформа? И какой размер групповых чатов должен поддерживать MVP?\nПосмотрите живые демо в моём портфолио: https://grachoffprod.github.io/portfolio/\nYakov",
-   "questions": [
-    "Нужны ли iOS и Android сразу или сначала одна платформа?",
-    "Какой максимальный размер групповых чатов должен поддерживать MVP?"
-   ]
-  },
-  "found_at": "2026-11-30T15:50:23+00:00"
- },
- {
-  "id": "freelancer:40843368",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/game-development/Cross-Platform-Multiplayer-Action-Game",
-  "title": "Cross-Platform Multiplayer Action Game",
-  "description": "I’m ready to turn an action-adventure concept into a fully playable game that runs smoothly on both PC and mobile. The heart of the experience will be real-time, head-to-head competition: players drop into the same arena, match-made via a secure backend, and battle for top rank.\n\nHere’s what I have in mind:\n\n• Core loop: short, intense matches where each player’s goal is to out-score, out-maneuver, or eliminate opponents before the timer ends. \n• Platforms: Windows, iOS, and Android; one account, shared progression, seamless cross-play. \n• Tech: I’m comfortable with either Unity or Unreal, as long as we achieve reliable netcode (authoritative server, lag compensation, anti-cheat basics). \n• Art style: stylized rather than hyper-realistic to keep performance solid on mid-range phones. \n• Monetisation hooks (non-aggressive): cosmetics, season pass, and optional ads for mobile.\n\nDeliverables I expect:\n1. Design documentation covering game mechanics, controls, and match flow. \n2. Playable prototype (1 arena, 1 hero class, online lobby, matchmaking) that runs on PC and at least one mobile OS. \n3. Scalable server solution (Photon, Mirror, PlayFab, or a custom lightweight back-end) with basic analytics hooks. \n4. Source project, cleanly commented, ready for continued content drops. \n5. Final build files for all target platforms plus a short video walkthrough.\n\nI’ll provide prompt feedback on milestones, arrange regular playtest sessions, and supply any additional concept art or UI sketches you may need. If this scope feels clear and the competitive side of multiplayer excites you, let’s talk about timelines and start prototyping.",
-  "budget": 37500.0,
-  "budget_min": 12500.0,
-  "currency": "INR",
-  "posted_at": "2026-11-30T15:41:55+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "mvp"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "mvp",
-   "score": 2,
-   "summary_ru": "Заказчик хочет прототип кроссплатформенной многопользовательской экшен-игры для PC, iOS и Android на Unity или Unreal, с авторитарным сервером, матчмейкингом, дизайн-документацией и аналитикой. Бюджет 37 500 INR, стек игрового движка не входит в профиль Якова.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Есть ли предпочтение по игровому движку (Unity или Unreal) и по серверному решению (Photon, Mirror, PlayFab или собственный бэкенд)?",
-    "Нужен ли прототип только как нативные клиенты для PC и мобильных или также браузерная или веб-версия?",
-    "Какой срок вы ожидаете для playable-прототипа с одной ареной, одним классом и матчмейкингом?"
-   ]
-  },
-  "found_at": "2026-11-30T15:50:23+00:00"
- },
- {
-  "id": "freelancer:40843362",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/ui-design/Community-Sharing-Mobile-App-Build",
-  "title": "Community-Sharing Mobile App Build",
-  "description": "I want to bring a new community-driven mobile app to life—from first wireframe through launch. The core goal is simple: let users connect, post, and share content effortlessly.\n\nKey outcomes I need:\n• Clean, modern UI/UX designs that feel instantly familiar to social-media users. \n• Cross-platform development for iOS and Android (React Native, Flutter, or similar). \n• Secure user authentication, profile creation, and content feed. \n• Real-time interactions such as likes, comments, or chat. \n• Push notifications and basic in-app analytics. \n• Lightweight admin panel so I can moderate posts and manage users. \n• Guidance through testing and deployment to both app stores.\n\nYou’ll work closely with me on feature scoping, iterate on prototypes, then move into a functional MVP. Code should be well-documented and ready for future scaling. If you’ve shipped social or content-sharing apps before, let’s talk—I’m excited to see your portfolio and discuss timelines.",
-  "budget": 25.0,
-  "budget_min": 15.0,
-  "currency": "USD",
-  "posted_at": "2026-11-30T15:41:14+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "crm",
-   "mvp"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "mvp",
-   "score": 2,
-   "summary_ru": "Заказчик хочет создать кроссплатформенное мобильное приложение-сообщество для iOS и Android с лентой, профилями, лайками, комментариями, чатом, push-уведомлениями, аналитикой и админ-панелью для модерации. Бюджет 25 USD сильно не соответствует объёму работ.",
-   "reply": "You want a community app where users can sign up, post, and interact in real time, with push notifications, basic analytics, and a moderation panel, all shipped to both iOS and Android. Since the scope is broad, I'd suggest starting with a narrow MVP: auth, profiles, a feed with likes and comments, and a simple admin panel for moderating posts and users. I'd build it on a cross-platform stack (React Native or Flutter) with a backend that handles auth and real-time updates, and use AI-assisted development to keep the pace fast. The first working build could be ready in about 2–3 weeks, with chat, store deployment, and analytics added in later phases. Which features are must-haves for the first release, and do you already have a preferred stack or backend? You can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужно приложение-сообщество, где пользователи могут регистрироваться, публиковать контент и взаимодействовать в реальном времени, с push-уведомлениями, базовой аналитикой и панелью модерации, выпущенное и для iOS, и для Android. Так как объём широкий, я предлагаю начать с урезанного MVP: авторизация, профили, лента с лайками и комментариями и простая админ-панель для модерации постов и пользователей. Я бы сделал его на кроссплатформенном стеке (React Native или Flutter) с бэкендом для авторизации и обновлений в реальном времени, и использовал бы разработку с помощью ИИ-ассистентов, чтобы держать высокий темп. Первая рабочая версия может быть готова примерно за 2–3 недели, а чат, публикация в сторах и аналитика добавляются на следующих этапах. Какие функции обязательны для первого релиза, и есть ли у вас предпочтительный стек или бэкенд? Живые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какие функции обязательны для первого релиза, а какие можно отложить?",
-    "Есть ли у вас предпочтительный стек или уже готовый бэкенд?",
-    "Бюджет 25 USD: готовы ли вы начать с урезанного MVP или хотите обсудить другой объём работ?"
-   ]
-  },
-  "found_at": "2026-11-30T15:50:23+00:00"
- },
- {
-  "id": "freelancer:40841229",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/google-sheets/Extract-Contact-Data-Into-Spreadsheet",
-  "title": "Extract Contact Data Into Spreadsheet",
-  "description": "I need a detail-oriented freelancer to pull contact information from sources I will supply and record everything in a clean, shareable spreadsheet. You will receive a mixture of URLs, documents and directories; your job is to locate each contact’s key details, verify them for accuracy, and place them in the sheet in a consistent format. \n\nDeliverables \n• Spreadsheet (Excel or Google Sheets) with one contact per row and clearly labeled columns for every field we agree on (name, title, company, email, phone, etc.). \n• An extra column showing the exact source link or file name for each entry. \n• Brief completion summary noting total contacts captured and any records that could not be verified. \n\nLet me know the tools or approach you prefer—manual research, web scraping with Python, BeautifulSoup, Selenium, or another method—and your estimated turnaround time for the first batch so I can set milestones. Accuracy is paramount and will be checked before final acceptance.",
-  "budget": 1250.0,
-  "budget_min": 750.0,
-  "currency": "INR",
-  "posted_at": "2026-11-30T15:39:52+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "automation",
-   "score": 4,
-   "summary_ru": "Клиент хочет собрать контактные данные (имя, должность, компания, email, телефон) из набора URL, документов и каталогов в единую таблицу с проверкой точности и ссылкой на источник для каждой записи. Бюджет низкий (1250 INR), а часть работы похожа на ручной поиск.",
-   "reply": "You need contact details pulled from a mixed set of URLs, documents and directories into one clean sheet, with each row tied to its source and checked for accuracy. I would combine tools: BeautifulSoup for static pages, Selenium where content loads dynamically, and careful manual checks for documents. Every record would be normalized into the same columns, de-duplicated, and validated (email and phone format), with unverifiable entries flagged in the completion summary. For the first batch I can deliver a sample within about one day of starting, then continue in milestones. Which sources are in the first batch, and do you prefer Excel or Google Sheets?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Нужно собрать контактные данные из смешанного набора URL, документов и каталогов в одну аккуратную таблицу, где каждая строка привязана к источнику и проверена на точность. Я бы комбинировал инструменты: BeautifulSoup для статичных страниц, Selenium там, где контент подгружается динамически, и внимательную ручную проверку документов. Каждая запись была бы приведена к единым колонкам, очищена от дубликатов и проверена на формат email и телефона, а непроверяемые записи отмечены в итоговой сводке. Для первой партии могу сделать пример примерно за день после старта, дальше работать по milestones. Какие источники входят в первую партию и что предпочтительнее: Excel или Google Sheets?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Сколько всего источников (URL, файлов, каталогов) и примерно сколько контактов ожидается?",
-    "Какие поля обязательны, а какие необязательны, и нужна ли проверка email и телефонов через внешние сервисы или достаточно формальной валидации?"
-   ]
-  },
-  "found_at": "2026-11-30T15:50:23+00:00"
- },
- {
-  "id": "freelancer:40843359",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/web-development/Online-Shopping-Site-App-Development",
-  "title": "Online Shopping Site/App Development",
-  "description": "I need a complete online shopping platform built from the ground up. The project covers everything from the customer-facing storefront to a back-office dashboard where I can upload products, manage inventory, process orders, and generate basic sales reports. A smooth, mobile-first experience is essential, so the solution may be a responsive web build, a dedicated mobile app, or a hybrid of both—whichever achieves the best performance and user experience.\n\nCore functions must include secure user registration and sign-in, product search and filtering, a modern product page with high-resolution images, an intuitive cart and checkout flow, multiple payment gateways (credit/debit cards at minimum), automated order confirmation emails, and real-time order status updates. Please use industry-standard security practices (SSL, tokenised payments, GDPR-friendly data handling).\n\nFor the tech stack, I’m open to proven e-commerce frameworks—Shopify, WooCommerce, Magento, custom React/Node or Flutter, for example—as long as the final build is maintainable and scalable. Clean code, clear documentation, and a short hand-over session are part of the hand-off.\n\nDeliverables \n• Fully functional online shopping website and/or mobile app \n• Admin panel with product, order, and user management \n• Integrated payment gateway and shipping modules \n• Source code repository with setup instructions \n• Brief walkthrough of deployment and maintenance steps\n\nI’ll provide branding assets, initial product data, and any copy you need. Let me know your recommended architecture, development timeline, and any past work that demonstrates you can deliver an e-commerce solution of this scope.",
-  "budget": 37500.0,
-  "budget_min": 12500.0,
-  "currency": "INR",
-  "posted_at": "2026-11-30T15:38:06+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop",
-   "crm",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "shop",
-   "score": 4,
-   "summary_ru": "Клиент ищет разработку полноценного интернет-магазина с мобильной версией: витрина, поиск и фильтры, карточки товаров, корзина и оформление заказа, а также админ-панель для товаров, заказов, пользователей и базовых отчетов. Бюджет (37 500 INR) заметно ниже объема задачи.",
-   "reply": "You need a full shop: a mobile-first storefront with search, filters, product pages, cart and checkout, plus an admin panel for products, inventory, orders and basic sales reports, with order emails and live status updates. For this scope I would build a responsive web storefront on a modern React/Node stack with a custom admin dashboard. That gives you the most control and keeps the codebase maintainable, and a native app can come later if the web version proves itself. With AI-assisted development, I estimate about 3–4 weeks for a first working version, including documentation and a deployment walkthrough. Since the budget is tighter than the full scope, I suggest starting with a core MVP. How many products do you plan to launch with, and which shipping methods do you need?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен полноценный магазин: адаптивная витрина в первую очередь для мобильных устройств с поиском, фильтрами, карточками товаров, корзиной и оформлением заказа, а также админ-панель для товаров, остатков, заказов и базовых отчетов по продажам, с письмами о заказе и обновлением статуса в реальном времени. Для такого объема я бы сделал адаптивную веб-витрину на современном стеке React/Node с собственной админ-панелью. Так у вас будет максимум контроля и код будет поддерживаемым, а нативное приложение можно добавить позже, если веб-версия себя оправдает. При разработке с ИИ-ассистентами я оцениваю первую рабочую версию примерно в 3–4 недели, включая документацию и инструкцию по деплою. Так как бюджет меньше полного объема, предлагаю начать с базового MVP. С каким количеством товаров вы планируете запуск и какие способы доставки нужны?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "С каким количеством товаров вы планируете запуск и нужна ли интеграция с существующим каталогом?",
-    "Какие способы доставки нужны и есть ли требования к расчету стоимости доставки?",
-    "Вы предпочитаете собственную разработку или готовую платформу вроде Shopify, если она подходит под бюджет?"
-   ]
-  },
-  "found_at": "2026-11-30T15:50:23+00:00"
- },
- {
-  "id": "freelancer:40843354",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/wordpress/Due-Siti-WordPress-Chiavi-Mano",
-  "title": "Due Siti WordPress Chiavi in Mano",
-  "description": "Si ricerca un professionista, freelance o web agency per la progettazione, realizzazione, configurazione e pubblicazione di due siti internet indipendenti, secondo le caratteristiche di seguito indicate.\n\nÈ possibile presentare un'offerta per uno solo dei progetti oppure per entrambi, formulando in quest'ultimo caso un eventuale prezzo complessivo agevolato.\n\nIl committente è orientato al massimo risparmio possibile\n\nSono pertanto particolarmente gradite soluzioni basate su template professionali esistenti, procedure automatizzate e strumenti che consentano di contenere i costi senza compromettere il risultato finale.\n\n PROGETTO A – PORTALE INFORMATIVO E ISTITUZIONALE\n\nRealizzazione di un portale nazionale di carattere giuridico, storico, culturale e istituzionale, finalizzato alla divulgazione di informazioni e alla promozione dell'organizzazione, dei suoi rappresentanti e delle relative iniziative.\n\nIl sito avrà finalità esclusivamente informative e comunicative.\n\nNon sono previsti e-commerce, vendita di servizi, raccolta fondi, donazioni, pagamenti online o registrazione degli utenti.\n\nIl sito dovrà essere costituito indicativamente da:\n\n- 100 pagine web complessive;\n- 10 sezioni tematiche;\n- homepage istituzionale;\n- presentazione dell'organizzazione e dei suoi rappresentanti;\n- sezione dedicata a notizie, comunicati e iniziative;\n- pagina dei contatti;\n- pagine relative alla privacy e ai cookie.\n\nIl committente dispone già di circa 280 pagine di materiale editoriale in formato Word e PDF, comprendente testi, fotografie, illustrazioni e schemi, da organizzare nelle circa 100 pagine web previste. puo INVIARE COPIA DI 5 DI QUESTI ARTICOLI A TITOLO ESEMPLIFICATIVO.\n\nNon è richiesta la redazione ex novo dei contenuti editoriali.\n\nÈ invece richiesta la loro trasposizione, organizzazione e impaginazione all'interno delle pagine web, secondo la suddivisione concordata con il committente.\n\nI contenuti dovranno essere direttamente leggibili, consultabili e modificabili nelle singole pagine del sito, senza limitarsi al caricamento di documenti Word o PDF da aprire o scaricare.\n\nÈ espressamente ammesso l'utilizzo di procedure automatizzate per l'importazione e l'impaginazione dei contenuti, purché il risultato finale sia uniforme, curato e professionale.\n\nSi desidera una veste grafica moderna, elegante, dinamica, professionale e di forte impatto comunicativo.\n\nA titolo esemplificativo si indicano i seguenti modelli grafici:\n\n- **Divi Supreme – NGO Landing Page:https://divisupreme.com/layouts/ngo-landing-page/\n- **Divi – Charity Landing Page:\n\nLa soluzione proposta dovrà presentare caratteristiche grafiche analoghe, opportunamente personalizzate in funzione dell'identità dell'organizzazione.\n\n- Homepage a scorrimento verticale.\n- Immagini e fotografie di grande formato.\n- Eventuali slider e caroselli.\n- Effetti dinamici, animazioni e transizioni durante lo scorrimento.\n- Riquadri fotografici e tematici.\n- Adeguata visibilità del logo, della denominazione e dei rappresentanti dell'organizzazione.\n- Sezioni dedicate alle attività, alle iniziative e agli approfondimenti.\n- Spazi per notizie, comunicati e rassegna stampa.\n- Possibilità di incorporare video.\n- Menu e sottomenu di semplice consultazione.\n- Collegamenti ai principali social network.\n\nNon è richiesta la riproduzione integrale dei modelli indicati, né l'attivazione delle relative funzioni commerciali o di raccolta fondi.\n\nÈ ammesso l'impiego dei template indicati o di soluzioni grafiche equivalenti, privilegiando quelle economicamente più convenienti.\n\nCaratteristiche tecniche e funzionali\n\n- Realizzazione preferibilmente mediante WordPress o altra piattaforma che garantisca la trasferibilità del sito.\n- Compatibilità con computer, smartphone e tablet.\n- Funzione di ricerca interna dei contenuti.\n- Collegamenti interni tra articoli e sezioni.\n- Gestione autonoma di testi, immagini, articoli e nuove pagine da parte del committente.\n- Semplice modulo di contatto collegato a una casella email dedicata.\n- Eventuale possibilità di allegare documenti al modulo di contatto, da quotare separatamente.\n- Configurazione di una casella email associata al dominio.\n- Predisposizione tecnica delle pagine privacy e cookie e degli eventuali strumenti di gestione del consenso.\n- Certificato SSL e connessione HTTPS.\n- Configurazione dei sistemi di sicurezza e backup.\n- Ottimizzazione delle immagini e delle prestazioni del sito.\n\nIl preventivo dovrà comprendere:\n\n- Configurazione SEO generale del sito.\n- Titoli SEO e meta description delle singole pagine.\n- Indirizzi URL descrittivi.\n- Corretta struttura gerarchica dei titoli.\n- Testi alternativi descrittivi per le immagini pertinenti.\n- Generazione e configurazione della sitemap XML.\n- Configurazione di Google Search Console.\n- Predisposizione del sito per l'indicizzazione sui motori di ricerca.\n- Particolare attenzione alla visibilità online dell'organizzazione, della sua denominazione e dei suoi rappresentanti.\n\nÈ ammesso l'utilizzo di procedure automatizzate, purché i risultati siano coerenti con i contenuti delle singole pagine.\n\nNon sono richieste campagne pubblicitarie a pagamento o attività continuative di posizionamento sui motori di ricerca.\n\n PROGETTO B – GIORNALE ONLINE CON AREA RISERVATA\nRealizzazione di un secondo sito internet, completamente indipendente dal precedente e dotato di un proprio dominio, destinato a ospitare un prodotto editoriale online.\n\nIl sito sarà costituito indicativamente da tre pagine:\n\n- Una homepage pubblica, liberamente accessibile e indicizzabile.\n- Due pagine interne ad accesso riservato.\n\nNon sono previsti e-commerce MA DOVRANNO POTER ESSERE IMPLEMENTABILI UN DOMANI.\n\nHomepage pubblica\n\nLa homepage dovrà avere una veste grafica semplice, elegante e professionale con\n\n- Denominazione e logo del giornale online.\n- Presentazione sintetica del prodotto editoriale.\n- fotografie.\n- Funzione di accesso all'area riservata.\n\nIl materiale testuale e fotografico sarà fornito dal committente.\n\nL'attività di ottimizzazione SEO dovrà riguardare esclusivamente la homepage pubblica.\n\nIn particolare, dovrà essere finalizzata a favorire la reperibilità sui motori di ricerca DI Nome e cognome del soggetto di riferimento E C.V.. +Denominazione, esistenza e presentazione del giornale online.\n\nSi richiede pertanto una specifica ottimizzazione dei titoli, delle descrizioni, dei contenuti testuali e dei dati strutturati pertinenti della homepage, nonché la configurazione di Google Search Console.\n\nNon è richiesta alcuna attività SEO relativa ai contenuti delle pagine interne riservate, che dovranno essere esclusi dall'indicizzazione.\n\nArea riservata\n\nLe due pagine interne dovranno essere semplici e funzionali, senza particolari elaborazioni grafiche.\n\n- Accesso mediante credenziali individuali.\n- Possibilità per l'amministratore di abilitare e revocare autonomamente gli accessi.\n- Assenza di registrazione pubblica e automatica degli utenti.\n- Possibilità di pubblicare, modificare ed eliminare autonomamente testi, immagini e documenti Word e PDF.\n- Consultazione e download dei documenti da parte dei soli utenti autorizzati.\n- Protezione dei contenuti e dei documenti anche rispetto all'accesso diretto mediante URL.\n- Esclusione delle pagine e dei documenti riservati dall'indicizzazione dei motori di ricerca.\n\nNon sono richiesti sistemi complessi di gestione degli abbonamenti, degli utenti o delle pubblicazioni editoriali ma: Compatibilità con computer, smartphone e tablet.\n- Certificato SSL e connessione HTTPS.\n- Protezione degli accessi e backup.\n- Configurazione di una casella email associata al dominio.\n- Predisposizione tecnica delle informative privacy e cookie necessarie.\n\n Realizzazione chiavi in mano. L'incarico dovrà comprendere tutte le attività necessarie alla consegna di siti pienamente funzionanti e pubblicati online.\n\nIl committente metterà a disposizione il materiale editoriale, le immagini, i loghi e le indicazioni necessarie, ma non intende occuparsi personalmente delle attività tecniche, della configurazione, dell'impaginazione o del caricamento iniziale dei contenuti.\n\nDovrà essere garantita la possibilità di effettuare autonomamente semplici modifiche e aggiornamenti successivi alla consegna.\n\nI domini dovranno essere intestati al committente e rimanere nella sua piena disponibilità.\n\nAnche gli account di hosting dovranno essere intestati al committente.\n\n Licenze e costi ricorrentI DA SPECIFICARE\n\n **Prima fase – entro 20 giorni:** presentazione delle proposte grafiche dei siti.\n (60 giorni DI CALENDARIO dall'avvio dell'incarico):** completamento integrale dei siti, ottimizzazione SEO, collaudo, Si richiede di indicare espressamente:\n\n1. Prezzo complessivo a corpo del progetto A.\n2. Prezzo complessivo a corpo del progetto B.\n3. Eventuale prezzo agevolato per l'affidamento congiunto dei due progetti.\n4. Costi complessivi del primo anno.\n5. Costi annuali a partire dal secondo anno.\n6. Piattaforma, template e componenti utilizzati.\n7. Tempi effettivi di realizzazione e relativo cronoprogramma.\n8. Modalità e scadenze di pagamento.\n9. Condizioni di assistenza successive alla consegna E link DI ALMENO 3 SITI REALIZZATI.\n\nTutti gli importi dovranno essere indicati al lordo dell'IVA, ove applicabile, delle eventuali rivalse previdenziali e di ogni altro onere.\n\nSi richiedono offerte concrete, dettagliate e formulate a prezzo fisso.\n\nLa presente richiesta non costituisce impegno all'affidamento dell'incarico.\n\n**ALLEGATO:** POSSO FORNIRE UN campione editoriale anonimizzato di cinque articoli.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "EUR",
-  "posted_at": "2026-11-30T15:36:13+00:00",
-  "lang": "it",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "landing",
-   "shop",
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "site_template",
-   "score": 4,
-   "summary_ru": "Заказчик ищет исполнителя для создания двух независимых информационных сайтов на WordPress с готовыми шаблонами и бюджетом с упором на экономию. Проект А — национальный институциональный портал примерно на 100 страниц с уже готовыми материалами (около 280 страниц в Word и PDF), которые нужно перенести и оформить без написания новых текстов.",
-   "reply": "Ho letto il brief: serve un portale istituzionale su WordPress da circa 100 pagine, con grafica in stile Divi (homepage a scorrimento, slider, immagini grandi, sezione notizie) e con circa 280 pagine di materiale già pronto da organizzare nelle 10 sezioni, senza scrivere nuovi testi. Parto da un tema Divi con layout NGO, adattato all'identità dell'organizzazione, poi importo i contenuti con procedure automatizzate e controllo l'uniformità delle pagine. Aggiungo ricerca interna, collegamenti tra sezioni, modulo di contatto, pagine privacy e cookie e impostazioni per la gestione autonoma dei contenuti. Per il progetto A stimo circa 3-4 settimane. Mi servono due informazioni: la suddivisione in sezioni è già definita e i file sono Word con immagini incorporate o separate? Potete inviarmi i cinque articoli di esempio?\nPortfolio con demo live: https://grachoffprod.github.io/portfolio/\nYakov",
-   "reply_ru": "Я изучил бриф: нужен институциональный портал на WordPress примерно на 100 страниц, с оформлением в стиле Divi (прокрутка главной страницы, слайдеры, крупные изображения, раздел новостей) и около 280 страницами готовых материалов, которые нужно разложить по 10 разделам без написания новых текстов. Я начну с темы Divi с макетом NGO, адаптирую его под идентичность организации, затем импортирую контент автоматизированными процедурами и проверю единообразие страниц. Добавлю внутренний поиск, перелинковку между разделами, контактную форму, страницы политики конфиденциальности и cookie, а также настройки для самостоятельного управления контентом. Для проекта А оцениваю срок примерно в 3-4 недели. Мне нужны две вещи: разбивка по разделам уже определена и файлы в Word с встроенными изображениями или отдельными? Можете прислать пять примеров статей?\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\nYakov",
-   "questions": [
-    "Структура из 10 разделов и 100 страниц уже согласована, или её нужно будет предложить самому?",
-    "Изображения в Word-файлах встроены в документы или их нужно извлекать отдельно? Можно ли получить пять примеров статей?"
-   ]
-  },
-  "found_at": "2026-11-30T15:50:23+00:00"
- },
- {
-  "id": "freelancer:40843353",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/facebook-ads/Sales-Driven-Social-Media-Ads-40843353",
-  "title": "Sales-Driven Social Media Ads",
-  "description": "I need a specialist who can turn Facebook and Instagram advertising into a steady stream of qualified leads and direct sales for my business. My focus is not on vanity metrics but on measurable conversions, so every campaign you build should be engineered around clear objectives, well-defined audiences, and strong calls to action.\n\nHere is what I expect:\n• A concise strategy that maps audience segments, ad formats, and a realistic conversion funnel. \n• Creative assets—copy, images, or short-form video—tailored to Facebook and Instagram best practices. \n• Precise setup in Ads Manager, including pixel or Conversion API tracking so I can see the exact return on ad spend. \n• Ongoing optimisation: split testing, budget reallocation, and weekly performance updates so we hit cost-per-lead and cost-per-sale targets.\n\nI’ll provide brand guidelines, past campaign data, and immediate access to my ad accounts. You’ll take it from there, launch quickly, and refine based on real-time results. If this sounds like your wheelhouse, let’s discuss how soon you can start and the KPIs you’re confident we can reach.",
-  "budget": 1500.0,
-  "budget_min": 600.0,
-  "currency": "INR",
-  "posted_at": "2026-11-30T15:35:13+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "api_integration",
-   "score": 1,
-   "summary_ru": "Заказчик ищет специалиста по таргетированной рекламе в Facebook и Instagram: стратегия, креативы, настройка Ads Manager с пикселем и Conversion API, а также постоянная оптимизация под CPL и CPA. Это маркетинговая работа, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли вам только настройка трекинга (пиксель/Conversion API) или вся работа по ведению рекламы?",
-    "Требуется ли разработка собственных инструментов или интеграций, например, для передачи лидов в CRM?"
-   ]
-  },
-  "found_at": "2026-11-30T15:50:23+00:00"
- },
- {
-  "id": "freelancer:40843335",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/content-writing/Remote-Research-Assistant-Flexible-Part",
-  "title": "Remote Research Assistant – Flexible Part-Time Opportunity",
-  "description": "We are a software development company based in US, working on web applications, mobile applications, and AI-related projects.\n\nWe're looking for reliable individuals based in the Netherlands, France, Germany, Switzerland, Ireland, or Canada to support our team with research and day-to-day project activities.\n\nThis is a flexible, remote opportunity that can fit around your existing job, studies, freelance projects, or other commitments.\n\nWhat you'll be doing:\n- Conduct simple online research.\n- Collect and organize publicly available information.\n- Assist with language-related tasks and content reviews.\n- Provide feedback on digital products and services.\n- Communicate with our team regarding assigned tasks.\n\nWhat we're looking for:\n- Currently residing in one of the countries listed above.\n- Good written and verbal communication skills in English or the language required for the project.\n- Access to a computer and a reliable internet connection.\n- Reliable, responsive, and comfortable working independently.\n\nNo technical background or previous professional experience is required.\n\nWorking arrangement:\n- Fully remote.\n- Part-time with flexible working hours.\n- Compensation: Negotiable based on the scope of work.\n- Potential for ongoing collaboration based on project availability.\n\nHow to apply:\nPlease send us a short introduction, your current country of residence, the languages you speak, and your general availability.\n\nWe look forward to hearing from you!",
-  "budget": 15.0,
-  "budget_min": 8.0,
-  "currency": "USD",
-  "posted_at": "2026-11-30T15:34:38+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "saas"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "saas",
-   "score": 1,
-   "summary_ru": "Удалённая частичная занятость ассистентом-исследователем для софтверной компании из США: поиск и сбор открытой информации, проверка контента и обратная связь по цифровым продуктам. Это не разработка, а оплата обсуждается отдельно.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Есть ли в этой вакансии какие-либо задачи по разработке или интеграциям, или речь только о исследовательской работе?",
-    "Какой будет оплата и на каком основании (почасовая или за объём работы)?"
-   ]
-  },
-  "found_at": "2026-11-30T15:50:23+00:00"
- },
- {
-  "id": "freelancer:40843348",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/app-designer/Car-Sharing-App-Pilot-Development",
-  "title": "Car Sharing App Pilot Development",
-  "description": "We are building a digitalized car-sharing-application in middle east (lebanon primarly) market. Everything should be app-based where opening the car to potentially starting it through the app. we need to develope an app for the soft pilot launch. we are okay to use white label apps/services and not code everything from scratch because of budget. We would also like to have a way for payments that suites lebanese market \"whish money\" and deposit solution that is released upon delivering back the car to the correct location. Keep in mind that we also need to verfiy \"Driving license/ ID, passports\". \n\nCore features: \n\n- Booking System: Map/list view of available cars at fixed parking locations with hourly and daily booking slots.\n\n- Keyless Car Unlocking: Integration with an existing Bluetooth/cloud car-unlocking SDK so verified users can unlock and start the car directly from the app.\n\n- Trip Photo Check-In/Out: Guided photo uploads before and after each trip, plus a lightweight web admin panel to manage bookings, users, and deposits. \n\nWrite \"Car sharing\" in the begining of your proposal so we know you read everythin and you are the right person for the porject.",
-  "budget": 1500.0,
-  "budget_min": 750.0,
-  "currency": "USD",
-  "posted_at": "2026-11-30T15:31:20+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "crm",
-   "booking",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "booking",
-   "score": 6,
-   "summary_ru": "Клиент создаёт пилотную версию сервиса каршеринга для Ливана: верификация водительских прав и документов, бронирование по часам и суткам на фиксированных парковках, открытие и запуск авто через приложение с помощью сторонней SDK, фото-чек-ин и чек-аут, а также простая админ-панель. Бюджет ограничен, поэтому допускаются белые лейблы и готовые сервисы.",
-   "reply": "Car sharing pilot: you need a booking app where users verify their license and ID, reserve hourly or daily slots at fixed parking spots, unlock and start the car through a third-party SDK, complete guided photo check-in and check-out, and manage everything in a lightweight admin panel. Since the budget is limited, I would use white-label services for verification and unlocking, and put custom code into the booking flow, the photo workflow, and the admin panel. I would build it on a modern stack and use AI-assisted development to keep delivery fast. A realistic pilot scope is about 3–4 weeks, split into milestones so you can review each stage. Which unlocking SDK and ID verification provider are you already considering, and how many parking locations are planned for the pilot? You can see live demos of my work at https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Каршеринг, пилотный запуск: нужно приложение для бронирования, где пользователи проходят верификацию водительских прав и документов, бронируют слоты по часам или суткам на фиксированных парковках, открывают и запускают авто через стороннюю SDK, проходят пошаговый фотоотчёт при выдаче и возврате, а администратор управляет всем в простой админ-панели. Так как бюджет ограничен, я бы использовал белые лейблы для верификации и открытия авто, а свой код сосредоточил на потоке бронирования, фотоотчётах и админ-панели. Стек современный, разработка ускоряется ИИ-ассистентами. Реалистичный объём пилота занимает около 3–4 недель, работа разбивается на этапы, чтобы вы могли проверять каждый из них. Какую SDK для открытия авто и какого провайдера верификации документов вы уже рассматриваете и сколько парковок планируется для пилота? Живые демо моих работ здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какую SDK для открытия и запуска авто и какого провайдера верификации прав и документов вы уже рассматриваете?",
-    "Сколько фиксированных парковок планируется для пилотного запуска?"
-   ]
-  },
-  "found_at": "2026-11-30T15:50:23+00:00"
- },
- {
-  "id": "freelancer:40843347",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/ui-design/Multi-Vendor-Mobile-Marketplace-Design",
-  "title": "Multi-Vendor Mobile Marketplace Design",
-  "description": "I am building a dedicated mobile marketplace where multiple independent sellers can list, edit, and manage their own products from a single app. My priority right now is a clean, intuitive UI/UX that makes it effortless for vendors to create accounts, upload items, adjust inventory, and track basic performance—all from a phone.\n\nI already have early wireframe notes and a rough brand palette; what I need is a polished end-to-end design system that a development team can implement for both iOS and Android. That includes:\n\n• High-fidelity screens for every core flow (seller onboarding, product listing, catalog management, dashboard, and buyer browsing views) \n• A compact style guide covering typography, color, iconography, and reusable components \n• Clickable prototypes in Figma, Sketch, or Adobe XD so stakeholders can test the experience before hand-off \n• Export-ready assets and clear annotations for developers\n\nIf you have experience designing multi-vendor or e-commerce platforms and can translate complex seller tasks into a simple mobile workflow, I’d love to see a concise portfolio link and timelines for delivering the first interactive prototype.",
-  "budget": 1250.0,
-  "budget_min": 750.0,
-  "currency": "INR",
-  "posted_at": "2026-11-30T15:31:06+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "shop",
-   "mvp"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 2,
-   "summary_ru": "Клиент ищет UI/UX-дизайнера для мобильного маркетплейса с несколькими продавцами: макеты экранов, стайлгайд, кликабельный прототип в Figma и экспортируемые ассеты для iOS и Android. Работа чисто дизайнерская, без разработки, а бюджет очень маленький (1250 INR).",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли в проекте только дизайн, или заказчик также ищет разработку приложения после утверждения прототипа?",
-    "Какой объём экранов и потоков подразумевается под «every core flow» и сколько времени отводится на первый интерактивный прототип?"
-   ]
-  },
-  "found_at": "2026-11-30T15:50:23+00:00"
- },
- {
-  "id": "freelancer:40843331",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/api-developmet/Build-INDmoney-Stock-Trading-Bot",
-  "title": "Build INDmoney US Stock Trading Bot",
-  "description": "Python Developer Needed: Simple Trading Bot POC for US Stocks (INDmoney)\n\nWhat I need\nA simple Python bot that automatically places buy and sell orders for US stocks in my INDmoney account. This is a proof of concept (POC) with a small, fixed budget. If it works well, I will extend the project with more features and a larger budget.\n\nPOC scope (keep it simple)\n\nConnect to INDmoney using their official API (or, if the API doesn't cover something, suggest a safe workaround and tell me first).\nGet live or near-live prices for 2-3 stocks (e.g., SPY, QQQ, AMD).\nApply one simple rule-based strategy (e.g., VWAP + EMA). I will give you the rules.\nAutomatically place buy/sell orders and check order status.\nBasic safety controls: max amount per trade, max trades per day, daily loss limit, and a stop button.\nPaper/test mode first, with no real orders until I switch it on.\nSimple logs (a file or CSV of all trades and errors).\nRuns on my Windows PC. It should start easily (e.g., a double-click script or Task Scheduler), restart after a crash, and reconnect if the internet drops. No cloud setup needed for now.\n\nNot included in the POC (later phases)\n\nCloud deployment\nDashboard or mobile app\nScanning the whole market\nAdvanced backtesting and optimization\n\nDeliverables\n\nWorking Python code in a Git repository I own\nShort README with Windows setup and run instructions (including Python install and dependencies)\nA 30-minute walkthrough call or video",
-  "budget": 12500.0,
-  "budget_min": 1500.0,
-  "currency": "INR",
-  "posted_at": "2026-11-30T15:18:01+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration",
-   "mvp"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 4,
-   "summary_ru": "Нужен Python-бот для автоматических покупок и продаж US-акций (SPY, QQQ, AMD) в аккаунте INDmoney по стратегии VWAP + EMA. Это POC с тестовым режимом, лимитами риска, логами и запуском на Windows. Бюджет небольшой, а доступность торгового API INDmoney не подтверждена.",
-   "reply": "You want a Python bot that pulls prices for SPY, QQQ and AMD, applies a VWAP + EMA rule, and places buy/sell orders in your INDmoney account, with paper mode, per-trade and daily limits, CSV logs, and auto-restart on Windows. Before I write any code, I need to confirm what INDmoney's official API actually supports for US stock orders. I'd rather not build a real-money bot around an unofficial workaround. Once that's clear, I'd structure it as a modular project: a price feed, the strategy, a risk layer, an order module with paper mode on by default, and a logger, plus a launcher and Task Scheduler setup for Windows. I can have a working paper-mode version with a README in about 5–7 days, and live trading would stay off until you review it. You can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nCould you share the INDmoney API documentation or confirm that trading endpoints are available for your account? And what exact VWAP and EMA conditions do you want for entry and exit?\n\nYakov",
-   "reply_ru": "Вам нужен Python-бот, который получает цены SPY, QQQ и AMD, применяет правило VWAP + EMA и выставляет ордера на покупку и продажу в аккаунте INDmoney. В боте будут тестовый режим, лимиты на сделку и на день, CSV-логи и автоперезапуск на Windows. Прежде чем писать код, нужно уточнить, что официальный API INDmoney поддерживает для ордеров по US-акциям. Я не хочу строить бота для реальных денег на неофициальном обходном пути. Когда это станет ясно, я бы структурировал проект модульно: модуль цен, стратегия, слой управления рисками, модуль ордеров с тестовым режимом по умолчанию и логгер, а также запуск на Windows через лаунчер и Task Scheduler. Рабочую версию в тестовом режиме с README могу сделать примерно за 5–7 дней, а реальная торговля останется выключенной до вашей проверки. Живые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nМожете прислать документацию INDmoney API или подтвердить, что торговые эндпоинты доступны для вашего аккаунта? И какие именно условия VWAP и EMA нужны для входа и выхода?\n\nYakov",
-   "questions": [
-    "Можете прислать документацию INDmoney API или подтвердить, что торговые эндпоинты доступны для вашего аккаунта?",
-    "Какие именно условия VWAP и EMA нужны для входа и выхода из позиции?"
-   ]
-  },
-  "found_at": "2026-11-30T15:50:23+00:00"
  }
 ]
