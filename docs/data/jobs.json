@@ -1,5 +1,641 @@
 [
  {
+  "id": "freelancer:40846732",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/payment-gateway-integration/Fix-WooCommerce-Duplicate-Orders",
+  "title": "Fix WooCommerce Duplicate Orders",
+  "description": "I keep running into a frustrating issue on my WooCommerce site: every time a customer completes checkout, two separate order numbers are generated—even though the shopper placed only one order. It always happens right after the online payment is processed, and both records come through as fully paid.\n\nI have not yet identified whether this stems from PayPal, Stripe, or another gateway, so the task starts with diagnosing where the extra order is being triggered in the payment workflow or webhook callbacks. Once the root cause is found, I need a clean fix that prevents future duplicates without disrupting the existing order history, reporting, or refunds.\n\nDeliverable\n• Investigate checkout and payment hooks, plugins, or theme overrides causing the duplicate.\n• Apply and document a reliable solution in staging, then move it to production.\n• Provide a short summary of what was changed and why so I can maintain it going forward.\n\nIf you have tackled similar WooCommerce duplicate-order headaches—especially ones where both orders show as paid—your expertise will be invaluable.",
+  "budget": 30.0,
+  "budget_min": 10.0,
+  "currency": "USD",
+  "posted_at": "2026-12-02T12:04:01+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "shop",
+   "score": 5,
+   "summary_ru": "Клиент жалуется, что на его сайте WooCommerce после оплаты создаются два заказа с одним и тем же покупателем, и оба помечаются как оплаченные. Нужно найти источник дубликата (хук, плагин, тема или callback оплаты), исправить его на staging и перенести на production, не нарушив историю заказов, отчётность и возвраты. Бюджет низкий для такой диагностики, а объём работ пока не ясен.",
+   "reply": "It sounds like something is creating a second order right after payment confirmation, and both records end up marked as paid. My plan is to reproduce it on staging with a test checkout, trace which hook, plugin, theme override or payment callback creates the extra order, and then make the creation step idempotent so one checkout can only produce one order. Existing orders, reporting and refunds stay untouched. I'll document the change in a short note so you can maintain it. Rough timeline: 1–2 days for diagnosis and the staging fix, plus a day for the production rollout. Two questions: do you have access to server logs or order notes that show which process created each duplicate, and which plugins are active on checkout?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Похоже, что при подтверждении оплаты что-то создаёт второй заказ, и оба получают статус оплаченных. Мой план: воспроизвести проблему на staging с тестовым оформлением заказа, найти, какой хук, плагин, переопределение темы или callback оплаты создаёт лишний заказ, и сделать создание заказа идемпотентным, чтобы один checkout создавал только один заказ. Существующие заказы, отчёты и возвраты не затрагиваются. Коротко задокументирую изменения, чтобы вы могли поддерживать решение. Ориентировочные сроки: 1–2 дня на диагностику и исправление на staging, плюс день на перенос на production. Два вопроса: есть ли у вас доступ к логам сервера или заметкам к заказам, которые показывают, какой процесс создал каждый дубликат, и какие плагины активны на странице оформления заказа?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Есть ли у вас доступ к логам сервера или заметкам к заказам, которые показывают, какой процесс создал дубликат?",
+    "Какие плагины и кастомные изменения темы активны на странице оформления заказа?"
+   ]
+  },
+  "found_at": "2026-12-02T12:08:19+00:00"
+ },
+ {
+  "id": "freelancer:40846730",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/web-development/Contact-Driven-Landing-Page-Development",
+  "title": "Contact-Driven Landing Page Development",
+  "description": "I need a crisp, single-page website built with one purpose: prompt visitors to reach out. The entire layout—from headline to footer—should guide them naturally toward a prominently placed contact form.\n\nCore interaction \n• Action: visitors complete the form rather than calling or booking. \n• Fields required: name, phone number, and their preferred contact time. Nothing else should distract them.\n\nDesign & build \nI’m after a modern, mobile-first look that loads fast and feels trustworthy. Whether you choose pure HTML / CSS / JavaScript, a lightweight React setup, or another streamlined stack, keep the code clean and easy for me to update later. Subtle animations are welcome if they reinforce the call-to-action and don’t slow things down.\n\nForm handling \nThe form needs simple validation and should send submissions straight to the email address I’ll provide. A success message or small thank-you section must appear once the form is sent so visitors know their details arrived.\n\nDeliverable \n• Responsive landing page files (code + assets) ready to upload to my host, with the contact form fully wired and tested.\n\nIf anything here is unclear, feel free to flag it before you start so we can lock down the final approach quickly.",
+  "budget": 1500.0,
+  "budget_min": 600.0,
+  "currency": "INR",
+  "posted_at": "2026-12-02T12:03:54+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "landing",
+   "booking"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "landing",
+   "score": 5,
+   "summary_ru": "Нужен одностраничный лендинг, цель которого — получить заявку через форму с именем, телефоном и удобным временем связи. Заявки должны уходить на email клиента, после отправки показывается сообщение об успехе. Бюджет низкий (1500 INR), но задача ясная.",
+   "reply": "You want a single page whose only job is to get visitors to leave their name, phone number, and preferred contact time, with the form placed clearly after a focused headline and a short value section. I'd build it in plain HTML, CSS, and vanilla JS so it loads fast on mobile and stays easy for you to edit. The form will have client-side validation, send submissions to your email, and show a thank-you message on success. I'd test it on real phones before handover. Realistic timeline is 2–3 days after I get the email address and copy. Which host are you uploading to, and do you already have the headline and text, or should I draft them? Portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужна одна страница, задача которой — получить от посетителя имя, телефон и удобное время для связи, с формой, которая четко стоит после короткого заголовка и блока с описанием ценности. Я бы сделал её на чистом HTML, CSS и JavaScript, чтобы она быстро грузилась на мобильных и было легко редактировать. В форме будет проверка на стороне клиента, заявки будут уходить на ваш email, а после отправки появится сообщение с благодарностью. Перед передачей я бы протестировал её на реальных телефонах. Реалистичный срок — 2–3 дня после того, как я получу email и тексты. На какой хостинг вы будете загружать сайт и есть ли у вас уже заголовок и текст, или их написать мне? Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "На какой хостинг будете загружать сайт?",
+    "Есть ли у вас уже заголовок и текст, или их нужно подготовить?"
+   ]
+  },
+  "found_at": "2026-12-02T12:08:19+00:00"
+ },
+ {
+  "id": "freelancer:40846727",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/mechanical-engineering/Mechanical-plumbing-code-section-lookup",
+  "title": "Mechanical/plumbing code section lookup: map 23 requirements to Saudi codes SBC 501/701/601 (IMC/IPC/ASHRAE 90.1-based) — English",
+  "description": "WHO: practising engineers who work with IMC / IPC / ASHRAE 90.1 (open to engineers in Pakistan, India and the Philippines; Arabic is NOT required).\n\nTHE TASK: 23 rows in an Excel sheet (English). Each row is one municipal requirement that refers to the Saudi Building Code SBC 501 / 701 / 601 (mechanical, plumbing, energy). For each row we give you: the code part, a proposed section number, the subject in code terms (e.g. minimum ventilation rates, kitchen exhaust hoods, chimneys, septic tanks, elevator idle mode), the occupancy, and the requirement's own limit (comparator, value, unit) taken from the official text.\n\nYOUR WORK per row, from the code text itself:\n1) The correct section / table in SBC 501 / 701 / 601 (mechanical, plumbing, energy) (2024 edition; it follows IMC / IPC / ASHRAE 90.1 numbering). Confirm or correct our proposed number.\n2) What the code requires for that subject: the limit with its unit (or \"no numeric limit\" / \"not covered\").\n3) One evidence line in your own words (do not paste code text).\nWe compare the numbers on our side; you do not need to read Arabic.\n\nThe SBC 2024 is viewable free on the official site of the Saudi Building Code Center: https://sbc.gov.sa/en/BC/Pages/BuildingCode/BC.aspx?year=2024 (full text with a free account). If you use the base IMC / IPC / ASHRAE 90.1 edition instead, say which edition.\n\nRULES: your own work, no AI chatbots or generators (a signed declaration sheet is included). First 10 rows within one day so we can check the method, then the rest.\n\nBudget: USD 60 fixed. Delivery: 2 days after receiving the file.\n\nIn your bid: 1) your discipline and years working with IMC / IPC / ASHRAE 90.1; 2) answer briefly: where in the IMC is the minimum outdoor-air ventilation rate table, and where are commercial kitchen hood requirements?",
+  "budget": 60.0,
+  "budget_min": 30.0,
+  "currency": "USD",
+  "posted_at": "2026-12-02T12:02:29+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "tg_bot"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "tg_bot",
+   "score": 1,
+   "summary_ru": "Ручная проверка 23 строк в Excel: сопоставление требований муниципального кодекса с разделами SBC 501/701/601 (механика, сантехника, энергетика) по IMC/IPC/ASHRAE 90.1. Это инженерная экспертиза, а не разработка ПО, и требуется собственная работа без ИИ.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли здесь разработка какого-либо инструмента или скрипта для этой сверки, или требуется только ручная проверка кодов инженером?"
+   ]
+  },
+  "found_at": "2026-12-02T12:08:19+00:00"
+ },
+ {
+  "id": "freelancer:40846726",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/electrical-engineering/Electrical-code-section-lookup-map",
+  "title": "Electrical code section lookup: map 16 requirements to Saudi Electrical Code SBC 401 (IEC 60364-based) — English",
+  "description": "WHO: practising engineers who work with IEC 60364 / NEC (open to engineers in Pakistan, India and the Philippines; Arabic is NOT required).\n\nTHE TASK: 16 rows in an Excel sheet (English). Each row is one municipal requirement that refers to the Saudi Building Code SBC 401 (electrical). For each row we give you: the code part, a proposed section number, the subject in code terms (e.g. earthing electrodes, medical locations, lighting circuits in assembly areas, wiring systems), the occupancy, and the requirement's own limit (comparator, value, unit) taken from the official text.\n\nYOUR WORK per row, from the code text itself:\n1) The correct section / table in SBC 401 (electrical) (2024 edition; it follows IEC 60364 / NEC numbering). Confirm or correct our proposed number.\n2) What the code requires for that subject: the limit with its unit (or \"no numeric limit\" / \"not covered\").\n3) One evidence line in your own words (do not paste code text).\nWe compare the numbers on our side; you do not need to read Arabic.\n\nThe SBC 2024 is viewable free on the official site of the Saudi Building Code Center: https://sbc.gov.sa/en/BC/Pages/BuildingCode/BC.aspx?year=2024 (full text with a free account). If you use the base IEC 60364 / NEC edition instead, say which edition.\n\nRULES: your own work, no AI chatbots or generators (a signed declaration sheet is included). First 10 rows within one day so we can check the method, then the rest.\n\nBudget: USD 50 fixed. Delivery: 2 days after receiving the file.\n\nIn your bid: 1) your discipline and years working with IEC 60364 / NEC; 2) answer briefly: which part of IEC 60364 covers medical locations, and which covers lighting in public assembly halls?",
+  "budget": 50.0,
+  "budget_min": 30.0,
+  "currency": "USD",
+  "posted_at": "2026-12-02T12:02:27+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "tg_bot"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "tg_bot",
+   "score": 1,
+   "summary_ru": "Ручной инженерный поиск: сопоставление 16 требований муниципальных норм с разделами саудовского электрического кодекса SBC 401 (на основе IEC 60364) и заполнение таблицы. Это не разработка ПО, а экспертная работа с ограничением по использованию ИИ и требованием подписанной декларации.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли именно разработка по IEC 60364 или подходит только сверка по тексту норм, и готовы ли вы принимать результат без автоматизации?"
+   ]
+  },
+  "found_at": "2026-12-02T12:08:19+00:00"
+ },
+ {
+  "id": "freelancer:40846725",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/civil-engineering/Fire-code-section-lookup-map",
+  "title": "Fire code section lookup: map 30 requirements to Saudi Fire Code SBC 801 (IFC-based) — English",
+  "description": "WHO: practising engineers who work with the IFC / NFPA (open to engineers in Pakistan, India and the Philippines; Arabic is NOT required).\n\nTHE TASK: 30 rows in an Excel sheet (English). Each row is one municipal requirement that refers to the Saudi Building Code SBC 801 (fire). For each row we give you: the code part, a proposed section number, the subject in code terms (e.g. portable fire extinguishers, emergency lighting, flammable liquids in Group M, firefighter elevator keys), the occupancy, and the requirement's own limit (comparator, value, unit) taken from the official text.\n\nYOUR WORK per row, from the code text itself:\n1) The correct section / table in SBC 801 (fire) (2024 edition; it follows the IFC / NFPA numbering). Confirm or correct our proposed number.\n2) What the code requires for that subject: the limit with its unit (or \"no numeric limit\" / \"not covered\").\n3) One evidence line in your own words (do not paste code text).\nWe compare the numbers on our side; you do not need to read Arabic.\n\nThe SBC 2024 is viewable free on the official site of the Saudi Building Code Center: https://sbc.gov.sa/en/BC/Pages/BuildingCode/BC.aspx?year=2024 (full text with a free account). If you use the base the IFC / NFPA edition instead, say which edition.\n\nRULES: your own work, no AI chatbots or generators (a signed declaration sheet is included). First 10 rows within one day so we can check the method, then the rest.\n\nBudget: USD 60 fixed. Delivery: 2 days after receiving the file.\n\nIn your bid: 1) your discipline and years working with the IFC / NFPA; 2) answer briefly: which IFC section covers storage of flammable liquids in a retail (Group M) store, and where are the aisle-width limits?",
+  "budget": 60.0,
+  "budget_min": 30.0,
+  "currency": "USD",
+  "posted_at": "2026-12-02T12:02:25+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "tg_bot"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "tg_bot",
+   "score": 1,
+   "summary_ru": "Заказчик ищет инженера, который вручную сопоставит 30 требований муниципального кодекса с разделами Saudi Building Code SBC 801 (fire, IFC-основа) и заполнит Excel-таблицу. Это ручной поиск и анализ нормативов, а не разработка ПО, и требуется подписанная декларация об отсутствии ИИ-инструментов.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Есть ли в задаче какая-либо программная часть (скрипт, парсер, сервис), или нужно только вручную заполнить Excel-таблицу?",
+    "Допускается ли использование программных инструментов для поиска по тексту кодекса, или требование об отсутствии ИИ распространяется на все средства работы?"
+   ]
+  },
+  "found_at": "2026-12-02T12:08:19+00:00"
+ },
+ {
+  "id": "freelancer:40846718",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/digital-marketing/Meta-Ads-Setup-Handover",
+  "title": "Meta Ads Setup & Handover",
+  "description": "I want a Meta Ads Manager workspace built from the ground up, fully prepared to drive sales of my signature “Transformative Process” service. You will configure the account, install and verify the Meta pixel, connect my catalogue (service-based), and create the first conversion-focused campaign that points to a dedicated service landing page. \n\nPlease structure audiences, placements, and ad sets so the learning phase is completed as efficiently as possible, and supply at least two copy/creative pairings I can refresh later. Once the campaign is live and spending smoothly, record a concise walkthrough (video or screen-share) and write a step-by-step brief explaining how I can monitor results, duplicate winning ad sets, and scale budgets without breaking the algorithm.\n\nKey deliverables \n• Fully set-up Meta Ads Manager account with pixel and events tracking for purchases or bookings \n• One live “Sales” objective campaign for the Transformative Process service, including ad sets, targeting, and creatives \n• Reporting dashboard customised to highlight ROAS and cost-per-result \n• Handover package: recorded walkthrough + written briefing in plain language \n\nI’ll supply brand assets, landing-page URL, and any previous audience data. I’m looking for a clean implementation that I can confidently run myself after your briefing.",
+  "budget": 12500.0,
+  "budget_min": 1500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-02T11:55:07+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "landing",
+   "booking"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "landing",
+   "score": 2,
+   "summary_ru": "Заказчик просит настроить рекламный кабинет Meta Ads: установить пиксель, подключить каталог, запустить кампанию продаж с креативами и таргетингом, а также записать видео-инструкцию и подготовить бриф. По сути это работа по рекламе и маркетингу, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли разработка или доработка лендинга для услуги, или landing page уже готова?",
+    "Есть ли у вас уже сайт или рекламный кабинет Meta, которые нужно подключить к пикселю?"
+   ]
+  },
+  "found_at": "2026-12-02T12:08:19+00:00"
+ },
+ {
+  "id": "freelancer:40846711",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/research/Corporate-Manager-Contact-List-pcs",
+  "title": "Corporate Manager Contact List 100pcs for test",
+  "description": "I need a reliable researcher to build a clean, accurate contact list of decision-makers in Hungary whose daily work is connected to heat exchangers.\n\nTarget companies \nFocus on corporations operating in chemical, food, HVAC, energy or any other industry where heat exchangers play a key role in production or infrastructure.\n\nRequired contacts\n• Procurement & Purchasing Managers \n• Investment / Project Managers \n• Maintenance & Engineering Managers \n\nWhat I expect \nA spreadsheet (Excel or Google Sheets) that records at minimum: \n– full name and job title \n– company name and website \n– verified work email and direct phone (or mobile) \n\nAll data must be recent, sourced legitimately (LinkedIn Sales Navigator, company websites, public filings, trade directories, etc.) and double-checked for accuracy. Bounced emails or generic “info@” addresses will be rejected.\n\nI will sample the list on delivery; contacts that fail validation will need to be replaced. Please indicate roughly how many qualified contacts you can supply and the timeframe you need.\nLet's test with 100 contacts.",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "EUR",
+  "posted_at": "2026-12-02T11:51:23+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "automation",
+   "score": 2,
+   "summary_ru": "Заказчик ищет исследователя, который вручную соберёт 100 проверенных контактов менеджеров по закупкам, инвестициям и обслуживанию в Венгрии из компаний, где важны теплообменники. Это разовый сбор и проверка данных, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли вам какая-либо автоматизация поиска или проверки контактов, например скрипт для парсинга или интеграция с таблицей, или требуется только ручной сбор данных?",
+    "Есть ли у вас уже список целевых компаний, который можно использовать как отправную точку?"
+   ]
+  },
+  "found_at": "2026-12-02T12:08:19+00:00"
+ },
+ {
+  "id": "freelancer:40846702",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/api-developmet/Build-Scalable-Healthcare-Platform",
+  "title": "Build Scalable Healthcare Platform",
+  "description": "# LAFIQ\n## Senior Full-Stack Developer — Project Brief\n\n### About Lafiq\n\nLafiq Health Tech Hub Limited is developing a digital healthcare platform designed to simplify healthcare access, coordination and continuity of care.\n\nProduct discovery, information architecture, user workflows and product design are at an advanced stage. We are now moving towards technical implementation.\n\n### Project Overview\n\nWe are seeking an experienced Full-Stack Developer to translate our existing Figma designs and product specifications into a fully functional, responsive and scalable application.\n\nThe successful candidate will be responsible for:\n\n- Frontend and backend development.\n- Database architecture and implementation.\n- Authentication and user permissions.\n- Multi-role application functionality.\n- Workflow and business logic implementation.\n- API and third-party integrations.\n- Testing and deployment.\n- Technical documentation and source-code handover.\n\n### Candidate Requirements\n\nCandidates should demonstrate experience in:\n\n- Developing functional applications from Figma designs.\n- Building multi-role platforms.\n- Backend architecture and relational databases.\n- Secure authentication and access management.\n- Responsive web and mobile applications.\n- Workflow-driven systems.\n- Cloud infrastructure and deployment.\n\nExperience developing healthcare platforms or applications involving sensitive user data would be an advantage.\n\nWe value developers who can work independently, make sound technical decisions and identify efficient implementation approaches.\n\n### Project Details\n\n- Engagement: Fixed-price freelance project.\n- Product design and specifications: Provided.\n- Expected commencement: December 2026.\n- Target completion: 31 January 2027.\n\nThe final scope, technical approach, commercial terms and development milestones will be agreed following the selection process.\n\n### Selection Process\n\n1. Portfolio and experience assessment.\n2. Preliminary technical assessment.\n3. Product design review and technical alignment.\n4. Implementation proposal and commercial agreement.\n\n### Application Requirements\n\nInterested candidates should provide:\n\n- A brief introduction and summary of relevant experience.\n- Links to two or three functional applications they have developed.\n- Their specific responsibilities in those projects.\n- Their preferred technology stack.\n- Availability during December 2026 and January 2027.\n- Confirmation of their ability to meet the proposed delivery timeline.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-12-02T11:48:04+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 3,
+   "summary_ru": "Заказчик ищет фуллстек-разработчика, который переведёт готовые Figma-макеты в многорольевую медицинскую платформу с БД, авторизацией, бизнес-логикой и интеграциями. Фиксированный бюджет 750 USD явно не соответствует объёму работ, а проект связан с чувствительными данными о здоровье.",
+   "reply": "You need a multi-role healthcare platform built from your existing Figma designs and specs, covering authentication and permissions, a relational database, workflow logic, third-party integrations and cloud deployment. I'd start by breaking the designs into a prioritized feature list so we can agree which parts fit the 750 USD fixed budget and which move to a later phase. Then I'd build the database and backend first, followed by the frontend, using a modern stack with AI-assisted development to keep delivery fast. For a first release covering the core roles and workflows, I'd estimate about 3–4 weeks; the full scope depends on the agreed feature list. Which user roles and workflows are must-haves for the first release, and are there compliance requirements for health data (such as HIPAA or local rules) I should plan for?\n\nYou can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужна многорольевая медицинская платформа по вашим готовым Figma-макетам и спецификациям: авторизация и права доступа, реляционная база данных, логика workflow, интеграции со сторонними сервисами и деплой в облако. Я бы начал с разбивки макетов на приоритизированный список функций, чтобы согласовать, что укладывается в фиксированный бюджет 750 USD, а что переносится на следующий этап. Затем сделал бы базу данных и бэкенд, после них фронтенд, используя современный стек и ИИ-ассистенты в разработке, чтобы ускорить сроки. Для первого релиза с основными ролями и сценариями я оцениваю работу примерно в 3–4 недели; полный объём зависит от согласованного списка функций. Какие роли пользователей и сценарии обязательны для первого релиза и есть ли требования к защите медицинских данных (например, HIPAA или местные нормы), которые нужно учесть?\n\nЖивые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какие роли пользователей и сценарии должны войти в первый релиз?",
+    "Есть ли требования по защите данных о здоровье (HIPAA или локальные нормы)?",
+    "Какой объём интеграций со сторонними сервисами ожидается и есть ли уже выбранные API?"
+   ]
+  },
+  "found_at": "2026-12-02T12:08:19+00:00"
+ },
+ {
+  "id": "freelancer:40846696",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/business-development/BDM-Sales-Rep-for-Mobile",
+  "title": "BDM Sales Rep for Mobile and Web Apps",
+  "description": "I run a mobile-app development agency and I need an English-fluent business development rep who can jump on the very first call with every inbound lead. Your single focus on that discovery call is to understand their needs and qualify the opportunity, not to hard-sell. \n\nDuring each conversation you’ll gently guide prospects through their idea, capture a clear features list and any must-have app requirements, surface their goals and challenges, confirm decision-makers, and gauge timing—all for any type of mobile app project that comes our way. \n\nDeliverables after every call: \n• A concise requirements summary (platforms, key features, integrations, user roles, success metrics) \n• Complete notes in our CRM with next-step recommendations \n• Confirmation that the prospect is either sales-qualified or not, plus suggested follow-up actions \n\nIf you’re articulate, great at active listening, and comfortable speaking with founders or enterprise contacts alike, let’s talk.",
+  "budget": 400.0,
+  "budget_min": 100.0,
+  "currency": "INR",
+  "posted_at": "2026-12-02T11:44:06+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "crm",
+   "api_integration",
+   "saas"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "crm",
+   "score": 2,
+   "summary_ru": "Вакансия BDM-менеджера по продажам в агентство мобильной разработки: квалификация входящих лидов на первом звонке, сбор требований, заполнение CRM и передача квалифицированных лидов. Это продажи и найм на работу, а не разработка проекта.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Это трудоустройство на постоянную позицию или проектная работа с оплатой за звонок?",
+    "Нужно ли работать с конкретной CRM, и есть ли требования к часовому поясу или языку звонков помимо английского?"
+   ]
+  },
+  "found_at": "2026-12-02T12:08:19+00:00"
+ },
+ {
+  "id": "freelancer:40846677",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/website-development/Recreate-Website-New-WordPress",
+  "title": "Recreate Website on New WordPress",
+  "description": "I need my existing site copied over to a fresh WordPress install on a new host, but I no longer have any control-panel or FTP access to the old server. You’ll have to pull everything publicly visible—every page, blog post, image, and the on-page SEO titles, descriptions, and URLs—and rebuild it so the finished WordPress site looks and behaves almost identically to the original.\n\nI can point the domain once the build is complete, so feel free to set the site up on temporary hosting or a staging sub-domain while you work. When you’re done, I expect:\n\n• A fully functioning WordPress site mirroring the current design as closely as possible. \n• All content, media, permalink structure, and meta data migrated. \n• Any plugins or theme customisation noted so I can maintain the site long-term. \n• Final hand-off help to connect the domain and verify that pages, links, and SEO details are intact.\n\nIf you’re comfortable scraping or manually recreating sites that don’t offer back-end access and you know your way around WordPress themes, page builders, and basic SEO settings, let’s talk.",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "USD",
+  "posted_at": "2026-12-02T11:31:40+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "automation",
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "site_template",
+   "score": 4,
+   "summary_ru": "Нужно перенести публично доступный сайт на новую установку WordPress: все страницы, посты, изображения, URL и SEO-метаданные, с максимально похожим дизайном. Доступа к старому серверу нет, поэтому работа ведется через публичные страницы, с тестовым поддоменом и помощью при подключении домена.",
+   "reply": "You want your existing site rebuilt on a fresh WordPress install, with every public page, post, image, URL and SEO field carried over, and no access to the old server. I would crawl the public site, pull the content and media, and recreate the theme and pages on a staging subdomain so you can review everything before the domain is pointed. I would keep the permalink structure, document the theme and plugins for long-term maintenance, and check links and SEO tags after the switch. For a site of this size I would estimate 5–7 days for the first full version, depending on the page count. How many pages and posts does the site have? Also, can you confirm you own the content and design rights to the current site?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужно перенести существующий сайт на новую установку WordPress с сохранением всех публично доступных страниц, постов, изображений, URL и SEO-полей, при этом доступа к старому серверу нет. Я бы собрал публичный сайт, забрал контент и медиа и воссоздал тему и страницы на тестовом поддомене, чтобы вы могли все проверить до переключения домена. Я бы сохранил структуру постоянных ссылок, задокументировал тему и плагины для дальнейшей поддержки и проверил ссылки и SEO-теги после переезда. Для сайта такого размера я оцениваю первую полную версию в 5–7 дней, в зависимости от количества страниц. Сколько страниц и постов на сайте? Также, можете подтвердить, что у вас есть права на контент и дизайн текущего сайта?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Сколько страниц и постов на текущем сайте и какой у него примерный объем медиафайлов?",
+    "Подтверждаете ли вы, что владеете правами на контент и дизайн сайта, который нужно воссоздать?",
+    "Есть ли на сайте формы, интеграции или плагины, которые нужно сохранить в работе?"
+   ]
+  },
+  "found_at": "2026-12-02T12:08:19+00:00"
+ },
+ {
+  "id": "freelancer:40846673",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/shopify-site/Accountant-for-Commerce-Finance",
+  "title": "Accountant for E-Commerce Finance Operations",
+  "description": "PROFESSIONAL SUMMARY\n\nDetail-oriented Accountant and Finance Professional with 3–5 years of experience in accounting, taxation, inventory management, retail and e-commerce financial operations.\n\nHands-on expertise in Tally Prime, Shopify, GST compliance, purchase and sales accounting, bank reconciliation, payroll, expense management and financial reporting.\n\nCapable of independently managing daily accounting operations and preparing monthly Profit & Loss Statements, Balance Sheets, Cash Flow Statements and Inventory Reports.\n\nInterested in contributing to the financial growth and operational efficiency of Ceselia, an emerging ethnic fashion and e-commerce brand.\n\nCORE COMPETENCIES\n\nTally Prime – Complete Accounting\n\nShopify Sales and Purchase Reconciliation\n\nGST Accounting and GST Returns\n\nPurchase and Sales Management\n\nInventory and Stock Valuation\n\nAccounts Payable and Receivable\n\nPayroll and Salary Processing\n\nRent and Fixed Expense Management\n\nMarketing and Advertising Expense Tracking\n\nBank and Payment Gateway Reconciliation\n\nFinancial Statements and MIS Reporting\n\nCosting and Profitability Analysis\n\nSOFTWARE SKILLS\n\nSoftware\n\nRequired Knowledge\n\nTally Prime\n\nAdvanced\n\nShopify Admin\n\nIntermediate–Advanced\n\nMS Excel\n\nAdvanced\n\nGST Portal\n\nPractical knowledge\n\nGoogle Sheets\n\nIntermediate\n\nPayment Gateways\n\nReconciliation\n\nBanking Portals\n\nPractical knowledge\n\nPROFESSIONAL EXPERIENCE\n\n[Previous Company Name]\nDesignation: Accountant / Accounts Executive\nDuration: [Month Year – Month Year]\n\nResponsibilities:\n\nMaintained daily accounting entries in Tally Prime.\n\nRecorded daily sales and purchase transactions.\n\nManaged GST invoices, input tax credit and output GST.\n\nReconciled Shopify orders with Tally sales records.\n\nMaintained inventory receipts, issues, returns and stock adjustments.\n\nManaged supplier payments and customer receivables.\n\nProcessed employee salaries and maintained payroll records.\n\nRecorded rent, electricity, internet and administrative expenses.\n\nMonitored Facebook, Instagram and Google advertising expenses.\n\nPrepared monthly Profit & Loss Statements and Balance Sheets.\n\nPrepared cash flow and working capital reports.\n\nReconciled bank accounts, UPI, payment gateways and settlements.\n\nKEY FINANCIAL REPORTING RESPONSIBILITIES\n\nDaily Sales and Purchase Report\n\nDaily Cash and Bank Report\n\nDaily Expense Report\n\nMonthly Profit & Loss Statement\n\nMonthly Balance Sheet\n\nMonthly Cash Flow Statement\n\nInventory Valuation and Stock Report\n\nProduct-wise Costing and Gross Margin\n\nGST Input Tax Credit and Output Liability\n\nSalary and Payroll Report\n\nAccounts Payable and Receivable Report\n\nMarketing ROI and Advertising Expense Report\n\nEDUCATIONAL QUALIFICATION\n\nB.Com / M.Com / MBA Finance\n\nAdditional Tally Prime and GST Certification preferred.\n\nPERSONAL SKILLS\n\nAccuracy and attention to detail\n\nFinancial analysis and problem-solving\n\nConfidentiality and integrity\n\nIndependent working capability\n\nTime management\n\nCoordination with vendors and management",
+  "budget": 37500.0,
+  "budget_min": 12500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-02T11:30:33+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop",
+   "automation",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "shop",
+   "score": 1,
+   "summary_ru": "Вакансия на должность бухгалтера для e-commerce бренда Ceselia: ведение учёта в Tally Prime, сверка заказов Shopify, GST и отчётность. Это поиск сотрудника, а не заказ на разработку.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": []
+  },
+  "found_at": "2026-12-02T12:08:19+00:00"
+ },
+ {
+  "id": "freelancer:40846674",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/payment-gateway-integration/Food-Delivery-App-With-Online",
+  "title": "Food Delivery App With Online Payments",
+  "description": "I’m planning to launch a food-and-drink delivery service and I need a complete mobile app built from scratch. The core flow is simple: users browse available offerings, place their order, and pay securely inside the app—so a rock-solid online payment gateway is non-negotiable.\n\nWhile the primary requirement is seamless payment integration, I’m happy to explore companion features such as a restaurant list with menus or live order tracking if they fit smoothly into the timeline and budget. I’ll rely on your guidance regarding the best tech stack (Flutter, React Native, native iOS/Android, or another approach) as long as we end up with fast load times, a clean UI, and codebase I can maintain.\n\nHere’s what I expect at hand-off:\n• Fully functional iOS and Android builds\n• Admin portal or API access that lets me add or edit menu items and view orders\n• Source code, clear setup instructions, and basic documentation of the payment flow\n\nIf you’ve shipped delivery apps before—especially those handling real-time card or wallet transactions—let me see your work and we can get started right away.",
+  "budget": 1250.0,
+  "budget_min": 750.0,
+  "currency": "INR",
+  "posted_at": "2026-12-02T11:30:26+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 2,
+   "summary_ru": "Заказчик хочет создать с нуля мобильное приложение для доставки еды и напитков с каталогом, онлайн-оплатой внутри приложения, админ-панелью для меню и заказов, а также исходным кодом и документацией. Бюджет очень мал (1250 INR) для такого объёма работ.",
+   "reply": "You want a food ordering app where customers browse items, check out, and pay in-app, plus an admin area to manage the menu and orders. The full scope (native iOS and Android builds, payments, admin, documentation) is large for this budget, so I'd suggest starting with a focused MVP: a responsive web app or Telegram Mini App with a menu catalog, cart, and checkout connected to the payment provider's API, plus a simple admin panel for menu items and orders. Restaurant lists and live tracking can come in a later phase. I build with a modern stack and AI-assisted development, so an MVP of this size could be ready in roughly 2–3 weeks, depending on scope.\n\nWould a mobile-friendly web app work instead of separate native builds? And roughly how many menu items and restaurants do you expect at launch?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужно приложение для заказа еды, где клиенты просматривают позиции, оформляют заказ и оплачивают внутри приложения, а также раздел администратора для управления меню и заказами. Полный объём работ (нативные сборки iOS и Android, оплата, админка, документация) велик для этого бюджета, поэтому я бы предложил начать с сфокусированного MVP: адаптивное веб-приложение или Telegram Mini App с каталогом меню, корзиной и оформлением заказа, подключённым к API платёжного провайдера, а также простую админ-панель для позиций меню и заказов. Списки ресторанов и отслеживание заказа в реальном времени можно добавить на следующем этапе. Я работаю на современном стеке с использованием ИИ-ассистентов в разработке, поэтому MVP такого размера может быть готов примерно за 2–3 недели, в зависимости от объёма.\n\nПодойдёт ли вам адаптивное веб-приложение вместо отдельных нативных сборок? И примерно сколько позиций меню и ресторанов планируется на старте?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Подойдёт ли адаптивное веб-приложение (или Telegram Mini App) вместо отдельных нативных сборок iOS и Android?",
+    "Сколько позиций меню и ресторанов планируется на старте?"
+   ]
+  },
+  "found_at": "2026-12-02T12:08:19+00:00"
+ },
+ {
+  "id": "freelancer:40846672",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/business-development/Development-Project-Lead-Hunter-Needed",
+  "title": "Development Project Lead Hunter Needed",
+  "description": "We are a development team specializing in Frontend, Full Stack, Backend, AI/ML, Mobile App development, and bug fixing. We are looking for a reliable Project Hunter / Business Development partner who can bring real and verified projects from freelancing platforms or direct clients.\nThe main responsibility of the hunter is to find genuine projects, communicate with clients, and secure work opportunities for our team. All development, implementation, and delivery work will be fully handled by us. We follow a revenue-sharing model:\n70% for Project Hunter\n30% for Development Team\nThis ratio can be adjusted depending on project size and complexity.\nThe payment process will be handled by the Project Hunter. However, we require full transparency, solid proof of client communication, project confirmation, and payment details before and during the process. We are looking for a long-term professional partnership where the hunter focuses only on acquiring quality projects, while our team ensures high-quality and timely project delivery.",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "USD",
+  "posted_at": "2026-12-02T11:27:49+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "fixes"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "fixes",
+   "score": 1,
+   "summary_ru": "Команда разработчиков ищет партнёра-хантера, который будет находить проекты и общаться с клиентами за 70% выручки. Это предложение о сотрудничестве по процентной схеме продаж, а не конкретный проект для разработки.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": []
+  },
+  "found_at": "2026-12-02T12:08:19+00:00"
+ },
+ {
+  "id": "freelancer:40846655",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/cms/commerce-Booking-Website-Build",
+  "title": "E-commerce & Booking Website Build",
+  "description": "I need a clean, responsive website that lets visitors browse items or available services, place them in a Cart, and complete checkout or booking in a single, friction-free flow. The core structure is straightforward: a Home page that welcomes users and highlights key offers, a dedicated Products or Booking page where everything is listed clearly, a Cart that updates in real time, and a Contact page with an easy-to-use form.\n\nThe build should:\n• Use a well-supported CMS or framework (WordPress + WooCommerce, Shopify, or a similarly robust solution) so I can add or edit items myself later. \n• Integrate secure payment processing and, if it’s a booking flow, a simple calendar or time-slot selector. \n• Be fully responsive and pass basic speed and accessibility checks. \n• Include branded styling consistent across pages and a concise setup guide so I can maintain the site after hand-off.\n\nAcceptance criteria:\n– Every page loads correctly on desktop, tablet, and mobile. \n– Adding an item or booking updates the Cart instantly and checkout completes without errors. \n– Contact form sends messages to my specified email. \n– Admin dashboard allows me to add, edit, or remove products/slots without touching code.\n\nPlease outline your preferred tech stack and estimated timeline in your proposal.",
+  "budget": 25.0,
+  "budget_min": 15.0,
+  "currency": "USD",
+  "posted_at": "2026-12-02T11:24:30+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "shop",
+   "booking",
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "shop",
+   "score": 3,
+   "summary_ru": "Нужен адаптивный сайт с каталогом товаров или услуг, корзиной, оформлением заказа или онлайн-записью по слотам, формой обратной связи и админ-панелью для самостоятельного управления. Бюджет 25 USD явно не соответствует объёму работ.",
+   "reply": "You need a responsive shop-and-booking site: a home page with offers, a catalog or slot picker, a live cart, a checkout flow, and a contact form that forwards to your email, all manageable from an admin panel. I'd build it on WooCommerce with a lightweight theme, add a time-slot plugin if you need bookings, and set up the contact form to your address. I use modern tooling and AI-assisted development, so I can keep the timeline short: roughly 5–7 days for a standard setup, with a short maintenance guide included at hand-off. Given the budget, I'd suggest launching the core catalog or booking flow first and adding the rest in a second step. Do you mainly sell products or take bookings? Do you already have a domain, hosting, and brand assets?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен адаптивный сайт для продаж и записи: главная страница с предложениями, каталог или выбор слотов, корзина с мгновенным обновлением, оформление заказа и форма обратной связи, которая пересылает сообщения на вашу почту, а также админ-панель для управления. Я бы сделал это на WooCommerce с лёгкой темой и добавил плагин для записи по слотам, если нужны бронирования. Я использую современные инструменты и разработку с ИИ-ассистентами, поэтому сроки короткие: примерно 5–7 дней для стандартной настройки, с короткой инструкцией по обслуживанию при передаче. При таком бюджете я бы предложил сначала запустить основной каталог или запись, а остальное добавить на втором этапе. Вы в основном продаёте товары или принимаете записи? Есть ли у вас уже домен, хостинг и брендовые материалы?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Вы в основном продаёте товары или принимаете записи на услуги?",
+    "Есть ли у вас уже домен, хостинг и брендовые материалы (логотип, цвета)?"
+   ]
+  },
+  "found_at": "2026-12-02T12:08:19+00:00"
+ },
+ {
+  "id": "freelancer:40846662",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/kubernetes/FIPS-Compliant-Kubernetes-IPsec-Expert",
+  "title": "FIPS-Compliant Kubernetes IPsec Expert Needed",
+  "description": "Looking for Cilium / Kubernetes Expert — FIPS 140-3 on Oracle Linux or RHEL\n\nI’m working on a personal Kubernetes homelab and exploring how to achieve FIPS 140-3-compliant network encryption using Cilium on Oracle Linux or Red Hat Enterprise Linux (RHEL).\n\nMy goal is to find a simple, reliable solution using existing open-source or commercially available components, preferably without modifying Cilium’s source code.\n\nTechnical Background\n\nCilium supports IPsec encryption using Linux XFRM and AES-GCM. However, Cilium’s native IPsec implementation uses Kubernetes Secrets for key distribution rather than IKEv2.\n\nOracle Linux UEK7 has a FIPS 140-3 validated kernel cryptographic module (NIST certificate #4739), whose security policy requires IKEv2 for its approved IPsec AES-GCM use case.\n\nI’m trying to understand whether Cilium can be configured to satisfy these requirements or whether an alternative approach is needed.\n\nWhat I Need Help With\n\n1. Identify an existing Kubernetes CNI solution that supports FIPS 140-3-compliant node-to-node encryption.\n2. Evaluate Cilium Community versus Isovalent Enterprise for this requirement.\n3. Investigate whether Cilium can use an IKEv2-based IPsec implementation with Linux XFRM.\n4. Evaluate alternatives such as Calico VPP with IPsec or Cilium with strongSwan.\n5. Build a small working proof of concept on Oracle Linux UEK7 or RHEL.\n6. Verify IPsec encryption, key management, and the applicable FIPS 140-3 cryptographic module requirements.\n\nPreferred Solution\n\nI’m primarily interested in a ready-made, supported solution, rather than developing a custom CNI or encryption implementation.\n\nIdeally, I would like to use:\n\n* Kubernetes with Cilium\n* Oracle Linux UEK7 (5.15) or RHEL\n* Linux XFRM / IPsec\n* AES-GCM encryption\n* FIPS 140-3 validated cryptographic modules\n* IKEv2 if required by the applicable security policy\n\nExpected Deliverables\n\n* A clear recommendation for the simplest feasible approach\n* A working two- or three-node Kubernetes homelab\n* Configuration files and installation instructions\n* Verification of encrypted node-to-node traffic\n* Documentation explaining how the configuration meets applicable FIPS 140-3 requirements, or any remaining compliance gaps\n\nRequired Experience\n\nExperience with Kubernetes, Cilium, Linux networking, IPsec, IKEv2, strongSwan, Linux XFRM, Oracle Linux/RHEL, and FIPS 140-3.\n\nPlease explain your proposed approach when applying. I’m particularly interested in hearing from engineers who have already implemented FIPS-compliant Kubernetes networking.\n\nRelevant references:\n\n* Cilium IPsec Documentation\n* Oracle UEK7 FIPS 140-3 Certificate #4739\n* Calico VPP IPsec\n* Cisco / Isovalent FIPS IPsec Discussion",
+  "budget": 37500.0,
+  "budget_min": 12500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-02T11:18:22+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "mvp"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "mvp",
+   "score": 2,
+   "summary_ru": "Заказчик ищет эксперта по Kubernetes и Cilium для домашней лаборатории: исследование и PoC шифрования трафика между узлами по IPsec/IKEv2 с соответствием FIPS 140-3 на Oracle Linux UEK7 или RHEL. Это инфраструктурная задача по сетевой безопасности, а не разработка продукта из списка услуг, и она требует специфической экспертизы в FIPS-сертификации, которой в профиле нет.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли только исследовательская часть с рекомендацией, или заказчик ожидает полностью рабочий стенд с документацией по соответствию FIPS 140-3?",
+    "Есть ли у заказчика уже развернутый кластер или его нужно поднимать с нуля на выбранном дистрибутиве?"
+   ]
+  },
+  "found_at": "2026-12-02T12:08:19+00:00"
+ },
+ {
+  "id": "freelancer:40846661",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/data-analysis/Residential-Toilet-Cost-Comparison",
+  "title": "Residential Toilet Cost Comparison",
+  "description": "I need a concise report that compares the upfront costs of flush-valve toilets with those of concealed-tank toilets for a typical home or apartment. Please cover both wall-hung and floor-mounted models so I can see how each installation option affects the numbers.\n\nScope \n• Purchase price of the fixtures (two or three representative brands for each type is fine). \n• Labour and material needed for installation in a residential setting, with any special framing or plumbing requirements called out. \n• A clear side-by-side statement that totals purchase + installation for each of the four combinations: \n 1. Flush-valve wall-hung \n 2. Flush-valve floor-mounted \n 3. Concealed-tank wall-hung \n 4. Concealed-tank floor-mounted \n\nFormat & tools \nPlease deliver the analysis in an Excel or Google Sheets workbook with a brief written summary (PDF or DOCX) explaining key cost drivers. Keep assumptions explicit and cite current retail or trade prices where possible.\n\nAcceptance \nI’ll consider the task complete when the spreadsheet formulas are transparent, the source pricing is referenced, and I can see at a glance which option is most economical to buy and install in a home environment.",
+  "budget": 1500.0,
+  "budget_min": 600.0,
+  "currency": "INR",
+  "posted_at": "2026-12-02T11:18:13+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "automation",
+   "score": 2,
+   "summary_ru": "Клиент просит аналитический отчёт в Excel/Google Sheets с сравнением стоимости унитазов со смывными бачками и скрытым бачком (подвесных и напольных) с учётом покупки и монтажа, плюс краткое резюме в PDF или DOCX. По сути это исследование цен, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужны ли вам конкретные модели и бренды унитазов или достаточно типовых вариантов?",
+    "Какой регион и валюта цен важны для расчёта: рыночные цены в Индии или усреднённые?"
+   ]
+  },
+  "found_at": "2026-12-02T12:08:19+00:00"
+ },
+ {
+  "id": "freelancer:40846660",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/data-entry/Shopify-Commerce-Administration",
+  "title": "Shopify E-Commerce & Administration Assistant – Part-Time, Ongoing",
+  "description": "Shopify E-Commerce & Administration Assistant – Part-Time, Ongoing\n\nWe operate multiple Shopify hair and beauty e-commerce stores across Australia and the UAE and are seeking a reliable, experienced and detail-oriented individual to support our day-to-day operations.\n\nThis is a hands-on, ongoing engagement requiring 15 hours per week, working three fixed hours each day, Monday to Friday.\n\nKey responsibilities\n\n* Day-to-day Shopify administration, order processing and fulfilment.\n* Liaising with suppliers and warehouses regarding orders, stock availability, dispatch and delivery.\n* Responding professionally to customer enquiries and following up on outstanding issues.\n* Managing order amendments, returns, refunds and exchanges in accordance with our policies.\n* Creating and maintaining product listings, images, descriptions, pricing and inventory.\n* Managing product collections, tags, categorisation and product information across multiple Shopify stores.\n* Maintaining operational spreadsheets, trackers and reports.\n* Undertaking research and general administrative tasks as required.\n\nEssential requirements\n\n* Previous hands-on experience with Shopify and e-commerce operations.\n* Strong written English and professional communication skills.\n* Excellent attention to detail, accuracy and organisational skills.\n* Ability to work independently, take ownership and follow established processes.\n* Proficiency in Excel or Google Sheets.\n\nWorking arrangements and expectations\n\nYou must commit to three fixed hours each day, Monday to Friday. During these agreed hours, you must be available, responsive and fully focused on our business. Working on other projects or engagements simultaneously during these hours is not acceptable.\n\nA detailed operations manual will be provided. You will be expected to undertake self-learning, familiarise yourself with our processes and proactively ask questions where clarification is required.\n\nAccuracy and adherence to processes are non-negotiable. Repeated errors, avoidable mistakes and failure to follow documented procedures will not be tolerated. If you are unsure, ask rather than assume.\n\nWhen submitting your bid, please confirm:\n\n1. Your hands-on Shopify and e-commerce operational experience, including specific responsibilities you have previously managed.\n2. The fixed three-hour working window you can commit to each day, Monday to Friday, including your time zone.\n3. Your total weekly bid for 15 hours of work.\n4. Your earliest available start date.\n\nWe are looking for someone interested in a reliable, long-term working relationship who takes pride in delivering accurate, consistent and high-quality work.",
+  "budget": 1500.0,
+  "budget_min": 600.0,
+  "currency": "INR",
+  "posted_at": "2026-12-02T11:16:36+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop",
+   "automation"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "shop",
+   "score": 2,
+   "summary_ru": "Заказчик ищет part-time администратора для нескольких Shopify-магазинов (обработка заказов, работа с поставщиками, поддержка клиентов, карточки товаров) на 15 часов в неделю с фиксированным графиком. Это найм на постоянную занятость, а не разработка проекта.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Предполагается ли здесь разовая разработка или интеграция, или нужен только сотрудник для ежедневной работы?",
+    "Есть ли в задаче техническая часть, например автоматизация обработки заказов через API Shopify?"
+   ]
+  },
+  "found_at": "2026-12-02T12:08:19+00:00"
+ },
+ {
+  "id": "flru:5531236",
+  "source": "flru",
+  "url": "https://www.fl.ru/projects/5531236/dizayn-i-sborka-sayta-dlya-stomatologii-na-tilda.html",
+  "title": "Дизайн и сборка сайта для стоматологии на Tilda",
+  "description": "Нужно оформить и собрать на Tilda лендинг стоматологии. Текст, цвета и примеры по стилю предоставлю. Нужны версии для компьютера и телефона. Результат – редактируемая страница...",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "Wed, 02 Dec 2026 10:57:43 GMT",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "landing"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "landing",
+   "score": 6,
+   "summary_ru": "Нужно оформить и собрать на Tilda лендинг для стоматологии с версиями для компьютера и телефона. Тексты, цвета и примеры стиля заказчик предоставит, результат должен быть редактируемой страницей.",
+   "reply": "Вы хотите собрать лендинг стоматологии на Tilda: тексты, цвета и референсы будут у вас, а мне нужно аккуратно оформить страницу и сделать адаптивные версии для компьютера и телефона, чтобы её можно было редактировать самостоятельно. Сначала я сверю референсы и структуру блоков (услуги, врачи, цены, форма записи), затем соберу макет в Tilda и проверю отображение на разных экранах. Ориентировочный срок — 3–5 рабочих дней. Подскажите, пожалуйста: нужна ли форма заявок с отправкой в Telegram или на почту и есть ли у вас логотип и фото врачей? Посмотреть мои работы с живыми демо можно здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы хотите собрать лендинг стоматологии на Tilda: тексты, цвета и референсы будут у вас, а мне нужно аккуратно оформить страницу и сделать адаптивные версии для компьютера и телефона, чтобы её можно было редактировать самостоятельно. Сначала я сверю референсы и структуру блоков (услуги, врачи, цены, форма записи), затем соберу макет в Tilda и проверю отображение на разных экранах. Ориентировочный срок — 3–5 рабочих дней. Подскажите, пожалуйста: нужна ли форма заявок с отправкой в Telegram или на почту и есть ли у вас логотип и фото врачей? Посмотреть мои работы с живыми демо можно здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Нужна ли форма заявок с отправкой в Telegram или на почту?",
+    "Есть ли у вас логотип, фото врачей и готовые тексты для всех блоков?",
+    "Есть ли примерный срок запуска страницы?"
+   ]
+  },
+  "found_at": "2026-12-02T12:08:19+00:00"
+ },
+ {
+  "id": "kwork:3276854",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3276854",
+  "title": "Внести изменения на сайте Тильды",
+  "description": "1. Нужно добавить ссылку на страницу в футер и хедер. Страница уже есть. \n2. Нужно добавить страницу и также добавить ссылку на страницу в футер и хедер. \nНовая страница - акции. На этой странице должно быть фото, небольшой текст, кнопка - записаться.\n3. Внести несколько пунктов в форму записи в расписании.",
+  "budget": 1000.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-12-02 14:50:42",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "landing"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "landing",
+   "score": 4,
+   "summary_ru": "Доработка сайта на Tilda: добавить ссылки в хедер и футер на существующую страницу, создать новую страницу «Акции» с фото, текстом и кнопкой «Записаться», а также дополнить форму записи в расписании несколькими пунктами.",
+   "reply": "Нужно добавить ссылки в хедер и футер на существующую страницу, создать новую страницу «Акции» с фото, коротким текстом и кнопкой «Записаться», а также дополнить форму записи в расписании несколькими пунктами. Сделаю всё в Tilda: ссылки и новая страница займут немного времени, а правки формы возьмут чуть больше, когда будет понятен список пунктов. Ориентировочный срок — 1–2 дня. Уточните, пожалуйста: кнопка «Записаться» на странице «Акции» должна вести в форму расписания? И пришлите, какие именно пункты нужно добавить в форму.\n\nПримеры работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Нужно добавить ссылки в хедер и футер на существующую страницу, создать новую страницу «Акции» с фото, коротким текстом и кнопкой «Записаться», а также дополнить форму записи в расписании несколькими пунктами. Сделаю всё в Tilda: ссылки и новая страница займут немного времени, а правки формы возьмут чуть больше, когда будет понятен список пунктов. Ориентировочный срок — 1–2 дня. Уточните, пожалуйста: кнопка «Записаться» на странице «Акции» должна вести в форму расписания? И пришлите, какие именно пункты нужно добавить в форму.\n\nПримеры работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Кнопка «Записаться» на странице «Акции» должна вести в форму записи в расписании или на другую страницу?",
+    "Какие именно пункты нужно добавить в форму записи в расписании?"
+   ]
+  },
+  "found_at": "2026-12-02T12:08:19+00:00"
+ },
+ {
+  "id": "kwork:3276851",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3276851",
+  "title": "Настроить Яндекс Метрики",
+  "description": "Сайт BlagoConf.ru\nНастроить счетчики и цели для каждых кнопок и страниц: главной/страница успеха/ошибки. Блоки сайта созданы в HTML, загружены в Тильда - чисто кодом и поп апы. \nДоступ в кабинет Яндекса через почту.",
+  "budget": 500.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-12-02 14:47:44",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "landing"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "landing",
+   "score": 4,
+   "summary_ru": "Нужно подключить Яндекс Метрику к сайту BlagoConf.ru на Тильде и настроить цели для кнопок и страниц (главная, успех, ошибка). Бюджет очень низкий, а доступ к кабинету Яндекса передаётся по почте.",
+   "reply": "You need Yandex Metrica connected to the BlagoConf.ru site, which is built in Tilda from HTML blocks and pop-ups, with goals set for the buttons and for the main, success, and error pages. I would add the counter code in the Tilda site settings, attach goal triggers to the required buttons and forms, create the goals in the Metrica dashboard, and check each one in debug mode so it fires once on the right action. Estimated time is about 1 day.\n\nCould you clarify which actions should count as goals (form submission, clicks on specific buttons, reaching the success page) and whether a counter is already installed on the site?\n\nYou can see live demos in the portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Нужно подключить Яндекс Метрику к сайту BlagoConf.ru, сделанному на Тильде из HTML-блоков и поп-апов, и настроить цели для кнопок, главной, страницы успеха и страницы ошибки. Я бы добавил код счётчика в настройки сайта Тильда, привязал триггеры целей к нужным кнопкам и формам, создал цели в кабинете Метрики и проверил каждую в режиме отладки, чтобы она срабатывала один раз на нужное действие. Оценочно это займёт около 1 дня.\n\nУточните, пожалуйста, какие действия считать целями (отправка формы, клики по конкретным кнопкам, переход на страницу успеха), и установлен ли уже счётчик на сайте?\n\nПосмотреть похожие работы с живыми демо можно в портфолио: https://grachoffprod.github.io/portfolio/\n\nЯков",
+   "questions": [
+    "Какие действия считать целями: отправку формы, клики по конкретным кнопкам или переход на страницу успеха?",
+    "Установлен ли уже счётчик Яндекс Метрики на сайте или подключаем с нуля?"
+   ]
+  },
+  "found_at": "2026-12-02T12:08:19+00:00"
+ },
+ {
+  "id": "telegram:FreelancehuntProjects/911101",
+  "source": "telegram",
+  "url": "https://t.me/FreelancehuntProjects/911101",
+  "title": "VARTA",
+  "description": "VARTA\n🛠\n#bi_и_аналитика_данных\n#криптовалюта_и_blockchain\nVARTA — шукаємо людей, які хочуть створити щось велике разом із нами VARTA — це Web3-проєкт, мета якого — створити власну блокчейн-екосистему, криптовалюту VRT, багатофункціональний криптогаманець VARTA Wallet та в майбутньому власну блокчейн-інфраструктуру.\nМи шукаємо талановитих, мотивованих і…",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "2026-12-02T12:03:18+00:00",
+  "lang": "ru",
+  "project_type": null,
+  "direct": true,
+  "topics": [
+   "fixes"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "fixes",
+   "score": 2,
+   "summary_ru": "Web3-проект VARTA ищет мотивированных людей для совместной работы над блокчейн-экосистемой, криптовалютой VRT, криптокошельком VARTA Wallet и будущей блокчейн-инфраструктурой. Описание обрывается, конкретной development-задачи в нём нет.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Какие конкретно задачи по разработке нужно выполнить: кошелёк, смарт-контракты, бэкенд, интерфейс или что-то другое?",
+    "Речь о проектной разработке с оплатой за задачу или о присоединении к команде на постоянной основе?"
+   ]
+  },
+  "found_at": "2026-12-02T12:08:19+00:00"
+ },
+ {
   "id": "freelancer:40846652",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/seo/Build-GroundRealty-PropTech-Website",
@@ -14589,645 +15225,5 @@
    ]
   },
   "found_at": "2026-11-30T14:53:12+00:00"
- },
- {
-  "id": "freelancer:40843257",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/social-media-management/INSTAGRAM-TECH-AND-GAMING-CHANNEL",
-  "title": "INSTAGRAM TECH AND GAMING CHANNEL COLLAB CONTACTER",
-  "description": "I need help pulling together a well-curated list of Instagram gadget and hardware reviewers who sit in that sweet spot of 10 k–100 k followers. My goal is to identify collaboration partners whose numbers show genuine reach rather than inflated vanity metrics, so every profile you capture must clearly state both follower count and recent engagement rate (average likes, comments, or an EMV score if you have one). \n\nThe finished deliverable can be a Google Sheet or Excel file with columns for: \n• Creator handle and profile link \n• Exact follower count (screenshot or date-stamped source preferred) \n• Engagement rate or comparable metric, plus how you calculated it \n\nFeel free to use your own mix of tools—Instagram Insights, HypeAuditor, Social Blade, manual sampling, or any scraper you trust—as long as the figures are reliable and current. A sample of 5 creators up front will help me confirm we’re on the same page before you build out the full list. I’m aiming for quality over sheer volume, so thirty to fifty solid leads is ideal.",
-  "budget": 37500.0,
-  "budget_min": 12500.0,
-  "currency": "INR",
-  "posted_at": "2026-11-30T14:35:03+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "automation",
-   "score": 2,
-   "summary_ru": "Заказчик ищет исполнителя, который вручную соберёт список из 30–50 Instagram-блогеров про гаджеты и технику (10–100 тыс. подписчиков) с проверенным числом подписчиков и вовлечённостью. Это исследовательская работа по сбору лидов, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли вам разовая выборка лидов или постоянный инструмент для поиска блогеров с автоматическим обновлением метрик?",
-    "Допускается ли использование сторонних сервисов аналитики (HypeAuditor, Social Blade) и сбор данных через API Instagram?"
-   ]
-  },
-  "found_at": "2026-11-30T14:53:12+00:00"
- },
- {
-  "id": "freelancer:40843249",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/web-development/Commerce-Store-with-Smart-Automation",
-  "title": "E-Commerce Store with Smart Automation",
-  "description": "E-commerce Website with Automated Product Posting\n\nI'm looking for an experienced developer to build a modern e-commerce website for my business. I want a clean, professional design that works well on both desktop and mobile devices.\n\nThe website should include product listings, categories, search, shopping cart, secure checkout and an easy-to-use admin dashboard.\n\nI'd also like to automate some of our daily operations. Ideally, I should be able to upload products in bulk, automatically update prices and stock levels, and schedule product posts on Facebook and Instagram without having to do everything manually.\n\nSome basic AI functionality would be helpful, particularly for generating product descriptions, social media captions and SEO-friendly titles. I would like to review and edit the generated content before publishing.\n\nI'm open to using n8n, Make or custom automation, depending on what works best for the business.\n\nThe website should be secure, fast and easy to manage without technical knowledge. I also need proper testing, deployment and documentation.\n\nPlease share examples of similar websites or automation projects you've completed, along with your estimated timeline and recommended approach.\n\nThere is potential for ongoing work as the business grows.",
-  "budget": 250.0,
-  "budget_min": 30.0,
-  "currency": "USD",
-  "posted_at": "2026-11-30T14:29:55+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop",
-   "automation"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "shop",
-   "score": 4,
-   "summary_ru": "Нужен интернет-магазин с каталогом, поиском, корзиной, оформлением заказа и удобной админ-панелью, а также автоматизация: массовая загрузка товаров, обновление цен и остатков, отложенные публикации в Facebook и Instagram и ИИ-генерация описаний и подписей с возможностью правки. Бюджет 250 USD для такого объёма узкий, поэтому стоит разбить проект на этапы.",
-   "reply": "You're looking for a clean, mobile-friendly online store with a catalog, search, cart, checkout and an admin panel, plus automation for bulk product uploads, price and stock updates, scheduled posts to Facebook and Instagram, and AI-generated descriptions and captions you can review before publishing. With a $250 budget, I'd split this into phases: first the core store with a simple admin and bulk import, then the social posting and AI features. I'd use a modern stack and n8n or Make for scheduling where it fits. Estimated timeline: about 2 weeks for phase one and 1–2 weeks for automation. Would you prefer to start with phase one only? And roughly how many products do you manage now, and where is your stock data kept today?\n\nYou can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен аккуратный интернет-магазин, адаптивный под мобильные устройства, с каталогом, поиском, корзиной, оформлением заказа и админ-панелью, а также автоматизация: массовая загрузка товаров, обновление цен и остатков, отложенные публикации в Facebook и Instagram и ИИ-генерация описаний и подписей, которые можно проверить перед публикацией. При бюджете 250 USD я бы разбил проект на этапы: сначала основной магазин с простой админкой и массовым импортом, затем публикации в соцсетях и ИИ-функции. Для расписаний я бы использовал современный стек и n8n или Make там, где это уместно. Ориентировочные сроки: около 2 недель на первый этап и 1–2 недели на автоматизацию. Хотите начать только с первого этапа? И сколько товаров вы сейчас ведёте и где хранятся данные об остатках?\n\nЖивые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Хотите ли вы сначала запустить только первый этап (магазин и админка), а автоматизацию соцсетей сделать позже?",
-    "Сколько товаров вы сейчас ведёте и где хранятся данные об остатках и ценах (таблица, 1С, другая система)?",
-    "Есть ли у вас уже аккаунты Facebook и Instagram для бизнеса и готовы ли вы к их подключению по API?"
-   ]
-  },
-  "found_at": "2026-11-30T14:53:12+00:00"
- },
- {
-  "id": "freelancer:40843236",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/web-development/Land-Booking-Website-Mobile-Apps",
-  "title": "Land Booking Website & Mobile Apps",
-  "description": "I need a complete digital platform—web and mobile—that lets users search for available land in a specific area, review detailed information, and lock in an appointment to inspect or reserve the plot. The solution must have two clearly separated roles:\n\n• Customer side  Users browse land listings, filter by area or price, view size, location, photos, ownership paperwork, nearby facilities, maps, and land-use rules, then pick a time slot to visit or reserve the plot.\n\n• Admin side  Staff manage listings, upload documents and images, set availability calendars, confirm or reschedule appointments, and track inquiries in real time.\n\nCore requirements\n• Responsive website (desktop & mobile-friendly) \n• Native-like apps for both Android and iOS, published to Google Play and the App Store \n• Single sign-on so one account works across web and apps \n• Real-time sync of listings, calendars, and notifications \n• Secure document storage and role-based access control \n• Push, email, and SMS reminders for upcoming appointments \n• Dashboard analytics for total views, bookings, and conversion rates\n\nDeliverables\n1. Fully deployed website with separate admin and customer portals \n2. Android APK/AAB and iOS IPA ready for store submission (with source) \n3. Complete backend (API, database, authentication) and API documentation \n4. Installation guides and a short video walkthrough for future admins \n5. Thirty-day post-launch support for bug fixes\n\nAcceptance criteria\n• A user can register, verify an email/phone, search by area, and book an available slot without errors. \n• Admin can add a new land listing (photos, documents, calendar) and see it appear instantly on all platforms. \n• Changes made in one interface reflect on the others within seconds. \n• Apps pass store review and are live.\n\nIf you have experience delivering end-to-end booking systems—especially with React, Flutter, Node.js, or similar modern stacks—let’s talk timelines and milestones so we can get this platform live.",
-  "budget": 37500.0,
-  "budget_min": 12500.0,
-  "currency": "INR",
-  "posted_at": "2026-11-30T14:15:54+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "booking",
-   "api_integration",
-   "fixes"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "booking",
-   "score": 3,
-   "summary_ru": "Заказчик ищет полноценную платформу для бронирования и осмотра земельных участков: веб-сайт и нативные приложения для Android и iOS с общим аккаунтом, клиентской и админ-частями, календарями, документами и напоминаниями. Бюджет очень мал (37 500 INR) для такого объёма, поэтому проект рискованный.",
-   "reply": "You need a land booking platform: a searchable catalog where customers filter plots, check documents and maps, and pick a visit slot, plus an admin side for managing listings, calendars and appointments, with one account working across web and mobile. I'd start with the responsive web app and backend (auth with email/phone verification, role-based access, booking logic, real-time updates) using a modern stack and AI-assisted development to move quickly. The native Android and iOS apps and store submission would be a second phase on the same API. A realistic timeline for the web version is about 3–4 weeks, with mobile estimated separately once scope is confirmed. Given the budget, would you consider starting with the web platform? And do you have a preferred mobile approach, such as Flutter or React Native?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужна платформа для бронирования участков: каталог с поиском, где клиенты фильтруют участки, смотрят документы и карты и выбирают время для осмотра, а также админ-часть для управления объявлениями, календарями и записями, с одним аккаунтом для веба и мобильных приложений. Я бы начал с адаптивного веб-приложения и бэкенда (авторизация с подтверждением email/телефона, разграничение ролей, логика бронирования, обновления в реальном времени), используя современный стек и разработку с помощью ИИ-ассистентов, чтобы двигаться быстро. Нативные приложения для Android и iOS и публикация в сторах были бы вторым этапом на том же API. Ориентировочный срок для веб-версии — около 3–4 недель, мобильные приложения оценю отдельно после уточнения объёма. Учитывая бюджет, готовы ли вы начать с веб-платформы? И есть ли у вас предпочтение по мобильной технологии, например Flutter или React Native?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Готовы ли вы начать с веб-платформы и добавить мобильные приложения на втором этапе, учитывая бюджет в 37 500 INR?",
-    "Есть ли у вас предпочтение по мобильной технологии (Flutter, React Native или нативная разработка)?",
-    "Нужна ли интеграция с внешними сервисами, например платежами или картами, или достаточно записи на осмотр без оплаты?"
-   ]
-  },
-  "found_at": "2026-11-30T14:53:12+00:00"
- },
- {
-  "id": "freelancer:40843223",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/lead-generation/Remote-International-Sales-Closer",
-  "title": "Remote International Sales Closer",
-  "description": "International Sales Closer – Remote Opportunity\n\nWe are looking for a motivated and results-driven International Sales Closer to help us bring new international clients and grow our web development and digital services business.\n\nAbout the Role\n\nYour main responsibility will be to find potential clients, connect with business owners and decision-makers, understand their requirements, present our services, negotiate project deals, and successfully close clients.\n\nKey Responsibilities\n\n- Find businesses that need website development, redesign, e-commerce, or app development services.\n- Generate potential clients through LinkedIn, Freelancer, email, Instagram, business directories, and other platforms.\n- Contact business owners and decision-makers.\n- Communicate with international clients and understand their project requirements.\n- Present suitable services and discuss project budgets.\n- Handle follow-ups, negotiations, and client objections.\n- Successfully close deals and bring genuine paying clients.\n- Maintain professional communication and build long-term client relationships.\n\nTarget Markets\n\nUSA, UK, Canada, and Australia.\n\nProject Budget\n\nOur projects generally start from $500 and can exceed $2,000, depending on the project scope and requirements.\n\nPayment Structure\n\nWe offer two payment options, and you can choose the one you prefer:\n\n1. Commission-Based: Earn commission for every successfully closed project. Commission will be paid after we receive payment from the client.\n\n2. Fixed Monthly Salary: A fixed monthly payment based on mutually agreed terms, responsibilities, and performance expectations.\n\nWe are open to discussing either payment model based on your preference and experience.\n\nWhat We Expect\n\nWe are looking for someone who understands international sales, can communicate professionally with clients, and can handle the sales process from finding potential clients to successfully closing deals.\n\nLong-Term Opportunity\n\nWe value consistent performance and professional commitment. Candidates who deliver good results may have the opportunity to build a long-term working relationship with us.",
-  "budget": 200.0,
-  "budget_min": 150.0,
-  "currency": "USD",
-  "posted_at": "2026-11-30T14:07:03+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 1,
-   "summary_ru": "Вакансия удалённого International Sales Closer: поиск клиентов, переговоры и закрытие сделок на разработку сайтов и веб-приложений для рынков США, Великобритании, Канады и Австралии. Это работа в продажах с оплатой по комиссии или фиксированной зарплатой, а не заказ на разработку.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужен ли сотрудник на постоянной основе или речь о фриланс-проекте на разработку?",
-    "Входит ли в обязанности техническая часть проектов после закрытия сделки?"
-   ]
-  },
-  "found_at": "2026-11-30T14:53:12+00:00"
- },
- {
-  "id": "freelancer:40843210",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/api/Instagram-Bot-Auto-Purge-Fake",
-  "title": "Instagram Bot: Auto-Purge Fake Followers",
-  "description": "I need a small, reliable script that connects to my Instagram profile, scans my follower list, flags any account that clearly looks like a spam or automated bot—then removes those accounts automatically in one pass. The detection logic must focus on obvious spam signals (e.g., usernames packed with random characters, identical bios, massive following-to-follower gaps, no profile details, etc.) so it never touches legitimate users who simply post rarely. The freelancer must also apply the code and complete the task of removing all fake followers within 30 days while ensuring my Instagram account remains safe from bans or closures. \n\nA straightforward command-line or lightweight GUI tool written in Python is fine, as long as it respects Instagram’s current rate limits and log-ins safely (cookie/session or official API if available). Please include a clear read-me so I can run the bot, schedule it, and tweak threshold values without digging into the code. \n\nDeliverables: \n• Clean, well-commented source code \n• Simple configuration file for threshold tuning \n• Step-by-step setup guide and usage instructions \n• Brief log or report output after each clean-up run \n\nDeadline: 30 days \n\nI’ll test the script on a dummy account first; once it reliably removes only the spam-looking followers, we’ll mark the job complete.",
-  "budget": 250.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-11-30T14:02:00+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 4,
-   "summary_ru": "Заказчик хочет Python-скрипт, который проверяет подписчиков Instagram-аккаунта, находит явных спам-ботов по набору признаков и удаляет их за один проход. Нужны конфигурационный файл с порогами, логи после каждого запуска и инструкция, при этом аккаунт не должен получить бан.",
-   "reply": "You want a conservative follower-cleanup script that flags only obvious bot patterns, removes them in one pass, and writes a log after each run, with thresholds you can tune in a config file. I'd build it in Python with dry-run mode on by default, so you can review the flagged list before anything is removed. It would also include randomized delays and daily action caps to keep the account safe. One caveat: Instagram's official API doesn't allow removing followers on personal accounts, so this would rely on a session-based approach, which carries some ban risk we should plan around. I estimate about 7–10 days for the core script, config, logging, and README, followed by testing on your dummy account. Two questions: is the account personal or business, and roughly how many followers need checking? Portfolio with live demos: https://grachoffprod.github.io/portfolio/",
-   "reply_ru": "Вам нужен аккуратный скрипт для очистки подписчиков, который помечает только явные признаки ботов, удаляет их за один проход и пишет лог после каждого запуска. Пороги настраиваются в конфигурационном файле. Я бы написал его на Python с режимом dry-run по умолчанию, чтобы вы могли проверить список помеченных аккаунтов до удаления. Также добавил бы случайные задержки и дневные лимиты действий, чтобы снизить риск бана. Важный момент: официальный API Instagram не позволяет удалять подписчиков с личных аккаунтов, поэтому придётся работать через сессию, и риск бана нужно учитывать в плане. Оценка по срокам: около 7–10 дней на основной скрипт, конфиг, логирование и README, затем тестирование на вашем тестовом аккаунте. Два вопроса: аккаунт личный или бизнес-аккаунт, и примерно сколько подписчиков нужно проверить? Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/",
-   "questions": [
-    "Аккаунт личный или бизнес-аккаунт Instagram?",
-    "Примерно сколько подписчиков нужно проверить?",
-    "Есть ли у вас тестовый аккаунт, на котором можно проверить работу скрипта?"
-   ]
-  },
-  "found_at": "2026-11-30T14:53:12+00:00"
- },
- {
-  "id": "flru:5531063",
-  "source": "flru",
-  "url": "https://www.fl.ru/projects/5531063/sdelat-ai-koll-tsentr-v-bitriks24.html",
-  "title": "Сделать AI-колл центр в битрикс24",
-  "description": "Сделать AI-колл центр в битрикс24",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "Mon, 30 Nov 2026 14:32:45 GMT",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "crm"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "crm",
-   "score": 5,
-   "summary_ru": "Нужно создать AI-колл-центр, интегрированный с Битрикс24: автоматическая обработка звонков с использованием ИИ и передача данных в CRM. Бюджет и детали сценариев не указаны.",
-   "reply": "Вам нужен AI-ассистент, который будет работать с телефонией и CRM Битрикс24: обрабатывать входящие и исходящие звонки, распознавать речь, вести диалог и записывать результаты в лиды и сделки. Я бы начал с интеграции телефонии и CRM через REST API и вебхуки Битрикс24, затем подключил распознавание речи и языковую модель для ответов и классификации обращений. Для первой рабочей версии с базовым сценарием ориентировочно 2–3 недели. Какие сценарии важнее всего на старте: входящие звонки, обзвон базы или оба варианта? И какая у вас телефония: встроенная в Битрикс24 или внешний SIP-провайдер?\n\nЖивые демо можно посмотреть в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен AI-ассистент, который будет работать с телефонией и CRM Битрикс24: обрабатывать входящие и исходящие звонки, распознавать речь, вести диалог и записывать результаты в лиды и сделки. Я бы начал с интеграции телефонии и CRM через REST API и вебхуки Битрикс24, затем подключил распознавание речи и языковую модель для ответов и классификации обращений. Для первой рабочей версии с базовым сценарием ориентировочно 2–3 недели. Какие сценарии важнее всего на старте: входящие звонки, обзвон базы или оба варианта? И какая у вас телефония: встроенная в Битрикс24 или внешний SIP-провайдер?\n\nЖивые демо можно посмотреть в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какие сценарии важнее всего на старте: входящие звонки, обзвон базы или оба варианта?",
-    "Какая у вас телефония: встроенная в Битрикс24 или внешний SIP-провайдер?",
-    "Есть ли уже тарифный план Битрикс24 (коробка или облако) и доступ к REST API?"
-   ]
-  },
-  "found_at": "2026-11-30T14:53:12+00:00"
- },
- {
-  "id": "flru:5531059",
-  "source": "flru",
-  "url": "https://www.fl.ru/projects/5531059/sozdanie-sayta-na-tilde-v-korotkie-sronits.html",
-  "title": "Создание сайта на Тильде в короткие срониц.",
-  "description": "Создание сайта на Тильде в короткие сроки, на несколько . Подробно расскажу после отклика и пришлю пример сайта.",
-  "budget": 10000.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "Mon, 30 Nov 2026 14:17:05 GMT",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "landing"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "landing",
-   "score": 5,
-   "summary_ru": "Нужно быстро создать сайт на конструкторе Tilda. Подробности заказчик обещает передать после отклика, бюджет 10 000 ₽.",
-   "reply": "Здравствуйте! Вам нужен сайт на Tilda, который нужно сделать в короткие сроки, а подробности вы обещаете после отклика. Я делаю лендинги и сайты-визитки, в том числе на Tilda: собираю структуру, адаптирую под мобильные устройства, подключаю формы и аналитику. Если тексты и изображения у вас уже есть, ориентировочно за 3–5 дней можно выйти на рабочую версию с правками. Сколько страниц нужно и есть ли готовый дизайн, или подбираем блоки в Tilda сами? Какой срок вы держите в голове?\n\nПримеры работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nЯков",
-   "reply_ru": "Здравствуйте! Вам нужен сайт на Tilda, который нужно сделать в короткие сроки, а подробности вы обещаете после отклика. Я делаю лендинги и сайты-визитки, в том числе на Tilda: собираю структуру, адаптирую под мобильные устройства, подключаю формы и аналитику. Если тексты и изображения у вас уже есть, ориентировочно за 3–5 дней можно выйти на рабочую версию с правками. Сколько страниц нужно и есть ли готовый дизайн, или подбираем блоки в Tilda сами? Какой срок вы держите в голове?\n\nПримеры работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nЯков",
-   "questions": [
-    "Сколько страниц нужно и есть ли готовый дизайн или макет?",
-    "Какой срок запуска вы имеете в виду и есть ли у вас тексты и изображения?"
-   ]
-  },
-  "found_at": "2026-11-30T14:53:12+00:00"
- },
- {
-  "id": "flru:5531055",
-  "source": "flru",
-  "url": "https://www.fl.ru/projects/5531055/sozdanie-sayta-internet-magazina.html",
-  "title": "Создание сайта (интернет магазина)",
-  "description": "Создание сайта на Тильде в короткие сроки, на несколько страниц. Подробно расскажу после отклика и пришлю пример сайта.",
-  "budget": 10000.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "Mon, 30 Nov 2026 13:39:56 GMT",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "landing",
-   "shop"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "shop",
-   "score": 4,
-   "summary_ru": "Нужно быстро сделать сайт на Тильде на несколько страниц. По заголовку это интернет-магазин, но в описании деталей пока нет. Бюджет 10 000 ₽, объём работ и требования не указаны.",
-   "reply": "Нужно собрать сайт на Тильде из нескольких страниц, по заголовку это интернет-магазин, поэтому считаю, что понадобятся каталог и карточки товаров. Я работаю с Тильдой, делаю адаптивную вёрстку и подключаю формы заявок. Ориентировочно первая версия займёт 3–5 дней, после согласования структуры можно доработать детали. Бюджет 10 000 ₽ может быть впритык, поэтому сначала хочу понять объём. Сколько примерно товаров и готовы ли тексты с фото? Нужна ли отправка заказов в CRM или таблицу? Примеры живых работ: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Нужно собрать сайт на Тильде из нескольких страниц, по заголовку это интернет-магазин, поэтому считаю, что понадобятся каталог и карточки товаров. Я работаю с Тильдой, делаю адаптивную вёрстку и подключаю формы заявок. Ориентировочно первая версия займёт 3–5 дней, после согласования структуры можно доработать детали. Бюджет 10 000 ₽ может быть впритык, поэтому сначала хочу понять объём. Сколько примерно товаров и готовы ли тексты с фото? Нужна ли отправка заказов в CRM или таблицу? Примеры живых работ: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Сколько примерно товаров должно быть в каталоге и какие страницы нужны, кроме каталога?",
-    "Есть ли готовые тексты, фото и логотип или их нужно подготовить?",
-    "Нужна ли отправка заказов или заявок в CRM, таблицу или на почту?"
-   ]
-  },
-  "found_at": "2026-11-30T14:53:12+00:00"
- },
- {
-  "id": "kwork:3276477",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3276477",
-  "title": "Настроить Рекламные кампании для Яндекс директа",
-  "description": "Требуется грамотная потоварная настройка рекламы в Яндекс директе на интернет магазин натуральных камней для рукоделия https://silaminerala.ru/ \nПрисылайте кейсы было-стало в цифрах.",
-  "budget": 5000.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-11-30 17:53:04",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 2,
-   "summary_ru": "Нужно настроить потоварные рекламные кампании в Яндекс Директе для интернет-магазина натуральных камней для рукоделия и прислать кейсы «было/стало» в цифрах. Это рекламная настройка, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли также доработка самого сайта магазина или только настройка рекламы?",
-    "Какой бюджет на рекламу в месяц и есть ли доступ к существующему кабинету Яндекс Директа?"
-   ]
-  },
-  "found_at": "2026-11-30T14:53:12+00:00"
- },
- {
-  "id": "kwork:3276476",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3276476",
-  "title": "Вёрстка сайта",
-  "description": "Здравствуйте! \nНужно разработать/сверстать лендинг по примеру https: //mtcvq72jng4wy.ok.kimi.link/ \nВ отклике опишите сколько будет стоить и сколько нужно по времени",
-  "budget": 3500.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-11-30 17:44:52",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "landing",
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "landing",
-   "score": 5,
-   "summary_ru": "Нужно сверстать лендинг по образцу из ссылки, с сохранением структуры и оформления. Бюджет небольшой (3500 ₽), заказчик просит указать стоимость и срок в отклике.",
-   "reply": "Нужно повторить лендинг по присланному образцу: структуру блоков, оформление и адаптив под телефоны. Сделаю на современном стеке и с помощью ИИ-ассистентов, поэтому работа идёт быстро. Стоимость — 3500 ₽, как и в бюджете. Срок — 1–2 дня после получения материалов: текстов, изображений и цветов. Перед стартом уточню, нужны ли тексты и картинки от вас или их лучше подготовить самому. И подскажите, куда отправлять заявки из формы: на почту или в Telegram?\n\nЖивые демо можно посмотреть в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Нужно повторить лендинг по присланному образцу: структуру блоков, оформление и адаптив под телефоны. Сделаю на современном стеке и с помощью ИИ-ассистентов, поэтому работа идёт быстро. Стоимость — 3500 ₽, как и в бюджете. Срок — 1–2 дня после получения материалов: текстов, изображений и цветов. Перед стартом уточню, нужны ли тексты и картинки от вас или их лучше подготовить самому. И подскажите, куда отправлять заявки из формы: на почту или в Telegram?\n\nЖивые демо можно посмотреть в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Тексты и изображения для лендинга вы предоставите сами или их нужно подготовить?",
-    "Куда отправлять заявки из формы: на почту или в Telegram?"
-   ]
-  },
-  "found_at": "2026-11-30T14:53:12+00:00"
- },
- {
-  "id": "freelance_ru:16835",
-  "source": "freelance_ru",
-  "url": "https://freelance.ru/task/view/16835",
-  "title": "Требуется доработка дизайн проекта",
-  "description": "Общая площадь около 300 м2. Дизайн концепция готова, с нуля ничего рисовать не надо. 328 м2 это часть МОПов по которым дизайн не сделан.Сроки сжатые.",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "30.11.2026 17:50",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "fixes"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "fixes",
-   "score": 1,
-   "summary_ru": "Заказчику нужно доработать дизайн-проект помещений общей площадью около 300 м², концепция уже готова, но часть МОП (мест общего пользования) не проработана. Сроки сжатые. Это дизайн интерьера, а не разработка ПО.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Какие именно документы или материалы нужно подготовить: планировки, визуализации, спецификации или чертежи?",
-    "Есть ли у вас готовая концепция в исходных файлах и какой объём работ по МОПам?"
-   ]
-  },
-  "found_at": "2026-11-30T14:53:12+00:00"
- },
- {
-  "id": "freelancer:40843188",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/consulting/Office-Setup-for-Consulting",
-  "title": "MS Office Setup for Consulting",
-  "description": "I need help setting up Microsoft Office for my one-person consulting company. I already have a business domain through GoDaddy and a personal Microsoft 365 account, but I need this set up for business use.\n\nI made the mistake of linking my GoDaddy email to my personal Microsoft 365 account, and I need to \"unwire\" and link to a new business Microsoft 365 account, and I do not want to lose any files/history.\n\nRequirements:\n- Set up Outlook email and calendar\n- Set up Word, Excel, and PowerPoint\n- Set up Teams and OneDrive for file storage\n- Ensure compatibility between GoDaddy domain and new Microsoft 365 setup\n- Update DNS/MX records to avoid email downtime\n- Ensure a fully working setup with email, files, and meetings ready to use\n\nIdeal skills and experience:\n- Expertise in Microsoft 365 setup\n- Familiarity with GoDaddy domain integration\n- Experience in configuring Outlook, Teams, and OneDrive\n- Ability to create a seamless, professional setup for a consulting business",
-  "budget": 250.0,
-  "budget_min": 30.0,
-  "currency": "USD",
-  "posted_at": "2026-11-30T13:46:58+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "api_integration",
-   "score": 2,
-   "summary_ru": "Клиент просит настроить Microsoft 365 для одноместной консалтинговой компании: Outlook, Teams, OneDrive, Office-приложения, перенос почты с GoDaddy-домена и обновление DNS/MX без потери файлов. Это IT-администрирование, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли разработка какого-либо программного решения или только администрирование Microsoft 365 и настройка DNS?",
-    "Есть ли доступ к текущему аккаунту Microsoft 365 и панели GoDaddy?"
-   ]
-  },
-  "found_at": "2026-11-30T13:56:16+00:00"
- },
- {
-  "id": "freelancer:40843195",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/digital-marketing/Year-Marketing-Advertising-Partner-for",
-  "title": "1-Year Marketing & Advertising Partner for RailCall (AI Workspace)",
-  "description": "1-year marketing and advertising partner for RailCall (railcall.ai), a live AI workspace on web and Mac. Budget $100,000 to $250,000 per year, including ad spend.\n\nAbout RailCall: people describe what they want in plain English and RailCall builds working apps, runs workflows and launches agents, all in one account. Founder-led and self-funded. The founder previously grew Atlantic Energy from $0 to $70M+ in revenue through direct marketing; RailCall's growth will come from digital, and we want a firm that has scaled products online.\n\nWhy RailCall is better than the alternatives (what you would be selling):\n- Faster and cheaper than top frontier AI models, with similar quality on everyday work (our tests)\n- One workspace instead of four subscriptions: chat, app building, workflows and agents\n- A signed receipt showing what every answer cost\n- Runs on the user's own computer at $0 when it can, cloud only when needed\n- Nothing is sent without the user's approval; agents have limits and one-click undo\n\nScope (12 months):\n- Positioning and messaging for developers, operators and small teams\n- Paid acquisition (Google, Meta, LinkedIn, X, Reddit, YouTube) including ad creative\n- Landing pages and conversion, sign-up to paying customer\n- SEO and content\n- Launch and lifecycle email\n- Monthly reporting: spend, cost per sign-up, cost per paying customer\n\nWhat your bid must include:\n1. A thorough review of the product: sign up at railcall.ai, use it, and tell us what works, what does not, and how you would position it against competitors.\n2. A professional proposal: 12-month plan, channel mix, how you would split the budget between your fees and ad spend, the KPIs you will commit to, your team, and case studies of SaaS or AI products you have scaled.\n3. Your fee structure (retainer, performance-based or hybrid).\n\nThis is a 1-year contract. Ad spend is included in the $100k to $250k annual budget.",
-  "budget": 250000.0,
-  "budget_min": 100000.0,
-  "currency": "USD",
-  "posted_at": "2026-11-30T13:53:05+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "landing",
-   "saas"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "saas",
-   "score": 1,
-   "summary_ru": "Заказчик RailCall (AI-воркспейс) ищет годового партнёра по маркетингу и рекламе: позиционирование, платный трафик, SEO, email и отчётность при бюджете $100k–250k в год, включая рекламный бюджет. Это маркетинговая работа, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли заказчику также разработка или доработка лендингов и продукта, или только маркетинговые услуги?"
-   ]
-  },
-  "found_at": "2026-11-30T13:56:16+00:00"
- },
- {
-  "id": "freelancer:40843192",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/figma/Convert-site-Design-WordPress",
-  "title": "Convert site Design to WordPress",
-  "description": "I have an eight-page website already laid out in Figma/Adobe XD and I need it rebuilt as a fully responsive WordPress site. All visuals, fonts, colours and spacing must match the design files pixel-perfectly across desktop, tablet and mobile. \n\nPlease develop the theme so that I can keep WordPress updated without it breaking the layout, use clean, lightweight code, and follow best practice for loading speed and SEO readiness. Once finished, hand over the finished site on my hosting along with any custom theme or child-theme files and clear instructions on how to update text and images.\n\nDeliverables:\n• 8 WordPress pages mirroring the Figma/XD design \n• Tested responsiveness on modern browsers and devices \n• Final files and brief hand-off guide",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-11-30T13:51:20+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "site_template",
-   "score": 7,
-   "summary_ru": "Нужно перевести восьмистраничный сайт из макетов Figma/Adobe XD в адаптивную WordPress-тему с точным соответствием дизайну на desktop, tablet и mobile, оптимизированным кодом, SEO-готовностью и передачей на хостинг заказчика с инструкцией по редактированию.",
-   "reply": "You have an eight-page site already designed in Figma/XD and need it rebuilt as a responsive WordPress theme that matches the files closely on desktop, tablet and mobile, and keeps working after WordPress updates. I would build a custom theme or child theme with clean, lightweight markup, optimized assets, semantic structure and basic SEO setup, so text and images are easy to edit. I'd test the layouts in current browsers and devices, then deploy to your hosting with a short hand-off guide. Using a modern stack and AI-assisted development, I can usually complete this in about 7–10 days. Could you tell me which hosting and WordPress version you use, and whether the text and images will be provided or need placeholders? Portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужно перевести восьмистраничный сайт, уже спроектированный в Figma/XD, в адаптивную WordPress-тему, которая близко повторяет макеты на desktop, tablet и mobile и продолжает работать после обновлений WordPress. Я бы сделал собственную тему или дочернюю тему с чистой и легкой разметкой, оптимизированными ресурсами, семантической структурой и базовой SEO-настройкой, чтобы тексты и изображения было легко редактировать. Затем протестирую верстку в актуальных браузерах и на устройствах и передам сайт на ваш хостинг вместе с кратким гайдом. Благодаря современному стеку и разработке с ИИ-ассистентами обычно укладываюсь примерно в 7–10 дней. Подскажите, пожалуйста, какой у вас хостинг и версия WordPress, и будут ли тексты и изображения предоставлены или нужны заглушки? Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какой хостинг и версия WordPress используются и есть ли к нему доступ?",
-    "Тексты и изображения будут предоставлены заказчиком или нужны временные заглушки?",
-    "Нужны ли формы обратной связи или интеграции со сторонними сервисами, или только статичные страницы?"
-   ]
-  },
-  "found_at": "2026-11-30T13:56:16+00:00"
- },
- {
-  "id": "freelancer:40843189",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/automation/Automated-Google-Review-SMS-Campaign",
-  "title": "Automated Google Review SMS Campaign",
-  "description": "I’m looking to set up a simple, repeatable system that nudges every customer to leave a genuine Google review right after each completed service or purchase. The plan is to send a friendly text message containing a direct review link—nothing more complicated than that, but it must be seamless, compliant with Google’s policies, and easy for my team to trigger without extra steps.\n\nHere’s what I need from you:\n• Craft one or two concise SMS templates that drive real responses while staying within Google’s review solicitation guidelines. \n• Implement (or show me how to implement) the automation: either connect to my existing CRM/POS or recommend a lightweight tool such as Twilio, Podium, or any comparable SMS platform. \n• Provide clear instructions so my staff can press “complete” on a job and know the message will send automatically with the correct review URL. \n• Set up basic tracking or reporting so I can see delivery status, open rates, and—most important—the increase in reviews over time. \n\nAcceptance criteria \n• Texts fire immediately after each marked-complete transaction. \n• The review link opens directly to my Google Business Profile’s review dialog. \n• Message copy is approved by me, is under 160 characters, and meets Google policy. \n• Setup guide or short screen-recording delivered so I can replicate or edit the workflow later. \n\nIf you’ve built similar SMS-based review funnels before, let me know what tools you used and share any quick examples of results. I’m ready to move fast once I see a straightforward plan.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "GBP",
-  "posted_at": "2026-11-30T13:47:06+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "crm",
-   "automation"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "automation",
-   "score": 7,
-   "summary_ru": "Клиенту нужна автоматическая SMS-рассылка со ссылкой на отзыв в Google Business Profile, которая отправляется сразу после отметки услуги или покупки как завершённой. Также нужны простой трекинг доставки и рост количества отзывов.",
-   "reply": "You want a \"job complete\" action in your existing system to trigger one SMS with a direct link to your Google review dialog, plus simple delivery and review-count tracking. I'd build it on Twilio: a small webhook service that listens for the completion event from your CRM/POS (or a simple staff button if there's no API), sends a compliant message under 160 characters with the correct review URL, logs delivery status, and pulls review counts from the Google Business Profile API for a basic dashboard. The core flow could be ready in about 1–2 weeks, including a setup guide and screen recording so your team can edit templates later. You can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nWhich CRM or POS are you using, and does it support webhooks or an API? Do you already have a Twilio (or other SMS) account, and how do you currently record customer SMS consent and opt-outs?\n\nYakov",
-   "reply_ru": "Вам нужно, чтобы действие «работа завершена» в вашей текущей системе запускало одно SMS со прямой ссылкой на диалог отзыва в Google, а также простой трекинг доставки и подсчёт отзывов. Я бы сделал это на Twilio: небольшой веб-сервис с webhook, который слушает событие завершения из вашей CRM/POS (или простую кнопку для сотрудников, если API нет), отправляет соответствующее правилам сообщение до 160 символов с правильной ссылкой на отзыв, записывает статус доставки и получает количество отзывов через API Google Business Profile для простой панели. Основной функционал можно сделать примерно за 1–2 недели, включая инструкцию по настройке и запись экрана, чтобы команда могла позже редактировать шаблоны. Живые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nКакую CRM или POS вы используете и поддерживает ли она webhooks или API? Есть ли у вас уже аккаунт Twilio (или другого SMS-провайдера), и как сейчас фиксируется согласие клиентов на SMS и отписки?\n\nYakov",
-   "questions": [
-    "Какую CRM или POS вы используете и поддерживает ли она webhooks или API?",
-    "Есть ли у вас уже аккаунт Twilio или другого SMS-провайдера?",
-    "Как сейчас фиксируется согласие клиентов на SMS и отписки?"
-   ]
-  },
-  "found_at": "2026-11-30T13:56:16+00:00"
- },
- {
-  "id": "freelancer:40843183",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/excel-macros/Advanced-Excel-Training-for-Automation",
-  "title": "Advanced Excel Training for Automation",
-  "description": "I'm seeking an expert Excel trainer to provide one-on-one coaching. The focus will be on advanced skills like macros and automation. The trainee aims to automate the creation of reports and dashboards.\n\nIdeal Skills and Experience:\n- Expertise in advance Excel\n- Experience in analyzing data and creating reports and dashboards\n- Ability to teach complex concepts in a clear, understandable manner\n- Patience and adaptability to individual learning paces\n\nLooking for an engaging and effective training session tailored to one person's needs.",
-  "budget": 1500.0,
-  "budget_min": 600.0,
-  "currency": "INR",
-  "posted_at": "2026-11-30T13:45:39+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "automation",
-   "score": 2,
-   "summary_ru": "Клиент ищет преподавателя для индивидуальных занятий по продвинутому Excel (макросы, автоматизация отчетов и дашбордов) с бюджетом 1500 INR. Это обучение, а не разработка проекта.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужны ли клиенту только занятия по Excel, или также разработка готовых макросов или шаблонов отчетов?",
-    "Сколько занятий и какой формат подразумевается: разовая сессия или регулярный курс?"
-   ]
-  },
-  "found_at": "2026-11-30T13:56:16+00:00"
- },
- {
-  "id": "freelancer:40843176",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/community-management/Reddit-Community-Engagement",
-  "title": "Reddit Community Engagement",
-  "description": "I'm looking for a few regular Reddit users to help with community engagement.\n\nWhat the work looks like:\nYou post short, helpful comments or posts in relevant Reddit threads from your own personal account.\nI send you the sub/thread and the comment/post text.\nYou post manually and send me the link to the live comment.\n\nWho I'm looking for:\nAn active Reddit user with their own personal account, at least 6 months old, 100+ karma, with a normal history across different topics.\nNo bots, schedulers or automation, and one personal account only.\n\nTo apply please send me a screenshot of your account including your username, account age and karma.",
-  "budget": 30.0,
-  "budget_min": 8.0,
-  "currency": "EUR",
-  "posted_at": "2026-11-30T13:38:28+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "automation",
-   "score": 1,
-   "summary_ru": "Клиент ищет нескольких живых пользователей Reddit, которые вручную публикуют комментарии в тредах со своего личного аккаунта и присылают ссылки. Это не разработка, а ручная работа по продвижению, и автоматизация здесь явно запрещена.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли здесь какая-либо разработка или проект чисто на ручном написании комментариев?"
-   ]
-  },
-  "found_at": "2026-11-30T13:56:16+00:00"
- },
- {
-  "id": "freelancer:40843164",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/content-writing/need-shopify-experience-Shopify-landing",
-  "title": "Full-Time Landing Page Copywriter & Creative Assistant – Karachi | PKR 70,000/Month | 9 AM–5 PM | Weekends Off",
-  "description": "I already have the design and structure of my Shopify landing pages mapped out. I’m looking for someone in Karachi who can work with me during regular office hours and focus on writing and refining the sales copy for these pages.\n\nI’ll guide you through the product details, target audience, and technical information, so you won’t have to guess the brief. You should have good English writing skills and be able to turn the information provided into clear, simple, and trustworthy copy that helps convert visitors into customers.\n\nBasic coding and design skills are also a plus, as you may occasionally need to make small landing page adjustments or create promotional sections for upcoming sales.\n\nJob Details\n\nSalary: PKR 70,000 per month\n\nLocation: Karachi (On-site)\n\nWorking Hours: 9:00 AM – 5:00 PM\n\nWorking Days: Monday – Friday\n\nSaturday & Sunday: Off\n\nShopify experience is not required.",
-  "budget": 300.0,
-  "budget_min": 200.0,
-  "currency": "USD",
-  "posted_at": "2026-11-30T13:31:01+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "landing",
-   "shop"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "landing",
-   "score": 1,
-   "summary_ru": "Полноценная офисная вакансия в Карачи (PKR 70 000 в месяц, с 9 до 17, пн–пт) на копирайтинг и написание продающих текстов для лендингов Shopify с элементами верстки. Это трудоустройство и копирайтинг, а не проектная разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": []
-  },
-  "found_at": "2026-11-30T13:56:16+00:00"
- },
- {
-  "id": "freelancer:40843142",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/web-development/Multi-Location-Inventory-Web-App",
-  "title": "Multi-Location Inventory Web App",
-  "description": "I’m commissioning a cloud-hosted inventory application that keeps our two core locations—warehouses and their associated shops—in perfect sync. The system must let staff move stock between any warehouse and shop, receive new stock from suppliers, and record on-the-fly adjustments for damage or loss, all while valuing everything with a running weighted-average cost (AVCO).\n\nWe identify every SKU by its name and internal code only, so no barcode layer is required. Purchase invoices and delivery challans will often contain dozens of lines, so the form should support rapid multi-item entry and automatically update the weighted cost on posting.\n\nEvery transaction—transfer, supplier receipt, or adjustment—feeds a perpetual stock ledger. I need a tamper-proof audit trail that tracks who did what and when, and a clear snapshot of closing stock for any past date.\n\nDeliverables\n• Responsive web app (Laravel, Django, Node, or comparable stack) hosted on our cloud VPS \n• Role-based access with separate warehouse and shop dashboards \n• Modules: item master, supplier master, purchase invoice/challan, transfer, adjustment, stock ledger, audit log \n• Weighted-average valuation applied across all locations \n• Searchable reports exportable to PDF/CSV \n• Source code in Git plus deployment guide\n\nAcceptance will be based on end-to-end testing with sample data: item costs must recalculate correctly after each transaction, ledgers must reconcile to physical counts, and the audit log must show an immutable history of edits.",
-  "budget": 100000.0,
-  "budget_min": 25000.0,
-  "currency": "INR",
-  "posted_at": "2026-11-30T13:10:54+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "saas"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "saas",
-   "score": 5,
-   "summary_ru": "Веб-приложение для учёта запасов с двумя складами и связанными магазинами: перемещения между точками, приёмка от поставщиков, корректировки, пересчёт средневзвешенной себестоимости (AVCO), журнал движений и аудит, отчёты с экспортом в PDF/CSV. Бюджет 100 000 INR, объём работ большой.",
-   "reply": "You need a shared inventory system where two warehouses and their linked shops stay in sync: stock moves between locations, supplier receipts and damage or loss adjustments post with a running weighted-average cost, and every change lands in an immutable ledger and audit log. I'd build this as a Laravel or Django app on your VPS, with role-based dashboards for warehouse and shop staff, a fast multi-line entry form for invoices and challans, and a cost recalculation step on each posting so AVCO stays correct across locations. Reports would be searchable with PDF/CSV export. For this scope I'd estimate 4–6 weeks for a first working version, tested against your sample data before handover.\n\nCould you share a sample SKU list and a few invoices so I can check the costing logic early? Also, does the audit log need to be cryptographically chained (hash-linked), or is append-only storage with restricted permissions enough?\n\nSee live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужна общая система учёта запасов, в которой два склада и связанные с ними магазины синхронизированы: товар перемещается между точками, приёмка от поставщиков и корректировки на порчу или потери проводятся по текущей средневзвешенной себестоимости, а каждое изменение попадает в неизменяемый журнал движений и аудит. Я бы сделал это приложением на Laravel или Django на вашем VPS: с ролевыми панелями для сотрудников складов и магазинов, быстрой формой многострочного ввода накладных и актов, и пересчётом себестоимости при каждом проведении, чтобы AVCO оставался корректным по всем локациям. Отчёты будут с поиском и экспортом в PDF/CSV. Для такого объёма я оцениваю первую рабочую версию в 4–6 недель с тестированием на ваших тестовых данных перед сдачей.\n\nНе могли бы вы прислать пример списка SKU и несколько накладных, чтобы я заранее проверил логику расчёта себестоимости? Также: журналу аудита нужна криптографическая цепочка (связь хешей), или достаточно хранения только на добавление с ограниченными правами?\n\nПосмотреть живые демо можно в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nЯков",
-   "questions": [
-    "Можно ли получить пример списка SKU и несколько накладных для проверки логики расчёта себестоимости?",
-    "Нужна ли криптографическая цепочка (связь хешей) в журнале аудита, или достаточно хранения только на добавление с ограниченными правами?"
-   ]
-  },
-  "found_at": "2026-11-30T13:56:16+00:00"
- },
- {
-  "id": "freelancer:40843134",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/compliance/business-attorney",
-  "title": "business attorney",
-  "description": "Below is a summary of how the business works, followed by the questions I need answered. I can send the draft Official Rules, Terms of Service and Privacy Policy, and give you access to the working website, whenever it's useful.\n\n1. WHAT THE BUSINESS DOES\n\nWe run online trading competitions on simulated accounts. Traders pay an entry fee to join an event. Everyone in the event gets an identical simulated trading account (currently $50,000 of simulated money) and the same rules. They trade forex pairs, precious metals and US stock-index prices during the event, and the best performers win cash prizes. No real trading takes place: no orders are sent to any market, no currencies or securities are bought or sold, and we don't accept deposits for trading. Entry fees and prizes are real money.\n\n- Event formats (entry fees $10–$100):\n - 15-minute events of 2–15 traders that start when full.\n - A weekly event running Monday to Friday, with unlimited entries.\n - A $10 \"Qualifier\" whose prize is a free seat in the weekly event.\n- Scoring: traders are ranked on risk-adjusted performance (net profit divided by maximum drawdown), not raw profit. To be eligible for a prize, a trader must make a minimum number of round-trip trades, finish with a minimum net profit and stay within a drawdown limit.\n- Money:\n - We keep 20% of each entry fee as our fee; 80% forms the event's prize pool.\n - Prizes follow a fixed payout table published before entry. The number of paid places and each place's percentage depend on the number of entries, similar to a poker tournament.\n - The whole prize pool is always paid out. If fewer traders qualify than there are paid places, the qualifiers share the whole pool. If nobody qualifies, the pool rolls into the next event of the same type. The company never keeps prize money.\n - The weekly event has a guaranteed prize pool ($5,000), which the company tops up if entries fall short.\n - The weekly event allows one paid \"rebuy\" if a trader hits the drawdown limit early.\n - A free monthly points \"League\" has no prizes at present.\n- Trading platform and data: we plan to license a white-label trading platform from a vendor (we've requested quotes from Match-Trader, TradeLocker and Leverate). Its demo servers would host the accounts, using live market prices supplied by the vendor or a licensed data provider. Our own software runs the lobby, entries, scoring, leaderboards, a prize ledger and payouts.\n- Customers: US residents aged 18 and over; we may later open to other countries. We plan to verify identity before the first withdrawal and collect a W-9 or W-8BEN. We'd issue Form 1099 to US winners above the reporting threshold. Prizes are credited to an on-site balance that users withdraw from $25 upwards. We'll use third-party providers for payments, identity verification and payouts.\n- Website support assistant: an AI chatbot (Anthropic's Claude) answers general questions. Visitors' chat messages are sent to Anthropic to generate replies.\n\n2. QUESTIONS\n\n1. Gambling and contest law.\n - Is this a lawful contest of skill (rather than gambling) under federal law and in each US state?\n - Which states should we exclude, or restrict, at launch?\n - Does it matter that the prize pool is funded by entry fees and grows with the number of entrants?\n - Does rolling an unwon pool into a later event raise any issue?\n - Are there state registration, bonding or disclosure requirements for prize contests that apply to us?\n2. Commodities and forex regulation. Could simulated forex and index competitions with paid entry and cash prizes be treated as retail forex or off-exchange commodity activity under the Commodity Exchange Act or by the CFTC or NFA? I understand the CFTC has recently acted against firms connected with unregistered platforms serving US retail traders, and that several US prop-trading firms are now registering. Does the \"FX\" in our name, or our use of live market prices, create any issues? What would change if we ever offered funded or live accounts?\n3. Holding customer money. Does holding entry fees in escrow and prize balances that users withdraw later raise money-transmitter or stored-value licensing questions? How should prize funds be held: a separate account, a trust account or another arrangement?\n4. Consumer protection and advertising. Are our marketing claims and fee disclosures adequate? Examples include \"skill gets paid\", \"80% of every entry is prize money\" and comparisons with prop firms.\n5. Terms, Official Rules and Privacy Policy.\n - Please review and finalise the drafts: governing law, arbitration and class-action waiver, limitation of liability, refunds and chargebacks.\n - Privacy compliance, including California, and the disclosure of the AI chat provider.\n6. Payment processing. Skill-gaming payment processors usually require a legal opinion letter. Could you prepare one, or advise what it would need to cover?\n7. Tax. Our 1099 and W-9/W-8BEN obligations for prizes, and whether entry fees are subject to any sales or gaming taxes in particular states.\n8. Vendor contracts. Please review the trading-platform and market-data licence agreements before I sign, especially termination rights, data display rights for paying users, and liability.\n9. Intellectual property. A trademark clearance search and registration for \"Aileron FX\" and our logo. Any issues with naming index products (e.g. \"US100\", \"US500\") or showing TradingView charts.\n10. Anything else you'd flag for a business of this kind, such as insurance or responsible-gaming practices.\n\n3. TIMING\n\nWe're collecting a waitlist now and would like to open paid events once the legal questions are settled and the platform and payment providers are in place. Could we set up a call to go through this? Please also let me know your estimate of fees for the review and any opinion letter.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-11-30T13:06:47+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "tg_bot"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "tg_bot",
-   "score": 1,
-   "summary_ru": "Клиент ищет бизнес-юриста для консультации по законодательству о азартных играх и регулированию товарных рынков (CFTC/NFA) для сервиса онлайн-турниров по торговле на симулированных счетах с платными входами и денежными призами. Это юридическая консультация, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли клиенту только юридическая консультация, или также разработка платформы и сайта для этого сервиса?"
-   ]
-  },
-  "found_at": "2026-11-30T13:56:16+00:00"
- },
- {
-  "id": "flru:5531050",
-  "source": "flru",
-  "url": "https://www.fl.ru/projects/5531050/razrabotka-golosovogo-ii-bota-s-klonirovaniem-golosa-i-integratsiey-v-oblachnuyu-ats-pod-klyuch.html",
-  "title": "Разработка голосового ИИ-бота с клонированием голоса и интеграцией в облачную АТС (под ключ)",
-  "description": "Требуется разработать и настроить под ключ систему автоматизированного голосового общения на базе ИИ с использованием клонированного голоса по предоставленному образцу....",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "Mon, 30 Nov 2026 12:49:15 GMT",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 5,
-   "summary_ru": "Нужно под ключ создать голосового ИИ-бота, который говорит клонированным голосом по образцу заказчика и работает через облачную АТС. Бюджет и детали сценариев пока не указаны.",
-   "reply": "Вы хотите получить голосового ИИ-ассистента, который ведёт разговор голосом по вашему образцу и работает через облачную АТС. Я бы разбил задачу на три части: подключение телефонии (приём и совершение звонков через API или SIP АТС), диалоговую логику с LLM и распознавание речи (STT), а также синтез речи на клонированном голосе (TTS). Сначала согласовал бы сценарии разговоров и критерии качества, затем собрал бы прототип с одним сценарием и тестовым звонком. Ориентировочно прототип займёт 1–2 недели, полная система с интеграцией и доработками — 3–5 недель, точнее после уточнения ТЗ.\n\nПодскажите, пожалуйста: какая именно облачная АТС используется и есть ли доступ к ней по API или SIP? И какие сценарии должен покрывать бот: входящие звонки, исходящие, обработка заявок?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nЯков",
-   "reply_ru": "Вы хотите получить голосового ИИ-ассистента, который ведёт разговор голосом по вашему образцу и работает через облачную АТС. Я бы разбил задачу на три части: подключение телефонии (приём и совершение звонков через API или SIP АТС), диалоговую логику с LLM и распознавание речи (STT), а также синтез речи на клонированном голосе (TTS). Сначала согласовал бы сценарии разговоров и критерии качества, затем собрал бы прототип с одним сценарием и тестовым звонком. Ориентировочно прототип займёт 1–2 недели, полная система с интеграцией и доработками — 3–5 недель, точнее после уточнения ТЗ.\n\nПодскажите, пожалуйста: какая именно облачная АТС используется и есть ли доступ к ней по API или SIP? И какие сценарии должен покрывать бот: входящие звонки, исходящие, обработка заявок?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nЯков",
-   "questions": [
-    "Какая облачная АТС используется и есть ли доступ к ней по API или SIP?",
-    "Какие сценарии должен покрывать бот: входящие звонки, исходящие, обработка заявок?",
-    "Есть ли готовый образец голоса и требования к языку и качеству речи?"
-   ]
-  },
-  "found_at": "2026-11-30T13:56:16+00:00"
  }
 ]
