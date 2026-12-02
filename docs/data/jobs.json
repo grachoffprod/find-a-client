@@ -1,5 +1,190 @@
 [
  {
+  "id": "freelancer:40847071",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/ai-automation/SOC-Automation-Engineer-Needed",
+  "title": "SOC 2 Automation Engineer Needed",
+  "description": "Freelance SOC 2 Compliance Automation Engineer\n\nSOCiT2U, a US-based startup, seeks an independent freelancer in India to help develop an AI-powered SOC 2 readiness and compliance automation platform using Replit.\n\nResponsibilities:\n • Develop SOC 2 assessment questions, scoring and control mapping.\n • Define documentation and evidence requirements.\n • Automate GitHub evidence collection and security analysis.\n • Develop AI evaluation and remediation logic.\n • Implement API integrations and continuous compliance monitoring.\n • Test, validate and troubleshoot software functionality.\n\nRequirements:\n • SOC 2 Type I/II readiness, GRC, GitHub and DevSecOps experience.\n • Programming, cybersecurity and AI automation knowledge.\n • Strong English, critical thinking and attention to detail.\n • Ability to work independently.\n\nPay: $10 USD/hour.\nHours: 15–20/week, long-term, remote.\n\nIndividuals only. No agencies. Submit your résumé, relevant experience and availability.This version is under 1,000 characters and retains the essential qualifications and responsibilities without requiring a candidate test.",
+  "budget": 15.0,
+  "budget_min": 8.0,
+  "currency": "USD",
+  "posted_at": "2026-12-02T15:54:12+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "automation",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "automation",
+   "score": 4,
+   "summary_ru": "Американский стартап ищет фрилансера на длительный удалённый проект (15–20 часов в неделю, $10/час) для разработки AI-платформы автоматизации SOC 2: сбор доказательств из GitHub, маппинг контролей, интеграции по API и непрерывный мониторинг. Требуется опыт в GRC и SOC 2, которого нет в профиле.",
+   "reply": "You're building an AI-assisted SOC 2 readiness platform on Replit, where the core pieces are control mapping, automated GitHub evidence collection, and continuous monitoring through APIs. I'd focus on the automation and integration side: pulling repository, branch protection, and CI data through the GitHub API, normalizing it into evidence records, and wiring up the scoring and remediation logic with scheduled checks so compliance status updates on its own. I work with a modern stack and AI assistants, which keeps iterations fast. For a first milestone, I'd deliver the GitHub evidence collector and a basic assessment flow in about 1–2 weeks, depending on scope. I don't claim SOC 2 audit expertise, so I'd treat your control definitions as the source of truth for the mapping logic. Two questions: which GitHub signals are the priority for version one, and do you already have a control framework, or should we structure one together?\n\nYou can see live demos here: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы создаёте AI-платформу для подготовки к SOC 2, где ключевые части — маппинг контролей, автоматический сбор доказательств из GitHub и непрерывный мониторинг через API. Я бы сосредоточился на автоматизации и интеграциях: получал бы данные репозиториев, защиты веток и CI через GitHub API, приводил бы их к записям доказательств и настроил бы логику оценки и устранения нарушений с плановыми проверками, чтобы статус соответствия обновлялся автоматически. Я работаю с современным стеком и ИИ-ассистентами, поэтому итерации идут быстро. Для первого этапа я бы подготовил сборщик доказательств из GitHub и базовый сценарий оценки примерно за 1–2 недели, в зависимости от объёма. Экспертизы в аудите SOC 2 я не заявляю, поэтому для логики маппинга я бы опирался на ваши определения контролей. Два вопроса: какие сигналы GitHub приоритетны для первой версии и есть ли у вас уже фреймворк контролей, или нам стоит составить его вместе?\n\nЖивые демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nЯков",
+   "questions": [
+    "Какие сигналы GitHub (защита веток, ревью доступа, логи CI) приоритетны для первой версии?",
+    "Есть ли у вас уже фреймворк контролей SOC 2 или его нужно структурировать с нуля?",
+    "Какой объём работ вы ожидаете на первом этапе и как будет оцениваться результат?"
+   ]
+  },
+  "found_at": "2026-12-02T15:56:01+00:00"
+ },
+ {
+  "id": "freelancer:40847062",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/api-developmet/Real-Time-Bus-Tracking-MVP",
+  "title": "Real-Time Bus Tracking MVP",
+  "description": "I need help building the first release of our real-time bus tracking platform. For this version I want to concentrate entirely on the passenger experience: someone opens the app, a map appears, and they can instantly spot their bus moving in real time.\n\nHere is the core flow I’m aiming for: every bus in our pilot fleet will carry a dedicated GPS device that transmits latitude-longitude coordinates at frequent intervals. Your job is to take that raw stream, channel it into a reliable backend, and surface it on a clean, responsive map view that refreshes automatically. No arrival-time calculations or operator dashboards yet—just live dots on a route so riders know exactly where their bus is.\n\nDeliverables \n• A backend service that ingests the GPS feed from each installed device and exposes a lightweight, documented API (REST or WebSocket) for location queries \n• A passenger-facing web or mobile front-end that renders the live map, centers on the user’s selected route, and updates positions smoothly without full-page reloads \n• Basic admin panel or script to register buses, routes, and device IDs so the system knows which dot belongs to which vehicle \n• Deployment instructions (Docker, cloud provisioning, or similar) so I can spin the stack up in our own environment and run a small pilot right away\n\nAcceptance criteria \n• Map shows live movement with no more than a 5-second delay from the GPS feed \n• Selecting a route filters the map to only those buses \n• System gracefully handles at least 200 concurrent passengers tracking different routes during peak tests \n\nIf you’re comfortable with real-time mapping libraries (Leaflet, Google Maps, Mapbox, etc.), WebSocket streaming, and scalable API design, I’d love to see how you would approach this MVP and the timeline you’d need to get us to pilot launch.",
+  "budget": 37500.0,
+  "budget_min": 12500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-02T15:47:24+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "crm",
+   "api_integration",
+   "mvp"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "mvp",
+   "score": 5,
+   "summary_ru": "Клиент хочет MVP платформы отслеживания автобусов в реальном времени: пассажиры открывают карту с маршрутом и видят движение своего автобуса. Нужен бэкенд, который принимает GPS-данные с устройств, WebSocket или REST API, фронтенд с обновлением без перезагрузки, простая админка и инструкции по развёртыванию. Бюджет 37 500 INR заметно ниже объёма работ.",
+   "reply": "You want passengers to open a map and watch their bus move in real time, backed by a service that ingests GPS pings from each device and pushes them to the right route. I'd build the ingest endpoint with a WebSocket channel per route, keep only the latest position per bus so the map stays fast, and render it with Leaflet on a responsive page that moves markers in place without reloads. A simple admin form or script would handle buses, routes and device IDs, and Docker Compose would make the stack easy to run in your environment. This design should comfortably handle 200 concurrent viewers, and I'd confirm that with a load test before the pilot. Realistic timeline is about 3 weeks to a pilot-ready build. Two questions: what protocol do the devices use (HTTP, MQTT, or TCP), and how many buses and routes does the pilot cover?\n\nYou can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы хотите, чтобы пассажиры открывали карту и видели, как их автобус движется в реальном времени. Это требует сервиса, который принимает GPS-данные с каждого устройства и передаёт их на нужный маршрут. Я бы сделал endpoint для приёма данных и WebSocket-канал на каждый маршрут, хранил только последнюю позицию каждого автобуса, чтобы карта работала быстро, и отрисовывал её на Leaflet в адаптивной странице, где маркеры обновляются без перезагрузки. Простая форма или скрипт администратора управлял бы автобусами, маршрутами и ID устройств, а Docker Compose упростил бы развёртывание в вашей среде. Такая архитектура должна выдерживать 200 одновременных пользователей, и я подтвержу это нагрузочным тестом до пилота. Реалистичный срок до готовой к пилоту сборки — около 3 недель. Два вопроса: какой протокол используют устройства (HTTP, MQTT или TCP) и сколько автобусов и маршрутов входит в пилот?\n\nЖивые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какой протокол или формат отправляют GPS-устройства: HTTP, MQTT, TCP или что-то другое?",
+    "Сколько автобусов и маршрутов будет в пилотном запуске?"
+   ]
+  },
+  "found_at": "2026-12-02T15:56:01+00:00"
+ },
+ {
+  "id": "freelancer:40847051",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/content-writing/WordPress-Comparison-Guide-Articles",
+  "title": "WordPress Comparison Guide Articles",
+  "description": "I’m building a series of comparison and buying-guide posts for my WordPress site and need a skilled content creator to handle the writing side. Each piece should read like a helpful, trustworthy guide that walks readers through the best options in the niche, explains why those products stand out, and ends with a clear recommendation.\n\nHere’s what I’m after:\n• Engaging, well-researched written content structured as a comparison or buying guide \n• Smooth integration of the product images I’ll supply (no image sourcing required on your end) \n• Natural use of on-page SEO basics—compelling headings, internal links, and keyword phrasing that fits the topic without feeling forced \n• Formatting that drops cleanly into the WordPress editor (block editor or Classic is fine) so I can publish with minimal tweaks\n\nIf you’re experienced in writing product comparisons, understand how to build reader trust, and are comfortable working with the images I provide, let’s talk about the first article and move forward from there.",
+  "budget": 36.0,
+  "budget_min": 18.0,
+  "currency": "EUR",
+  "posted_at": "2026-12-02T15:42:15+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "api_integration",
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "site_template",
+   "score": 1,
+   "summary_ru": "Клиент ищет автора для написания серии статей-сравнений и обзоров товаров для своего WordPress-сайта с оформлением под редактор WordPress. Это копирайтинг, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли вам только текстовая часть статей, или также настройка их вёрстки и блоков в WordPress?",
+    "Есть ли у сайта какие-то технические задачи, например доработка шаблона или вывод статей в определённом формате?"
+   ]
+  },
+  "found_at": "2026-12-02T15:56:01+00:00"
+ },
+ {
+  "id": "freelancer:40847034",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/api/NET-Developer-Wanted-Cryptocurrency",
+  "title": "C#/.NET Developer Wanted – Cryptocurrency Trading Desktop Application",
+  "description": "We are looking for an experienced C#/.NET developer to modify and complete an existing desktop application designed to monitor positions on perpetual DEXs.\n\n**Supported Exchanges**\n- Hyperliquid (Main Perps, HIP-3 Builder DEXs, Spot)\n- Lighter\n\n**Main Tasks**\n- Fix missing Hyperliquid positions and open orders (including HIP-3).\n- Fix Spot asset balances, data column mappings, and USD valuations.\n\n**Development Environment**\n- C#\n- .NET Framework 4.7.2\n- Visual Studio 2026\n\nThe existing source code is available. This project involves fixing bugs in the existing application and completing the required functionality.\n\n**Preferred Qualifications**\n- Experience developing cryptocurrency trading bots or trading applications.\n- Experience with Hyperliquid, Lighter, or exchange API integrations.\n- Understanding of algorithmic trading, perpetual futures, and liquidation mechanisms.\n- Ability to introduce relevant trading-related projects or demonstrate previous work.\n\n**How to Apply**\n\nPlease provide a brief introduction and describe your relevant development experience.\n\nI would like to start as soon as possible and am interested in building a long-term working relationship with the right developer.",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "USD",
+  "posted_at": "2026-12-02T15:27:08+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 5,
+   "summary_ru": "Нужно доработать существующее десктопное приложение на C#/.NET Framework 4.7.2 для мониторинга позиций на перп-DEX: исправить отображение позиций и ордеров Hyperliquid (включая HIP-3), балансов спота, маппинга колонок и USD-оценок, а также добавить поддержку Lighter. Бюджет 250 USD.",
+   "reply": "You need the existing desktop monitor to pick up Hyperliquid main perp positions, HIP-3 builder DEX positions and open orders, and to fix spot balances, column mappings and USD valuations, with Lighter support on top. I'd start by reading through the current code and tracing where each data source is requested and parsed. Then I'd reproduce the missing HIP-3 positions and the spot valuation errors against a test account before changing anything, so every fix can be checked against real numbers. Lighter would come after the Hyperliquid data paths are stable. For a scoped job like this, I'd estimate about a week for the first round of fixes. Could you share the repository and a read-only test wallet? Also, is .NET Framework 4.7.2 a hard requirement, or is there room to move to a newer target?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужно, чтобы существующий десктопный монитор корректно получал позиции Hyperliquid на основном перп-рынке, позиции HIP-3 builder DEX и открытые ордера, а также исправить балансы спота, маппинг колонок и USD-оценки, и добавить поддержку Lighter. Я бы начал с изучения текущего кода и того, где запрашиваются и разбираются данные из каждого источника. Затем воспроизвёл бы пропавшие позиции HIP-3 и ошибки оценки спота на тестовом аккаунте, прежде чем что-либо менять, чтобы каждое исправление проверялось на реальных цифрах. Lighter я бы взял после того, как пути получения данных Hyperliquid станут стабильными. Для такой ограниченной задачи оценка первого этапа исправлений — около недели. Не могли бы вы поделиться репозиторием и тестовым кошельком с доступом только для чтения? Также подскажите, является ли .NET Framework 4.7.2 жёстким требованием или можно перейти на более новую версию?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Можно ли поделиться репозиторием и тестовым кошельком с доступом только для чтения, чтобы воспроизвести пропавшие позиции HIP-3 и ошибки спота?",
+    "Является ли .NET Framework 4.7.2 жёстким требованием или можно перейти на более новую версию .NET?",
+    "Какие эндпоинты Hyperliquid сейчас используются для позиций и спота, и есть ли уже ответы, которые приходят неверно?"
+   ]
+  },
+  "found_at": "2026-12-02T15:56:01+00:00"
+ },
+ {
+  "id": "freelancer:40847022",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/indesign/Qualified-Typography-Specialist-for-Book",
+  "title": "Qualified Typography Specialist for Book Typesetting",
+  "description": "# **Seeking a Freelancer – Completed University Degree in Typography ONLY – Long-Term Collaboration**\n\n**A completed university degree in typography is mandatory. Please provide proof of your degree, preferably a diploma or degree certificate.**\n\nI am exclusively looking for academically qualified typography specialists. If you do not hold a completed university degree in typography, please do not contact me.\n\n**Applications and unsolicited messages from individuals who do not meet this requirement will be treated as spam, blocked and reported immediately.**\n\nQualified freelancers who are native German or native English speakers are encouraged to contact me directly. Native German speakers are strongly preferred.\n\n## **Scope of work**\n\nI regularly publish books and am looking for a reliable, qualified freelancer to handle ongoing book formatting, typesetting and interior design projects using Adobe InDesign.\n\nI provide manuscripts in Microsoft Word format and require professionally formatted, editable Adobe InDesign files, print-ready PDFs and properly formatted e-book files.\n\n## **Language requirements**\n\nMy books are published in German and English. As I am German and speak German, I strongly prefer native German-speaking freelancers. Native English-speaking freelancers are also welcome.\n\nA native command of the relevant language is essential to ensure correct hyphenation, punctuation and language-specific typographic conventions.\n\n## **Payment and additional tips**\n\nI pay between **$0.20 and $0.50 USD per page**, depending on the complexity of the formatting and design. Higher rates may be considered in exceptional cases.\n\nE-book formatting is priced separately.\n\nI always give an additional tip for every successfully completed project that meets my quality expectations. Excellent work, professionalism, reliability and attention to detail are appreciated and rewarded.\n\n## **Mandatory free sample page and skills assessment**\n\n**Before placing an order for any book, I require one sample page to be professionally formatted and typeset in Adobe InDesign, free of charge. This is a mandatory, non-negotiable requirement.**\n\nI will provide a single page in Microsoft Word format. The purpose of this test is to assess your practical typography, typesetting and book design skills, as well as your ability to follow formatting and design guidelines.\n\nDepending on the project, I will either provide specific formatting and design guidelines or discuss the design with you beforehand. The sample page must be completed free of charge and approved before a paid order is placed.\n\n**If you are unwilling to provide a free one-page sample, please do not apply.**\n\n## **Book types and technical specifications**\n\nMy books are published through Amazon KDP and primarily cover philosophy, personal development, self-help and other non-fiction topics. I do not publish novels or other works of fiction.\n\nMost of my books are text-based and contain few or no images.\n\n- **Typical book length:** 250–500 pages\n- **Standard trim sizes:** 5.5 × 8.5 inches or 6 × 9 inches\n- **Paper type:** predominantly cream paper\n- **Interior printing:** exclusively black and white, never in color\n- **Editions:** paperback, hardcover and e-book\n- **Languages:** German and English\n- **Required deliverables:** editable Adobe InDesign files, print-ready PDFs and properly formatted e-book files\n\n## **Mandatory source file delivery**\n\nEvery order must include the complete, fully editable source files, including all relevant linked assets.\n\n**The source files must always be included in the agreed price and delivered alongside the final files. This requirement is non-negotiable.**\n\n## **Long-term collaboration**\n\nI have several books awaiting formatting and a continuous pipeline of upcoming projects. I am therefore interested in establishing a reliable, long-term professional working relationship rather than hiring someone for a one-off assignment.\n\n## **Who should contact me?**\n\n**If you hold a completed university degree in typography, are a native German or native English speaker, and are willing to provide a free one-page sample to demonstrate your professional skills, please contact me directly, preferably with proof of your degree.**\n\n**All applications and unsolicited messages from individuals who do not meet these mandatory requirements will be treated as spam, blocked and reported immediately.**",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "USD",
+  "posted_at": "2026-12-02T15:14:56+00:00",
+  "lang": "de",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "landing"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "landing",
+   "score": 1,
+   "summary_ru": "Заказчик ищет фрилансера с дипломом в области типографики для регулярной верстки книг в Adobe InDesign (печатные PDF, e-book, исходники). Это вёрстка и дизайн книг, а не разработка, и требуется бесплатная пробная страница.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли заказчику разработка какого-либо веб-решения, или речь только о верстке книг в InDesign?"
+   ]
+  },
+  "found_at": "2026-12-02T15:56:01+00:00"
+ },
+ {
+  "id": "freelancer:40847004",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/electronics/Dual-Temperature-Thermal-Reference-40847004",
+  "title": "Dual-Temperature Thermal Reference Prototype",
+  "description": "**Development of a Dual Temperature Reference Device for Thermal Imaging Research**\n\nI am a biomedical engineering professor at a Brazilian university looking for an electronics engineer to develop a complete experimental prototype for a non-commercial academic research project.\n\nThe device will provide two stable temperature references within the field of view of a thermal imaging camera used for continuous monitoring in an intensive care unit (ICU).\n\n**1. Thermal and mechanical design**\n\n- Two square metal plates, each measuring 250 × 250 mm, preferably made of aluminum.\n- High-emissivity matte black surface coating to approximate blackbody radiation.\n- Independent temperature control at 35°C and 42°C, respectively.\n- Uniform temperature distribution across each plate.\n- Suitable heating elements installed behind the plates.\n- Rear thermal insulation to minimize heat loss.\n- Mechanical support and a custom 3D-printed enclosure for the electronic components.\n\n**2. Temperature measurement and control**\n\n- Four-wire PT100 RTD temperature sensors, preferably Class A or better.\n- MAX31865 temperature acquisition circuits or equivalent.\n- Independent closed-loop temperature control for each plate.\n- ESP32 or equivalent microcontroller.\n- Custom PCB integrating temperature acquisition, heating control, communication and protection circuits.\n- The desired temperature stability is ±0.1°C, subject to technical feasibility and experimental verification.\n\n**3. Power supply and safety**\n\n- Reliable, commercially available and appropriately certified power supply from a reputable manufacturer.\n- Preferably low-voltage DC heating elements.\n- Independent hardware-based overheating protection.\n- Automatic heater shutdown in case of sensor failure, controller failure or excessive temperature.\n- Maximum plate surface temperature must remain below 50°C under foreseeable fault conditions.\n- Electrical protection, appropriate connectors and reliable continuous operation.\n\n**4. Data logging and communication**\n\n- Continuous acquisition of the actual temperature of both plates.\n- Automatic generation of daily CSV files.\n- Each record must include date, time, measured temperatures, temperature setpoints and system status.\n- Configurable sampling interval, initially one sample per second.\n- Wi-Fi communication with a central monitoring computer.\n- Automatic recovery after power interruptions.\n- Designed for continuous 24/7 operation over several months.\n\n**5. Expected deliverables**\n\n- One fully assembled and tested functional prototype.\n- Complete electronic schematics.\n- Editable PCB design files and Gerber files.\n- Complete firmware and software source code.\n- Editable mechanical design files and STL files for 3D printing.\n- Bill of materials with component specifications and purchase links.\n- Assembly and operating instructions.\n- Experimental report demonstrating temperature accuracy, temporal stability, spatial uniformity and continuous operation.\n\nThis is a single-unit academic research prototype with no commercial purpose. Cost-effective engineering solutions are preferred.\n\nPlease provide a proposed technical solution, estimated development time and separate quotations for engineering services, electronic components, PCB manufacturing, mechanical parts, assembly, testing and international shipping to Brazil.\n\nFinal metrological validation and authorization for installation in the clinical environment will be conducted separately by our research team.",
+  "budget": 1250.0,
+  "budget_min": 750.0,
+  "currency": "INR",
+  "posted_at": "2026-12-02T15:03:18+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "mvp"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "mvp",
+   "score": 2,
+   "summary_ru": "Заказчик-профессор из бразильского университета ищет инженера-электронщика для создания физического прототипа двухтемпературного эталона для тепловизоров в ОИТ: алюминиевые пластины, PT100, ESP32, своя плата, корпус для 3D-печати, блоки питания и тестирование. Это аппаратная разработка с ручной сборкой и доставкой, а не программный проект, а бюджет всего 1250 INR.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Заказчик ожидает физический прототип с изготовлением платы и сборкой, а не только программную часть. Требуется ли исполнитель, который будет делать всё аппаратно?",
+    "Какой бюджет реально закладывается на инженерные услуги, компоненты, производство платы и доставку в Бразилию, если на марктплейсе указано 1250 INR?"
+   ]
+  },
+  "found_at": "2026-12-02T15:56:01+00:00"
+ },
+ {
   "id": "freelancer:40846989",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/keyword-research/Ecommerce-Store-SEO-Traffic-Boost",
@@ -15023,185 +15208,6 @@
    "questions": [
     "Есть ли у вас фирменные цвета, логотип и тексты для страниц, или сначала работать с временным контентом?",
     "Есть ли у вас домен и хостинг, или нужна помощь с их настройкой?"
-   ]
-  },
-  "found_at": "2026-11-30T17:44:23+00:00"
- },
- {
-  "id": "freelancer:40843523",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/user-experience-design/commerce-Mobile-App-Development",
-  "title": "E-commerce Mobile App Development",
-  "description": "I need a skilled mobile app developer to create an e-commerce app focused on selling products. \n\nKey Requirements:\n- User-friendly interface for easy navigation\n- Secure payment gateway integration\n- Product browsing and purchasing features\n- Order tracking capabilities\n\nIdeal Skills and Experience:\n- Proven experience in developing e-commerce mobile apps\n- Strong understanding of UX/UI design principles\n- Expertise in payment integration and security\n- Familiarity with order management systems\n\nLooking for a developer who can bring my vision to life within budget. Please share your portfolio and relevant experience.",
-  "budget": 25.0,
-  "budget_min": 15.0,
-  "currency": "USD",
-  "posted_at": "2026-11-30T17:31:56+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "shop",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "shop",
-   "score": 2,
-   "summary_ru": "Заказчик ищет разработчика мобильного приложения для интернет-магазина с удобной навигацией, просмотром и покупкой товаров и отслеживанием заказов. Бюджет всего 25 USD, а объём работ заметно больше.",
-   "reply": "You need a mobile shop app with clear navigation, product browsing, a purchase flow and order tracking. With a budget this size, I'd start with a focused MVP: catalog, product pages, cart and an order status screen, built as a responsive web app or Telegram Mini App that works well on phones. That keeps the cost and timeline reasonable. Using a modern stack and AI-assisted development, I can deliver a first version in about 1–2 weeks, depending on scope. You can see live demos here: https://grachoffprod.github.io/portfolio/\n\nTwo questions: is a mobile web app acceptable, or do you need native iOS and Android builds? And roughly how many products and order statuses do you expect at launch?\n\nYakov",
-   "reply_ru": "Вам нужно мобильное приложение магазина с понятной навигацией, просмотром товаров, процессом покупки и отслеживанием заказов. При таком бюджете я бы начал с сфокусированного MVP: каталог, карточки товаров, корзина и экран статуса заказа, сделанные как адаптивное веб-приложение или Telegram Mini App, которое хорошо работает на телефонах. Это удерживает стоимость и сроки в разумных рамках. Используя современный стек и разработку с ИИ-ассистентами, я могу выпустить первую версию примерно за 1–2 недели, в зависимости от объёма. Живые демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nДва вопроса: подойдёт ли мобильное веб-приложение или нужны нативные сборки для iOS и Android? И сколько товаров и статусов заказа вы ожидаете к запуску?\n\nYakov",
-   "questions": [
-    "Подойдёт ли мобильное веб-приложение или нужны нативные сборки для iOS и Android?",
-    "Сколько товаров и статусов заказа ожидается к запуску?"
-   ]
-  },
-  "found_at": "2026-11-30T17:44:23+00:00"
- },
- {
-  "id": "freelancer:40843520",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/google-ads/Google-Shopping-Setup-Optimization",
-  "title": "Google Shopping Setup & Optimization",
-  "description": "I run a new street-wear clothing brand with a live Shopify site that already generates a trickle of sales. My Google Merchant Center is open and linked, yet none of the products are appearing in Shopping results. The immediate priority is to get every SKU approved and visible, then refine the feed so it drives qualified traffic and conversions.\n\nHere is what I need from you: \n• Diagnose why the existing products are disapproved or missing and fix every error or warning. \n• Optimise titles, descriptions, GTINs, images and structured data so the feed complies 100 % with Google policies and earns the highest quality scores. \n• Sync Merchant Center with Google Ads, set up smart Shopping or Performance Max campaigns if appropriate, and leave them ready for me to scale. \n• Walk me through the process so I understand how to maintain the feed myself—screenshare or concise Loom videos are fine. \n• Advise on any quick-win on-page SEO tweaks or tagging that will support organic visibility for the brand.\n\nI am teaching myself as I go, so clear explanations matter as much as technical fixes. When you reply, focus on relevant experience—examples of fashion or apparel feeds you have rescued or grown will help me choose quickly.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-11-30T17:30:57+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 3,
-   "summary_ru": "Клиент с Shopify-магазином уличной одежды хочет, чтобы товары появились в Google Shopping: исправить ошибки Merchant Center, оптимизировать фид, настроить синхронизацию с Google Ads и научиться поддерживать фид самостоятельно. Основная часть работы относится к настройке рекламы и маркетингу, а не к разработке.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли вам только настройка и исправление фида, или также ведение рекламных кампаний в Google Ads после запуска?",
-    "Есть ли у вас доступ к админке Shopify и Merchant Center с правами администратора, и используете ли вы приложение для синхронизации товаров?"
-   ]
-  },
-  "found_at": "2026-11-30T17:44:23+00:00"
- },
- {
-  "id": "freelancer:40843522",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/logistics-shipping/Site-Ecommerce-Order-Packing",
-  "title": "On-Site Ecommerce Order Packing",
-  "description": "I need a reliable helper who can be physically present at my warehouse each working day to turn incoming ecommerce orders into ready-to-ship parcels. The workflow is straightforward: download the day’s orders, generate and print the AWB label, pack each clothing item in its polybag, attach the correct label, and stack the parcels for pickup. All products are clothes or other soft items, so no fragile handling is required.\n\nI’ll supply the computer, thermal printer, packing material, and an organised station; you bring accuracy, basic PC skills, and the ability to keep pace when order volume spikes. Familiarity with panels such as Shiprocket, Shyplite, Pickrr, or any direct courier dashboard is a plus and will shorten training time.\n\nDaily acceptance criteria:\n• Every order received before the courier cutoff is packed, labelled, and logged on the dispatch sheet. \n• Parcels are sorted into the outgoing bin in time for pickup with no label-to-item mismatches.\n\nIf you have prior on-site packing experience or can share metrics on your past dispatch speed, let me know—I’m ready to get the right person started immediately.",
-  "budget": 37500.0,
-  "budget_min": 12500.0,
-  "currency": "INR",
-  "posted_at": "2026-11-30T17:30:48+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 1,
-   "summary_ru": "Заказчик ищет человека для ежедневной работы на складе: упаковка одежды, печать AWB-этикеток и подготовка посылок к отправке. Это физический труд на месте, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": []
-  },
-  "found_at": "2026-11-30T17:44:23+00:00"
- },
- {
-  "id": "freelancer:40843496",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/css/Clean-WordPress-Design-Refresh",
-  "title": "Clean WordPress Design Refresh",
-  "description": "I need to rebuild my existing WordPress site so it feels fresh, streamlined, and visually up-to-date while preserving every page, post, and permalink exactly as they are today. All text, images, and URLs stay; the transformation is strictly about look and feel.\n\nI don’t have a finished mock-up or mood board, so I’m relying on your design direction. The vibe I’m after is clean and simple—ample white space, clear typography, intuitive navigation, and a layout that looks equally polished on mobile, tablet, and desktop. Think fast-loading, minimal clutter, and a professional finish.\n\nHere’s what a successful hand-off looks like for me:\n• A redesigned WordPress theme or fully configured builder (Elementor, Gutenberg blocks, or a lightweight custom theme) installed on a staging copy of my site. \n• All current content migrated automatically, with no broken links or missing media. \n• Styling that matches the agreed-upon clean aesthetic, including color palette, fonts, button styles, and basic iconography. \n• Core web vitals maintained or improved, with no security or plugin conflicts introduced. \n• A brief written guide (or quick Loom video) showing me how to update text and images within the new layout.\n\nTiming and communication matter: I’d like to review an initial homepage concept early, give feedback, and then have the remaining templates built out. Once everything looks right on staging, you’ll migrate it to the live domain during low-traffic hours.\n\nIf you have a portfolio of similarly minimal WordPress sites, that will help me choose quickly.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-11-30T17:15:37+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "site_template",
-   "score": 7,
-   "summary_ru": "Клиент хочет обновить дизайн существующего сайта на WordPress: сделать его чище и современнее, сохранив все страницы, записи, постоянные ссылки и медиафайлы без изменений. Нужны тестовая копия, миграция контента, гайд по редактированию и перенос на боевой домен.",
-   "reply": "You want a fresh, minimal look for your existing WordPress site while keeping every page, post, permalink, and media file exactly where it is. I'd start by auditing the current theme, plugins, and page layouts, then build a lightweight theme or configure a builder on a staging copy so performance and Core Web Vitals stay strong. You'd get the homepage concept first for feedback, then the inner templates, followed by a check of all links and media before moving to the live domain in a low-traffic window. With modern tooling and AI-assisted development, I'd expect the first homepage concept within 3–4 days and the full staging build within about 2 weeks. Which WordPress version and page builder are you on now, and are there any plugins you must keep? Portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вы хотите освежить дизайн существующего сайта на WordPress, сделав его более чистым и минималистичным, но при этом сохранить все страницы, записи, постоянные ссылки и медиафайлы в неизменном виде. Я бы начал с аудита текущей темы, плагинов и структуры страниц, затем собрал бы лёгкую тему или настроил конструктор на тестовой копии сайта, чтобы скорость и Core Web Vitals оставались на хорошем уровне. Сначала вы получите концепцию главной страницы для обратной связи, затем шаблоны внутренних страниц, после чего проверю все ссылки и медиафайлы и перенесу сайт на боевой домен в время низкой посещаемости. С современными инструментами и разработкой с помощью ИИ-ассистентов я ожидаю первую концепцию главной страницы за 3–4 дня, а полную сборку на тестовой копии примерно за 2 недели. Какая у вас сейчас версия WordPress и конструктор страниц и есть ли плагины, которые обязательно нужно сохранить? Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какая у вас сейчас версия WordPress и какой конструктор страниц или тема используются?",
-    "Есть ли плагины, которые обязательно нужно сохранить, например для формы, магазина или SEO?"
-   ]
-  },
-  "found_at": "2026-11-30T17:44:23+00:00"
- },
- {
-  "id": "freelancer:40843467",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/woocommerce/commerce-Site-Performance-Plugin",
-  "title": "E-commerce Site & Performance Plugin",
-  "description": "I’m launching a service modelled similar to https://fastfrontwp.com/ and need both the public-facing website and the companion WordPress plugin built from scratch.\n\nWebsite scope \nThe site should mirror FastFrontWP’s clean, conversion-focused layout: home, features, pricing, docs/blog, and a simple support/contact flow. Visitors must be able to buy plans online and log in afterwards to manage their subscription and account details. I’m comfortable with WooCommerce or a comparable solution so long as checkout, plan renewals, and email notifications run smoothly.\n\nPlugin scope \nThe plugin is the product we’ll be selling. Its sole purpose is to improve a customer’s site speed and overall performance—think smart asset optimisation, caching hooks, and lightweight code that works seamlessly on most themes. While it doesn’t have to clone FastFrontWP feature-for-feature on day one, it must deliver a noticeable speed boost out of the box and provide a straightforward settings panel inside WP-Admin.\n\nKey deliverables \n• Fully responsive WordPress theme (or well-customised starter theme) matching the reference design \n• E-commerce flow for purchasing plans, the user account area after login \n• Production-ready performance plugin packaged for download and activation \n• Clear installation/build instructions and hand-off documentation\n\nIf you have recent experience building commercial plugins and launch-ready marketing sites, let’s chat about timelines and milestones.\n\nPlease send me a slow WordPress Website you built, and what is the Before and After Score, so I can understand what you checked on the site. Because I did not understand the 110+ bid in 3 minutes from $30-350. I am dam sure no one checked the site and the plugin details.\n\nAlso, I do not have a fixed budget, so post your budget for the project actually needed.",
-  "budget": 250.0,
-  "budget_min": 30.0,
-  "currency": "USD",
-  "posted_at": "2026-11-30T17:13:38+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop",
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "shop",
-   "score": 4,
-   "summary_ru": "Клиент хочет запустить сервис по подписке в стиле FastFrontWP: маркетинговый сайт на WordPress с продажей тарифов через WooCommerce, личным кабинетом и отдельный коммерческий плагин для ускорения сайтов. Бюджет 250 USD явно не покрывает весь объём, поэтому стоит предложить поэтапную работу.",
-   "reply": "You're looking for a FastFrontWP-style marketing site with WooCommerce plan sales, a customer account area, and a separate plugin that speeds up WordPress sites. I'd build it in two stages: first the plugin core (asset optimisation, caching hooks, a simple WP-Admin settings panel, tested on a few popular themes), then the theme and checkout with renewals and email notifications. I don't have a case study of this exact plugin to show, so I'd measure Lighthouse/PageSpeed before and after on your staging install and share the real numbers. Rough timeline: about 2 weeks for the plugin MVP, then 2–3 weeks for the site. The full scope is larger than 250 USD, so I'd suggest starting with the plugin and adding the site in milestones. Are you planning WooCommerce Subscriptions for renewals? Do you already have hosting and a preferred theme?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен маркетинговый сайт в стиле FastFrontWP с продажей тарифов через WooCommerce, личным кабинетом и отдельный плагин для ускорения сайтов на WordPress. Я бы делал это в два этапа: сначала ядро плагина (оптимизация ассетов, хуки кэширования, простая панель настроек в WP-Admin, проверка на нескольких популярных темах), затем тема и оформление заказа с продлением подписок и email-уведомлениями. Готового кейса именно по такому плагину у меня нет, поэтому я бы замерял Lighthouse/PageSpeed до и после на вашем staging-сайте и показал реальные цифры. Примерные сроки: около 2 недель на MVP плагина, затем 2–3 недели на сайт. Полный объём больше 250 USD, поэтому предлагаю начать с плагина и добавлять сайт по этапам. Планируете использовать WooCommerce Subscriptions для продлений? Есть ли у вас хостинг и тема, которые хотите использовать?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nЯков",
-   "questions": [
-    "Планируете использовать WooCommerce Subscriptions для продлений тарифов или нужна более простая модель?",
-    "Есть ли у вас хостинг и тема, которые хотите использовать, или их нужно подобрать?"
-   ]
-  },
-  "found_at": "2026-11-30T17:44:23+00:00"
- },
- {
-  "id": "freelancer:40843486",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/ai-automation/Remote-Automation-Appointment-Setter",
-  "title": "Remote AI Automation Appointment Setter",
-  "description": "# Appointment Setter (Remote)\n\n**Company:** Telephoned.pro \n**Position:** Appointment Setter \n**Employment Type:** Independent Contractor / Commission Based \n**Location:** Fully Remote \n**Industry:** AI Automation / Business Technology\n\n## About Telephoned.pro\n\nTelephoned.pro is an AI automation company helping businesses transform the way they communicate with customers, manage leads, and operate their daily processes.\n\nWe build advanced AI powered solutions that automate inbound calls, appointment scheduling, lead management, customer follow ups, and other essential business operations.\n\nOur mission is to help businesses save time, reduce operational costs, capture more opportunities, and grow through intelligent automation.\n\nWe are looking for ambitious, motivated, and results driven Appointment Setters to join our growing remote sales team.\n\n## Role Overview\n\nAs an Appointment Setter, your primary responsibility will be to identify potential business clients, initiate conversations with decision makers, introduce Telephoned.pro's AI automation solutions, and schedule qualified sales demonstrations for our closing team.\n\nYou will play an important role in the company's growth by generating new business opportunities and helping us connect with businesses that could benefit from AI automation.\n\nThis is a performance based opportunity suited to individuals who are confident communicating with business owners, enjoy sales, and are motivated by earning based on their results.\n\n## Key Responsibilities\n\n- Make outbound cold calls to potential business clients.\n- Contact business owners, managers, and other decision makers.\n- Introduce Telephoned.pro and explain the value of AI automation.\n- Identify businesses that could benefit from automated customer communication and operational processes.\n- Qualify prospects based on their business needs and interest.\n- Handle initial objections professionally and maintain engaging conversations.\n- Schedule qualified demonstrations with interested prospects.\n- Follow up with potential clients when necessary.\n- Maintain accurate records of calls, conversations, and appointments.\n- Consistently work towards weekly appointment and performance targets.\n\n## Compensation\n\n**$2,500 commission per successfully closed client.**\n\nOur commission structure rewards performance and gives you the opportunity to earn substantial income based on the business you generate.\n\nAdditional performance bonuses may also be available for outstanding results and achieving designated targets.\n\nThere is no fixed earning ceiling. Your earnings depend on your performance and the number of clients generated through your appointments.\n\nCommission is earned when a client acquired through your appointment successfully signs and pays, subject to the company's commission agreement.\n\n## What We Are Looking For\n\n- Excellent verbal communication skills.\n- Confidence when speaking with business owners and decision makers.\n- Strong persuasion and objection handling abilities.\n- Self motivation and a results oriented mindset.\n- Ability to work independently in a remote environment.\n- Consistency and willingness to make a high volume of outbound calls.\n- Good organizational and time management skills.\n- Professional attitude and willingness to learn.\n\nPrevious sales, cold calling, telemarketing, or appointment setting experience is an advantage, but not essential.\n\nWe welcome individuals who are ambitious, coachable, competitive, and eager to develop their sales skills.\n\n## Training and Support\n\nSuccessful candidates will receive access to:\n\n- Structured onboarding and sales training.\n- Appointment setting scripts and conversation frameworks.\n- Industry specific prospecting guidance.\n- Objection handling resources.\n- Product and service training.\n- Ongoing guidance and support from the sales management team.\n- Access to internal communication and reporting channels.\n\nOur goal is to provide you with the knowledge and resources necessary to succeed.\n\n## Performance Expectations\n\nWe are looking for individuals who take this opportunity seriously and are committed to consistent activity and measurable results.\n\nAppointment Setters are expected to:\n\n- Maintain consistent daily outbound calling activity.\n- Aim for at least 5 qualified appointments per week.\n- Attend team communications and training sessions when required.\n- Follow the company's sales processes and guidelines.\n- Maintain professionalism throughout all prospect interactions.\n- Commit to building a consistent pipeline of potential clients.\n\n## Why Join Telephoned.pro?\n\n- Fully remote working opportunity.\n- Flexible working schedule.\n- Performance based earning potential.\n- High commission opportunities.\n- No geographical restrictions.\n- Opportunity to work in the rapidly growing AI automation industry.\n- Training and development opportunities.\n- Opportunity to grow alongside an ambitious and expanding company.\n\n## How to Apply\n\nInterested candidates must submit their application through our official recruitment page:\n\nhttps://telephoned.pro/careers/appointment-setter\n\n**IMPORTANT: The only way to apply for this position is through the official application link above.**\n\nWe do not accept applications through email, WhatsApp, LinkedIn messages, or any other channel.\n\nPlease complete the application form on our website to be considered for the position.\n\nWe look forward to hearing from ambitious individuals who are ready to join Telephoned.pro and grow with us.\n\n---\n\n**Your results determine your earnings. Your ambition determines how far you can go.**",
-  "budget": 50000.0,
-  "budget_min": 20000.0,
-  "currency": "EUR",
-  "posted_at": "2026-11-30T17:05:24+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "booking",
-   "automation"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "automation",
-   "score": 1,
-   "summary_ru": "Вакансия на удалённую позицию Appointment Setter в компании Telephoned.pro: холодные звонки бизнесу и назначение демо за комиссию $2 500 за клиента. Это продажи и обзвон, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Есть ли в заказе какая-либо часть разработки, например, интеграция или настройка AI-автоматизации, или речь только о продажах и обзвоне?"
    ]
   },
   "found_at": "2026-11-30T17:44:23+00:00"
