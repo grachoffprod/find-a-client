@@ -1,5 +1,339 @@
 [
  {
+  "id": "freelancer:40847169",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/godaddy/Fix-GoDaddy-WordPress-Critical-Errors",
+  "title": "Fix GoDaddy WordPress Critical Errors",
+  "description": "Both of my GoDaddy Managed WordPress sites now show the “There has been a critical error on this website” message the moment anyone visits the front page—no login required, no recent updates or migrations that I’m aware of. I need the underlying cause isolated and both sites brought back online without losing content or custom settings.\n\nPlease work directly in the GoDaddy Managed WordPress environment using whichever tools you prefer—WP-Debug, WP-CLI, SFTP, phpMyAdmin, or the built-in recovery console. PHP version changes, plugin/theme conflicts, database corruption, or permission issues are all possibilities; I just need a clear path to resolution and a way to prevent the issue from resurfacing.\n\nDeliverables: \n• Full recovery of both sites so pages load normally. \n• Admin dashboard access restored and verified. \n• Brief summary of what caused the errors and the steps taken to fix them, plus any preventive recommendations.",
+  "budget": 30.0,
+  "budget_min": 10.0,
+  "currency": "USD",
+  "posted_at": "2026-12-02T16:51:18+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "site_template",
+   "score": 4,
+   "summary_ru": "Два сайта на GoDaddy Managed WordPress показывают критическую ошибку на главной странице для всех посетителей без входа в систему. Нужно найти причину, вернуть сайты в рабочее состояние без потери контента и настроек и дать рекомендации, чтобы ошибка не повторилась.",
+   "reply": "You're seeing a fatal error on the front page for anonymous visitors on both GoDaddy Managed WordPress sites, with no recent changes on your side. That pattern usually points to a common trigger, such as a PHP version switch on the host, a theme or plugin that fails on the default request path, or a corrupted option in the database. I'd start by enabling WP_DEBUG_LOG to capture the exact fatal error, then compare both sites to find what they share and roll back or isolate the faulty component without touching content or custom settings. After the fix I'd add a short prevention checklist (pinned PHP version, staging for updates, backup before changes). I expect both sites to be back online within 1–2 days.\n\nTwo questions: Do both sites use the same theme and plugin set? And do you have access to a recent backup or a GoDaddy restore point?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы получаете фатальную ошибку на главной странице для неавторизованных посетителей на обоих сайтах GoDaddy Managed WordPress, при этом с вашей стороны недавних изменений не было. Такая картина обычно указывает на общий триггер: например, смену версии PHP на хостинге, тему или плагин, которые падают на стандартном запросе, или повреждённую опцию в базе данных. Я бы начал с включения WP_DEBUG_LOG, чтобы зафиксировать точную фатальную ошибку, затем сравнил бы оба сайта, чтобы найти общее, и откатил или изолировал проблемный компонент, не трогая контент и пользовательские настройки. После исправления я добавлю короткий чек-лист профилактики (фиксированная версия PHP, обновления через staging, резервная копия перед изменениями). Ожидаю, что оба сайта вернутся в работу в течение 1–2 дней.\n\nДва вопроса: используют ли оба сайта одну и ту же тему и набор плагинов? И есть ли у вас доступ к свежей резервной копии или точке восстановления GoDaddy?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Используют ли оба сайта одну и ту же тему и набор плагинов?",
+    "Есть ли у вас доступ к свежей резервной копии или точке восстановления GoDaddy?"
+   ]
+  },
+  "found_at": "2026-12-02T16:52:11+00:00"
+ },
+ {
+  "id": "freelancer:40847143",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/web-development/WooCommerce-Price-Range-Fix",
+  "title": "WooCommerce Price Range Fix",
+  "description": "Some of my variable products are showing their price range in the wrong order. I only need this corrected on those specific items, not site-wide. The desired behaviour is:\n\n• On the shop, category and product thumbnails the range should read from the lowest to highest variation price down to the lowest (e.g. $17.99 – $34.99 instead of $34.99 – $17.99 ). \n• Once a customer clicks through and chooses a variation, the normal WooCommerce single-price display can stay exactly as it is.\n\nA lightweight solution that can sit in functions.php or a tiny custom plugin is fine—just keep it upgrade-safe and easy for me to toggle on additional products later if needed.",
+  "budget": 30.0,
+  "budget_min": 10.0,
+  "currency": "USD",
+  "posted_at": "2026-12-02T16:51:01+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "shop",
+   "score": 6,
+   "summary_ru": "Нужно исправить порядок отображения диапазона цен у отдельных вариативных товаров WooCommerce в магазине, категориях и миниатюрах: от меньшей цены к большей. На страницах отдельных товаров всё должно остаться как есть. Бюджет 30 USD.",
+   "reply": "You want the price range on shop, category and thumbnail views to read from lowest to highest for a few variable products, while single product pages stay as they are. I would hook into WooCommerce's variable price HTML filter, compare the min and max variation prices, and reorder them only for the products you flag. The flag can be a checkbox in the product editor or a simple ID list in a small plugin, so it's upgrade-safe and easy to extend later. I expect this to take about a day, including testing on a staging copy. Two quick questions: would you prefer a checkbox per product or an ID list in code? And should sale-price ranges get the same fix?\n\nSee live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы хотите, чтобы диапазон цен на страницах магазина, категорий и миниатюр шёл от меньшей цены к большей для нескольких вариативных товаров, а на страницах отдельных товаров всё оставалось без изменений. Я бы подключился к фильтру HTML-вывода цен вариаций WooCommerce, сравнил минимальную и максимальную цену и поменял их местами только для отмеченных товаров. Отметкой может быть чекбокс в редакторе товара или простой список ID в небольшом плагине, поэтому обновления не сломают правки, а добавлять товары потом будет легко. Ориентировочно это займёт около дня, включая проверку на тестовой копии сайта. Два быстрых вопроса: вам удобнее чекбокс в каждом товаре или список ID в коде? И нужно ли исправить так же диапазоны цен со скидкой?\n\nПосмотреть живые демо можно в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Вам удобнее отмечать товары чекбоксом в редакторе или достаточно списка ID в коде?",
+    "Нужно ли исправить порядок диапазона и для цен со скидкой?"
+   ]
+  },
+  "found_at": "2026-12-02T16:52:11+00:00"
+ },
+ {
+  "id": "freelancer:40847166",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/data-collection/Global-Department-Head-Leads",
+  "title": "100 Global Department Head Leads",
+  "description": "I need a clean, accurate test list of 100 contacts who are current HR, Finance, or Operations heads working at small businesses (10–50 employees) located anywhere in the world. Each record must include at minimum the manager’s full name, job title, company name, verified business email, and the company’s country. Direct phone numbers are a plus if you can source them without sacrificing quality.\n\nThe file should come back in a simple spreadsheet format (Excel or Google Sheets) with separate columns for every data point so I can filter and sort quickly. I’ll be spot-checking deliverability, so please make sure the emails you supply are valid and up to date.\n\nIf this pilot batch meets those accuracy standards, I’ll scale the project to larger volumes.",
+  "budget": 1500.0,
+  "budget_min": 600.0,
+  "currency": "INR",
+  "posted_at": "2026-12-02T16:49:47+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "automation",
+   "score": 1,
+   "summary_ru": "Заказчик просит собрать вручную 100 контактов HR, финансовых и операционных руководителей малых компаний по всему миру с проверенными email и телефонами. Это сбор и проверка лидов, а не разработка, поэтому проект не подходит.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужен ли заказчику инструмент или скрипт для автоматического сбора контактов, или нужны только готовые данные?",
+    "Как источник и проверка email соответствуют требованиям к сбору персональных данных в стране клиента?"
+   ]
+  },
+  "found_at": "2026-12-02T16:52:11+00:00"
+ },
+ {
+  "id": "freelancer:40847146",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/website-development/Fix-WordPress-Images-Contact-Page",
+  "title": "Fix WordPress Images & Contact Page",
+  "description": "My WordPress homepage has suddenly stopped displaying some images; the spots are there, but the files load as broken links instead of rendering the pictures. I need someone to trace the cause—whether it’s a media-library path issue, theme update glitch, or cache problem—and restore the images so they load normally on every device.\n\nWhile you’re in the dashboard, I also want the copy on the Contact Us page replaced with new text I’ll supply. No design overhaul is required; it’s a straightforward content swap.\n\nDeliverables:\n• Homepage images display correctly without broken links \n• Contact Us page updated with my new content\n\nPlease let me know how soon you can jump in and roughly how long the fix should take once you have access to the admin panel and (if needed) the hosting file manager or cPanel.",
+  "budget": 30.0,
+  "budget_min": 10.0,
+  "currency": "USD",
+  "posted_at": "2026-12-02T16:41:22+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "crm",
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "site_template",
+   "score": 5,
+   "summary_ru": "Нужно найти причину, по которой изображения на главной странице WordPress-сайта битые, и исправить их отображение на всех устройствах. Также требуется заменить текст на странице «Contact Us» новым контентом без изменения дизайна. Бюджет небольшой (30 USD), но задача понятная и быстрая.",
+   "reply": "From your description, the images are still referenced on the homepage and in the media library, but their file URLs are breaking. That usually comes from a changed upload path, a site URL mismatch after a move, a theme or plugin update overriding paths, or a stale cache. I would start by checking the attachment URLs and database references, fix the root cause instead of re-uploading everything, and then test on desktop and mobile. Once I have your new Contact Us copy, the text swap is quick. With admin access I expect the fix and the content update to take a few hours, depending on how many images are affected. Was the site recently moved or migrated, and do you use a caching plugin? You can see examples of my work with live demos at https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Судя по описанию, изображения на главной странице и в медиабиблиотеке всё ещё привязаны, но их URL-адреса не работают. Обычно это связано с изменённым путём загрузки, несовпадением URL сайта после переезда, обновлением темы или плагина, которое переопределило пути, либо с устаревшим кешем. Я бы сначала проверил URL вложений и ссылки в базе данных, исправил первопричину, а не перезагружал все файлы заново, и затем проверил бы отображение на компьютере и телефоне. Как только я получу ваш новый текст для страницы «Contact Us», замена займёт немного времени. При наличии доступа в админку, по моей оценке, исправление и обновление контента займут несколько часов, в зависимости от количества затронутых изображений. Сайт недавно переносили или мигрировали, и используете ли вы плагин кеширования? Примеры моих работ с живыми демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Сайт недавно переносили или мигрировали на другой хостинг или домен?",
+    "Используете ли вы плагин кеширования или CDN?"
+   ]
+  },
+  "found_at": "2026-12-02T16:52:11+00:00"
+ },
+ {
+  "id": "freelancer:40847140",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/sap/SAP-HANA-Upgrade-Implementation-Experts",
+  "title": "SAP S/4HANA Upgrade Implementation Experts",
+  "description": "Seeking SAP S/4HANA Implementation Partner – Enterprise Project \n\nWe are seeking an experienced consulting company- SAP-authorised implementation partner for a large-scale **SAP ECC 6.0 to SAP S/4HANA Brownfield Migration and Implementation Project** for an enterprise/public-sector organization \n\nTechnical Requirements\n- SAP ECC 6.0 to S/4HANA Brownfield Conversion.\n- SAP Basis, HANA Database, Fiori and Solution Architecture.\n- Functional modules: FI/CO, MM, SD, FM, EWM, EAM, PS and Public Sector Management.\n- SAP SuccessFactors full-suite implementation.\n- SAP BTP, Integration Suite, APIs, PI/PO and DocuSign integration.\n- SAP BW/BI, Analytics Cloud and SAP AI.\n- Infrastructure, security, high availability and disaster recovery.\n- Data migration, testing, cutover, deployment and post-go-live support.\n\n Mandatory Qualifications\n- Valid SAP PartnerEdge Service Partner accreditation (Consult & Implement).\n- Certified SAP implementation consultants.\n- Minimum three relevant public-sector SAP S/4HANA implementation references.\n- At least one reference involving a public procurement entity.\n- Project Manager certified in SAP Activate or PRINCE2 Practitioner.\n- Proven capacity to deliver the required implementation phases\n\n### Engagement\n\n- One-year warranty and three-year post-implementation support.\n- NDA required before sharing detailed tender documentation.\n\nInterested Companies\nPlease share:\n1. Company profile.\n2. SAP PartnerEdge accreditation.\n3. Relevant SAP certifications.\n4. Previous implementation project references.\n5. Proposed consultant profiles and team structure.\n6. Technical implementation approach and delivery capacity.\n\nOnly established SAP implementation partners with verifiable credentials and relevant project experience should apply.",
+  "budget": 25.0,
+  "budget_min": 15.0,
+  "currency": "USD",
+  "posted_at": "2026-12-02T16:41:08+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "api_integration",
+   "score": 1,
+   "summary_ru": "Крупный тендер на миграцию SAP ECC 6.0 на S/4HANA для госструктуры, с требованием сертифицированного SAP-партнёра, сертифицированных консультантов и трёх референсов в госсекторе. Бюджет 25 USD не соответствует масштабу, а проект выходит за рамки услуг фрилансера.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли заказчику разработка или консалтинг по внедрению SAP, а не только сертифицированная SAP-компания?",
+    "Есть ли в задаче отдельный модуль интеграции через API, который можно выделить и сделать самостоятельно?"
+   ]
+  },
+  "found_at": "2026-12-02T16:52:11+00:00"
+ },
+ {
+  "id": "freelancer:40847126",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/data-analysis/Excel-Data-Cleanup-Dashboard-40847126",
+  "title": "Excel Data Cleanup & Dashboard",
+  "description": "I’m handing you a single Excel workbook containing about 1,000 customer-level sales records. Before I can share it with management, every row needs to be reliable and the summary dashboard must be ready for repeat use.\n\nData preparation \n• Remove all duplicates by merging matching records that share either the customer’s email address or their full name and street address. \n• Standardise dates to a single format (dd/mm/yyyy is fine), bring phone numbers to one consistent pattern, and normalise text capitalisation so look-ups behave predictably.\n\nAnalysis & automation \nUsing XLOOKUP, supporting helper columns where needed, and Pivot Tables, build a refreshable dashboard that highlights: \n• overall total sales with a clear month-by-month trend chart \n• sales broken down by product category \nThe layout should let me swap filters for region without breaking anything, but region doesn’t need its own headline chart.\n\nDeliverables (all inside one .xlsx file) \n1. a “Data_Clean” sheet containing the de-duplicated, fully formatted dataset \n2. a “Dashboard” sheet that updates automatically when I press Refresh All \n3. any helper or staging sheets hidden but documented inline with concise cell notes\n\nQuality expectations \n• zero duplicate customer IDs after your merge pass \n• no #N/A or #REF! errors anywhere in the workbook \n• file delivered within 3 calendar days of project start\n\nIf you’re confident with advanced Excel functions and tidy, transparent workbook design, I’m ready to move quickly.",
+  "budget": 1250.0,
+  "budget_min": 750.0,
+  "currency": "INR",
+  "posted_at": "2026-12-02T16:27:05+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "automation",
+   "score": 2,
+   "summary_ru": "Очистка одной Excel-книги примерно из 1000 записей о продажах (дубли, даты, телефоны, регистр текста) и сводный дашборд на Pivot Tables и XLOOKUP, который обновляется через Refresh All. Бюджет 1250 INR, это работа в таблицах, а не разработка программного продукта.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужен ли результат только в виде одного .xlsx файла или вам также интересна автоматизация очистки данных через скрипт или интеграцию с источником?",
+    "Откуда будут поступать данные в будущем: вручную загружаемые выгрузки или регулярный экспорт из CRM или другой системы?"
+   ]
+  },
+  "found_at": "2026-12-02T16:52:11+00:00"
+ },
+ {
+  "id": "freelancer:40847122",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/ai-video-editing/Cinematic-Heartbreak-Music-Video",
+  "title": "AI-Cinematic Heartbreak Music Video",
+  "description": "I want to pair my finished track with a cinematic piece that tells a clear, character-driven love story ending in heartbreak. The goal is to leave viewers emotionally shaken rather than simply entertained, so each scene needs to build the relationship before delivering an unforgettable, painful split.\n\nI’m open to live-action, stylised footage, or a hybrid approach, but I’d like cutting-edge generative tools—Runway, Stable Diffusion, Kaiber, Topaz, After Effects—woven in so the final look feels inventive yet film-worthy. Smooth integration is critical; AI shots must match camera work, lighting, and colour so the audience never notices the seams.\n\nDeliverables \n• Finished 4K master ready for YouTube, Instagram, and TikTok \n• A 15-second teaser and a 60-second promo cut \n• All project files (AI prompts, compositing, colour, and edit) for future re-cuts \n\nAcceptance criteria \n• Story arc is easy to follow without dialogue \n• Emotional climax lands on beat with the song’s bridge/outro \n• No visual artefacts, mismatched lighting, or abrupt AI transitions \n\nIf you thrive on blending narrative filmmaking with the latest AI visual tools, I’d love to see examples of similar work and hear how you’d approach bringing this bittersweet tale to life.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-12-02T16:25:22+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "api_integration",
+   "score": 1,
+   "summary_ru": "Заказчик ищет создание музыкального клипа с AI-генерацией кадров (Runway, Stable Diffusion и др.) и монтажом под готовый трек: сюжет о любви с трагическим финалом, 4K-мастер, тизер и промо-версия. Это видеопродакшн и креативная работа, а не разработка ПО.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Какой объём съёмок и генерации нужен: сколько сцен и есть ли у вас сценарий или раскадровка?",
+    "Какие материалы вы уже предоставили: готовый трек, референсы стиля, актёров или локации?"
+   ]
+  },
+  "found_at": "2026-12-02T16:52:11+00:00"
+ },
+ {
+  "id": "freelancer:40847105",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/full-stack-development/Event-Ticketing-Website-Build",
+  "title": "Event Ticketing Website Build",
+  "description": "I’m looking for a full-stack developer to build a dedicated website where my team and I can sell event tickets for concerts and similar shows that we organise. \n\nCore requirements \n• Only authorised staff (me and my team) must be able to log in, create events, set prices and manage sales. \n• Customers need an intuitive seat-selection interface complete with interactive venue maps. They should see real-time availability and pick exact seats before they buy. \n• Once checkout is complete, the system must generate unique QR-code tickets that attendees can present at the gate for fast scanning and validation. \n\nTech stack is flexible, but please outline the framework or CMS you recommend, how you’ll implement QR generation and scanning, and any libraries you would use for the seat-map picker. The finished site should be responsive, load quickly, and include a clean admin panel for my team. \n\nIn your proposal, share a quick roadmap, similar projects you’ve delivered, and the timeframe you’ll need to take this site from design through to launch.",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "USD",
+  "posted_at": "2026-12-02T16:14:32+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "crm"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "crm",
+   "score": 3,
+   "summary_ru": "Нужен сайт для продажи билетов на концерты с закрытой админ-панелью для команды, интерактивной картой зала с выбором мест и актуальной доступностью, а также генерацией QR-билетов для входа. Бюджет 250 USD, что мало для такого объёма.",
+   "reply": "You need a ticketing site where only your team can create events and set prices, buyers pick exact seats on an interactive venue map with live availability, and each purchase issues a unique QR ticket that gates can scan. I would build it with Next.js and a Postgres database, use a seat-map library such as Konva or a custom SVG map for the picker, and generate QR codes on the server, with a scanner view in the admin panel for gate validation. Realistically, the admin panel, seat map, and ticket flow take about 3 to 4 weeks from design to launch. The $250 budget is tight for this scope, so we should agree on which features belong in the first phase. Portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nDo you need the gate scanner in the first release, or only QR generation? How many venues and seating layouts do you need at launch, and do you already have the maps in digital form?\n\nYakov",
+   "reply_ru": "Вам нужен сайт для продажи билетов, где только ваша команда может создавать события и задавать цены, покупатели выбирают конкретные места на интерактивной карте зала с актуальной доступностью, а после каждой покупки выдаётся уникальный QR-билет для сканирования на входе. Я бы построил его на Next.js и базе Postgres, для карты мест использовал бы библиотеку вроде Konva или собственную SVG-карту, QR-коды генерировал бы на сервере, а в админ-панели добавил бы экран сканера для проверки билетов на входе. Ориентировочно админ-панель, карта мест и поток билетов займут от 3 до 4 недель от дизайна до запуска. Бюджет в 250 USD для такого объёма ограничен, поэтому стоит заранее договориться, какие функции входят в первую очередь. Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nНужен ли сканер на входе в первом релизе или достаточно только генерации QR-кодов? Сколько площадок и схем рассадки нужно на старте, и есть ли у вас карты залов в цифровом виде?\n\nYakov",
+   "questions": [
+    "Нужен ли сканер на входе в первом релизе или достаточно только генерации QR-кодов?",
+    "Сколько площадок и схем рассадки нужно на старте?",
+    "Есть ли у вас карты залов в цифровом виде?"
+   ]
+  },
+  "found_at": "2026-12-02T16:52:11+00:00"
+ },
+ {
+  "id": "freelancer:40847102",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/crm/CRM-Tab-Restructure-Optimization-test",
+  "title": "CRM Tab Restructure & Optimization and test every feature is working or not",
+  "description": "My custom CRM has grown over the years and the tabs are now bulky, slow, and hard to navigate. The very first priority is to make every existing tab easier to use by redesigning the layout so that common actions take fewer steps and the most relevant data shows up immediately. While doing this, I also want the underlying codebase cleaned up and refactored—no autogenerated or AI-generated snippets, please. \n\nOnce the new structure is in place I need full-scale testing to guarantee stability:\n\n• Functional: every tab and feature must be exercised end-to-end. \n• Cross-device: smooth performance and consistent UI on desktop, tablet, and mobile. \n• Security & roles: correct permissions, data isolation, and audit trails for all user levels. \n\nThe deliverable is a fully restructured CRM that loads quickly, feels intuitive, and ships with documented test results covering the areas above. Developers with 10+ years of hands-on CRM or large-scale web application experience should include a quotation and an outline of their proposed approach.",
+  "budget": 37500.0,
+  "budget_min": 12500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-02T16:12:51+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "crm",
+   "saas"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "crm",
+   "score": 5,
+   "summary_ru": "Клиенту нужно переделать интерфейс разросшейся самописной CRM: вкладки перегружены и медленные, поэтому часто используемые действия требуют много шагов. Также нужно почистить и отрефакторить код и провести полное тестирование функций, адаптивности и безопасности ролей с документированными результатами. Бюджет 37 500 INR.",
+   "reply": "You're reworking a custom CRM that has grown heavy over the years, with slow tabs and too many clicks for everyday actions. I'd start with a short audit of each tab to see which data and actions people use most, then rebuild the layout so those surface first and common tasks take fewer steps. The codebase would be refactored module by module as part of this, with no autogenerated snippets. Testing would follow: end-to-end checks of every tab, layout checks at desktop, tablet and mobile widths, and a review of roles, data isolation and audit logs, with the results documented. Depending on the size of the codebase, I'd estimate about 3–4 weeks. Could you tell me the current stack and how many user roles the CRM has? Is there a staging environment I can test against?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы хотите переработать самописную CRM, которая со временем стала громоздкой: вкладки тормозят, а для повседневных действий нужно слишком много кликов. Я бы начал с короткого аудита каждой вкладки, чтобы понять, какими данными и действиями пользователи пользуются чаще всего, и перестроил бы раскладку так, чтобы эти элементы были на виду, а типовые задачи занимали меньше шагов. В рамках этого код рефакторился бы модуль за модулем, без автогенерированных фрагментов. Затем шло бы тестирование: сквозная проверка каждой вкладки, проверка верстки на ширинах десктопа, планшета и мобильного, а также проверка ролей, изоляции данных и журналов аудита, с документированием результатов. В зависимости от объёма кодовой базы я оцениваю работу примерно в 3–4 недели. Подскажите, пожалуйста, какой сейчас стек и сколько ролей пользователей в CRM? Есть ли тестовое окружение, на котором я смогу работать?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какой стек используется в CRM и есть ли доступ к репозиторию?",
+    "Сколько ролей пользователей в системе и какие у них права?",
+    "Есть ли тестовое окружение (staging), на котором можно проводить тестирование?"
+   ]
+  },
+  "found_at": "2026-12-02T16:52:11+00:00"
+ },
+ {
+  "id": "flru:5531281",
+  "source": "flru",
+  "url": "https://www.fl.ru/projects/5531281/kompleksnoe-seo-i-geo-ai-optimizatsiya-sayta-na-wordpress-s-nulya-autrich--kraud.html",
+  "title": "Комплексное SEO и GEO (AI-оптимизация) сайта на WordPress с нуля (аутрич + крауд)",
+  "description": "Ищем сильного SEO/GEO-специалиста для масштабирования и комплексного продвижения сайта сервисного центра в Минске (ремонт оргтехники, роботов-пылесосов, кофемашин, компьютеров,...",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "Wed, 02 Dec 2026 16:28:13 GMT",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "site_template",
+   "score": 2,
+   "summary_ru": "Ищут SEO/GEO-специалиста для комплексного продвижения сайта сервисного центра в Минске на WordPress: аутрич, крауд-маркетинг и AI-оптимизация. Это продвижение, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли также техническая доработка или создание самого сайта на WordPress, или только SEO-продвижение?",
+    "Какой бюджет и срок заложены на продвижение?"
+   ]
+  },
+  "found_at": "2026-12-02T16:52:11+00:00"
+ },
+ {
+  "id": "kwork:3276903",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3276903",
+  "title": "Одностраничный сайт",
+  "description": "Нужно скопировать одностраничный веб-сайт, немного изменив текст на трех языках. AI сделает за один промт. \nС Вас покупка домена(на 1 год, оплачиваю тоже) и расположение его на своем хостинге или на бесплатном cloudflare без моего участия.\nНужно настроить так чтобы в поиске гугла появлялся вместе с оригинальным сайтом.",
+  "budget": 6000.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-12-02 19:51:46",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "landing"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "landing",
+   "score": 3,
+   "summary_ru": "Нужно скопировать одностраничный сайт с заменой текстов на трёх языках, купить домен и развернуть сайт на хостинге или Cloudflare, а также настроить его индексацию в Google рядом с оригиналом. Бюджет 6000 ₽, заказчик считает задачу простой.",
+   "reply": "Вам нужно перенести одностраничный сайт на свой домен, заменить тексты и подготовить три языковые версии, чтобы страницы индексировались в Google. Я перенесу вёрстку, адаптирую тексты под каждый язык, разверну сайт на Cloudflare Pages или на вашем хостинге и подключу домен. Для индексации добавлю hreflang для всех трёх языков, мета-теги, sitemap.xml и проверю корректность ответов сервера. Срок — 1–2 дня после получения исходников и текстов. Есть ли у вас готовые переводы для каждого языка? И есть ли у вас права на использование оригинального сайта? Примеры моих работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужно перенести одностраничный сайт на свой домен, заменить тексты и подготовить три языковые версии, чтобы страницы индексировались в Google. Я перенесу вёрстку, адаптирую тексты под каждый язык, разверну сайт на Cloudflare Pages или на вашем хостинге и подключу домен. Для индексации добавлю hreflang для всех трёх языков, мета-теги, sitemap.xml и проверю корректность ответов сервера. Срок — 1–2 дня после получения исходников и текстов. Есть ли у вас готовые переводы для каждого языка? И есть ли у вас права на использование оригинального сайта? Примеры моих работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Есть ли у вас готовые тексты для всех трёх языков или их нужно подготовить?",
+    "Есть ли у вас права на использование оригинального сайта и его контента?"
+   ]
+  },
+  "found_at": "2026-12-02T16:52:11+00:00"
+ },
+ {
   "id": "freelancer:40847071",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/ai-automation/SOC-Automation-Engineer-Needed",
@@ -14874,342 +15208,5 @@
    ]
   },
   "found_at": "2026-11-30T18:41:00+00:00"
- },
- {
-  "id": "freelancer:40843563",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/eventplanning/Kids-Face-Painter-for-Community",
-  "title": "Kids' Face Painter for Community Event",
-  "description": "I'm organizing a community event at a restaurant and need a skilled face painter for kids. We are celebrating MOD Pizza turning 18th. This event will be celebrating MOD Pizza's 18th birthday. The event is from 4p - 8p on Wednesday, December 2nd. At the MOD Pizza Citygate location, 1350 Main Chapel Way Gambrills, Maryland, 21054. \n\nRequirements:\n- Quick, simple designs to accommodate many children\n- Design options: Animals, superheroes, flowers, rainbows, fun patterns, and pizza\n- Setup inside, in MOD Pizza Gambrills location\n\nIdeal Skills and Experience:\n- Experience with face painting for children\n- Ability to work efficiently and quickly\n- Friendly and engaging with kids\n- Professional setup and cleanup\n\nPlease provide a portfolio or examples of previous work. I am booking ASAP.",
-  "budget": 250.0,
-  "budget_min": 30.0,
-  "currency": "USD",
-  "posted_at": "2026-11-30T18:03:05+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "booking"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "booking",
-   "score": 1,
-   "summary_ru": "Заказчик ищет специалиста по детскому аквагриму для мероприятия 2 декабря в ресторане MOD Pizza в Гэмбриллс (Мэриленд), с 16:00 до 20:00. Это физическая услуга на месте, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Подходит ли этот проект под разработку, или заказчику нужен только исполнитель на месте?"
-   ]
-  },
-  "found_at": "2026-11-30T18:41:00+00:00"
- },
- {
-  "id": "freelancer:40843562",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/workflow-automation/Complete-Zoho-Recruit-Setup",
-  "title": "Complete Zoho Recruit Setup",
-  "description": "I want my new Zoho Recruit account transformed into a fully-functioning engine that runs the entire hiring cycle for my job-consultancy business—from the moment an applicant hits “apply” right through to final placement. The build must cover both sides of the desk:\n\n• Employer management: saving each company’s contact and profile details, publishing their job openings in a click, and keeping clear status updates plus follow-up notes on every role. \n• Candidate management: collecting applications and CVs directly from my website or linked job boards, matching each candidate to suitable vacancies, and triggering automated emails or reminders as they move through interview stages.\n\nTo make this seamless, I will need custom pipelines, workflows, templates, resume parsing, and reporting dashboards configured inside Zoho Recruit, along with basic user training so my team can administer everything once the system is live. Integration with my website career page and any standard job boards is part of the brief, and I’ll judge delivery successful when I can track a candidate from first click to placement and see each employer’s open positions and communications at a glance.",
-  "budget": 37500.0,
-  "budget_min": 12500.0,
-  "currency": "INR",
-  "posted_at": "2026-11-30T18:02:16+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 4,
-   "summary_ru": "Нужно настроить Zoho Recruit как систему для всего цикла найма: карточки работодателей и вакансий, приём откликов и резюме с сайта и job-бордов, подбор кандидатов, автоматические письма по этапам и дашборды. Бюджет (37 500 INR) небольшой для такого объёма, поэтому оценка средняя.",
-   "reply": "You want Zoho Recruit to run the whole hiring cycle: employer profiles and openings on one side, candidate intake from your career page and job boards, matching, and automated stage emails on the other, all visible as a candidate-to-placement trail. I'd start by mapping your stages and reviewing the Zoho account, then configure modules, pipelines, email templates and reporting dashboards, and connect the website form and job board feeds through the Zoho API. I'd finish with a walkthrough for your team. For this scope I'd estimate about 2–3 weeks, though the job board integrations may take longer depending on their APIs. Two questions: which job boards need to be connected, and does your Zoho account already have API access? You can see live demos of my work here: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вы хотите, чтобы Zoho Recruit вёл весь цикл найма: с одной стороны карточки работодателей и вакансий, с другой приём откликов и резюме с сайта и job-бордов, подбор кандидатов и автоматические письма на каждом этапе, а всё это видно как путь от кандидата до трудоустройства. Я бы начал с описания ваших этапов и проверки аккаунта Zoho, затем настроил модули, воронки, шаблоны писем и дашборды, а также подключил форму с сайта и ленты job-бордов через Zoho API. Завершил бы обучением вашей команды. Для такого объёма я оцениваю около 2–3 недель, хотя интеграции с job-бордами могут занять больше времени в зависимости от их API. Два вопроса: какие job-борды нужно подключить и есть ли у вашего аккаунта Zoho доступ к API? Живые демо моих работ можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какие job-борды нужно подключить к Zoho Recruit?",
-    "Есть ли у вашего аккаунта Zoho доступ к API и какая версия Zoho Recruit используется?",
-    "Какие этапы найма должны быть в воронке и какие письма нужно автоматизировать?"
-   ]
-  },
-  "found_at": "2026-11-30T18:41:00+00:00"
- },
- {
-  "id": "freelancer:40843558",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/social-media-marketing/Used-Gadgets-Social-Videos",
-  "title": "Used Gadgets Social Ad Videos",
-  "description": "I’ve just overhauled our e-commerce site for pre-owned gadget (mobile phones, laptops, tablets, smartwatches, earphones) and now I’m ready to flood social feeds with thumb-stopping content that convinces shoppers to buy from us. I need a creative partner who already understands the used-mobile phone space and can translate that knowledge into short, persuasive videos and paid ads across Facebook, Instagram, YouTube and TikTok.\n\nThe core message you’ll push is simple: we carry an ever-changing mix of iPhone, Samsung, Google, Honor and OPPO in multiple grades and price points, so customers can always find the exact phone they want without paying new-phone prices.\n\nHere’s what I’m looking for:\n\nDeliverables \n1. A quick content plan outlining hooks, angles and posting cadence for each platform. \n2. 6–8 vertical videos (15–30 seconds) that spotlight our variety of models and conditions, edited in 1080×1920 with on-screen text and captions. \n3. Platform-specific ad copy, headlines, thumbnails and CTAs that drive clicks straight to product pages. \n4. Full campaign setup in Meta Ads Manager, TikTok Ads and YouTube/Google Ads—ready for my approval before launch.\n\nAcceptance criteria \n• Messaging is laser-focused on getting people to BUY used phones. \n• Every creative clearly shows multiple brands and conditions. \n• Videos comply with each platform’s ad policies and follow best practices for engagement and conversion.\n\nDrop links to past e-commerce or tech ads you’ve produced, plus any quick thoughts on hooks that could work for our audience. If you can make second-hand tech look first-class, let’s get started.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "SGD",
-  "posted_at": "2026-11-30T17:58:09+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 2,
-   "summary_ru": "Клиент хочет запустить рекламу на подержанные гаджеты (телефоны, ноутбуки, планшеты и др.): контент-план, 6–8 вертикальных видео, рекламные тексты и настройка кампаний в Meta, TikTok и Google Ads. Это маркетинг, видеопродакшн и ведение рекламы, а не разработка, поэтому проект не подходит.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Есть ли у вас уже готовый сайт-магазин, который нужно доработать или связать с рекламой, или задача только в креативах и кампаниях?",
-    "Планируете ли вы отдельно разрабатывать функционал каталога или интеграции с рекламными системами?"
-   ]
-  },
-  "found_at": "2026-11-30T18:41:00+00:00"
- },
- {
-  "id": "freelancer:40843551",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/sqlite/Simple-Python-SQLite-ETL-Pipeline",
-  "title": "Simple Python SQLite ETL Pipeline",
-  "description": "I have a single CSV that needs to travel through a lightweight ETL flow. Using Python (pandas preferred), please extract the file’s contents, de-duplicate the rows, and handle any blanks by filling them with a safe default—0 for numerics or “Unknown” for text. After cleaning, keep only the columns required for the downstream calculations and reporting I will specify in the code comments.\n\nDuring the transform step the script should calculate clear, easy-to-verify averages or similar summary statistics (e.g., mean price per category). Once the data is ready, spin up an SQLite database, create a suitably typed table, and load the results. A concise SQL example that pulls the transformed records and demonstrates the aggregate metric will round things off.\n\nDeliverables \n• Well-commented Python script (stand-alone, no external secrets) \n• Generated SQLite .db file containing the loaded table \n• One or two sample SQL queries that read from the new table \n• Short README explaining each ETL phase, how to run the script, and how to inspect the output\n\nI’m aiming for something a beginner can maintain, so keep the code clear and dependency-light—standard library plus pandas and sqlite3 are fine. Target turnaround: within three days.",
-  "budget": 30.0,
-  "budget_min": 10.0,
-  "currency": "USD",
-  "posted_at": "2026-11-30T17:52:10+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "automation",
-   "score": 5,
-   "summary_ru": "Нужен простой Python-скрипт ETL на pandas: прочитать один CSV, удалить дубликаты, заполнить пропуски (0 для чисел, «Unknown» для текста), посчитать средние по категориям, загрузить результат в SQLite. Также нужны два SQL-примера и README. Бюджет 30 USD, срок 3 дня.",
-   "reply": "You need a small Python script that reads one CSV, removes duplicate rows, fills blanks (0 for numbers, “Unknown” for text), keeps only the columns your reports need, calculates category averages, and loads everything into a typed SQLite table. I'd structure it as separate extract, transform and load functions with plain comments, so a beginner can maintain it later. Only pandas and sqlite3 will be used, with no secrets or external services. I can deliver the script, the .db file, the SQL examples and the README within 2 days. Could you share a sample of the CSV or its column names and types, and tell me which category and metric you want averaged?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен небольшой Python-скрипт, который читает один CSV, удаляет дубликаты строк, заполняет пропуски (0 для чисел, «Unknown» для текста), оставляет только нужные для отчётов колонки, считает средние по категориям и загружает всё в типизированную таблицу SQLite. Я бы разбил код на отдельные функции extract, transform и load с понятными комментариями, чтобы его было легко поддерживать даже новичку. Будут использоваться только pandas и sqlite3, без секретов и внешних сервисов. Скрипт, файл .db, SQL-примеры и README могу сдать в течение 2 дней. Пришлите, пожалуйста, пример CSV или названия колонок и их типы, а также скажите, по какой категории и какой метрике нужно считать среднее.\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Можете прислать пример CSV или хотя бы названия колонок и их типы?",
-    "По какой категории и какой метрике нужно считать среднее значение?"
-   ]
-  },
-  "found_at": "2026-11-30T18:41:00+00:00"
- },
- {
-  "id": "freelancer:40843539",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/dot-net-core/ASP-NET-Core-SQL-Server",
-  "title": "ASP.NET Core + SQL Server Developer for Healthcare Project | ongoing | India",
-  "description": "About the project\n\nWe're looking for an individual developer to help improve an existing healthcare operations platform used daily by an operations team. It handles case intake, appointments at partner centres or at home, medical reports, client status updates and monthly billing.\n\nThe platform is live and needs steady improvement: new client integrations, better screens, bug fixes, safer releases and a planned software upgrade. You'll work with our technical lead, who sets priorities, defines tasks and reviews changes.\n\nThis is not a greenfield project and not a rewrite. We need someone who enjoys improving a real system safely, one change at a time.\n\nStack\n- C#, ASP.NET Core MVC (.NET 5, with planned modernization to .NET 10)\n- Razor views, JavaScript/jQuery and Bootstrap\n- SQL Server 2022, with a lot of logic in stored procedures; Dapper and ADO.NET\n- IIS on Windows Server\n- REST APIs (JSON, payload encryption), SFTP and background jobs, including a separate Coravel application\n- Excel import and export (ClosedXML), WhatsApp and SMS gateways, Azure Blob storage\nWhat you'll work on\n- Bringing new clients' cases into the system (file imports and APIs)\n- Building and securing REST APIs to a client's written spec\n- Improving existing screens and business logic, with tests\n- Fixing bugs in an existing codebase you didn't write\n- Helping move the code to a supported .NET version\nMust have\n- 3+ years of C# and ASP.NET Core MVC in production\n- Strong SQL Server: reading and writing stored procedures, parameterised queries, indexes\n- Experience working on legacy code: reading it, adding tests and changing it safely\n- REST API design and integration\n- Ability to work on existing Razor views and JavaScript/jQuery screens\n- Git and pull requests; comfortable with code review\n- Regular use of AI coding tools (Cursor, Claude Code, Copilot or similar), with your own testing and review of generated code and adherence to project confidentiality rules\n- Clear written English and regular updates\nNice to have\n- IIS deployment and Windows Server\n- Insurance, healthcare or other regulated-data projects\n- Encryption (AES), SFTP, background jobs",
-  "budget": 750.0,
-  "budget_min": 400.0,
-  "currency": "INR",
-  "posted_at": "2026-11-30T17:44:45+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "booking",
-   "api_integration",
-   "fixes"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "fixes",
-   "score": 3,
-   "summary_ru": "Ongoing-работа над действующей платформой для медицинских операций на ASP.NET Core MVC и SQL Server: новые импорты и API клиентов, доработка экранов и бизнес-логики, исправление багов в чужом legacy-коде. Бюджет очень низкий (750 INR), а требования к опыту на C#/.NET в продакшене не подтверждаются профилем.",
-   "reply": "You need someone to keep a live healthcare operations platform improving safely: new client imports and APIs, changes to screens and business logic, and bug fixes in code someone else wrote. I'd start by reading the stored procedures and the flows you want changed, then make each change as a small, reviewable pull request with a test wherever the existing code allows it and a short note on what to check before release. As a first step I'd suggest one bug fix or one client import, delivered within about a week, so we can see how we work together. Two questions: which area should I start with, and is there a staging environment I can test on before IIS deployments?\n\nYou can check my portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен человек, который будет безопасно улучшать работающую платформу для медицинских операций: новые импорты и API клиентов, изменения экранов и бизнес-логики, исправление багов в чужом коде. Я начну с чтения хранимых процедур и потоков, которые нужно изменить, и буду вносить каждое изменение небольшим pull request, который легко проверить. Там, где позволяет существующий код, добавлю тест, а также короткую заметку о том, что проверить перед релизом. В качестве первого шага предлагаю один баг или один импорт клиента, примерно за неделю, чтобы мы увидели, как работаем вместе. Два вопроса: с какой области начать и есть ли тестовая среда для проверки перед деплоем на IIS?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "С какой части системы лучше начать: импорт файлов, API клиентов или исправление багов?",
-    "Есть ли тестовая среда (staging), где можно проверять изменения перед деплоем на IIS?"
-   ]
-  },
-  "found_at": "2026-11-30T18:41:00+00:00"
- },
- {
-  "id": "kwork:3276512",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3276512",
-  "title": "Одностраничный сайт с AI-агентом и встроенной оплатой",
-  "description": "Нужно сделать одностраничный сайт и подключить к сайту AI-агента, который отвечает посетителям, выполняет заданный сценарий/«скилл»(скилл готовый есть) и принимает оплату. Нужны: встраиваемый чат-виджет, интеграция с [OpenAI/Claude/другая модель], подключение к [Stripe/ЮKassa/CloudPayments] и тд и тп.",
-  "budget": 15000.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-11-30 21:26:32",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "landing",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 4,
-   "summary_ru": "Нужно сделать одностраничный сайт с встраиваемым чат-виджетом AI-агента, который отвечает посетителям по готовому скиллу и подключен к модели (OpenAI/Claude или другой). Бюджет 15 000 ₽ небольшой для такого объёма, а часть требований в описании ещё не конкретизирована.",
-   "reply": "Вы хотите одностраничный сайт, в который встроен чат-виджет с AI-агентом: он отвечает посетителям и ведёт их по готовому сценарию. Сделаю лендинг на современном стеке, виджет встрою отдельным скриптом, а модель подключу через API. Запросы к модели пойдут через серверную часть, чтобы ключи не попадали во фронтенд. Готовый скилл перенесу как сценарий ответов. Ориентировочно: лендинг и виджет 3–4 дня, интеграция агента и тестирование ещё 2–3 дня. Пример работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nЧто уточнить: в каком формате у вас готовый скилл (промпт, JSON, код) и какую модель планируете использовать?\n\nYakov",
-   "reply_ru": "Вы хотите одностраничный сайт, в который встроен чат-виджет с AI-агентом: он отвечает посетителям и ведёт их по готовому сценарию. Сделаю лендинг на современном стеке, виджет встрою отдельным скриптом, а модель подключу через API. Запросы к модели пойдут через серверную часть, чтобы ключи не попадали во фронтенд. Готовый скилл перенесу как сценарий ответов. Ориентировочно: лендинг и виджет 3–4 дня, интеграция агента и тестирование ещё 2–3 дня. Пример работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nЧто уточнить: в каком формате у вас готовый скилл (промпт, JSON, код) и какую модель планируете использовать?\n\nYakov",
-   "questions": [
-    "В каком формате у вас готовый скилл: промпт, JSON-сценарий или код?",
-    "Какую языковую модель планируете использовать: OpenAI, Claude или другую?",
-    "Нужна ли история диалогов и хранение заявок, или достаточно ответов в режиме чата?"
-   ]
-  },
-  "found_at": "2026-11-30T18:41:00+00:00"
- },
- {
-  "id": "kwork:3276523",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3276523",
-  "title": "Вёрстка черно-белой газеты формата А3 из 8 полос",
-  "description": "Добрый день. Необходима верстка черно-белой газеты из 8 полос формата А3. \nЕсть образец, есть материал. Дизайн так-таковой не требуется, можно взять с образца, он самы простой.",
-  "budget": 3000.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-11-30 21:12:20",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "site_template",
-   "score": 1,
-   "summary_ru": "Заказчик просит сверстать черно-белую печатную газету из 8 полос формата А3 по готовому образцу и материалам. Это полиграфическая верстка, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужен ли файл для печати в PDF или исходники в InDesign/Figma?",
-    "Какой тираж и есть ли требования к типографии по полям и вылетам?"
-   ]
-  },
-  "found_at": "2026-11-30T18:41:00+00:00"
- },
- {
-  "id": "kwork:3276518",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3276518",
-  "title": "Бот в Тг",
-  "description": "Нужен бот для небольшого магазина обуви который будет показывать ассортимент и в дальнейшем перенаправлять в личные сообщения для оформления заказа. Выслушаю предлодения и доработки",
-  "budget": 5000.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-11-30 20:58:57",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "tg_bot",
-   "fixes"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "tg_bot",
-   "score": 6,
-   "summary_ru": "Нужен Telegram-бот для небольшого магазина обуви: показывать ассортимент и переводить клиентов в личные сообщения для оформления заказа. Заказчик открыт к предложениям и доработкам.",
-   "reply": "Вы хотите бота для магазина обуви, который показывает каталог и переводит клиента в личные сообщения для оформления заказа. Сделаю каталог с категориями, размерами, фото и ценами, кнопку «Оформить заказ», которая ведёт к диалогу с менеджером, и простые команды для обновления товаров. Работаю на современном стеке с ИИ-ассистентами, поэтому базовая версия будет готова за 3–5 дней. Где вам удобнее вести ассортимент: в таблице (Google Sheets) или прямо в боте? И сколько менеджеров будут получать заявки? Примеры похожих работ с живыми демо: https://grachoffprod.github.io/portfolio/\nYakov",
-   "reply_ru": "Вы хотите бота для магазина обуви, который показывает каталог и переводит клиента в личные сообщения для оформления заказа. Сделаю каталог с категориями, размерами, фото и ценами, кнопку «Оформить заказ», которая ведёт к диалогу с менеджером, и простые команды для обновления товаров. Работаю на современном стеке с ИИ-ассистентами, поэтому базовая версия будет готова за 3–5 дней. Где вам удобнее вести ассортимент: в таблице (Google Sheets) или прямо в боте? И сколько менеджеров будут получать заявки? Примеры похожих работ с живыми демо: https://grachoffprod.github.io/portfolio/\nYakov",
-   "questions": [
-    "Где удобнее вести ассортимент: в Google Sheets или прямо в боте через админ-команды?",
-    "Сколько менеджеров будут получать заявки и нужно ли уведомлять их о новых обращениях?"
-   ]
-  },
-  "found_at": "2026-11-30T18:41:00+00:00"
- },
- {
-  "id": "telegram:FreelancehuntProjects/911017",
-  "source": "telegram",
-  "url": "https://t.me/FreelancehuntProjects/911017",
-  "title": "Разработка веб-приложения",
-  "description": "Разработка веб-приложения\n🛠\n#python\n#веб_программирование\nТЕХНИЧЕСКОЕ ЗАДАНИЕ\nРазработка веб-приложения «Крути та вигравай»\n1. Формат проекта\nРазработать самостоятельное адаптивное веб-приложение, размещённое на собственном сервере и домене.\nПриложение должно открываться по обычной HTTPS-ссылке из:\nInstagram Direct;\nInstagram Stories;\nInstagram Bio;…",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "2026-11-30T18:31:12+00:00",
-  "lang": "ru",
-  "project_type": null,
-  "direct": true,
-  "topics": [
-   "saas"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "saas",
-   "score": 6,
-   "summary_ru": "Нужно сделать адаптивное веб-приложение «Крути и выигрывай» на собственном домене с HTTPS-ссылкой, которую можно открыть из Instagram Direct, Stories и Bio. Описание обрывается, поэтому полный объём ТЗ пока неизвестен.",
-   "reply": "Вы хотите получить адаптивное веб-приложение «Крути и выигрывай» на своём домене: пользователь открывает ссылку из Instagram, крутит колесо и получает приз. Я бы собрал его на современном стеке с мобильной версткой, учётом попыток, защитой от повторных прокруток и простой админкой для призов и статистики. С ИИ-ассистентами в разработке реально уложиться примерно в 1–2 недели после согласования ТЗ. Сколько призов планируется и есть ли лимит на их количество? Нужна ли выдача призов через промокоды или Telegram? Оплатить можно в USDT (TRC20 / TON) или другим удобным способом, обсудим.\n\nЖивые демо можно посмотреть в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вы хотите получить адаптивное веб-приложение «Крути и выигрывай» на своём домене: пользователь открывает ссылку из Instagram, крутит колесо и получает приз. Я бы собрал его на современном стеке с мобильной версткой, учётом попыток, защитой от повторных прокруток и простой админкой для призов и статистики. С ИИ-ассистентами в разработке реально уложиться примерно в 1–2 недели после согласования ТЗ. Сколько призов планируется и есть ли лимит на их количество? Нужна ли выдача призов через промокоды или Telegram? Оплатить можно в USDT (TRC20 / TON) или другим удобным способом, обсудим.\n\nЖивые демо можно посмотреть в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Сколько призов планируется и есть ли лимит на их количество?",
-    "Как должна выдаваться награда: промокод, сообщение в Telegram или что-то другое?",
-    "Полное ТЗ обрывается в описании. Можете прислать его целиком, чтобы оценить объём и бюджет?"
-   ]
-  },
-  "found_at": "2026-11-30T18:41:00+00:00"
- },
- {
-  "id": "freelancer:40843538",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/mongodb/MEAN-Stack-Product-List",
-  "title": "MEAN Stack Product List",
-  "description": "I need a tiny MEAN-stack demo that pulls a hard-coded collection of products from MongoDB, serves them through a single Express.js endpoint, and renders them on an Angular page.\n\nBackend \n• MongoDB holds a short, fixed dataset. \n• An Express.js route (GET /api/products) returns every document. \n• No auth, no pagination, and no write methods—just the read endpoint and the minimal Mongoose model.\n\nFrontend \n• Angular should call that endpoint with a lightweight service, show a loading indicator, then present the items in a simple vertical list. \n• For each product I only want its name, description, and price visible. No images or extra styling are required—plain structural CSS is fine. \n• If the call fails, show a clear, one-line error message instead of the list; no automatic retries.\n\nPlease keep everything straightforward: one component, one service, and the basic Node server. A short README with setup steps (npm install, ng serve, etc.) will complete the job.",
-  "budget": 30.0,
-  "budget_min": 10.0,
-  "currency": "USD",
-  "posted_at": "2026-11-30T17:42:45+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 6,
-   "summary_ru": "Нужно небольшое демо на MEAN-стеке: фиксированный набор товаров в MongoDB, один Express-маршрут GET /api/products только для чтения и один Angular-компонент, который показывает индикатор загрузки, список с названием, описанием и ценой, а при ошибке выводит одну строку с сообщением. Бюджет 30 USD.",
-   "reply": "You need a small MEAN demo: a fixed set of products in MongoDB, a single read-only GET /api/products route in Express, and one Angular component that loads data through a simple service, shows a loading state, lists name, description and price, and displays a one-line error if the request fails. I would keep it to a basic Node server with a Mongoose model and seed script, one Angular service and one component, plus a README with the setup steps. Working with a modern stack and AI-assisted development, I can deliver the complete project in about 1–2 days. Two quick questions: do you have a preferred Angular version, and would you like the seed data in a JSON file or inserted by a script?\n\nLive demos of my work: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужно небольшое демо на MEAN-стеке: фиксированный набор товаров в MongoDB, один маршрут GET /api/products в Express только для чтения и один Angular-компонент, который загружает данные через простой сервис, показывает индикатор загрузки, выводит список с названием, описанием и ценой, а при ошибке показывает одну строку с сообщением. Я бы сделал базовый Node-сервер с моделью Mongoose и скриптом заполнения данных, один Angular-сервис и один компонент, а также README с шагами установки. Работая с современным стеком и ИИ-ассистентами в разработке, я могу сдать полный проект примерно за 1–2 дня. Два быстрых вопроса: есть ли предпочтительная версия Angular и хотите ли вы, чтобы стартовые данные лежали в JSON-файле или добавлялись скриптом?\n\nЖивые демо моих работ: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Есть ли предпочтительная версия Angular для проекта?",
-    "Стартовые данные лучше хранить в JSON-файле или добавлять в MongoDB скриптом?"
-   ]
-  },
-  "found_at": "2026-11-30T17:44:23+00:00"
- },
- {
-  "id": "freelancer:40843530",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/web-design/Modern-Responsive-Consulting-Website",
-  "title": "Modern Responsive Consulting Website Build",
-  "description": "I run a professional services firm and need a clean, modern website that helps visitors quickly understand who we are and what we do. The core goal is simple: when someone lands on the site, they should be able to explore our services, gain confidence in our expertise, and feel encouraged to reach out.\n\nHere’s the structure I have in mind:\n\n• Homepage that makes a strong first impression and guides people deeper into the site. \n• About section introducing the firm and our values. \n• Services page detailing each offering in plain language. \n• Contact page with a straightforward inquiry form that collects the essentials (name, email, phone, brief message) and routes messages to my inbox. \n\nDesign-wise I’m after a minimalist, professional look with a well-chosen color palette, generous white space, and smooth navigation. The finished site must be fully responsive so it looks and works great on both phones and desktops, load quickly, and be easy for me to update through a user-friendly CMS such as WordPress (I’m open to alternatives if you have a better fit).\n\nPlease handle everything from initial layout and styling to basic on-page SEO, performance optimization, and form integration. Once complete, I’d like a short hand-off session or guide so I can manage routine edits myself.\n\nIf this sounds like a project you can deliver, I’m ready to get started.",
-  "budget": 37500.0,
-  "budget_min": 12500.0,
-  "currency": "INR",
-  "posted_at": "2026-11-30T17:35:28+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration",
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "site_template",
-   "score": 6,
-   "summary_ru": "Нужен минималистичный адаптивный сайт для консалтинговой фирмы из четырёх страниц (главная, о компании, услуги, контакты) с формой обратной связи, которая отправляет заявки на почту заказчика. Сайт должен быстро загружаться, легко редактироваться через CMS, например WordPress, и включать базовое SEO.",
-   "reply": "You need a four-page consulting site (home, about, services, contact) that's minimal, fully responsive, fast, and easy to edit yourself, with a contact form routed to your inbox. I'd start with a quick layout and color palette, then build the pages with clean semantic markup, basic on-page SEO (titles, meta descriptions, headings, optimized images), and form delivery to your email. I can build it on WordPress for easy editing, or on a lightweight modern stack if you'd prefer faster load times, and I'd include a short walkthrough so you can handle routine updates. For a project this size I estimate about 5–7 days from kickoff to handoff. You can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nTwo questions: do you already have brand colors, a logo, and copy for the pages, or should I work with placeholder content first? And do you have a domain and hosting, or do you need help setting those up?\n\nYakov",
-   "reply_ru": "Вам нужен сайт из четырёх страниц для консалтинговой фирмы (главная, о компании, услуги, контакты): минималистичный, полностью адаптивный, быстрый и удобный для самостоятельного редактирования, с формой, которая отправляет заявки на вашу почту. Я начну с макета и цветовой палитры, затем сверстаю страницы с аккуратной семантической разметкой, базовым SEO (заголовки, мета-описания, структура заголовков, оптимизированные изображения) и настрою отправку заявок на email. Я могу сделать сайт на WordPress для удобного редактирования или на лёгком современном стеке, если важнее скорость загрузки. Также включу короткое обучение, чтобы вы могли сами вносить регулярные правки. Для проекта такого масштаба я оцениваю срок примерно в 5–7 дней от старта до передачи. Живые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nДва вопроса: есть ли у вас фирменные цвета, логотип и тексты для страниц, или сначала стоит работать с временным контентом? И есть ли у вас домен и хостинг, или нужна помощь с их настройкой?\n\nYakov",
-   "questions": [
-    "Есть ли у вас фирменные цвета, логотип и тексты для страниц, или сначала работать с временным контентом?",
-    "Есть ли у вас домен и хостинг, или нужна помощь с их настройкой?"
-   ]
-  },
-  "found_at": "2026-11-30T17:44:23+00:00"
  }
 ]
