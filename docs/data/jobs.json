@@ -1,5 +1,255 @@
 [
  {
+  "id": "freelancer:40847633",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/financial-analysis/Experienced-CPA-Accountant-Bookkeeper",
+  "title": "Experienced CPA Accountant & Bookkeeper – Australian Business | Long-Term Remote Opportunity",
+  "description": "We are an established Australian online travel business specialising in international cruise bookings.\n\nWe are seeking an experienced CPA-qualified accountant to undertake an initial review and clean-up of our existing financial records, followed by ongoing day-to-day bookkeeping and financial reporting.\n\nYou will work directly with the business owner and liaise with our Australian accountant, who will provide independent financial oversight and manage annual tax returns.\n\nThis is a long-term remote opportunity. International applicants are welcome and encouraged to apply.\n\nMandatory Requirements\n- Current, verifiable CPA qualification from a recognised professional accounting body.\n- Demonstrated experience working with Australian businesses generating annual revenue exceeding AUD $3 million.\n- Advanced proficiency in Xero.\n- Strong understanding of Australian GST and BAS requirements.\n- Experience with historical bookkeeping clean-ups and financial reconciliations.\n- Experience preparing monthly financial and management reports.\n- Excellent written and verbal English communication skills.\n- Exceptional attention to detail and accuracy.\n- Ability to work independently with minimal supervision.\n\nKey Responsibilities\n- Review and clean up existing financial records.\n- Manage day-to-day bookkeeping and Xero.\n- Complete bank, credit card and payment gateway reconciliations.\n- Manage accounts payable and receivable records.\n- Prepare BAS for registered-agent review and lodgement.\n- Prepare monthly financial and management reports.\n- Monitor cash flow and financial performance.\n- Identify accounting discrepancies and recommend process improvements.\n- Liaise with our Australian accountant.\n\nHighly Desirable Experience\n- Travel, cruise or tourism industry accounting.\n- International and multi-currency transactions.\n- Commission-based business models.\n- Customer deposits and supplier payment reconciliations.\n- Accounting automation and Xero integrations.\n\nHow to Apply\nPlease include the following in your application:\n1. Details of your CPA qualification and current membership status.\n2. Your country of residence.\n3. Years of experience working with Australian businesses.\n4. Examples of Australian businesses you have worked with generating annual revenue exceeding AUD $3 million.\n5. Your experience with Xero, Australian GST and BAS preparation.\n6. Your experience with historical bookkeeping clean-ups.\n7. Your proposed hourly rate in AUD.\n8. Your availability.\n\nShortlisted candidates will be required to provide professional references.\n\nWe are looking for a proactive, reliable and commercially minded professional who takes ownership of their work and is interested in establishing a long-term working relationship.\n\nGeneric applications that do not address the above requirements will not be considered.",
+  "budget": 8.0,
+  "budget_min": 2.0,
+  "currency": "AUD",
+  "posted_at": "2026-12-03T00:20:24+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "booking",
+   "automation",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "automation",
+   "score": 1,
+   "summary_ru": "Австралийский туристический бизнес (круизы) ищет CPA-бухгалтера для ведения учёта, сверок, подготовки BAS и отчётности в Xero. Это бухгалтерская работа, а не разработка, поэтому под услуги Yakov не подходит.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Требуется ли здесь разработка интеграций или автоматизации, или нужен только бухгалтер для ведения учёта?"
+   ]
+  },
+  "found_at": "2026-12-03T00:25:16+00:00"
+ },
+ {
+  "id": "freelancer:40847619",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/payment-processing/Secure-Laundry-Order-Payment-Platform",
+  "title": "Secure Laundry Order Payment Platform",
+  "description": "I need a single system that lets customers place laundry orders and settle their bills smoothly and safely. The core focus is order intake and payment processing; I am not looking to track machines or staff right now.\n\nOrdering channels \n• Walk-in customers must be able to place orders at the counter through a simple POS screen. \n• The same account and order data should be accessible to customers who prefer to book through a responsive website or companion mobile app.\n\nAccepted payment methods \n• Cash and physical card payments in-store \n• Online card payments and popular digital wallets \n• Bank transfer with the option to “pay later” once items are ready\n\nKey needs \n• End-to-end encryption for all payment flows and stored customer data \n• Real-time order status so customers can see when items are “received”, “in wash”, “ready for pickup”, or “out for delivery” \n• Admin dashboard where I can adjust prices, add promotions, and export daily sales reports \n• Role-based access so staff only see what they need \n• Clean, modern UI that works on desktop, tablet, and phone\n\nDeliverables \n1. Source code for the entire platform (backend, web front-end, and, if you choose, a lightweight mobile front-end) \n2. Database schema and deployment scripts \n3. Brief security audit checklist showing how data is protected \n4. Setup guide so I can run the system on a fresh VPS (Linux) and connect my existing payment gateway\n\nAcceptance criteria \nThe build will be considered complete when I can: \n• Create a customer order from both the counter interface and the online portal \n• Collect payment using each method listed above without errors \n• View accurate order histories and sales totals from the dashboard \n• Spin up a new instance with the supplied instructions in under one hour\n\nPlease let me know what tech stack you propose, any relevant past work, and an estimated timeframe to hit the milestones outlined above.",
+  "budget": 25.0,
+  "budget_min": 15.0,
+  "currency": "USD",
+  "posted_at": "2026-12-03T00:09:14+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 3,
+   "summary_ru": "Заказчик хочет единую систему для приёма заказов на стирку через POS-экран на точке и сайт/мобильное приложение, с оплатой несколькими способами, статусами заказа в реальном времени, панелью администратора и ролевым доступом. Бюджет 25 USD явно не покрывает объём работ.",
+   "reply": "You need one system where walk-in customers at the counter and online customers place laundry orders on shared data, with live status updates, role-based staff access and an admin dashboard for prices, promotions and daily sales reports. I would build it with a modern stack: Node.js and PostgreSQL on the backend, React for a responsive web interface, and AI-assisted development to keep delivery fast. Since the full list is large for a $25 budget, I suggest splitting it into milestones: first the order intake (POS and portal), status tracking and the dashboard, then security hardening, deployment scripts and the VPS setup guide. The first milestone could be ready in about 1–2 weeks. Two questions: which milestone would you like first, and do you need the mobile app in the initial phase or can it come later?\n\nLive demos are in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужна одна система, в которой клиенты у стойки и клиенты онлайн оформляют заказы на стирку на общих данных, с обновлением статусов в реальном времени, ролевым доступом для персонала и панелью администратора для цен, акций и ежедневных отчётов о продажах. Я бы сделал это на современном стеке: Node.js и PostgreSQL на бэкенде, React для адаптивного веб-интерфейса, а разработку ускорил бы с помощью ИИ-ассистентов. Поскольку полный список работ велик для бюджета в 25 USD, предлагаю разбить его на этапы: сначала приём заказов (POS и портал), отслеживание статусов и панель управления, затем усиление безопасности, скрипты развёртывания и инструкция по настройке VPS. Первый этап может быть готов примерно за 1–2 недели. Два вопроса: с какого этапа вы хотели бы начать и нужно ли мобильное приложение в первой фазе или его можно сделать позже?\n\nЖивые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "С какого этапа вы хотите начать: с POS-экрана и отслеживания заказов или с клиентского портала?",
+    "Нужно ли мобильное приложение в первой фазе или его можно добавить позже?",
+    "Есть ли у вас ориентировочный срок запуска и готовый VPS на Linux для развёртывания?"
+   ]
+  },
+  "found_at": "2026-12-03T00:25:16+00:00"
+ },
+ {
+  "id": "freelancer:40847614",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/community-management/Build-Authentic-Chicago-FiveM-Server",
+  "title": "Build Authentic Chicago FiveM RP Server",
+  "description": "PROJECT OVERVIEW\n\nI am looking for an experienced FiveM developer or professional development team to build a fully customized, immersive GTA V FiveM roleplay server based on Chicago, Illinois, and the surrounding Chicagoland south suburbs.\n\nMy friends and I are originally from the Chicago area, and we want to create a city that genuinely feels like home. Authenticity, realism, customization and attention to detail are extremely important to us.\n\nThis is not a project where we simply want to rename Los Santos to Chicago and install basic gang scripts. We want a unique roleplay experience with recognizable Chicago environments, neighborhoods, streets, buildings, businesses and suburban communities.\n\n1. CUSTOM CHICAGO & CHICAGOLAND MAP\n\nWe want a detailed Chicago-inspired map featuring recognizable areas, including but not limited to:\n\nDowntown Chicago:\n\n* Chicago skyline and skyscrapers\n* Michigan Avenue\n* Downtown luxury apartments and condos\n* Chicago River and bridges\n* Lower Wacker Drive\n* Nightclubs, restaurants and luxury businesses\n\nChicago South Side:\n\n* Englewood\n* Roseland\n* South Shore\n* Woodlawn\n* Auburn Gresham\n* Parkway Gardens-inspired residential developments\n* Authentic Chicago brick houses, apartment buildings, alleys, corner stores and neighborhood streets\n\nChicago West Side:\n\n* Austin\n* North Lawndale\n* Garfield Park\n* Residential blocks and commercial areas\n\nChicagoland South Suburbs:\n\n* Homewood\n* Flossmoor\n* Harvey\n* Markham\n* Dolton\n* Riverdale\n* South Holland\n* Calumet City\n* Chicago Heights\n* Country Club Hills\n* Hazel Crest\n* Matteson\n* Richton Park\n* Park Forest\n* Crete\n\nHighways and transportation:\n\n* Dan Ryan Expressway\n* Bishop Ford Freeway\n* I-57\n* I-80\n* I-294\n* Lake Shore Drive\n* Chicago-inspired train stations, elevated train tracks and public transportation\n\nThe map should include realistic transitions between inner-city neighborhoods, downtown areas, industrial districts, suburban communities and wealthier residential areas.\n\nI am open to a scaled-down recreation of Chicago and its suburbs, provided the environment is recognizable and captures the authentic Chicago atmosphere.\n\n2. CUSTOM GANG & STREET ROLEPLAY\n\nGang and street roleplay will be a major focus of the server, but it should also support a complete civilian roleplay experience.\n\nRequired gameplay features include:\n\n* Custom player-created gangs and organizations\n* Gang territory and turf systems\n* Territory capture and progression\n* Gang rankings and leadership permissions\n* Gang headquarters and shared warehouses\n* Gang alliances and rivalries\n* Custom gang clothing and accessories\n* Underground in-game economy\n* Fictional criminal activities and missions\n* Reputation and progression systems\n* Custom graffiti and territory markings\n* Balanced combat and roleplay mechanics\n* Gang management interface\n\nI want these systems to feel immersive and interconnected rather than having a collection of unrelated scripts.\n\n3. CIVILIAN ROLEPLAY & REALISTIC ECONOMY\n\nPlayers should be able to live normal civilian lifestyles, build businesses, purchase property, work jobs and progress financially.\n\nFeatures should include:\n\n* Player-owned businesses\n* Restaurants and fast-food establishments\n* Barbershops and hair salons\n* Clothing and sneaker stores\n* Jewelry stores\n* Nightclubs and lounges\n* Gas stations\n* Mechanic shops\n* Car dealerships\n* Trucking and delivery companies\n* Construction and other civilian jobs\n* Banking and financial systems\n* Business management and employee systems\n* Realistic in-game pricing and economy\n* Player-to-player transactions\n\n4. CUSTOM HOUSING & REAL ESTATE\n\nI want different housing options throughout the city and suburbs, including:\n\n* Low-income apartments\n* Chicago-style brick houses\n* Townhouses\n* Suburban family homes\n* Luxury downtown condos\n* Penthouse apartments\n* Mansions\n* Rentable and purchasable properties\n* Customizable interiors\n* Private garages\n* Property storage systems\n\n5. CUSTOM VEHICLES & DRIVING\n\n* Realistic Chicago-inspired vehicle selection\n* Economy cars, luxury cars, SUVs and sports cars\n* Custom vehicle dealerships\n* Vehicle financing and rentals\n* Custom wheels, paint and performance modifications\n* Realistic vehicle handling\n* Fuel and vehicle maintenance systems\n* Custom police and emergency vehicles\n* Vehicle keys and ownership systems\n* Towing and impound systems\n\nAll vehicle assets must comply with applicable FiveM platform requirements and licensing rules.\n\n6. POLICE, EMS & JUSTICE SYSTEM\n\n* Chicago-inspired police departments\n* Separate suburban police departments\n* Police stations and precincts\n* Hospitals and EMS services\n* Fire department\n* Police dispatch and MDT systems\n* Jail and prison systems\n* Courtroom and attorney roleplay\n* Evidence and investigation systems\n* Emergency response systems\n\n7. CUSTOM CHARACTER & CLOTHING SYSTEM\n\n* Detailed character customization\n* Realistic hairstyles and facial hair\n* Custom streetwear and luxury-inspired clothing\n* Jewelry, watches and chains\n* Tattoos\n* Custom animations and emotes\n* Multiple character slots\n* Custom outfits and accessories\n\n8. CUSTOM PHONE & SOCIAL MEDIA\n\n* Modern smartphone interface\n* Text messaging and phone calls\n* Social media applications\n* Photo and video-sharing features where feasible\n* Banking applications\n* GPS and navigation\n* Business applications\n* Vehicle and property management\n* In-game marketplace\n\n9. SERVER FRAMEWORK & TECHNICAL REQUIREMENTS\n\nI am open to QBCore, Qbox or ESX, depending on the developer’s professional recommendation.\n\nI am comfortable using established, properly licensed scripts and assets, provided they are stable, optimized and can be customized to fit the overall vision.\n\nNot every system needs to be developed from scratch.\n\nTechnical requirements:\n\n* Initial target of 64–128 concurrent players, with future scalability\n* Optimized custom mapping and assets\n* Stable server performance\n* Secure database configuration\n* Anti-cheat and exploit prevention\n* Administrative dashboard\n* Staff permissions and moderation tools\n* Server logs\n* Discord integration\n* Automated backups\n* Custom loading screen and server branding\n* Thorough testing before launch\n\n10. OWNERSHIP & PROJECT DELIVERY\n\nI must have full administrative control of the completed server.\n\nThe final delivery should include:\n\n* Complete server files\n* Editable source files for commissioned custom development\n* Custom map and modeling project files\n* Database files\n* Configuration files\n* Hosting and administrative access\n* Installation and maintenance documentation\n* List of all third-party scripts and assets\n* Disclosure of recurring subscription or licensing costs\n* Properly licensed and transferable assets where applicable\n* Post-launch bug fixes and technical support\n\nI do not want to depend permanently on a developer to access, operate or update my own server.\n\n11. DEVELOPER REQUIREMENTS\n\nApplicants should have experience with:\n\n* FiveM server development\n* Custom map development\n* MLO and YMAP creation\n* Blender, CodeWalker or similar mapping tools\n* Lua scripting\n* QBCore, Qbox or ESX\n* Custom UI/UX development\n* Database management\n* Server optimization\n* Multiplayer roleplay systems\n\nDevelopment teams are welcome to apply.\n\n12. PLEASE INCLUDE THE FOLLOWING IN YOUR PROPOSAL\n\n1. Examples of previous FiveM servers you have developed.\n2. Videos or screenshots of your original custom mapping work.\n3. Whether you can create a recognizable Chicago and Chicagoland environment.\n4. Your recommended server framework.\n5. Which features would be custom-built versus purchased or adapted.\n6. Your estimated development timeline.\n7. Your estimated total project cost, including mapping.\n8. Your proposed development milestones.\n9. Any additional hosting, licensing or subscription costs.\n10. Whether you offer ongoing maintenance and future expansion.\n\nPlease provide separate pricing for custom mapping, gameplay development and complete server development.\n\nI am open to developing the project in phases, beginning with a playable Chicago South Side and south suburban environment before expanding into additional areas.\n\nI would prefer to review a small custom Chicago-inspired mapping demonstration as an initial paid milestone before committing to full-scale development.\n\nI am looking for quality, authenticity, reliability and a long-term professional development relationship. The ultimate goal is to create a unique Chicago-based roleplay server that stands apart from generic FiveM cities.\n\nPlease only apply if you have the experience and ability to deliver this level of customization.",
+  "budget": 3000.0,
+  "budget_min": 1500.0,
+  "currency": "USD",
+  "posted_at": "2026-12-03T00:03:43+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration",
+   "fixes"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "api_integration",
+   "score": 2,
+   "summary_ru": "Заказчик ищет разработчика или команду для создания полностью кастомного FiveM RP-сервера на基于 Чикаго: собственная карта с районами и пригородами, банды и территориальные системы, гражданская экономика, недвижимость и кастомные транспорт и драйвинг. Бюджет 3000 USD несоразмерен объёму работ, а большая часть задачи связана с игровым моддингом и 3D-картой, а не с веб-разработкой.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Есть ли у заказчика готовая карта или 3D-ассеты, или их нужно создавать с нуля?",
+    "Рассматривается ли поэтапная разработка с приоритетными модулями, если бюджет ограничен?"
+   ]
+  },
+  "found_at": "2026-12-03T00:25:16+00:00"
+ },
+ {
+  "id": "freelancer:40847613",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/contracts/Australian-Provisional-Patent-Writer",
+  "title": "Australian Provisional Patent Writer Required – Two Product Inventions",
+  "description": "I have two physical-product inventions documented only as written concepts and rough sketches—no prototypes yet. Before investing further I want solid, defensible IP protection. Here is what I need from you:\n\n• Review my drawings, notes and preliminary design ideas, then run or double-check an Australian-focused prior-art search so we know exactly where the inventive step lies. \n• Distil the patentable features, highlight points of differentiation from existing products, and flag any weaknesses or gaps in protection. \n• Prepare two fully-formed provisional patent specifications that meet IP Australia’s formal requirements and provide a sound base for later PCT filings. Each specification must contain broad, future-proof descriptions that cover alternative materials, configurations and embodiments, plus clear technical drawings (you may refine my sketches or create new figures as needed). \n• Supply a brief guidance memo on ownership and assignment under a company structure so the patents sit correctly within the business from day one.\n\nBy the end I expect two lodgement-ready provisional applications, the prior-art search summary, and your ownership guidance. I have double NDAs ready for signature before any files are exchanged.",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "AUD",
+  "posted_at": "2026-12-03T00:01:20+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "mvp"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "mvp",
+   "score": 1,
+   "summary_ru": "Клиент ищет патентного специалиста для проверки двух физических изобретений в Австралии, поиска аналогов, подготовки двух предварительных патентных заявок и консультации по владению IP в компании. Это юридически-патентная работа, а не разработка ПО.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Есть ли в каком-либо из изобретений программный, электронный или сетевой компонент, который требует разработки?",
+    "Нужна ли вам веб-платформа или приложение для презентации или управления этими изобретениями?"
+   ]
+  },
+  "found_at": "2026-12-03T00:25:16+00:00"
+ },
+ {
+  "id": "freelancer:40847611",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/amazon/Amazon-MCF-Setup-Store-Support",
+  "title": "Amazon MCF Setup and Store Support",
+  "description": "keep my amazon account working and ready to be linked via mcf to ebay live . 20 days overseeing amazon seller central and create a landing page for 25 i sell on the site the price to do this is 50 pounds and will only be paid after job is completed and no time b4 . if your rude dont apply for the job",
+  "budget": 250.0,
+  "budget_min": 20.0,
+  "currency": "GBP",
+  "posted_at": "2026-12-02T23:55:52+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "landing"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "landing",
+   "score": 2,
+   "summary_ru": "Клиент просит 20 дней вести аккаунт Amazon Seller Central, подготовить его к связке через MCF с eBay и сделать лендинг на 25 страниц. Основная работа операционная (поддержка аккаунта), а не разработка, плюс бюджет в описании (50 GBP) не совпадает с указанным в карточке (250 GBP).",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Какой бюджет действительно предполагается: 50 или 250 GBP?",
+    "Что именно нужно делать в Seller Central на протяжении 20 дней: только поддержка аккаунта или есть конкретные технические задачи?",
+    "Что должно быть на лендинге и какая связь с интеграцией MCF и eBay?"
+   ]
+  },
+  "found_at": "2026-12-03T00:25:16+00:00"
+ },
+ {
+  "id": "freelancer:40847599",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/ai-chatbot/OpenAI-Powered-Support-Chatbot",
+  "title": "OpenAI-Powered Support Chatbot -- 2",
+  "description": "I want to create a production-ready chatbot that reliably answers our customer support questions by combining the OpenAI API with a Retrieval-Augmented Generation workflow and a vector database (for example, Pinecone, Weaviate, or similar). \n\nHere is what I need from you: \n• Build a RAG pipeline that ingests my support knowledge base, embeds it, and stores it in the vector store. \n• Design the prompt-engineering logic so that each user query is matched to the most relevant context before calling the OpenAI completion endpoint. \n• Deliver clean, well-commented code (Python or Node.js preferred) along with setup instructions and an API endpoint I can later plug into my site. \n• Provide a brief document that explains how to retrain or update the embeddings when new support material is added. \n\nThe chatbot’s first milestone is answering at least 80 % of typical support questions correctly during a test set we will agree on together. Once that benchmark is met, we can move on to user interface integration and any extra channels we decide to add.\n\nI am ready to supply sample tickets, FAQs, and access to the existing help-center articles as soon as we start.",
+  "budget": 1500.0,
+  "budget_min": 750.0,
+  "currency": "USD",
+  "posted_at": "2026-12-02T23:38:50+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "tg_bot",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 7,
+   "summary_ru": "Нужен чат-бот поддержки, который отвечает на вопросы клиентов на основе базы знаний: RAG-пайплайн с эмбеддингами, векторным хранилищем и OpenAI API, плюс API-эндпоинт для сайта и инструкция по обновлению эмбеддингов. Бюджет 1500 USD, первая цель — 80% правильных ответов на согласованном тестовом наборе.",
+   "reply": "You need a support chatbot that answers from your help-center content: ingest the knowledge base, embed it into a vector store, retrieve the most relevant chunks for each query, and pass them to OpenAI for a grounded answer, exposed through an API endpoint your site can call. I'd build it in Python with FastAPI, tune chunking and retrieval against your sample tickets, and add a test harness so we can measure the 80% benchmark before moving to the UI. I'd also write the short guide on re-embedding when content changes. A first working version with the pipeline and endpoint should take about 2–3 weeks, with evaluation following.\n\nTwo questions: what format are the help-center articles in (Markdown, HTML, Zendesk, Notion, etc.), and do you have a preferred vector database, or should I pick one based on your hosting?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен чат-бот поддержки, который отвечает на основе контента вашего центра помощи: загрузка базы знаний, создание эмбеддингов и их хранение в векторной базе, поиск наиболее релевантных фрагментов для каждого запроса и передача их в OpenAI для ответа, основанного на этих данных. Всё выводится через API-эндпоинт, который сможет вызывать ваш сайт. Я бы реализовал это на Python с FastAPI, настроил бы разбиение на фрагменты и поиск по вашим тестовым обращениям и добавил бы тестовый набор, чтобы мы могли измерить целевые 80% до перехода к интерфейсу. Также напишу короткую инструкцию по пересозданию эмбеддингов при изменении контента. Первая рабочая версия с пайплайном и эндпоинтом займёт примерно 2–3 недели, затем идёт оценка качества.\n\nДва вопроса: в каком формате хранятся статьи центра помощи (Markdown, HTML, Zendesk, Notion и т. д.) и есть ли у вас предпочтительная векторная база данных, или выбрать её мне исходя из вашего хостинга?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "В каком формате хранятся статьи центра помощи (Markdown, HTML, Zendesk, Notion и т. д.)?",
+    "Есть ли предпочтительная векторная база данных или выбрать её исходя из вашего хостинга?"
+   ]
+  },
+  "found_at": "2026-12-03T00:25:16+00:00"
+ },
+ {
+  "id": "telegram:FreelancehuntProjects/911136",
+  "source": "telegram",
+  "url": "https://t.me/FreelancehuntProjects/911136",
+  "title": "Срочно исправить размер фото в галереях WordPress на",
+  "description": "Срочно исправить размер фото в галереях WordPress на \nejalina.de\n🛠\n#веб_программирование\nejalina.deСрочно исправить галереи WordPress на \nejalina.de\n. Я заметила в Safari, что при перелистывании одни фото открываются крупно, а другие — маленькими. Нужно исправить ошибку во всех коллекциях и на всех языках, чтобы каждое фото открывалось крупно, без обрезки.",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "2026-12-02T23:31:00+00:00",
+  "lang": "ru",
+  "project_type": null,
+  "direct": true,
+  "topics": [
+   "site_template",
+   "fixes"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "fixes",
+   "score": 7,
+   "summary_ru": "Срочно исправить вывод фото в галереях WordPress на сайте ejalina.de: в Safari одни изображения открываются крупно, другие мелко. Нужно, чтобы все фото во всех коллекциях и на всех языках открывались в полном размере без обрезки.",
+   "reply": "Правильно понимаю: на ejalina.de в галереях WordPress в Safari часть фото открывается крупно, а часть мелко, и нужно, чтобы каждое изображение во всех коллекциях и на всех языках открывалось полностью, без обрезки. Обычно причина в CSS темы или плагина галереи, в скрипте лайтбокса или в том, что вместо оригиналов отдаются миниатюры нужного размера. Сначала найду причину на проблемных страницах, затем поправлю стили или настройки вывода и проверю в Safari (включая iOS) на всех языковых версиях. Ориентировочно 1–2 дня, если будет доступ. Оплата возможна в USDT (TRC20 / TON) или другим удобным способом, обсудим.\n\nКакой плагин галереи и тема используются? Можно ли дать доступ к админке или хостингу на время правок?\n\nПримеры моих работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Правильно понимаю: на ejalina.de в галереях WordPress в Safari часть фото открывается крупно, а часть мелко, и нужно, чтобы каждое изображение во всех коллекциях и на всех языках открывалось полностью, без обрезки. Обычно причина в CSS темы или плагина галереи, в скрипте лайтбокса или в том, что вместо оригиналов отдаются миниатюры нужного размера. Сначала найду причину на проблемных страницах, затем поправлю стили или настройки вывода и проверю в Safari (включая iOS) на всех языковых версиях. Ориентировочно 1–2 дня, если будет доступ. Оплата возможна в USDT (TRC20 / TON) или другим удобным способом, обсудим.\n\nКакой плагин галереи и тема используются? Можно ли дать доступ к админке или хостингу на время правок?\n\nПримеры моих работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какой плагин галереи и какая тема WordPress используются на сайте?",
+    "Можно ли дать доступ к админке или хостингу на время правок?"
+   ]
+  },
+  "found_at": "2026-12-03T00:25:16+00:00"
+ },
+ {
+  "id": "telegram:FreelancehuntProjects/911138",
+  "source": "telegram",
+  "url": "https://t.me/FreelancehuntProjects/911138",
+  "title": "Автоматизація збору даних із додатку (Python / OCR)",
+  "description": "Автоматизація збору даних із додатку (Python / OCR)\n💰\n 25 000 UAH\n🛠\n#python\n#парсинг_данных\nШукаємо розробника з Києва для створення сервісу автоматизованого збору даних із десктопного застосунку.\nЗавдання полягає в автоматизації отримання інформації з адміністративного інтерфейсу застосунку, її структуруванні у форматі JSON та подальшій передачі до CRM-системи через API.\nУ межах MVP…",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "2026-12-02T23:59:44+00:00",
+  "lang": "ru",
+  "project_type": null,
+  "direct": true,
+  "topics": [
+   "crm",
+   "automation",
+   "api_integration",
+   "mvp"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "automation",
+   "score": 7,
+   "summary_ru": "Нужен Python-сервис, который собирает данные из административного интерфейса десктопного приложения (с возможным использованием OCR), структурирует их в JSON и передаёт в CRM через API. Задача оформлена как MVP, бюджет 25 000 UAH.",
+   "reply": "Вы хотите автоматизировать сбор данных из административного интерфейса десктопного приложения: считывать нужную информацию, распознавать её при необходимости через OCR, структурировать в JSON и передавать в CRM по API. Для MVP я бы написал Python-скрипт, который извлекает данные либо через UI-автоматизацию, либо через захват экрана с OCR, в зависимости от того, как устроено приложение. Затем данные нормализуются и отправляются в CRM с логированием и повторными попытками при сбоях. Ориентировочно до рабочей версии с тестами на ваших данных понадобится 2–3 недели. Оплата возможна в USDT (TRC20 / TON) или другим удобным способом, обсудим.\n\nПодскажите, пожалуйста: на какой ОС работает приложение и есть ли у него экспорт или API, которые можно использовать вместо распознавания? И с какой CRM нужна интеграция?\n\nYakov\n\nЖивые демо можно посмотреть в портфолио: https://grachoffprod.github.io/portfolio/",
+   "reply_ru": "Вы хотите автоматизировать сбор данных из административного интерфейса десктопного приложения: считывать нужную информацию, распознавать её при необходимости через OCR, структурировать в JSON и передавать в CRM по API. Для MVP я бы написал Python-скрипт, который извлекает данные либо через UI-автоматизацию, либо через захват экрана с OCR, в зависимости от того, как устроено приложение. Затем данные нормализуются и отправляются в CRM с логированием и повторными попытками при сбоях. Ориентировочно до рабочей версии с тестами на ваших данных понадобится 2–3 недели. Оплата возможна в USDT (TRC20 / TON) или другим удобным способом, обсудим.\n\nПодскажите, пожалуйста: на какой ОС работает приложение и есть ли у него экспорт или API, которые можно использовать вместо распознавания? И с какой CRM нужна интеграция?\n\nYakov\n\nЖивые демо можно посмотреть в портфолио: https://grachoffprod.github.io/portfolio/",
+   "questions": [
+    "На какой ОС работает десктопное приложение (Windows, macOS, Linux)?",
+    "Есть ли у приложения экспорт данных или API, которые можно использовать вместо распознавания через OCR?",
+    "С какой CRM нужна интеграция и есть ли у неё документированный API?"
+   ]
+  },
+  "found_at": "2026-12-03T00:25:16+00:00"
+ },
+ {
   "id": "freelancer:40847568",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/shopify-site/Dropshipping-Home-Workout-Store-Setup",
@@ -14959,244 +15209,5 @@
    ]
   },
   "found_at": "2026-12-01T04:05:15+00:00"
- },
- {
-  "id": "freelancer:40843315",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/shopify-site/Shopify-App-Week-Long-Usability",
-  "title": "Shopify App Week-Long Usability Feedback",
-  "description": "I’ve just launched a brand-new Shopify app and need a handful of store owners or experienced to put it through its paces for 1 or 2 full weeks. Your main mission is to tell me how smoothly the app slots into everyday store management, with a special focus on ease of setup and daily use through a feedback comment.\n\nDuring the weeks I’d like you to:\n• Install the app, connect it to your store, and note anything that feels good. \n• Explore the features. \n• Provide your feedback as comment.\n\nIf you hit a snag or something seems confusing, just message me right away and we’ll talk it through together but optional.\n\nDeliverables at the end :\n1. Provide your positive feedback as comment on shopify. \n\nThat’s it.",
-  "budget": 30.0,
-  "budget_min": 10.0,
-  "currency": "USD",
-  "posted_at": "2026-11-30T15:04:25+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 1,
-   "summary_ru": "Заказчик ищет владельцев магазинов Shopify, которые бесплатно протестируют его новое приложение в течение 1–2 недель и оставят положительный отзыв. Это тестирование юзабилити, а не разработка, поэтому проект не подходит под услуги.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": []
-  },
-  "found_at": "2026-12-01T03:09:05+00:00"
- },
- {
-  "id": "freelancer:40843309",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/docker/Dockerize-AWS-Deploy-App",
-  "title": "Dockerize & AWS Deploy App",
-  "description": "I have a small, static HTML web application that I want containerised and running on AWS. Once live, visitors will reach it through the EC2 public address—no custom domain required. \n\nHere is the workflow I have in mind.\n\n• Containerisation & Local Orchestration \n - Write a concise Dockerfile and a docker-compose file so I can spin the stack up locally in one command.\n\n• Source Control & CI/CD \n - Push the code and all infra files to a fresh GitHub repository laid out clearly. \n - Configure a GitHub Actions workflow that builds the image, pushes it to ECR (or Docker Hub if simpler), then redeploys the EC2 host automatically on every push to main.\n\n• AWS Deployment \n - Provision or reuse a single EC2 instance, set up the required IAM roles and an S3 bucket if the pipeline or the app needs object storage. \n - Expose the container via the instance’s public IP; security groups should allow HTTP/HTTPS traffic. \n\n• Monitoring & Logging \n - Wire basic CloudWatch metrics and log shipping. If you can spin up a lightweight Prometheus + Grafana pair just as quickly, even better—use whichever is faster to maintain. \n\n• Documentation & Handover \n - Write a short, plain-English README that walks me through the architecture, the CI pipeline and the key AWS resources. \n - At the end, walk me through the setup on a brief screen-share so I can take over future updates with confidence.\n\nYou should be comfortable with Docker, AWS (EC2, IAM, CloudWatch), and GitHub Actions, and able to communicate clearly in English. I’m a technical PM, so concise explanations and clean repo history matter more to me than fancy slide decks. \n\nIf this sounds straightforward, let’s get started—once the pipeline runs end-to-end and the README checks out, I’ll consider the project complete.",
-  "budget": 250.0,
-  "budget_min": 30.0,
-  "currency": "USD",
-  "posted_at": "2026-11-30T15:02:39+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "saas"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "saas",
-   "score": 5,
-   "summary_ru": "Нужно упаковать небольшое статическое HTML-приложение в Docker, настроить деплой на один EC2 через ECR или Docker Hub с GitHub Actions при каждом пуше в main, добавить базовый мониторинг CloudWatch и README с передачей через созвон. Бюджет 250 USD при таком объёме работ низкий.",
-   "reply": "You need a small static site containerised with a one-command local setup, plus a GitHub Actions pipeline that builds the image, pushes it to ECR, and redeploys a single EC2 instance on every push to main. I'd use a lightweight web server image, scope the IAM roles to the minimum required, and open only ports 80 and 443 in the security group. Logs and metrics would go to CloudWatch, and I'd add Prometheus and Grafana only if they stay light enough to maintain. Using modern tooling and AI-assisted development, I can usually get a setup like this running end-to-end in about 3 days, including the README and a screen-share handover. Two quick questions: do you already have an AWS account and an EC2 instance, and is the app purely static files with no backend or database? Portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Нужно упаковать небольшое статическое сайт-приложение в контейнер с запуском локально одной командой, а также настроить GitHub Actions, который собирает образ, отправляет его в ECR и перезапускает один EC2 при каждом пуше в main. Я бы использовал лёгкий веб-сервер в образе, ограничил IAM-роли минимально необходимыми и открыл в security group только порты 80 и 443. Логи и метрики пойдут в CloudWatch, а Prometheus и Grafana добавлю только если их будет легко поддерживать. При использовании современных инструментов и ИИ-ассистентов такую настройку обычно можно поднять от начала до конца примерно за 3 дня, включая README и созвон с передачей проекта. Два быстрых вопроса: есть ли у вас уже аккаунт AWS и EC2-инстанс, и является ли приложение только статическими файлами без бэкенда и базы данных? Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Есть ли у вас уже аккаунт AWS и EC2-инстанс, или их нужно создавать с нуля?",
-    "Приложение состоит только из статических файлов или есть бэкенд, база данных или хранение файлов в S3?"
-   ]
-  },
-  "found_at": "2026-12-01T03:09:05+00:00"
- },
- {
-  "id": "freelancer:40844120",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/web-development/Animated-Digital-Invitation-Website",
-  "title": "Animated Digital Invitation Website",
-  "description": "# FREELANCE WEBSITE DEVELOPMENT PROPOSAL\n## Animated Digital Invitation – One Page Website\n\n**Project Budget:** ₹1,000 \n**Delivery Timeline:** 3 Days \n**Project Type:** Single-page responsive invitation website\n\n### 1. Project Overview\n\nWe are looking for a freelance web developer to design and develop a beautiful, modern and animated one-page invitation website inspired by video-style digital invitations.\n\nThe website should provide an attractive invitation experience with smooth animations, creative typography, background visuals, and an engaging presentation suitable for sharing with friends and family through WhatsApp and social media.\n\n**Reference Design:** \nhttps://www.instagram.com/reel/Df_QJsJo3oM/\n\n### 2. Required Website Features\n\n**A. Invitation Landing Page**\n- Attractive full-screen opening section.\n- Animated invitation reveal.\n- Premium typography and creative layouts.\n- Background images, video or visual effects.\n- Smooth scrolling and transitions.\n\n**B. Invitation Information**\n- Host/family names.\n- Event title and invitation message.\n- Event date and time.\n- Venue and complete address.\n- Google Maps location link.\n- Contact details.\n\n**C. Interactive Features**\n- RSVP button through WhatsApp.\n- Add-to-calendar link.\n- Background music option (if supplied).\n- Mobile-friendly sharing experience.\n- Smooth animations and interactive buttons.\n\n### 3. Technical Requirements\n\nPreferred technologies:\n- HTML5\n- CSS3\n- JavaScript\n- Bootstrap (optional)\n- GSAP / animation libraries (optional)\n\nThe developer can suggest alternative technologies if they help achieve the required design within the budget.\n\n### 4. Responsive Design\n\nThe website must work properly on:\n- Android mobile devices.\n- iPhones.\n- Tablets.\n- Desktop and laptop screens.\n\nMobile-first design is particularly important because most invitation recipients will open the link on WhatsApp.\n\n### 5. Project Deliverables\n\n1. Complete one-page invitation website.\n2. Responsive mobile and desktop layout.\n3. Smooth animations and transitions.\n4. Functional RSVP and location buttons.\n5. Source code and website files.\n6. Basic deployment assistance.\n\n### 6. Budget & Timeline\n\n| Particulars | Details |\n|---|---|\n| Total project budget | ₹1,000 |\n| Delivery deadline | Within 3 days |\n| Website pages | 1 |\n| Revisions | 1 minor revision |\n| Hosting/domain | Separate, if required |\n\n### 7. Developer Responsibilities\n\n- Follow the supplied reference design.\n- Maintain professional design quality.\n- Ensure mobile responsiveness.\n- Test all links and interactive elements.\n- Complete delivery within the agreed timeline.\n- Provide the complete source code.\n\n### 8. Client Responsibilities\n\n- Provide invitation content and names.\n- Share event date, time and venue.\n- Provide photographs, videos and music, if required.\n- Review the design and provide feedback promptly.\n\n### 9. Important Conditions\n\n- The project budget is fixed at ₹1,000.\n- Delivery is required within 3 calendar days after receiving all content.\n- Any additional pages or major functionality will be quoted separately.\n- Domain registration",
-  "budget": 1500.0,
-  "budget_min": 600.0,
-  "currency": "INR",
-  "posted_at": "2026-12-01T03:00:34+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "landing"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "landing",
-   "score": 4,
-   "summary_ru": "Нужен одностраничный адаптивный сайт-приглашение с анимированным полноэкранным вступлением, данными о событии, ссылкой на карту, RSVP через WhatsApp и добавлением в календарь. Срок 3 дня, бюджет 1500 INR (в описании указано ₹1,000).",
-   "reply": "You need a single-page animated invitation site: a full-screen opening reveal, names, date and venue with a Maps link, a WhatsApp RSVP button, add-to-calendar, and optional background music, all mobile-first since guests will open it from WhatsApp. I would build it in HTML, CSS and vanilla JS, using GSAP for the reveal and scroll transitions, so the page stays light and loads quickly on Android phones. I would test on real device sizes and include one revision round. Realistic timeline is 3 days after I receive all content, including deployment to a static host. Two questions: which reference elements (colours, fonts, background photos or video) should I match, and is the ₹1,000 in the description the same budget as the 1,500 INR on the listing? Live demos are at https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен одностраничный анимированный сайт-приглашение: полноэкранное вступление с эффектом появления, имена, дата и место с ссылкой на карту, кнопка RSVP через WhatsApp, добавление в календарь и фоновая музыка по желанию. Всё делается в первую очередь под мобильные устройства, так как гости будут открывать ссылку из WhatsApp. Я бы сделал сайт на HTML, CSS и чистом JS, а для появления и переходов при прокрутке использовал GSAP, чтобы страница была лёгкой и быстро открывалась на Android. Проверил бы на реальных размерах экранов и включил один раунд правок. Реалистичный срок — 3 дня после получения всех материалов, включая публикацию на статический хостинг. Два вопроса: какие элементы референса (цвета, шрифты, фоновые фото или видео) нужно повторить и совпадает ли бюджет ₹1,000 из описания с 1 500 INR, указанными в объявлении? Живые демо здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какие элементы референса (цвета, шрифты, фоновые фото или видео) нужно повторить на сайте?",
-    "Совпадает ли бюджет ₹1,000 из описания с 1 500 INR, указанными в объявлении?"
-   ]
-  },
-  "found_at": "2026-12-01T03:09:05+00:00"
- },
- {
-  "id": "freelancer:40844108",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/zapier/Zapier-Email-Action-Update",
-  "title": "Zapier Email Action Update",
-  "description": "I have an existing Zapier automation that already fires correctly at the trigger stage, but I need an expert to refine what happens afterward. The action I’m after is straightforward: once the trigger fires, the Zap must send out a clear, reliably formatted email notification. \n\nKey details you should know: \n• The trigger step is working; your focus is the action that follows. \n• The chosen notification method is Email, so please be comfortable setting up Zapier’s native Email, Gmail, or any SMTP by Zapier options as needed. \n• Filters or paths aren’t in scope right now—just the post-trigger email logic. \n\nWhat I expect from you: \n1. Configure the email action so it pulls the correct data from the trigger step. \n2. Test end-to-end to confirm the email fires every time the trigger does. \n3. Hand over a short note or Loom walkthrough showing the updated steps so I can maintain it later. \n\nI’d love to work with a freelancer based in the Philippines, as the rest of our small team is there and it makes collaboration simpler. If you’ve handled similar Zapier email-notification jobs before and can jump in quickly, let’s get this wrapped up.",
-  "budget": 30.0,
-  "budget_min": 10.0,
-  "currency": "USD",
-  "posted_at": "2026-12-01T02:47:55+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "automation",
-   "score": 5,
-   "summary_ru": "Нужно настроить действие Zapier после уже работающего триггера: отправка понятного, единообразно оформленного email-уведомления с корректными данными из триггера, с end-to-end тестированием и короткой инструкцией для команды. Бюджет небольшой (30 USD).",
-   "reply": "You need the action step after your working trigger to send a clean, consistently formatted email every time the Zap fires, with the right trigger data mapped in. I'd set this up with Zapier's Email by Zapier or Gmail action, map the fields from the trigger, build a simple template with a clear subject and body, then run several end-to-end tests to confirm an email goes out on every trigger run. I'd also record a short Loom walkthrough so your team can maintain it later. For a job this scope, I can likely finish within a day. Which fields should appear in the email, and who are the recipients? Also, which app is the trigger coming from?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Нужно, чтобы действие после уже работающего триггера отправляло понятное, единообразно оформленное email-уведомление при каждом срабатывании Zap, с правильно подставленными данными из триггера. Я бы настроил это через Email by Zapier или действие Gmail, сопоставил поля из триггера, сделал простой шаблон с понятной темой и текстом, а затем провёл несколько end-to-end тестов, чтобы убедиться, что письмо уходит при каждом срабатывании триггера. Также записал бы короткое видео в Loom, чтобы ваша команда могла поддерживать настройку самостоятельно. Для такого объёма работы, скорее всего, уложусь в один день. Какие поля должны быть в письме и кто получатели? И из какого приложения приходит триггер?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какие поля из триггера должны попадать в письмо и в каком формате их нужно показывать?",
-    "Кто получатели письма: фиксированный адрес или адрес, который берётся из данных триггера?",
-    "Из какого приложения приходит триггер и есть ли у вас доступ к Zap для настройки?"
-   ]
-  },
-  "found_at": "2026-12-01T03:09:05+00:00"
- },
- {
-  "id": "freelancer:40844095",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/zoho/Zoho-Inventory-Xero-Shopify-Integration",
-  "title": "Zoho Inventory Xero Shopify Integration Expert",
-  "description": "We’re an Australian business selling physical products through Shopify and directly through Zoho Inventory. We use Zoho Inventory to manage stock and Xero for accounting. The systems are connected, and we’re looking for someone to audit the setup, fix the remaining issues and show our team how to manage it confidently.\n\nSome sales invoices are reaching Xero correctly. We’ve also seen cases where the invoice syncs but the payment or inventory cost journal fails. On the purchasing side, we need to confirm how supplier bills and payments should flow through, including bills in GBP and payments made from an AUD account.\n\nWhat we need help with:\n- Review the Shopify → Zoho Inventory → Xero workflow and document which records should sync in each direction.\n- Check account mappings for sales, shipping, discounts, inventory, cost of goods sold and payment clearing.\n- Fix the causes of failed sales payments, supplier bills, bill payments and inventory journals. Review the historical exceptions and show us how to resolve them without duplicate entries.\n- Check the Australian GST and multicurrency setup, and show us how to reconcile Shopify payouts, including fees, against bank deposits.\n- Test and document three scenarios: a paid Shopify sale, a sale entered directly in Zoho, and a foreign-currency supplier bill with its payment.\n- Give us a short written guide and a recorded walkthrough for our team covering day-to-day tasks and what to check when a sync fails.",
-  "budget": 250.0,
-  "budget_min": 30.0,
-  "currency": "AUD",
-  "posted_at": "2026-12-01T02:29:48+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 4,
-   "summary_ru": "Австралийский бизнес продаёт товары через Shopify и напрямую через Zoho Inventory, с учётом в Xero. Нужно проаудировать интеграцию, исправить сбои синхронизации платежей, закупочных счетов и инвентарных проводок, проверить GST и мультивалютность, а также подготовить инструкцию и видео для команды. Бюджет 250 AUD для такого объёма низкий.",
-   "reply": "Your setup sounds more like a sync problem than something that needs a rebuild: invoices are flowing, but payment and inventory cost journals are failing, and GBP bills paid from an AUD account need a clear rule. I'd start by documenting which records sync in each direction (Shopify → Zoho Inventory → Xero) and checking the account mappings for sales, shipping, discounts, COGS, inventory and clearing. Then I'd work through the failed entries to fix the root causes without creating duplicates, and run your three test scenarios. GST and multicurrency handling would be documented along the way. I estimate about 1–2 weeks depending on access. The 250 AUD budget may be tight for the full scope including the recorded walkthrough, so we can discuss priorities. Could you share read-only access or an export of the failed sync logs and the chart of accounts? Which Xero account is currently used for Shopify payment clearing?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Похоже, у вас скорее проблема синхронизации, чем необходимость всё переделывать: счета доходят, но проводки по оплатам и себестоимости запасов падают, а закупочные счета в GBP, оплачиваемые с AUD-счёта, требуют чёткого правила. Я бы начал с документирования того, какие записи синхронизируются в каждом направлении (Shopify → Zoho Inventory → Xero), и проверил сопоставление счетов для продаж, доставки, скидок, COGS, запасов и клиринга. Затем я разобрал бы упавшие записи, устранил первопричины без создания дубликатов и прогнал три тестовых сценария. Обработка GST и мультивалютности будет задокументирована по ходу работы. Ориентировочный срок — 1–2 недели в зависимости от доступа. Бюджет 250 AUD может быть тесноват для полного объёма, включая видеоинструкцию, поэтому можем обсудить приоритеты. Не могли бы вы предоставить доступ только для чтения или выгрузку логов ошибок синхронизации и плана счетов? Какой счёт Xero сейчас используется для клиринга платежей Shopify?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Можете предоставить доступ только для чтения или выгрузку логов ошибок синхронизации и плана счетов?",
-    "Какой счёт Xero сейчас используется для клиринга платежей Shopify?"
-   ]
-  },
-  "found_at": "2026-12-01T03:09:05+00:00"
- },
- {
-  "id": "freelancer:40844075",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/accounting/Bantuan-Perhitungan-Akuntansi-Tugas-40844075",
-  "title": "Bantuan Perhitungan Akuntansi Tugas -- 2",
-  "description": "Saya sedang menyelesaikan tugas yang memerlukan perhitungan akuntansi dan keuangan secara tepat. Fokus utama saya adalah mendapatkan angka yang akurat lengkap dengan penjelasan metode, rumus, serta ringkasan hasil sehingga bisa langsung saya masukkan ke laporan tugas akhir.\n\nRuang lingkup pekerjaan:\n• Melakukan perhitungan akuntansi atau keuangan sesuai data mentah yang saya sediakan (neraca saldo, transaksi, atau tabel biaya). \n• Menjelaskan langkah dan rumus yang digunakan agar mudah saya pahami dan salin ke dokumen laporan. \n• Menyediakan output dalam file Excel atau Google Sheets, beserta ringkasan naratif singkat (maks. 1-2 halaman) untuk dimasukkan ke laporan.\n\nSaya membutuhkan hasil yang rapi, bebas kesalahan hitung, dan dikirim tepat waktu. Jika Anda terbiasa dengan Excel, Google Sheets, atau software akuntansi lain, itu nilai tambah. Silakan ajukan dengan contoh singkat pengalaman mengerjakan tugas serupa.",
-  "budget": 25.0,
-  "budget_min": 15.0,
-  "currency": "USD",
-  "posted_at": "2026-12-01T02:28:02+00:00",
-  "lang": "id",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "automation",
-   "score": 1,
-   "summary_ru": "Клиент просит помочь с бухгалтерскими и финансовыми расчетами для студенческого задания: нужны точные цифры, пояснения формул и краткая текстовая сводка в Excel или Google Sheets. Это ручной расчет и учебная помощь, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли здесь разработка каких-либо инструментов или это только ручной расчет данных для задания?",
-    "Какой объем данных и сколько расчетных таблиц требуется?"
-   ]
-  },
-  "found_at": "2026-12-01T03:09:05+00:00"
- },
- {
-  "id": "freelancer:40844073",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/accounting/Bantuan-Perhitungan-Akuntansi-Tugas",
-  "title": "Bantuan Perhitungan Akuntansi Tugas",
-  "description": "Saya sedang menyelesaikan tugas yang memerlukan perhitungan akuntansi dan keuangan secara tepat. Fokus utama saya adalah mendapatkan angka yang akurat lengkap dengan penjelasan metode, rumus, serta ringkasan hasil sehingga bisa langsung saya masukkan ke laporan tugas akhir.\n\nRuang lingkup pekerjaan:\n• Melakukan perhitungan akuntansi atau keuangan sesuai data mentah yang saya sediakan (neraca saldo, transaksi, atau tabel biaya). \n• Menjelaskan langkah dan rumus yang digunakan agar mudah saya pahami dan salin ke dokumen laporan. \n• Menyediakan output dalam file Excel atau Google Sheets, beserta ringkasan naratif singkat (maks. 1-2 halaman) untuk dimasukkan ke laporan.\n\nSaya membutuhkan hasil yang rapi, bebas kesalahan hitung, dan dikirim tepat waktu. Jika Anda terbiasa dengan Excel, Google Sheets, atau software akuntansi lain, itu nilai tambah. Silakan ajukan dengan contoh singkat pengalaman mengerjakan tugas serupa.",
-  "budget": 25.0,
-  "budget_min": 15.0,
-  "currency": "USD",
-  "posted_at": "2026-12-01T02:27:51+00:00",
-  "lang": "id",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "automation",
-   "score": 2,
-   "summary_ru": "Клиент просит выполнить бухгалтерские и финансовые расчёты для студенческого задания или ВКР по готовым данным и подготовить Excel/Google Sheets с пояснениями и краткой текстовой частью. Это не разработка ПО, а ручная аналитическая работа.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": []
-  },
-  "found_at": "2026-12-01T03:09:05+00:00"
- },
- {
-  "id": "freelancer:40844039",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/woocommerce/Experienced-WordPress-WooCommerce-40844039",
-  "title": "Experienced WordPress & WooCommerce Developer Needed",
-  "description": "We are looking for an experienced WordPress and WooCommerce developer to build, customize, and optimize a professional e-commerce platform.\n\n**Responsibilities:**\n- Develop a professional, responsive WordPress website.\n- Set up and customize WooCommerce functionality.\n- Design an attractive, user-friendly storefront.\n- Customize themes, plugins, and website features.\n- Integrate payment gateways and shipping solutions.\n- Optimize website speed, security, and performance.\n- Ensure compatibility across desktop, tablet, and mobile devices.\n- Implement SEO-friendly website structures.\n- Provide ongoing technical support and maintenance if required.\n\n**Requirements:**\n- Strong experience with WordPress and WooCommerce.\n- Excellent knowledge of PHP, HTML, CSS, JavaScript, and MySQL.\n- Experience with custom themes, plugins, and API integrations.\n- Strong understanding of e-commerce functionality.\n- Previous portfolio of completed WooCommerce projects.\n- Good communication and problem-solving skills.\n\n**To Apply:**\n\nPlease share your portfolio, examples of WooCommerce websites you have developed, estimated project timeline, and proposed budget.\n\nWe are looking for a reliable developer who can deliver a high-quality, scalable, and professional e-commerce platform.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-12-01T01:58:12+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop",
-   "api_integration",
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "shop",
-   "score": 5,
-   "summary_ru": "Нужен разработчик WordPress и WooCommerce для создания адаптивного интернет-магазина с кастомизацией темы и плагинов, интеграцией платежей и доставки, оптимизацией скорости и SEO. Бюджет 750 USD, в описании также упоминаются поддержка и обслуживание; требуется портфолио WooCommerce-проектов, которого в профиле нет.",
-   "reply": "You need a WooCommerce storefront that looks good on every device, loads fast, is SEO-friendly, and connects to payments and shipping. I'd start by reviewing your current setup, or the design brief if the site is new, then set up WooCommerce, customize the theme, and connect the gateways and shipping rates. Speed and security checks would come before launch. For a store of this scope I'd estimate about 2–3 weeks to a working version, depending on the number of products and integrations. Two questions: which payment gateways and shipping providers do you need, and do you already have a domain, hosting, or theme chosen? You can see my live demos here: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен витрина на WooCommerce, которая хорошо выглядит на любом устройстве, быстро загружается, удобна для SEO и подключена к платежам и доставке. Я бы начал с анализа текущей настройки, или с брифа на дизайн, если сайт создаётся с нуля, затем настроил WooCommerce, доработал тему и подключил платёжные шлюзы и тарифы доставки. Перед запуском проверил бы скорость и безопасность. Для магазина такого объёма оценю срок примерно в 2–3 недели до рабочей версии, в зависимости от количества товаров и интеграций. Два вопроса: какие платёжные системы и службы доставки нужны, и есть ли уже домен, хостинг или выбранная тема? Живые демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nЯков",
-   "questions": [
-    "Какие платёжные системы и службы доставки нужно подключить?",
-    "Есть ли уже сайт, домен, хостинг или выбранная тема, или всё создаётся с нуля?",
-    "Сколько примерно товаров планируется и нужна ли постоянная техподдержка после запуска?"
-   ]
-  },
-  "found_at": "2026-12-01T02:12:56+00:00"
  }
 ]
