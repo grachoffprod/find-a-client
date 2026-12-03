@@ -1,5 +1,91 @@
 [
  {
+  "id": "freelancer:40847677",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/electronics/Dual-Modem-RTU-with-MCU-40847677",
+  "title": "Dual-Modem RTU with ST MCU,RS232,RS485,USB,LAN PORt -- 2",
+  "description": "I need a reliable RTU built around a single ST microcontroller that can gather field sensor data and push it to my server. The unit will carry two cellular modems, each with its own SIM; normally it works through the primary link and automatically falls back to the secondary one if the first drops out. No simultaneous transmissions are required—just seamless fail-over for better coverage.\n\nHere is what I expect from you:\n\n• Hardware design files (schematic, PCB, BOM) integrating the ST MCU, two modems, dual-SIM routing, power regulation and the usual sensor, IO and debug headers. \n• Production-ready firmware that reads a small set of analogue and digital inputs, packages the values in JSON or a simple binary frame, and posts them over MQTT/HTTPS at a fixed interval. The code must detect a loss of service, switch to the standby modem, and resume publishing without resetting the MCU. \n• A short configuration utility or documented CLI commands to set APNs, server address, publish interval and watchdog timers. \n• Test report showing switchover latency and successful data delivery on both SIMs.\n\nI am comfortable reviewing work in Altium or KiCad and prefer code in STM32CubeIDE with HAL. If you would rather use bare-metal or an RTOS, note that in your proposal. Let me know how many weeks you need for a first prototype and what support hardware you will require from me.",
+  "budget": 75000.0,
+  "budget_min": 37500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-03T01:07:09+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "mvp"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "mvp",
+   "score": 2,
+   "summary_ru": "Заказчик ищет разработку аппаратной части RTU на микроконтроллере ST с двумя сотовыми модемами и резервным переключением: схемотехника, разводка платы, BOM, прошивка на HAL и тестовый отчёт. Задача в основном аппаратная и встраиваемая, а бюджет небольшой (75000 INR).",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли только прошивка и конфигурация для готовой платы, или разработка схемы и печатной платы тоже входит в задачу?"
+   ]
+  },
+  "found_at": "2026-12-03T01:21:43+00:00"
+ },
+ {
+  "id": "freelancer:40847664",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/sales-management/Sales-Manager-Full-Time-Base",
+  "title": "Sales Manager (Full-Time, Base + Commission)",
+  "description": "Apps Built With AI (https://appsbuiltwithai.com/) is a training and accelerator that helps non-technical founders build and monetize apps with AI. We offer a $997 Accelerator and a $5,800 Certification, and we're part of Miestro Inc. (30,000+ customers). We need a Sales Manager to own the sales process and close new customers.\n\nWhat you'll do\n- Own the sales process for our Accelerator, Certification and related offers\n- Qualify inbound leads, run discovery and close deals\n- Build and work a pipeline (inbound, outbound or partner-driven)\n- Track pipeline, conversion rates and revenue, and report clearly each week\n- Improve scripts, offers and follow-up so more qualified leads become customers\n- Give clear async updates\n\nRequirements\n- 3+ years in sales, with a track record of closing (education, coaching, software or similar offers is a plus)\n- Comfortable running discovery calls and following a sales process from lead to close\n- Organized pipeline management (CRM or equivalent)\n- Good spoken and written English\n- 3-4 hours of overlap with US Eastern time\n\nNice to have: experience selling high-ticket offers, managing or coaching other closers, email/SMS follow-up sequences, familiarity with education or creator businesses.\n\nPay and terms: Base salary to be discussed + commission. The listed hourly range of $15–30/hr is a budget band only; base pay is negotiable plus commission. Full-time (about 40 hrs/week), fully remote.\n\nAbout us: https://appsbuiltwithai.com/\n\nHow to apply: Send a short overview of offers you've sold (price point, volume or revenue, and your role), how you run a sales process, and your start date. Start your message with \"SALES MANAGER\".",
+  "budget": 25.0,
+  "budget_min": 15.0,
+  "currency": "USD",
+  "posted_at": "2026-12-03T00:44:51+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "crm"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "crm",
+   "score": 1,
+   "summary_ru": "Вакансия на полную занятость: Sales Manager для компании Apps Built With AI (продажи курсов и сертификации, работа с воронкой и отчётность). Это найм, а не разработка проекта, поэтому не подходит.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": []
+  },
+  "found_at": "2026-12-03T01:21:43+00:00"
+ },
+ {
+  "id": "freelancer:40847645",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/electrical-engineering/PLC-Software-Upgrade-Needed",
+  "title": "PLC Software Upgrade Needed",
+  "description": "I need a skilled professional to upgrade our PLC program due to a recent HMI update. The motherboard of the HMI was replaced. Now the HMI software indicates a version mismatch with the PLC, preventing the HMI software to run. \n\nKey Requirements:\n- Analyze issue; PLC is a Moeller EC4P-222-MTAX1\n- Project runs in the CodeSys V23 software environment (2007).\n- Upgrade/load PLC program/software to ensure compatibility with updated HMI\n- Resolve software version discrepancies - firmware issues? New transfer?\n- Ensure HMI can connect and communicate correctly with the PLC post-upgrade\n- On site visit probably necessary\n\nIdeal Skills and Experience:\n- Expertise in PLC programming and HMI integration\n- Experience with software versioning and system upgrades\n- Problem-solving skills to diagnose and fix connectivity issues\n- familiar with the CodeSys environment\n- familiar with Moeller / Eaton EC4P-222-MTAX1\n- German language skills helpful, but not a must (Project is written in German, may not be relevant since we do not want to change the project).\n\nPlease provide your relevant experience and approach to this project.",
+  "budget": 50.0,
+  "budget_min": 50.0,
+  "currency": "USD",
+  "posted_at": "2026-12-03T00:25:10+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "api_integration",
+   "score": 2,
+   "summary_ru": "Нужно обновить программу ПЛК Moeller EC4P-222-MTAX1 в среде CodeSys V2.3, чтобы устранить несовместимость версий с обновлённым HMI. Задача требует анализа прошивки, возможно выезда на объект и работы с промышленным оборудованием.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Заказчик ожидает выезд на объект: в каком городе или регионе находится оборудование?",
+    "Есть ли доступ к текущей версии проекта CodeSys и к прошивке ПЛК, и какая версия HMI установлена?"
+   ]
+  },
+  "found_at": "2026-12-03T01:21:43+00:00"
+ },
+ {
   "id": "freelancer:40847633",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/financial-analysis/Experienced-CPA-Accountant-Bookkeeper",
@@ -15113,99 +15199,6 @@
    "questions": [
     "Нужна ли разработка, например скрипты автоматизации, интеграции с TikTok Shop API или инструменты для учёта продаж, или нужен только менеджер без технической части?",
     "Какие именно операции вы хотите автоматизировать, и есть ли уже текущие системы, с которыми всё должно работать?"
-   ]
-  },
-  "found_at": "2026-12-01T04:05:15+00:00"
- },
- {
-  "id": "freelancer:40844155",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/marketing/EdTech-Marketing-Manager-for-Schools",
-  "title": "EdTech Marketing Manager for Schools",
-  "description": "I’m looking for a hands-on marketing partner who can quickly increase the number of schools that test-drive our interactive quiz and poll platform. The first milestone is simple and measurable: convince more school leaders—the people who purchase tools for whole buildings or districts—to start a free pilot. \n\nOur advantage is how effortlessly teachers can set up and run our quizzes, so every message, landing page, ad, or webinar you craft should spotlight that ease of use. I need you to refine the value proposition, build campaigns, manage channels such as Google Ads, LinkedIn, and email automation, and track conversions all the way to pilot sign-up. \n\nYou will have access to the product team for demos, classroom footage, and usage data. I’m expecting a clear plan, weekly performance snapshots, and ongoing optimisation until we hit our agreed trial targets. If you’ve helped K-12 tools break into new schools before and can show results, let’s talk.",
-  "budget": 1250.0,
-  "budget_min": 750.0,
-  "currency": "INR",
-  "posted_at": "2026-12-01T03:33:37+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "landing",
-   "automation",
-   "calculator"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "landing",
-   "score": 2,
-   "summary_ru": "Заказчик из EdTech ищет маркетингового партнёра, который привлечёт школьных руководителей к бесплатному пилоту интерактивной платформы для викторин и опросов. Работа включает стратегию ценностного предложения, рекламные кампании (Google Ads, LinkedIn), email-автоматизацию и отслеживание конверсий. Это маркетинговая задача, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли в проекте техническая разработка, например лендинг или интеграция с платформой, или только маркетинговое ведение?",
-    "Какие целевые показатели пилотов и какой бюджет на рекламу заложены?"
-   ]
-  },
-  "found_at": "2026-12-01T04:05:15+00:00"
- },
- {
-  "id": "freelancer:40844143",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/api-developmet/Project-Management-Dashboard",
-  "title": "Project Management Dashboard",
-  "description": "AUSTRALIA BASED - this reason being time zones can cause challenges in working on changes.\n\nI already have a working prototype that lets me track individual council projects, and now I need that concept turned into a robust, shared web application. The first pilot must cover our current portfolios and give everyone a single, up-to-date view of budgets, contract commitments, completion dates and any outstanding decisions.\n\nOrganise records by council, program, project and contract. Make budget, commitments, progress claim position, original and revised practical completion, and overdue actions easy to find. Allow authorised staff to correct project titles, descriptions and contract details. Contract registers. Provide editable records for variations, extensions of time, RFIs, notices of delay, progress claims, non-conformances and actions. Capture references, dates, status, owner, linked records and supporting documents. Include filters and Excel or CSV\nexport. My tasks. Show assigned reviews, responses and overdue items across the user’s projects.\nOpen the relevant register entry from each task. Give NCS administrators control over user and project access. Support project manager or contract administrator, appointed approver, and viewer access. Allow for future council viewer access scoped to approved records. Design. Retain the NCS logo and charcoal, gold and silver palette. Keep the dashboard and common field actions usable on phones and desktop.\n\nSource data will be imported from spreadsheets, so the app needs a simple, reliable upload process that maps each column to the correct fields and validates values on the way in.\n\nDeliverables \n1. A browser-based multi-user pilot deployed to a test server, covering both council portfolios. \n2. Spreadsheet import module with field mapping and validation. \n3. Responsive dashboard and drill-down views showing the three budget layers above. \n4. User authentication and role permissions (read-only vs. edit). \n5. Source code, setup scripts and concise installation notes. \n\nI will provide access to the current prototype, sample spreadsheets and our visual style guide. Success for this phase means my project officers can log in, upload the latest financials and walk into Monday’s meeting with a confident, shared picture of where every dollar stands.",
-  "budget": 10000.0,
-  "budget_min": 5000.0,
-  "currency": "AUD",
-  "posted_at": "2026-12-01T03:31:47+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "saas",
-   "mvp"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "saas",
-   "score": 6,
-   "summary_ru": "Заказчик из Австралии хочет превратить свой прототип в многопользовательское веб-приложение для отслеживания бюджетов, контрактов и сроков по муниципальным проектам. Нужны реестры записей, роли доступа, импорт таблиц с валидацией, экспорт в Excel/CSV и адаптивный интерфейс, первый этап — пилот на тестовом сервере.",
-   "reply": "You need your working prototype turned into a shared web app where project officers see budgets, commitments, completion dates and open decisions for both council portfolios, with editable registers, role-based access and a spreadsheet import that maps and validates columns. I would build it as a responsive app with a clear hierarchy (council, program, project, contract), read-only and edit roles, filtered drill-down views with CSV/Excel export, and an import step that previews mapping and errors before saving. Starting with the data model and import, then the registers and dashboard, and finishing with permissions and deployment, I estimate about 5–6 weeks for the pilot, depending on how much of the prototype can be reused.\n\nYou can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nCould you share the prototype and a sample spreadsheet so I can check the column structure? Also, do you have a hosting environment in mind?\n\nYakov",
-   "reply_ru": "Вам нужно превратить рабочий прототип в общее веб-приложение, где сотрудники видят бюджеты, обязательства, даты завершения и открытые решения по обоим муниципальным портфелям, с редактируемыми реестрами, ролевым доступом и импортом таблиц с сопоставлением и проверкой столбцов. Я бы сделал адаптивное приложение с понятной иерархией (совет, программа, проект, контракт), ролями «только чтение» и «редактирование», фильтруемыми представлениями с экспортом в CSV/Excel и шагом импорта, где перед сохранением показываются сопоставление и ошибки. Начну с модели данных и импорта, затем реестры и дашборд, а заверshu права доступа и развёртывание. Оцениваю пилот примерно в 5–6 недель, в зависимости от того, сколько из прототипа можно переиспользовать.\n\nЖивые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nМожете прислать прототип и пример таблицы, чтобы я проверил структуру столбцов? И есть ли у вас предпочтительная среда для хостинга?\n\nYakov",
-   "questions": [
-    "Можете прислать текущий прототип и пример таблицы с финансовыми данными, чтобы проверить структуру столбцов?",
-    "Есть ли предпочтительная среда для хостинга или ограничения по инфраструктуре?"
-   ]
-  },
-  "found_at": "2026-12-01T04:05:15+00:00"
- },
- {
-  "id": "freelancer:40844132",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/wordpress/Comprehensive-Technical-SEO-Audit",
-  "title": "Comprehensive Technical SEO Audit",
-  "description": "I am looking for an experienced Technical SEO Specialist to conduct a comprehensive technical and on-page SEO audit of an established business website. This site ranks overall very high, but we think the site is not functioning at 100%.\n\nThe objective is to identify errors, weaknesses, and opportunities within the website's overall structure, layout, technical configuration, and search engine accessibility.\n\nI am looking for someone who can go beyond a basic automated SEO report and provide a detailed assessment of what is wrong, why it matters, and exactly how it should be corrected.\n\nScope of Work\n\n1. Website Structure & On-Page SEO\n\nReview the overall website architecture and navigation.\n\nIdentify structural issues affecting SEO and search engine crawling.\n\nAudit H1-H6 heading hierarchy and heading placement.\n\nIdentify duplicate, missing, poorly structured, or incorrectly optimized title tags and meta descriptions.\n\nIdentify duplicate, thin, overlapping, or poorly organized content.\n\nReview URL structure, page hierarchy, and permalink consistency.\n\nIdentify internal linking issues, orphan pages, broken links, and inappropriate anchor text.\n\nReview image optimization, including alt attributes, image names, and file sizes.\n\nIdentify unnecessary HTML elements, empty tags, and layout-related issues that may affect SEO.\n\n2. Sitemap & Indexing\n\nAudit XML sitemap configuration and accuracy.\n\nIdentify missing, duplicate, redirected, or unnecessary URLs in the sitemap.\n\nReview canonical tags and potential duplicate URL problems.\n\nIdentify pages that should or should not be indexed.\n\nReview Google indexing signals and potential indexing conflicts.\n\nCheck for crawl inefficiencies and unnecessary URL variations.\n\n3. Robots.txt & Search Engine Crawling\n\nReview robots.txt configuration.\n\nIdentify any rules that could unintentionally block Googlebot or other legitimate search engines.\n\nVerify that important website sections and resources are accessible to search engines.\n\nReview crawl directives, noindex settings, and other indexing controls.\n\nCheck for conflicts between robots.txt, sitemap directives, and page-level indexing instructions.\n\n4. Technical SEO & Website Configuration\n\nReview HTTPS, redirects, canonicalization, and URL consistency.\n\nIdentify redirect chains, redirect loops, and unnecessary redirects.\n\nReview 404 errors and broken destination URLs.\n\nAssess Core Web Vitals and page performance.\n\nIdentify technical issues involving WordPress, themes, plugins, and website rendering where relevant.\n\nReview structured data and schema implementation.\n\nIdentify technical issues that may affect Google crawling, indexing, or ranking.\n\n5. Website Layout & Content Organization\n\nReview page layouts from an SEO perspective.\n\nIdentify heading, content, navigation, and internal linking problems.\n\nAssess whether important pages are properly connected within the website.\n\nIdentify structural inconsistencies between similar pages.\n\nRecommend improvements to page templates and content organization without unnecessarily changing the website's design or appearance.\n\nRequired Deliverables\n\nI am looking for a detailed, actionable report that includes:\n\nA complete list of identified SEO errors and problems.\n\nAn explanation of why each issue matters.\n\nThe specific URLs or website sections affected.\n\nA severity classification: Critical, High, Medium, or Low.\n\nClear instructions on how each issue should be fixed.\n\nRecommendations for improving the overall website architecture and SEO structure.\n\nA prioritized implementation roadmap showing what should be fixed first, second, and third.\n\nAn assessment of which problems can be fixed through WordPress settings, plugins, or configuration and which require technical development.\n\nImportant Requirements\n\nMust have proven experience with technical SEO audits for WordPress websites.\n\nMust understand Google Search Console, Google indexing, XML sitemaps, robots.txt, canonical tags, structured data, and technical SEO.\n\nMust be able to distinguish genuine SEO problems from automated tool warnings that do not affect Google rankings.\n\nMust provide practical solutions rather than simply listing errors from automated SEO tools.\n\nMust not make unnecessary changes to the website's design, layout, or existing content.\n\nNo automated backlink building, bulk directory submissions, or low-quality SEO tactics are required for this project.\n\nProject Objective\n\nThe ultimate goal is to establish a technically sound, properly structured, search-engine-friendly website.\n\nI want to understand exactly what is currently wrong, what needs to be corrected, and the most effective path to resolving these issues to improve Google's ability to crawl, understand, index, and rank the website.\n\nPlease include examples of similar technical SEO audits you have completed, your experience with WordPress, and the tools you would use to conduct this project.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "CAD",
-  "posted_at": "2026-12-01T03:16:21+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "site_template",
-   "score": 2,
-   "summary_ru": "Клиент ищет технического SEO-специалиста для полного аудита WordPress-сайта: структура, индексация, robots.txt, sitemap, Core Web Vitals и приоритизированный план исправлений. Это консалтинговая SEO-работа, а не разработка, поэтому она не соответствует услугам Yakov.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужно ли после аудита внедрить исправления самостоятельно, или достаточно подробного отчёта с инструкциями?",
-    "Какой доступ к сайту и Google Search Console будет предоставлен для проведения аудита?"
    ]
   },
   "found_at": "2026-12-01T04:05:15+00:00"
