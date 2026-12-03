@@ -1,5 +1,189 @@
 [
  {
+  "id": "freelancer:40847735",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/web-development/Booking-Platform-Build-Social-Media",
+  "title": "Booking Platform Build & Social Media",
+  "description": "I need a complete booking platform that works seamlessly as both a responsive website and a cross-platform mobile app. Visitors must be able to create an account, choose a service, reserve a time slot, pay online, and manage or reschedule their bookings without friction. An intuitive admin panel should let me approve appointments, adjust availability, and track payments in real time.\n\nOnce the site and app are live, I also want ongoing social-media management so the brand stays active and attracts new users. That includes planning a weekly content calendar, writing engaging captions, scheduling posts, and interacting with comments and direct messages on the key channels we decide together.\n\nCore deliverables I expect:\n• Modern UI/UX design approved before development \n• Fully functional iOS & Android app published to the stores \n• Matching, responsive website on my domain \n• Secure user authentication, booking engine, and payment gateway integration \n• Owner dashboard for service, schedule, and transaction management \n• Basic analytics set up so I can monitor user growth and conversions \n• Month-to-month social-media content creation, scheduling, and community engagement\n\nPlease outline the tech stack you recommend, a realistic timeline for each milestone, and any similar platforms you have already delivered.",
+  "budget": 30.0,
+  "budget_min": 10.0,
+  "currency": "USD",
+  "posted_at": "2026-12-03T02:04:24+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "crm",
+   "booking",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "booking",
+   "score": 3,
+   "summary_ru": "Заказчик ищет платформу онлайн-записи с адаптивным сайтом и мобильными приложениями для iOS и Android: регистрация, выбор услуги, бронирование слота, онлайн-оплата, перенос записей и админ-панель. Бюджет 30 USD не покрывает весь объём, в задачу также входят UI/UX-дизайн и ведение соцсетей, которые не относятся к моим услугам.",
+   "reply": "You need a booking platform where clients register, pick a service, reserve a time slot, and manage or reschedule bookings, plus an admin panel for approving appointments and adjusting availability. The full scope, including store-published iOS and Android apps, UI design, and ongoing social media, is well beyond 30 USD, so I'd suggest starting with a responsive web version of the booking flow and the owner dashboard. I would build it on a modern stack with AI-assisted development, which keeps the first version to roughly 1–2 weeks. Mobile apps and social media could follow as separate phases once the core works.\n\nWhich should come first: the client booking flow or the owner admin panel? Is the 30 USD budget for the first phase only?\n\nYou can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужна платформа для записи, где клиенты регистрируются, выбирают услугу, бронируют слот и управляют записями, включая перенос, а также админ-панель для подтверждения записей и настройки доступности. Полный объём, включая опубликованные в сторах приложения для iOS и Android, UI-дизайн и ведение соцсетей, значительно превышает 30 USD, поэтому я предлагаю начать с адаптивной веб-версии процесса записи и панели владельца. Я бы сделал её на современном стеке с помощью ИИ-ассистентов в разработке, и первая версия заняла бы примерно 1–2 недели. Мобильные приложения и соцсети можно вынести в отдельные этапы, когда основа будет работать.\n\nЧто важнее сделать первым: процесс записи для клиентов или админ-панель владельца? Бюджет 30 USD относится только к первому этапу?\n\nЖивые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Что важнее сделать первым: процесс записи для клиентов или админ-панель владельца?",
+    "Бюджет 30 USD относится только к первому этапу или ко всему проекту?"
+   ]
+  },
+  "found_at": "2026-12-03T02:17:26+00:00"
+ },
+ {
+  "id": "freelancer:40847715",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/typescript/Convert-Node-Backend-TypeScript",
+  "title": "Convert Node.js Backend to TypeScript",
+  "description": "I maintain a Node.js REST API that still lives in plain JavaScript, and I’m ready to move the entire codebase over to TypeScript for better safety and long-term maintainability. Your first milestone will be a clean, compile-error-free migration of every piece of the project—core source files, unit/integration tests, and the build & deployment scripts.\n\nWhat I’ll hand over:\n• The current Git repository with JavaScript source, Jest tests, and a simple CI pipeline.\n• A brief architecture overview so you can understand the module boundaries before adding types.\n\nWhat I need back:\n• All files converted to `.ts` (or `.tsx` where appropriate), with sensible, explicit typings rather than `any`.\n• Updated test suites running under ts-jest (or your preferred test adapter) and green on CI.\n• A working `tsconfig.json`, lint rules, and adjusted build scripts so the existing Docker/PM2 deployment still works.\n• Commit history that shows incremental, logical steps—no single “big bang” commit.\n• Documentation of any runtime changes you had to make while tightening types.\n\nI’m in a European time zone and would like to pair on the first hand-off call and have overlapping working hours for questions and reviews. If you have experience tackling similar migrations, especially on back-end code, let me know what approach you typically follow and how long you expect the first pass to take.",
+  "budget": 25.0,
+  "budget_min": 15.0,
+  "currency": "USD",
+  "posted_at": "2026-12-03T01:54:05+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 3,
+   "summary_ru": "Клиент хочет перевести весь Node.js REST API с JavaScript на TypeScript: конвертировать исходники, Jest-тесты, сборку и скрипты деплоя, сохранив работу Docker/PM2 и CI, с инкрементальными коммитами. Бюджет 25 USD очень низкий для объёма работы.",
+   "reply": "You want the whole Node.js REST API moved from JavaScript to TypeScript, with Jest tests, CI, and the Docker/PM2 deployment still working, delivered as small logical commits. I'd start by mapping the module boundaries from your architecture overview, then set up tsconfig and lint first, convert leaf modules, then core services and routes, and move the tests to ts-jest alongside each step so CI stays green. Build and deployment scripts would be updated last, and I'd document every runtime change made while tightening types. For a codebase of this size I'd expect a first pass in roughly a week, depending on how many modules there are. Two questions: roughly how many source files and tests are in the repo, and do you have any external payloads or untyped integrations I should handle carefully? Portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужно перенести весь Node.js REST API с JavaScript на TypeScript, с сохранением Jest-тестов, CI и работы Docker/PM2 деплоя, и сделать это небольшими логичными коммитами. Я бы начал с карты границ модулей из вашего обзора архитектуры, затем настроил tsconfig и линтер, конвертировал бы сначала листовые модули, потом核心 сервисы и роуты, а тесты переносил бы на ts-jest вместе с каждым шагом, чтобы CI оставался зелёным. Скрипты сборки и деплоя обновил бы в последнюю очередь, а все изменения в рантайме, появившиеся при ужесточении типов, задокументировал бы. Для кодовой базы такого размера ожидаю первую версию примерно за неделю, в зависимости от количества модулей. Два вопроса: примерно сколько файлов с исходниками и тестами в репозитории, и есть ли внешние payload-ы или интеграции без типов, которые стоит обработать особенно аккуратно? Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Примерно сколько файлов с исходным кодом и тестами в репозитории?",
+    "Есть ли внешние API или payload-ы без типов, которые нужно обработать особенно аккуратно?"
+   ]
+  },
+  "found_at": "2026-12-03T02:17:26+00:00"
+ },
+ {
+  "id": "freelancer:40847709",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/ios/global-events-app",
+  "title": "global events app",
+  "description": "# Project: Ready-Made White-Label Mobile App for Exhibition & Trade Fair Management (Android & iOS)\n\n**Company:** Global Events & Exhibitions Ltd. \n**Brand:** Trade Fairs Canada \n**Website:** https://www.tradefairscanada.com/ \n**Location:** British Columbia, Canada \n**Project Type:** Ready-Made Mobile Application / White-Label App / SaaS\n\n## Project Overview\n\nWe are a Canadian exhibition and trade fair organizing company looking for a fully developed, ready-made **Android and iOS mobile application** to manage our exhibitions, trade fairs, vendors, exhibitors and visitors.\n\nWe organize multiple exhibitions, shopping expos, trade fairs and community events across Canada.\n\nWe want a professional, fully branded mobile application under our company name, Global Events & Exhibitions Ltd., integrated with our existing website.\n\n**Important:** We prefer an already-developed, tested and functional mobile application that can be customized and launched quickly. We are not primarily looking for an app developed from scratch.\n\n## 1. Vendor / Exhibitor Mobile App\n\nVendors should be able to:\n\n- Register and create their business accounts.\n- Log in securely to their personal dashboard.\n- Create and update business profiles.\n- Upload business logos, photos and documents.\n- Browse upcoming exhibitions and trade fairs.\n- View event details, dates, venues and locations.\n- Apply for exhibitions directly through the app.\n- Select and book available exhibition booths.\n- View interactive exhibition floor plans.\n- Choose Normal, Prime, Mega Prime and Sponsorship packages.\n- Pay booth booking fees through the app.\n- Make deposits and pay outstanding balances.\n- Download invoices and payment receipts.\n- View booking confirmations and booth numbers.\n- Access previous and upcoming exhibition bookings.\n- Receive push notifications and event announcements.\n- Contact event organizers.\n\n## 2. Interactive Booth Booking System\n\nThis is one of our most important requirements.\n\n- Interactive visual exhibition floor plans.\n- Vendors can select their own booth locations.\n- Available, reserved and sold booth indicators.\n- Different booth sizes and categories.\n- Custom booth prices.",
+  "budget": 1500.0,
+  "budget_min": 750.0,
+  "currency": "CAD",
+  "posted_at": "2026-12-03T01:39:54+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "booking",
+   "saas"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "booking",
+   "score": 3,
+   "summary_ru": "Канадская компания по организации выставок ищет готовое white-label мобильное приложение для Android и iOS: регистрация продавцов, интерактивная схема стендов с выбором и бронированием, оплата, документы и push-уведомления. Бюджет 1500 CAD заметно ниже объёма работ.",
+   "reply": "You want a white-label app where vendors register, pick booths on an interactive floor plan with live available, reserved and sold states, and manage bookings and documents. The booth selection is the core piece, so I would build that first: a booking backend with real-time status, the floor-plan view, and the vendor dashboard, then add notifications and the remaining features. With a modern stack and AI-assisted development, I can deliver a working booth booking MVP in about 2–3 weeks, with the full app to follow. Two questions: is there an existing app or codebase to start from, and do you need both iOS and Android from one codebase? Portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужно white-label приложение, где продавцы регистрируются, выбирают стенды на интерактивной схеме с отображением статусов «свободен», «забронирован» и «продан», а также управляют бронированиями и документами. Выбор стендов — ключевая часть, поэтому я бы начал с него: бэкенд бронирования с обновлением статусов в реальном времени, отображение схемы и личный кабинет продавца, а затем добавил бы уведомления и остальной функционал. Используя современный стек и разработку с ИИ-ассистентами, я могу за 2–3 недели сделать рабочий MVP бронирования стендов, а полное приложение — после него. Два вопроса: есть ли уже существующее приложение или кодовая база, с которой можно начать, и нужны ли вам iOS и Android из одной кодовой базы? Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Есть ли уже готовое приложение или кодовая база, с которой нужно стартовать, или всё создаётся с нуля?",
+    "Нужны ли обе платформы (iOS и Android) из одной кодовой базы?"
+   ]
+  },
+  "found_at": "2026-12-03T02:17:26+00:00"
+ },
+ {
+  "id": "freelancer:40847699",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/web-design/Google-Compliant-GLP-Landing-Page",
+  "title": "Google-Compliant GLP-1 Landing Page",
+  "description": "I’m launching paid traffic (Google Ads first, Taboola next) to promote the GLP-1 tele-health offer at https://galaglp1.com/ and I need a landing page—or a very lean microsite—that is built to convert while staying 100 % inside Google’s policies. The primary job of this page is simple: move qualified visitors to the affiliate offer through a clear, enticing call-to-action.\n\nHere’s the flow I have in mind. The page introduces the benefits of prescription GLP-1 treatments in a tone and visual style that speaks to a predominantly female audience. From there we either:\n• present a straightforward comparison that positions GLP-1 therapy as the standout choice, or \n• run a short quiz. If you choose the quiz path, it must ask about weight-loss goal, age, state, and health background, then route only the eligible users to the affiliate link.\n\nWhichever approach you recommend, the end result must load fast, work flawlessly on mobile, and satisfy Google’s medical and advertising guidelines (no sensational claims, proper disclaimers, transparent pricing language, etc.). I’ll also need basic conversion tracking hooks (Google Tag Manager / GA4; Taboola pixel later), plus room for future split-tests.\n\nDeliverables I’m expecting:\n• High-fidelity design files (Figma, XD, or similar) \n• Responsive, standards-compliant HTML/CSS/JS (or lightweight builder export) \n• Copy that meets Google Ads medical policy and passes a compliance check \n• Final page uploaded to my host and verified live under Google Ads review\n\nIf you have proven experience with direct-response health offers—especially ones that passed Google’s scrutiny—let’s talk.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-12-03T01:28:10+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "landing",
+   "calculator"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "landing",
+   "score": 5,
+   "summary_ru": "Лендинг или лёгкий микросайт для партнёрского оффера телемедицины по рецептурным GLP-1 препаратам с трафиком из Google Ads и Taboola. Нужны адаптивная страница, опциональный квиз с маршрутизацией по критериям, трекинг GTM/GA4 и соответствие медицинским правилам Google.",
+   "reply": "You want a fast, mobile-first page that speaks to a female audience and then either shows a clear comparison or runs a short eligibility quiz that sends qualified users to galaglp1.com. I'd build it as a lightweight static site with the quiz covering weight-loss goal, age, state, and health history, plus GTM/GA4 events for each step so you can see where people drop off. The Taboola pixel can be added later without rework. For compliance, I'd keep claims factual, add the required disclaimers and pricing language, and screen out ineligible users before they reach the affiliate link. Figma designs first, then the build, roughly 5–7 days. I can't guarantee Google's review result, but the page will be structured to match its policies. Two questions: which disclaimer and pricing text must appear word for word, and are there states the offer excludes? Portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужна быстрая страница, ориентированная на мобильные устройства и женскую аудиторию, которая либо показывает понятное сравнение, либо проводит короткий квиз на соответствие критериям и отправляет подходящих пользователей на galaglp1.com. Я бы сделал лёгкий статичный сайт с квизом по цели похудения, возрасту, штату и истории здоровья, плюс события GTM/GA4 на каждом шаге, чтобы было видно, где пользователи уходят. Пиксель Taboola можно добавить позже без переделки. По соответствию правилам: держал бы утверждения фактическими, добавил бы обязательные дисклеймеры и формулировки о ценах, а неподходящих пользователей отсеивал бы до перехода по партнёрской ссылке. Сначала макеты в Figma, затем сборка, примерно 5–7 дней. Не могу гарантировать результат проверки Google, но страница будет построена с учётом его правил. Два вопроса: какой дисклеймер и текст о ценах должны быть показаны дословно и есть ли штаты, в которых оффер не действует? Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какой дисклеймер и текст о ценах должны быть показаны дословно, согласно требованиям партнёрской программы?",
+    "Есть ли штаты или группы пользователей, которых оффер не обслуживает и которых квиз должен отсеивать?"
+   ]
+  },
+  "found_at": "2026-12-03T02:17:26+00:00"
+ },
+ {
+  "id": "flru:5531314",
+  "source": "flru",
+  "url": "https://www.fl.ru/projects/5531314/chut-popravit-verstku.html",
+  "title": "Чуть поправить верстку",
+  "description": "уметь разбираться в чужом коде",
+  "budget": 250.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "Thu, 03 Dec 2026 01:58:47 GMT",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "site_template",
+   "score": 3,
+   "summary_ru": "Нужно внести небольшие правки в вёрстку существующего сайта. От исполнителя требуется умение разбираться в чужом коде. Бюджет очень маленький (250 ₽), а задача описана расплывчато.",
+   "reply": "Нужно поправить вёрстку на уже существующем сайте: разобраться в чужом коде и исправить отдельные проблемы с отображением. Здесь важнее всего быстро понять структуру и ничего не сломать в остальных частях. Сначала проверю, какие блоки ломаются и на каких устройствах, затем внесу точечные правки и проверю адаптив в основных браузерах. По объёму это обычно занимает пару часов. Какие именно элементы нужно поправить и есть ли доступ к коду (репозиторий или архив)? Также интересно, на каком стеке сделан сайт.\n\nПримеры моих работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Нужно поправить вёрстку на уже существующем сайте: разобраться в чужом коде и исправить отдельные проблемы с отображением. Здесь важнее всего быстро понять структуру и ничего не сломать в остальных частях. Сначала проверю, какие блоки ломаются и на каких устройствах, затем внесу точечные правки и проверю адаптив в основных браузерах. По объёму это обычно занимает пару часов. Какие именно элементы нужно поправить и есть ли доступ к коду (репозиторий или архив)? Также интересно, на каком стеке сделан сайт.\n\nПримеры моих работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какие именно элементы или страницы нужно поправить и что там сейчас не так?",
+    "Есть ли доступ к коду (репозиторий, архив или хостинг) и на каком стеке сделан сайт?"
+   ]
+  },
+  "found_at": "2026-12-03T02:17:26+00:00"
+ },
+ {
+  "id": "kwork:3114750",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3114750",
+  "title": "Скрипт Генерация текста по скриншотам",
+  "description": "Нужен скрипт/приложение: загрузил скриншот → на выходе готовый текст Hand History (HH). Условия: один и тот же интерфейс/разрешение, только префлоп до действия Hero. Нужно точно распознавать числа (стеки, блайнды/анте, размеры ставок) и карты Hero. Ники/ID можно любые. Примеры и тестовый набор дам после согласования ТЗ.",
+  "budget": 100000.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-12-03 05:13:28",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "automation",
+   "score": 6,
+   "summary_ru": "Нужен скрипт, который по скриншоту покерного стола в одном интерфейсе формирует текст Hand History с префлопом до действия Hero. Важно точно распознавать стеки, блайнды, ставки и карты Hero.",
+   "reply": "Нужно собрать инструмент, который по скриншоту стола в фиксированном интерфейсе выдаёт текст Hand History: стеки, блайнды/анте, ставки и карты Hero до его действия на префлопе. Подход: предобработка изображения под фиксированное разрешение, разметка зон интерфейса по координатам, распознавание чисел через OCR и отдельная проверка карт по шаблонам, после чего сборка HH в нужном формате. Точность будем проверять на вашем тестовом наборе. Ориентировочно: первая рабочая версия на тестовых скринах за 5–7 дней, доработка по итогам проверки ещё 3–4 дня. Какой формат HH нужен (например, PokerStars или GGPoker) и сколько примерно скриншотов в тестовом наборе?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Нужно собрать инструмент, который по скриншоту стола в фиксированном интерфейсе выдаёт текст Hand History: стеки, блайнды/анте, ставки и карты Hero до его действия на префлопе. Подход: предобработка изображения под фиксированное разрешение, разметка зон интерфейса по координатам, распознавание чисел через OCR и отдельная проверка карт по шаблонам, после чего сборка HH в нужном формате. Точность будем проверять на вашем тестовом наборе. Ориентировочно: первая рабочая версия на тестовых скринах за 5–7 дней, доработка по итогам проверки ещё 3–4 дня. Какой формат HH нужен (например, PokerStars или GGPoker) и сколько примерно скриншотов в тестовом наборе?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какой формат Hand History нужен (PokerStars, GGPoker, другой рум)?",
+    "Сколько примерно скриншотов будет в тестовом наборе и есть ли среди них разные варианты столов?"
+   ]
+  },
+  "found_at": "2026-12-03T02:17:26+00:00"
+ },
+ {
   "id": "freelancer:40847677",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/electronics/Dual-Modem-RTU-with-MCU-40847677",
@@ -15022,185 +15206,5 @@
    ]
   },
   "found_at": "2026-12-01T05:01:17+00:00"
- },
- {
-  "id": "kwork:3276570",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3276570",
-  "title": "Нужно доукомплектовать исполнительную документацию",
-  "description": "Нужно доукомплектовать исполнительную документацию доработать акты, журналы, схемы, ведомости по разделу ЭОМ. По факту есть: Исполнительные схемы, неоформленный кабельный журнал в excel, документы о качестве.",
-  "budget": 8000.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-12-01 07:55:19",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "fixes"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "fixes",
-   "score": 1,
-   "summary_ru": "Заказчику нужно доработать исполнительную документацию по разделу ЭОМ: оформить акты, журналы, схемы и ведомости. Есть исполнительные схемы, неоформленный кабельный журнал в Excel и документы о качестве. Это строительно-документарная работа, а не разработка ПО.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли только оформительская работа с Excel-журналом, или требуется также сверка данных с фактическими монтажными работами?",
-    "Кто будет подписывать документы и по каким нормативам их нужно оформить?"
-   ]
-  },
-  "found_at": "2026-12-01T05:01:17+00:00"
- },
- {
-  "id": "kwork:3276560",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3276560",
-  "title": "Сайт-визитка",
-  "description": "Нужно сделать аккуратный сайт-визитку под ключ с адаптацией под телефон. \nЗадача: упаковать предложение так, чтобы клиент сразу понял, что за продукт/услуга, какие есть выгоды и как оставить заявку. \nЧто нужно сделать: \n1. Продумать понятную структуру блоков и логику подачи. \n2. Сверстать и настроить адаптив под ПК, планшеты и смартфоны. \n3. Подключить форму обратной связи (заявка/мессенджер/почта) и базовые мета-теги.",
-  "budget": 500.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-12-01 07:30:21",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "landing",
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "landing",
-   "score": 3,
-   "summary_ru": "Нужен адаптивный сайт-визитка под ключ с понятной структурой блоков, формой заявки и базовыми мета-тегами. Бюджет очень маленький (500 ₽), поэтому объём работ стоит уточнить.",
-   "reply": "Вам нужна визитка, которая за несколько секунд объясняет, что вы предлагаете, в чём выгода и как оставить заявку, и при этом аккуратно выглядит на телефоне. Я бы начал с короткой структуры: первый экран с оффером, блок с преимуществами, ответы на частые вопросы и форма, где клиент выбирает удобный канал связи. Верстка будет адаптивной под ПК, планшеты и смартфоны, форма подключена, мета-теги настроены. На сайт уходит 2–3 дня. Какую услугу или продукт нужно показать и есть ли готовые тексты и логотип? Куда приходить заявкам: на почту, в Telegram или в оба канала?\nПосмотреть похожие работы с живыми демо можно здесь: https://grachoffprod.github.io/portfolio/\nYakov",
-   "reply_ru": "Вам нужна визитка, которая за несколько секунд объясняет, что вы предлагаете, в чём выгода и как оставить заявку, и при этом аккуратно выглядит на телефоне. Я бы начал с короткой структуры: первый экран с оффером, блок с преимуществами, ответы на частые вопросы и форма, где клиент выбирает удобный канал связи. Верстка будет адаптивной под ПК, планшеты и смартфоны, форма подключена, мета-теги настроены. На сайт уходит 2–3 дня. Какую услугу или продукт нужно показать и есть ли готовые тексты и логотип? Куда приходить заявкам: на почту, в Telegram или в оба канала?\nПосмотреть похожие работы с живыми демо можно здесь: https://grachoffprod.github.io/portfolio/\nYakov",
-   "questions": [
-    "Какую услугу или продукт нужно показать на сайте и есть ли готовые тексты и логотип?",
-    "Куда должны приходить заявки: на почту, в Telegram или в оба канала?"
-   ]
-  },
-  "found_at": "2026-12-01T05:01:17+00:00"
- },
- {
-  "id": "kwork:3276551",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3276551",
-  "title": "Дизайн термоусадочной этикетки для детского товара",
-  "description": "Задача: Разработать дизайн термоусадочной этикетки (sleeve-этикетки) для детского товара. \nВажно сделать яркий, дружелюбный и безопасный на вид дизайн, который выделит продукт на полке или маркетплейсе и вызовет доверие у родителей. \nЧто нужно будет сделать: \nСоздать концепцию дизайна в детской стилистике (персонаж есть, потребуется доработка). \nСверстать макет с учетом усадки. \nМожно с ИИ.",
-  "budget": 5000.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-12-01 07:25:26",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "site_template",
-   "fixes"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "site_template",
-   "score": 1,
-   "summary_ru": "Заказчик ищет дизайнера для создания термоусадочной этикетки (sleeve) для детского товара: концепция в детской стилистике с доработкой существующего персонажа и макет с учётом усадки. Это дизайнерская работа, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужен ли только графический макет, или также подготовка файла к печати с учётом размеров и усадки?",
-    "Есть ли у вас готовый персонаж и брендбук, или их нужно разрабатывать с нуля?"
-   ]
-  },
-  "found_at": "2026-12-01T05:01:17+00:00"
- },
- {
-  "id": "freelancer:40844179",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/videography/Photographer-Videographer-for-Dance",
-  "title": "Photographer/Videographer for Dance Competition",
-  "description": "Capture the energy, movement, and big moments of live dance events as a freelance photographer and/or videographer. The priority is high-quality photos that showcase individual dancers and groups equally. Same Day Productions is a nationwide media production company with a network of contractors, just like you. We take care of the heavy lifting, connecting you with work via our clients, booking travel and accommodations, so you can just show up and shoot; no editing is required! \n\nThe venue lighting shifts between bright stage lighting at center stage, to dimly lit wing areas, so fast glass paired with a full-frame reliable low-light camera, and a keen eye are essential. \n\nResponsibilities\n• Photograph and/or record performance live events, from a static stationary position, selecting moments that convey the choreography of the routine.\n• Set up and operate cameras, distribution, as well as computers and light networking, used to upload media in real-time.\n• No editing is required. You will have time to dial in white balance, exposure, and check levels as applicable. Then just capture, ingest and upload.\n• Your impact: By capturing performances clearly and creatively, you help dancers and audiences revisit and share the work.\nRequirements\n• Demonstrated photography and videography skills, including filming in live or changing conditions. Experience with sports, gymnastics, and dance are a plus.\n• For photographers: Your own full-frame camera with a 70-200mm or equivalent low light lens. Continuous battery operation. Tethered shooting a plus but can be trained. You will need your camera's tethered cable, however.\n• For videographers: Technical proficiency with camera setup and distribution of camera signals (e.g. SDI distribution, monitoring, audio inputs). Familiarity with ENG style cameras a plus.\n• Able to work independently, adapt to event schedules, and manage equipment carefully.\n• You must have an EIN. Freelancers working under an LLC should be covered, but independent contractors working as a DBA must verify that they are not working under a SSN. [https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number]\n• You must be insured. Basic/general limits apply.\n\nOperation during the event involves operation from a stationary position, monitoring of audio, and recording of the routines via an announced number system on a laptop. As such, it is important to be present, clearly hear routine numbers, annotate them on the laptop, and always continue to listen in on the event for start and stop cues.\n\nWhile this position is mostly just capturing media, it does involve basic setup and breakdown of gear provided from us at the events including managing of media uploads throughout the event. No extra post processing work is required of either. Videographers can elect to use the cameras provided at the event by us, but photographers do require their own equipment.\n\nThese events are often all day, fast paced with long hours, but with appropriate breaks. You have the option to operate the camera as you wish, provided the equipment, or you may bring your own support system, provided they are allowed onto the premise. Food will be provided by the event.\nWeekend work only. Rate is on day-rate system, based on your shooting days plus any setup at half-day rate. Average weekends are 3/4 days, with 12 hour days on average.\n\nRoom is provided at all non-local events, provided so that you can get proper rest, with sufficient turnaround; otherwise, local event room is based on location and turn-around time. You will be expected to share room with a same sex partner.\n\nWages are to be submitted after the completion of the event, and are payable NET15, provided there are no delays due to mistakes in your invoicing.\n\nPlease Note: This job entails receiving several events, which you can accept or decline, that are geographically in the area as noted in this post. However, we do and fly people around the US. We will be prioritizing applicant's that are able and willing to travel, even if we assign you local events only.\n\nIf this sounds like your arena, I’d love to see your experience and discuss the scope of the job. Please share a concise summary of your experience covering live performances, sports, or dance events. Links to galleries or a reel of similar action-packed shoots will help me visualize your eye for the moments.",
-  "budget": 1500.0,
-  "budget_min": 750.0,
-  "currency": "USD",
-  "posted_at": "2026-12-01T03:55:49+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "booking"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "booking",
-   "score": 1,
-   "summary_ru": "Вакансия фотографа или видеооператора на танцевальные соревнования с оплатой за съёмочный день, без разработки ПО. Требуются собственная техника, страховка и EIN, поэтому это не проект для веб-разработки.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": []
-  },
-  "found_at": "2026-12-01T04:05:15+00:00"
- },
- {
-  "id": "freelancer:40844159",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/advertising/Vietnamese-Social-Media-Copy",
-  "title": "Vietnamese Social Media Ad Copy",
-  "description": "Tôi muốn bạn sáng tạo nội dung quảng cáo mạng xã hội bằng tiếng Việt để lôi kéo khách hàng vào nền tảng và đăng dự án của họ. Những ý chính phải xuất hiện rõ ràng: chúng tôi kết nối hơn 91 triệu chuyên gia toàn cầu, ngân sách linh hoạt từ $10 tới $10 triệu, tìm freelancer chỉ trong vài giây và chỉ thanh toán khi thật sự hài lòng về kết quả.\n\nBạn sẽ cung cấp ba concept hoàn chỉnh, mỗi concept gồm:\n• Tiêu đề 6–8 từ \n• Mô tả 1–2 câu súc tích \n• CTA rõ ràng \n• Gợi ý visual hoặc hashtag\n\nTất cả phải dưới 40 từ mỗi mẫu, giọng văn gần gũi nhưng chuyên nghiệp, sẵn sàng đăng ngay trên Facebook hoặc LinkedIn. Không lỗi chính tả, giữ thông điệp nhất quán, khuyến khích hành động đăng dự án.\n\nKhi gửi đề xuất, vui lòng tập trung vào kinh nghiệm bạn từng có trong việc viết quảng cáo social chuyển đổi cao cho marketplace hoặc SaaS. Nếu kèm được ví dụ ngắn gọn các chiến dịch thành công sẽ là lợi thế.",
-  "budget": 250.0,
-  "budget_min": 30.0,
-  "currency": "USD",
-  "posted_at": "2026-12-01T03:40:56+00:00",
-  "lang": "vi",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "saas"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "saas",
-   "score": 1,
-   "summary_ru": "Заказчик ищет копирайтера, который напишет три рекламных концепта на вьетнамском языке для Facebook или LinkedIn, чтобы привлечь пользователей на маркетплейс фриланса. Это маркетинговое копирайтинг-задание, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужны ли вам только тексты для публикации или также изображения и креативы для рекламы?",
-    "Планируете ли вы запускать рекламу платно, и есть ли целевая аудитория во Вьетнаме?"
-   ]
-  },
-  "found_at": "2026-12-01T04:05:15+00:00"
- },
- {
-  "id": "freelancer:40844163",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/tiktok/TikTok-Shop-Growth-Automation-Manager",
-  "title": "TikTok Shop Growth & Automation Manager",
-  "description": "TikTok Shop Manager – Marketing, Automation & Sales Growth\n\nWe are an established U.S. e-commerce business seeking an experienced TikTok Shop manager to manage and grow our existing store. Our goal is to generate $25,000 or more in monthly sales through shoppable content, affiliate marketing, organic traffic and product research while requiring minimal involvement from our team.\n\nResponsibilities:\n\n* Manage and optimize TikTok Shop.\n* Research trending and profitable products.\n* Create and optimize product listings.\n* Create and publish daily shoppable videos.\n* Develop AI-generated UGC content.\n* Recruit and manage affiliate creators.\n* Coordinate product samples and promotions.\n* Manage marketing and advertising campaigns.\n* Monitor sales, profitability and account compliance.\n* Automate daily operations wherever possible.\n\nWe will handle inventory and order fulfillment. We are looking for someone capable of independently managing everything else.\n\nPlease submit an authentic, genuine quote for initial setup and ongoing monthly management, along with examples of previous results and your proposed growth strategy.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-12-01T03:39:54+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop",
-   "automation"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 2,
-   "summary_ru": "Заказчик из США ищет менеджера для ведения TikTok Shop: исследование товаров, создание видео и UGC, работа с аффилиат-креаторами, рекламные кампании и мониторинг продаж с целью выйти на $25 000 в месяц. Это в основном маркетинг и ведение контента, а не разработка, хотя есть пункт про автоматизацию ежедневных операций.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли разработка, например скрипты автоматизации, интеграции с TikTok Shop API или инструменты для учёта продаж, или нужен только менеджер без технической части?",
-    "Какие именно операции вы хотите автоматизировать, и есть ли уже текущие системы, с которыми всё должно работать?"
-   ]
-  },
-  "found_at": "2026-12-01T04:05:15+00:00"
  }
 ]
