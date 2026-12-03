@@ -1,5 +1,279 @@
 [
  {
+  "id": "freelancer:40849125",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/saas-development/Powered-Social-Media-News-Information",
+  "title": "AI-Powered Social Media News & Information Aggregation SaaS Platform",
+  "description": "I am looking to build an AI-powered SaaS platform that collects, organizes, analyzes, and filters news, messages, and information from multiple social media platforms into one centralized application.\n\nThe main goal is to help users stay informed about topics, countries, industries, sports, and personal interests without manually checking multiple social media platforms.\n\nThe platform should use AI to understand each user's profile, location, interests, and preferences to automatically discover and deliver relevant information.\n\n1. Membership Plans & Features\n\nFree Membership – $0/month\n\nUser registration and personal dashboard.\n\nConnect supported social media accounts.\n\nView messages received through authorized connected accounts.\n\nBasic notification system.\n\nLimited information access.\n\nBasic Membership – $9.99/month\n\nEverything in the Free plan, plus:\n\nAI-powered news and information collection.\n\nAutomatic news filtering based on user location and interests.\n\nCountry-based news discovery.\n\nTopic-based information filtering.\n\nPersonalized news feed.\n\nKeyword and category filtering.\n\nAI-generated news summaries.\n\nReal-time or scheduled notifications.\n\nExample:\n\nIf a user lives in Ecuador and selects Football as an interest, the AI should automatically:\n\nCollect relevant public news about Ecuador.\n\nDiscover football-related news from supported social media sources.\n\nIdentify relevant local and international football updates.\n\nFilter irrelevant information.\n\nDisplay personalized news in the user's dashboard.\n\nUsers should also be able to select multiple countries, interests, and topics.\n\nPremium Membership – $19.99/month\n\nEverything in the Basic plan, plus:\n\nAdvanced AI-powered information aggregation.\n\nAccess to additional public information sources.\n\nIntegration with supported private social media inboxes.\n\nCollection of private messages and information only from accounts explicitly connected and authorized by the user.\n\nAdvanced AI analysis and categorization.\n\nSmart alerts for important messages and news.\n\nAdvanced search and information discovery.\n\nMore customization and filtering options.\n\n2. AI-Powered Personalization\n\nThe AI engine is one of the most important parts of this project.\n\nIt should understand user preferences, including:\n\nCountry and geographical location.\n\nSports and entertainment interests.\n\nBusiness and technology interests.\n\nFavorite topics and keywords.\n\nPreferred languages.\n\nSelected social media platforms.\n\nThe AI should automatically collect, classify, summarize, and prioritize relevant information.\n\n3. Social Media Integrations\n\nThe platform should support integrations with major platforms, where official APIs and permissions allow:\n\nFacebook\n\nInstagram\n\nX (Twitter)\n\nReddit\n\nYouTube\n\nTikTok\n\nLinkedIn\n\nTelegram\n\nOther news websites and RSS sources.\n\nThe system must respect each platform's API restrictions, privacy policies, and data access permissions.\n\n4. Main Application Features\n\nModern and responsive SaaS dashboard.\n\nUser registration and authentication.\n\nSubscription and payment management (Stripe).\n\nMembership-based feature restrictions.\n\nSocial media account integration.\n\nAI-powered news collection and filtering.\n\nPersonalized news feed.\n\nSearch and advanced filters.\n\nNotifications and alerts.\n\nUser profile and interest management.\n\nAdmin dashboard.\n\nUsage tracking and subscription management.\n\n5. Technical Requirements\n\nI am looking for an experienced developer or team with expertise in:\n\nReact.js / Next.js\n\nNode.js / Express.js\n\nMongoDB or PostgreSQL\n\nPython for AI and data processing\n\nOpenAI API or similar AI models\n\nSocial media APIs and integrations\n\nWeb scraping where legally and contractually permitted\n\nStripe subscription integration\n\nCloud infrastructure and scalable architecture\n\nThe architecture should support multiple users, large-scale data collection, background processing, and future expansion.\n\n6. Important Considerations\n\nPublic information must be collected through permitted APIs, RSS feeds, or other authorized sources.\n\nPrivate information must only be accessed through explicit user authorization and supported integrations.\n\nAI filtering should be accurate, customizable, and efficient.\n\nThe system should be scalable and secure.\n\nThe platform should be designed for future social media integrations.\n\n7. Expected Deliverables\n\nComplete SaaS architecture and database design.\n\nResponsive frontend application.\n\nBackend APIs and authentication.\n\nAI-powered information collection and filtering engine.\n\nSocial media API integrations.\n\nFree, Basic, and Premium membership systems.\n\nStripe payment integration.\n\nAdmin dashboard.\n\nTesting, deployment, and technical documentation.\n\n8. When Applying, Please Include\n\nYour experience developing SaaS platforms.\n\nExamples of AI-powered applications you have developed.\n\nExperience integrating social media APIs.\n\nYour recommended technology stack.\n\nEstimated development timeline.\n\nFixed-price or milestone-based quotation.\n\nI am looking for a developer who can help turn this concept into a reliable, scalable, and commercially successful SaaS product. Please provide a detailed technical approach and realistic project estimate.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-12-03T19:14:25+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "automation",
+   "api_integration",
+   "saas"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "saas",
+   "score": 4,
+   "summary_ru": "Заказчик хочет SaaS-платформу с ИИ, которая собирает новости и публикации из соцсетей, RSS и других источников, персонализирует ленту по стране, интересам и языку и работает по тарифам со Stripe. Объём проекта очень большой для бюджета в 750 USD, поэтому имеет смысл предложить MVP с поэтапным расширением.",
+   "reply": "You want one dashboard that pulls public news and posts from several networks, uses AI to match them to each user's country, interests and languages, and sends summaries on tiered Stripe plans. The full scope covers many platforms, each with its own API limits, so I'd suggest starting with an MVP: auth, Stripe subscriptions with plan-based feature gating, RSS and news sources plus Reddit and X where API access allows, an OpenAI pipeline for classification and summaries, and a personalized feed with keyword filters. I'd build it with Next.js, Node.js and PostgreSQL, with background jobs for collection. The MVP would take about 3–4 weeks, and the other platforms could follow in phases. Which sources must be in the first release, and do you already have API access to Reddit, X or Telegram?\n\nYou can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы хотите получить одну панель, которая собирает публичные новости и публикации из нескольких сетей, использует ИИ, чтобы подбирать их под страну, интересы и языки каждого пользователя, и отправляет саммари по тарифам Stripe. Полный объём охватывает множество платформ, у каждой из которых свои ограничения API, поэтому я бы предложил начать с MVP: авторизация, подписки Stripe с ограничением функций по тарифу, RSS и новостные источники, а также Reddit и X там, где API позволяет, пайплайн OpenAI для классификации и саммари, персонализированная лента с фильтрами по ключевым словам. Я бы собрал это на Next.js, Node.js и PostgreSQL, сбор данных вынес бы в фоновые задачи. MVP занял бы около 3–4 недель, остальные платформы можно добавить следующими этапами. Какие источники должны быть в первом релизе и есть ли у вас уже доступ к API Reddit, X или Telegram?\n\nЖивые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какие источники обязательны для первого релиза: новостные сайты и RSS, Reddit, X, Telegram или что-то ещё?",
+    "Есть ли у вас уже доступ к API соцсетей (Reddit, X, Telegram) или их нужно будет оформлять?"
+   ]
+  },
+  "found_at": "2026-12-03T19:17:01+00:00"
+ },
+ {
+  "id": "freelancer:40849122",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/php/WooCommerce-Store-Conversion-Audit-Fix",
+  "title": "WooCommerce Store Conversion Audit & Fix -- 2",
+  "description": "I need a seasoned WooCommerce specialist to step into my online printing store, dissect every step of the shopping journey, and turn that insight into higher sales. My biggest priority is boosting completed purchases; I’m not certain where shoppers abandon us—product pages, cart, or payment—so I want clear data-driven answers rather than guesses.\n\nIt's going to be very difficult for me to decide which freelancer to work with, without knowing what you are capable of. So please contact me for the website address and I hope you can give me an overview of what you would change and how that would increase conversions.\n\nYes, I do have Google Analytics and Meta Pixel set up, but as the site is not very old, I don't know how much data you will learn.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-12-03T19:13:23+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "shop",
+   "score": 6,
+   "summary_ru": "Клиент хочет проаудировать интернет-магазин печати на WooCommerce, найти, где покупатели уходят (карточка товара, корзина или оплата), и внедрить исправления для роста числа заказов. Сайт относительно новый, GA и Meta Pixel уже настроены.",
+   "reply": "You want to find where shoppers drop off in your printing store, whether on product pages, in the cart, or at checkout, and get fixes that actually lift completed orders rather than guesses. I'd start by reviewing your GA4 and Meta Pixel funnel alongside the live store on desktop and mobile: product page layout, add-to-cart flow, cart and checkout friction, page speed, and tracking accuracy. Since the site is new, I'd also check the data quality early so we know what the numbers can support. You'd get a prioritized list of changes with the expected impact of each. The audit would take about 2–3 days, and implementing the top fixes another 3–5 days, depending on what we find.\n\nCould you send the store URL? Roughly how many orders do you get per month, and which products bring in most of your sales?\n\nYou can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы хотите понять, на каком этапе покупатели уходят из вашего магазина печати: на карточке товара, в корзине или при оформлении, и получить исправления, которые реально увеличат число оплаченных заказов, а не догадки. Я бы начал с разбора воронки в GA4 и Meta Pixel вместе с живым сайтом на десктопе и мобильных устройствах: вёрстка карточки товара, путь добавления в корзину, трудности в корзине и при оформлении, скорость загрузки и точность трекинга. Так как сайт новый, я также заранее проверю качество данных, чтобы понимать, на что можно опираться в выводах. На выходе вы получите приоритизированный список изменений с ожидаемым эффектом от каждого. Аудит займёт около 2–3 дней, внедрение главных исправлений ещё 3–5 дней, в зависимости от того, что найдём.\n\nПришлите, пожалуйста, адрес сайта. Сколько заказов в месяц вы получаете сейчас и какие товары приносят больше всего продаж?\n\nЖивые демо-работы можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nЯков",
+   "questions": [
+    "Пришлите, пожалуйста, адрес сайта магазина.",
+    "Сколько заказов в месяц вы получаете сейчас?",
+    "Какие товары приносят основную часть продаж?"
+   ]
+  },
+  "found_at": "2026-12-03T19:17:01+00:00"
+ },
+ {
+  "id": "freelancer:40849118",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/construction-engineering/Load-Bearing-Wall-Design-Needed",
+  "title": "Load-Bearing Wall Design Needed",
+  "description": "I need a professional design for replacing a load-bearing wall with an engineered wood beam. \n\nRequirements:\n- Support one floor above when wall is removed\n- Use of engineered wood beam for new support\n- Ends of the beam to be supported by new support posts\n\nIdeal Skills and Experience:\n- Structural engineering expertise\n- Experience with load-bearing wall modifications\n- Proficiency in designing with engineered wood beams\n- Knowledge of support post integration",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-12-03T19:08:25+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "api_integration",
+   "score": 1,
+   "summary_ru": "Заказчик ищет структурного инженера для проектирования замены несущей стены на клееный деревянный балкой с опорами под перекрытие второго этажа. Это инженерная работа в строительстве, а не разработка ПО.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Есть ли у проекта чертежи или обмерный план здания?",
+    "Требуется ли сертифицированный инженерный расчёт для согласования с местными органами?"
+   ]
+  },
+  "found_at": "2026-12-03T19:17:01+00:00"
+ },
+ {
+  "id": "freelancer:40849104",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/product-photography/Commerce-Clothing-Photo-Shoot",
+  "title": "E-Commerce Clothing Photo Shoot",
+  "description": "I need a set of clean, high-resolution product images that will drop straight into the product pages of my online clothing and accessories store. Every shot must present the garments true-to-color against a consistent, distraction-free background so shoppers can zoom in and see fabric texture, stitching, and fit details without guessing.\n\nStudio or portable lighting, a calibrated DSLR (or mirrorless equivalent), and color-accurate post-production in Lightroom or Capture One are essential. Each item should be steamed or styled neatly on mannequin or flat lay, then captured from multiple angles—including at least one tight detail crop—so the final files look uniform across the catalog.\n\nDeliverables\n• Edited JPEGs and original RAW files for each item \n• Web-optimized versions (2000 px wide, sRGB, ≤500 KB) ready for upload \n• Simple filename structure that matches SKU codes I provide\n\nI’ll ship the garments to you (or drop them off locally) and can supply a reference guide for how I want them arranged. Turnaround within one week of receiving the items would be ideal. Let me know your shooting setup, sample shots, and any questions about styling or quantity, and we can lock in the schedule right away.",
+  "budget": 37500.0,
+  "budget_min": 12500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-03T18:58:07+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "shop",
+   "score": 1,
+   "summary_ru": "Заказчик ищет фотографа для предметной съёмки одежды и аксессуаров для интернет-магазина: студийные фото, постобработка в Lightroom или Capture One и веб-версии 2000 px. Это фотографическая работа, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли вам какая-либо разработка, например интеграция галереи с каталогом интернет-магазина?"
+   ]
+  },
+  "found_at": "2026-12-03T19:17:01+00:00"
+ },
+ {
+  "id": "freelancer:40849102",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/game-development/Horror-Escape-Prototype",
+  "title": "UE5 Horror Escape Prototype",
+  "description": "I want to release a short, tense horror-escape experience on Windows built with Unreal Engine 5. The setting is a multi-storey abandoned house explored in first-person with ZQSD movement, dark ambience, jumpscares and an original monster. \n\nThe most critical element for this first iteration is the monster: it must patrol the house and, the moment it sees the player, give chase until line-of-sight is broken or the player is caught. When the creature reaches the player, trigger a jumpscare and restart the run. \n\nAround that core loop I also need the basic environment in place: doors that can be locked, keys or simple puzzle items to open them, and at least one bed or wardrobe that can be used as a hiding spot. A five-day survival counter, full sound design (creaks, whispers, heartbeat, etc.), a main menu with graphic settings, and French keyboard mapping round out the minimum feature set. The end goal is for the player to find a way out of the house.\n\nDeliverables\n• A playable Windows build (.exe) demonstrating the above features \n• The complete Unreal Engine 5 project files (blueprints, assets, code) \n• Transfer of rights so I can publish the game on Steam \n\nGiven the tight constraints I’m open to a trimmed-down prototype, so please outline which of the listed features you can realistically include and how long you will need. Feel free to suggest smart shortcuts or asset packs that keep the scope manageable while still delivering the essential horror-chase experience.",
+  "budget": 30.0,
+  "budget_min": 8.0,
+  "currency": "EUR",
+  "posted_at": "2026-12-03T18:53:50+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "mvp"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "mvp",
+   "score": 1,
+   "summary_ru": "Заказчик хочет прототип хоррор-игры на Unreal Engine 5 для Windows с погоней монстра, запираемыми дверями, головоломками, системой выживания и полным звуковым дизайном, а также передачей прав на публикацию в Steam. Это игровая разработка на UE5, которая не входит в услуги, и бюджет 30 EUR не соответствует объёму работы.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Вы планируете использовать готовые ассеты и плагины Unreal Engine Marketplace, или весь контент должен быть создан с нуля?",
+    "Какой срок вы рассматриваете для прототипа и готовы ли вы расширить бюджет под объём работ?"
+   ]
+  },
+  "found_at": "2026-12-03T19:17:01+00:00"
+ },
+ {
+  "id": "freelancer:40849095",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/web-development/Build-Scalable-Multi-Vendor-Marketplace",
+  "title": "Build Scalable Multi-Vendor Marketplace",
+  "description": "I want to build a complete, modern, professional, and scalable multi-vendor e-commerce marketplace.\n\nThe platform should allow multiple sellers to register, create their own stores, upload and manage products, manage inventory, receive orders, and sell products to customers.\n\nI need a complete e-commerce ecosystem consisting of:\n\nCustomer Website: Modern homepage, product categories, advanced search, filters, product pages, shopping cart, wishlist, customer accounts, checkout, order tracking, product reviews, coupons, discounts, and offers.\nSeller Dashboard: Seller registration, store management, product uploads, inventory management, pricing, order management, sales analytics, commission tracking, earnings, and withdrawal management.\nAdmin Dashboard: Complete marketplace control, customer management, seller verification, product approvals, category management, order management, payment management, commissions, refunds, promotions, analytics, and reports.\nPayment Integration: UPI, credit/debit cards, net banking, Cash on Delivery, and reliable Indian payment gateway integration.\nShipping and Logistics: Shipping partner integration, automatic shipping calculations, order tracking, delivery management, returns, cancellations, and refunds.\nAdditional Features: SEO optimization, mobile-responsive design, email/SMS/WhatsApp notifications, customer support, strong security, fast performance, and scalable architecture.\n\nI want a professional, user-friendly interface and a powerful backend. The platform must be fully functional, secure, fast, and ready for real-world business operations.\n\nI am looking for an experienced developer or development team who can handle the complete project, including UI/UX design, frontend, backend, database, API development, integrations, testing, deployment, and documentation.\n\nPlease provide your previous e-commerce marketplace projects, recommended technology stack, estimated development cost, timeline, and development milestones.\n\nI require complete source code ownership and a production-ready platform, not just a demo or basic website. The architecture should also allow future expansion into Android and iOS applications.",
+  "budget": 37500.0,
+  "budget_min": 12500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-03T18:44:04+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "shop",
+   "score": 3,
+   "summary_ru": "Заказчик хочет полноценный мультивендорный маркетплейс с витриной для покупателей, кабинетами продавцов и админ-панелью, включая каталог, корзину, оформление заказов, аналитику и логистику, с возможностью последующего выпуска мобильных приложений. Бюджет (37 500 INR) сильно не соответствует объёму работ.",
+   "reply": "You're looking for a full multi-vendor marketplace: seller onboarding and stores, a customer storefront with search, cart and checkout, and seller and admin dashboards, with an API that can later serve mobile apps. Given the scope and budget, I'd suggest starting with a focused first phase: seller registration, product and inventory management, a catalog with search and filters, and the cart and order flow. Analytics, reviews, coupons, and the full admin toolset would follow in later milestones. I'd use a modern stack and AI-assisted development to deliver the first phase in about 3–4 weeks. Which features are must-haves for launch? And do you already have a preferred shipping partner?\n\nCheck out live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен полноценный мультивендорный маркетплейс: регистрация продавцов и их магазины, витрина для покупателей с поиском, корзиной и оформлением заказа, кабинеты продавца и администратора, а также API, который потом сможет обслуживать мобильные приложения. Учитывая объём работ и бюджет, я бы предложил начать с первого этапа: регистрация продавцов, управление товарами и остатками, каталог с поиском и фильтрами, корзина и процесс заказа. Аналитика, отзывы, купоны и полный набор инструментов администратора пойдут в следующих этапах. Для разработки я бы использовал современный стек и ИИ-ассистенты, чтобы сдать первый этап примерно за 3–4 недели. Какие функции обязательны к запуску? И есть ли у вас предпочтительная служба доставки?\n\nПосмотреть живые демо можно в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какие функции обязательны для первого запуска, а что можно отложить на потом?",
+    "Есть ли у вас предпочтительная служба доставки или логистический партнёр?",
+    "Планируете ли вы мобильные приложения сразу или позже?"
+   ]
+  },
+  "found_at": "2026-12-03T19:17:01+00:00"
+ },
+ {
+  "id": "freelancer:40849086",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/react-native/React-Java-Booking-App",
+  "title": "React & Java Booking App",
+  "description": "I’m building a customer-facing mobile application whose single focus is to let people book our services or appointments quickly and reliably. The front end will be written in React (React Native preferred for cross-platform reach) and the server side in Java. I’m looking for someone who has at least five years of solid, hands-on experience in both stacks and can take the lead from architecture through store submission.\n\nYou’ll be working on:\n\n• A clean React-based interface that guides users from service selection to confirmed booking \n• Robust Java back-end endpoints that handle user accounts, availability, and booking logic \n• Secure authentication, clear error handling, and full test coverage \n• Deployment to Google Play and the App Store, including build automation and basic analytics hooks\n\nPlease share links to at least two production apps you have shipped that involved both React (or React Native) and Java, describe your specific role on each, and outline your preferred workflow for version control, code reviews, and CI/CD. If you have suggestions on extra touches—such as in-app reminders or integrated payments—let me know how you would approach them and the additional effort required.\n\nMy goal is a polished, maintainable codebase that can scale as we add features, so clarity in your architecture choices and documentation will be key to moving forward together.",
+  "budget": 37500.0,
+  "budget_min": 12500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-03T18:37:58+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "booking",
+   "automation"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "booking",
+   "score": 4,
+   "summary_ru": "Нужно создать мобильное приложение для онлайн-записи клиентов на услуги: React/React Native для интерфейса и Java для бэкенда с учетными записями, расписанием и логикой бронирования, а также публикация в Google Play и App Store. Бюджет небольшой (37 500 INR), а требования к опыту работы с Java и мобильными сторами высокие.",
+   "reply": "You need a booking app where customers pick a service, choose a time slot, and get a confirmed booking, with a Java backend handling accounts, availability, and booking rules, plus release to both stores. My main work is React booking flows: service selection, calendar and slot picking, and confirmation screens, including Telegram Mini Apps, so the front-end part of your brief is a close match. I would start by agreeing on the API contract and availability rules, build the booking flow first, then add authentication and reminders. I have not shipped Java back-ends or store releases in my portfolio, so I would be upfront about that and only take the parts I can deliver well. Does a Java back-end already exist, or does it need to be written from scratch? Do you need native store apps, or would a web version or Mini App cover your audience? Live demos are in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужно приложение для записи, где клиент выбирает услугу, время и получает подтвержденную бронь, с Java-бэкендом для учетных записей, расписания и правил бронирования, а также публикацией в обоих сторах. Моя основная работа — React-сценарии записи: выбор услуги, календарь и слоты, экраны подтверждения, включая Telegram Mini Apps, поэтому фронтенд-часть вашего ТЗ мне близка. Я бы начал с согласования API-контракта и правил доступности, сделал бы сначала поток записи, а затем добавил аутентификацию и напоминания. В моем портфолио нет проектов с Java-бэкендом или публикацией в сторах, и я бы честно сказал об этом и взял бы только те части, которые могу выполнить хорошо. Уже есть Java-бэкенд или его нужно писать с нуля? Нужны именно нативные приложения в сторах или подойдет веб-версия/Mini App для вашей аудитории? Живые демо — в моем портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Java-бэкенд уже существует или его нужно писать с нуля?",
+    "Нужны именно нативные приложения в Google Play и App Store, или достаточно веб-версии/Telegram Mini App?"
+   ]
+  },
+  "found_at": "2026-12-03T19:17:01+00:00"
+ },
+ {
+  "id": "freelancer:40849079",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/legal-consultation/Georgia-Sovereignty-Legal-Feasibility",
+  "title": "Georgia Sovereignty Legal Feasibility Research",
+  "description": "Project Title\n\nInternational Sovereignty, Princely Recognition, Letters Patent & Establishment of a New Sovereign State — Georgia-Based Legal Strategy\n\nProject Description\n\nI am seeking an experienced international law researcher, constitutional lawyer, or specialist in royal and sovereign legal history to develop a comprehensive, evidence-based legal strategy for establishing a legitimate new sovereign state.\n\nThe project will begin with the State of Georgia, United States, and investigate possible lawful connections to royal heritage, princely recognition, sovereign titles, and Letters Patent.\n\nMy ultimate objective is to investigate whether it is legally possible to:\n\n1. Establish a legitimate princely title through a recognized sovereign authority or lawful process.\n2. Obtain authentic Letters Patent or an equivalent formal instrument of princely recognition.\n3. Establish a lawful territorial foundation for a new sovereign state.\n4. Develop a constitution, government, citizenship framework, and institutions.\n5. Establish international diplomatic relationships.\n6. Seek formal recognition of the new state from existing sovereign governments.\n7. Investigate potential honorary consular appointments and international diplomatic relationships.\n\nRequired Research\n\nThe successful freelancer must investigate:\n\n* Georgia state and federal constitutional law.\n* International public law and state sovereignty.\n* Royal houses, princely titles, and legitimate sources of Letters Patent.\n* Historical and contemporary recognition of sovereign princes.\n* Montevideo Convention statehood criteria.\n* International diplomatic recognition procedures.\n* Vienna Convention on Diplomatic Relations.\n* Lawful territorial acquisition and negotiated autonomy.\n* United Nations membership and recognition procedures.\n\nDeliverables\n\n1. Comprehensive legal feasibility report.\n2. Documented list of legitimate authorities capable of granting princely titles.\n3. Verified procedures for obtaining Letters Patent.\n4. Georgia-based legal pathway assessment.\n5. Sovereign state establishment roadmap.\n6. International recognition strategy.\n7. Estimated costs, timelines, and legal requirements.\n8. Relevant government offices, institutions, and qualified legal contacts.\n\nFreelancer Qualifications\n\nApplicants must demonstrate experience in at least one of these areas:\n\n* International law.\n* Constitutional law.\n* Public international relations.\n* Royal and dynastic legal history.\n* Sovereignty and state recognition.\n* Diplomatic and consular law.\n\nImportant Conditions\n\nThis is a legitimate legal research and feasibility project.\n\nNo fabricated royal titles, fraudulent diplomatic credentials, fictitious government recognition, or misleading claims of sovereignty will be accepted.\n\nAll legal conclusions must be supported by verifiable legislation, treaties, government publications, or recognized legal authorities.\n\nDesired outcome: A legally defensible, practical roadmap for investigating the establishment of a new sovereign state and the possibility of obtaining a legitimately recognized princely title.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-12-03T18:35:06+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "booking"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "booking",
+   "score": 1,
+   "summary_ru": "Заказчик ищет юриста-исследователя для юридической оценки возможности создания нового суверенного государства и получения княжеского титула в штате Джорджия. Это консультационная правовая работа, а не разработка ПО.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Есть ли в проекте задача по разработке ПО (например, сайт или база данных для сбора материалов), или нужна только юридическая экспертиза?"
+   ]
+  },
+  "found_at": "2026-12-03T19:17:01+00:00"
+ },
+ {
+  "id": "kwork:3277154",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3277154",
+  "title": "Обновление дизайна сайта",
+  "description": "Разработка дизайна сайта\nНовые страницы \nПриветствуется умелая работа ИИ (автоматизация процесса)\nНеприветствуется неумелая работа в ИИ (шаблонность, непонимание требований, нейрослопность)",
+  "budget": 1000.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-12-03 22:16:39",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "automation",
+   "score": 2,
+   "summary_ru": "Заказчику нужно обновить дизайн существующего сайта и добавить новые страницы. Он просит использовать ИИ-инструменты аккуратно, без шаблонных и «нейрослопных» решений. Задача в первую очередь дизайнерская, а не разработка или автоматизация.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли только визуальная часть (макеты), или также верстка и внедрение на сайт?",
+    "Какой сайт сейчас используется и на какой CMS или стеке он построен?"
+   ]
+  },
+  "found_at": "2026-12-03T19:17:01+00:00"
+ },
+ {
   "id": "freelancer:40848645",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/accounting/Assistance-administrative-classement-cis",
@@ -14900,279 +15174,5 @@
    ]
   },
   "found_at": "2026-12-01T23:52:59+00:00"
- },
- {
-  "id": "freelancer:40845692",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/keyword-research/Global-Website-Visibility-Campaign",
-  "title": "Global Website Visibility Campaign",
-  "description": "I have just launched a new website and need it to surface prominently in search results across the United States, Canada, the United Kingdom, and the rest of Europe. The single success metric is simple: visitors from those regions must feel compelled to reach out through our quote or booking form.\n\nWhat I’m looking for\n• Strategic keyword research tailored to each target country, including search-volume analysis and intent mapping. \n• On-page optimisation of core pages—titles, meta descriptions, headings, image alt text, internal linking, and site speed tweaks—so every element supports the contact-us goal. \n• Off-page authority building: quality backlinks, guest posts, and relevant directory or citation placements that make sense for US, Canadian, UK, and European audiences. \n• Clear analytics setup (Google Analytics 4, Search Console) plus monthly performance reports that track ranking gains, organic traffic, and completed contact/booking actions. \n• Practical recommendations on any quick-win technical fixes that could hinder visibility (e.g., mobile usability, Core Web Vitals).\n\nTarget audience\nThe site must resonate with individuals, SMEs, and large enterprises alike, so keyword sets and messaging should reflect both B2C and B2B intent without diluting focus.\n\nTimeline & collaboration\nI’m ready to start immediately and will be responsive with access to the CMS, existing content, and brand guidelines. Ideally, the initial optimisation phase is completed within four weeks, followed by ongoing refinement and link-building for the first quarter.\n\nDeliverables will be reviewed against agreed keyword benchmarks and conversion metrics. If you have a proven track record of elevating new domains in multiple Western markets, I’d like to hear how you’d tackle this campaign.",
-  "budget": 250.0,
-  "budget_min": 30.0,
-  "currency": "EUR",
-  "posted_at": "2026-12-01T23:02:04+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "booking"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "booking",
-   "score": 2,
-   "summary_ru": "Заказчик хочет вывести новый сайт в топ поисковой выдачи в США, Канаде, Великобритании и Европе: исследование ключевых слов, оптимизация страниц, линкбилдинг, настройка GA4 и Search Console и ежемесячные отчёты. Основная задача — маркетинговая SEO-кампания, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Есть ли у вас задачи по доработке самого сайта, например, создание формы заявки или интеграция с CRM, или нужна только SEO-кампания?",
-    "Какой CMS используется на сайте и есть ли к нему доступ для технических правок?"
-   ]
-  },
-  "found_at": "2026-12-01T23:52:59+00:00"
- },
- {
-  "id": "telegram:FreelancehuntProjects/911081",
-  "source": "telegram",
-  "url": "https://t.me/FreelancehuntProjects/911081",
-  "title": "Требуется специалист BAS для диагностики и доработки существующего скрипта",
-  "description": "Требуется специалист BAS для диагностики и доработки существующего скрипта\n🛠\n#python\nИщу опытного разработчика Browser Automation Studio (BAS).\nНа удалённом сервере уже установлен BAS и находится готовый рабочий проект автоматизации регистрации и работы с электронной почтой.\nСкрипт сталкивается с ошибками при регистрации.\nНеобходимо разобраться в причинах нестабильной работы и…",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "2026-12-01T23:25:53+00:00",
-  "lang": "ru",
-  "project_type": null,
-  "direct": true,
-  "topics": [
-   "automation",
-   "fixes"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "fixes",
-   "score": 5,
-   "summary_ru": "Нужно диагностировать и доработать готовый проект автоматизации регистрации и работы с почтой в Browser Automation Studio на удалённом сервере, так как регистрация работает нестабильно и выдаёт ошибки. Бюджет не указан, описание обрезано.",
-   "reply": "Здравствуйте! Нужно найти причины нестабильной регистрации в готовом проекте BAS на удалённом сервере и довести его до рабочего состояния. Обычно начинаю с логов и сценария: смотрю, на каком шаге падает регистрация (поля формы, капча, таймауты, блокировки по IP или почте), затем исправляю проблемные блоки и проверяю проект на нескольких прогонах. Ориентировочно диагностика займёт 1–2 дня, доработка и проверка ещё 2–4 дня, точнее скажу после просмотра проекта. Оплату можно через USDT (TRC20 / TON) или другой удобный способ.\n\nКакие именно ошибки выдаёт скрипт и есть ли доступ к логам и самому проекту? Какие сервисы регистрации задействованы?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Здравствуйте! Нужно найти причины нестабильной регистрации в готовом проекте BAS на удалённом сервере и довести его до рабочего состояния. Обычно начинаю с логов и сценария: смотрю, на каком шаге падает регистрация (поля формы, капча, таймауты, блокировки по IP или почте), затем исправляю проблемные блоки и проверяю проект на нескольких прогонах. Ориентировочно диагностика займёт 1–2 дня, доработка и проверка ещё 2–4 дня, точнее скажу после просмотра проекта. Оплату можно через USDT (TRC20 / TON) или другой удобный способ.\n\nКакие именно ошибки выдаёт скрипт и есть ли доступ к логам и самому проекту? Какие сервисы регистрации задействованы?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какие именно ошибки выдаёт скрипт на этапе регистрации и есть ли логи?",
-    "Есть ли доступ к проекту и серверу с BAS, и какие сервисы регистрации и почты используются?",
-    "Что входит в «работу с электронной почтой» и какой бюджет и сроки вы рассматриваете?"
-   ]
-  },
-  "found_at": "2026-12-01T23:52:59+00:00"
- },
- {
-  "id": "freelancer:40845683",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/cold-calling/Cold-Caller-Appointment-Setter-40845683",
-  "title": "B2B Cold Caller / Appointment Setter (US Healthcare Niche – High Commission)",
-  "description": "READ THE ENTIRE DESCRIPTION BEFORE BIDDING. GENERIC PROPOSALS WILL BE IGNORED AND REJECTED IMMEDIATELY.\n\nWe are looking for 1 to 2 experienced B2B Cold Callers / Appointment Setters (or Full-Cycle Closers) to call newly registered US healthcare providers (therapists, chiropractors, dentists) and book/close deals for our $800–$1,000 insurance credentialing & enrollment package.\n\nWhat We Provide:\n\nActive US Zoom Phone dialer (ready to call immediately)\n\nClean, targeted NPPES healthcare provider lead list\n\nProven script & offer details\n\nCompensation & Structure:\n\n100% Commission-Only during the initial 30-lead trial phase ($200 to $250 per closed deal).\n\nTop performers who hit conversion targets unlock a monthly base salary + commission after the trial.\n\nSTRICT REQUIREMENTS (Do NOT apply if you do not meet ALL of these):\n\nFull-Time Sales Professionals ONLY: Your Freelancer profile and past work MUST be in Cold Calling, B2B Sales, Appointment Setting, or Telemarketing. If you are a developer, cybersecurity specialist, virtual assistant, or generalist bidding on random jobs, do not apply.\n\nFluent / Native-Level English: You must speak clear, confident, natural English with zero heavy background noise.\n\nUS Business Hours Availability: You must be available to dial between 9:00 AM and 5:00 PM EST (Monday to Friday).\n\nHOW TO APPLY (Mandatory Format):\nDo NOT send me \"Hello, I am interested, I can do this job.\" Instead, answer these 4 points directly in your proposal:\n\nYour exact experience in B2B cold calling, appointment setting, or closing (years + niches).\n\nYour past campaigns & numbers (average dials per day, show-up rate, or closing rate).\n\nA mandatory voice/call recording link (Vocaroo, Google Drive, Loom, etc.) showing how you sound on a real cold call or pitch. No voice sample = automatic rejection.\n\nYour availability during US Eastern Time (EST) hours.\n\nTo prove you actually read this post and aren't a bot, start the very first line of your proposal with the word: MEDCARE",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "EUR",
-  "posted_at": "2026-12-01T22:52:37+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "booking"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "booking",
-   "score": 1,
-   "summary_ru": "Вакансия на B2B-холодные звонки и назначение встреч для продажи пакета страховой аккредитации медицинским специалистам в США на комиссионной основе. Требуются полный рабочий день, носитель английского, запись голоса и работа по времени EST. Это не проект разработки.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Есть ли в этой вакансии задача по разработке, например CRM или скрипт для дозвонов, или нужен только продажник?",
-    "Готовы ли заказчики рассматривать разработчика, который будет настраивать инструменты для отдела продаж, без личных звонков?"
-   ]
-  },
-  "found_at": "2026-12-01T22:56:29+00:00"
- },
- {
-  "id": "freelancer:40845668",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/content-marketing/Drive-Store-Traffic-via-Reddit",
-  "title": "Drive Store Traffic via Reddit",
-  "description": "I need a Reddit-savvy marketer to drop thoughtful, natural-sounding comments that nudge readers toward my online store’s product pages. The objective is simple: spark curiosity about our physical products and generate measurable click-through traffic without looking promotional or spammy.\n\nYou’ll scout subreddits where the audience is already discussing problems our items solve, join the conversation with genuine value, and weave in the product link only when it truly fits. Each comment should feel organic to the thread, match the subreddit’s tone, and comply with Reddit’s rules so it stays up.\n\nDeliverables\n• 25 live Reddit comments (minimum) that include a working store link \n• A spreadsheet with subreddit names, direct URLs to each comment, timestamps, and the anchor text used \n\nAcceptance criteria\n• Comments remain visible and unflagged for at least seven days \n• Click-throughs are trackable via our UTM code so I can see performance in Google Analytics \n\nIf you’re experienced at blending marketing with real conversation on Reddit, let’s talk and get traffic flowing.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "AUD",
-  "posted_at": "2026-12-01T22:46:07+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 1,
-   "summary_ru": "Заказчик ищет маркетолога, который будет оставлять естественные комментарии на Reddit со ссылками на страницы товаров интернет-магазина и отслеживать переходы через UTM. Это маркетинговая работа, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли разработка или доработка самого магазина, например настройка UTM-меток и аналитики?"
-   ]
-  },
-  "found_at": "2026-12-01T22:56:29+00:00"
- },
- {
-  "id": "freelancer:40845675",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/ab-testing/Beginner-Advertisement-Content-Writer",
-  "title": "Beginner Advertisement Content Writer Needed",
-  "description": "I’m launching a new landing page for my professional business services and I need short, punchy copy that moves visitors to hit the “Request a Quote” button. You’ll get my current service outline, brand tone guide, and a few competitor examples; your task is to turn that raw material into clear, benefit-driven messaging that feels authoritative yet approachable.\n\nHere’s what I’m expecting:\n\n• A complete landing page draft (roughly 300–500 words) laid out by section—headline, sub-heads, benefit bullets, credibility boosters, and a strong call-to-action \n• Two extra headline and CTA variants so we can A/B test \n• One revision round after feedback\n\nAcceptance criteria: the copy must follow the provided voice guide, keep the focus on getting prospects to contact me, and position the CTA prominently in at least two spots.\n\nPlease deliver the work in Google Docs (or Word) within three days so I can comment directly. If we click, there’s more social and email ad work waiting.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-12-01T22:45:42+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "landing"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "landing",
-   "score": 2,
-   "summary_ru": "Заказчик ищет копирайтера для лендинга профессиональных бизнес-услуг: нужен готовый текст на 300–500 слов с A/B-вариантами заголовков и CTA, одной правкой и сдачей в Google Docs за три дня. Это работа с текстом, а не разработка, поэтому проект не подходит.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли верстка или реализация страницы на сайте, или только текст для дальнейшей передачи?",
-    "Есть ли у проекта техническая часть, например интеграция формы заявки с CRM или мессенджером?"
-   ]
-  },
-  "found_at": "2026-12-01T22:56:29+00:00"
- },
- {
-  "id": "freelancer:40845677",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/ai-app-development/Erstelle-ein-Spiel-oder-Tool",
-  "title": "Erstelle ein Spiel oder Tool für unsere Web-Platform",
-  "description": "Ich habe eine webbasierte Platform, in der Spiele und Tools eingebunden werden dürfen. Du kannst alles mit KI entwickeln. Design, Spiele-Idee, Aufgaben und Style sind Dir überlassen. Und Du darfst auch für Dich werben (About-Info). Dein Tool kommt dann in den PlayStore artigen Shop. Für Apps die eine KI-Fähigkeit benötigen, bitte ich eine Demo zu machen, wir setzen dann später unseren API-Key ein (OpenAi-Compatible API). \n\nSprache des Frontend: Jede Sprache erlaubt, wird dann in die Zielsprache, automatisiert übersetzt.",
-  "budget": 30.0,
-  "budget_min": 10.0,
-  "currency": "USD",
-  "posted_at": "2026-12-01T22:45:33+00:00",
-  "lang": "de",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 4,
-   "summary_ru": "Клиент ищет разработку веб-игры или инструмента для своей веб-платформы с полной творческой свободой. Для приложений с ИИ нужна демо-версия, которую позже подключат к их OpenAI-совместимому API-ключу. Бюджет низкий (30 USD), а объём работ не определён.",
-   "reply": "Sie suchen ein webbasiertes Spiel oder Tool für Ihre Plattform, bei dem Idee, Design und Umsetzung frei gestaltet werden können, und für KI-Funktionen eine Demo, die später mit Ihrem OpenAI-kompatiblen API-Key läuft. Ich würde zuerst eine kurze Konzeptskizze mit Spielidee und Ablauf erstellen und danach eine lauffähige Web-Version bauen, die sich leicht in Ihre Plattform einbinden lässt. Die KI-Anbindung plane ich so, dass nur der API-Key und die Endpoint-URL in einer Konfigurationsdatei ausgetauscht werden müssen. Für eine erste spielbare Version mit Demo rechne ich mit etwa 1–2 Wochen. Welche Anforderungen hat Ihre Plattform an die Einbindung, und soll ich eine Spielidee vorschlagen oder haben Sie schon eine Vorstellung?\n\nLive-Demos und weitere Beispiele finden Sie im Portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен веб-игра или инструмент для вашей платформы, где идея, дизайн и реализация полностью на усмотрение исполнителя, а для функций с ИИ — демо, которое позже будет работать с вашим OpenAI-совместимым API-ключом. Сначала я бы подготовил короткий концепт с идеей игры и механикой, а затем сделал рабочую веб-версию, которую легко встроить в вашу платформу. Подключение ИИ я спроектирую так, чтобы для смены ключа и адреса эндпоинта нужно было поменять только значения в конфигурационном файле. Для первой играбельной версии с демо я ориентировочно закладываю 1–2 недели. Какие требования к интеграции есть у вашей платформы и предлагать ли мне идею игры, или у вас уже есть представление?\n\nЖивые демо и другие примеры смотрите в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какие технические требования к интеграции у вашей платформы (iframe, сборка, отдельный хостинг)?",
-    "Вы хотите, чтобы я предложил идею игры или у вас уже есть концепция?",
-    "Что именно подразумевается под «PlayStore-подобным магазином»: публикация в вашем каталоге или отдельная витрина?"
-   ]
-  },
-  "found_at": "2026-12-01T22:56:29+00:00"
- },
- {
-  "id": "freelancer:40845672",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/ai-chatbot/WhatsApp-Business-ChatGPT-Reply",
-  "title": "WhatsApp Business ChatGPT Reply Automation",
-  "description": "DO NOT MESSAGE OUTSIDE OF FREELANCER YOU WILL BE BLOCKED AND REMOVED FROM THE LIST!\n\nConnect WhatsApp Business to ChatGPT on iPhone — fixed-price project\n\nI run WDI Group in the UK and already have WhatsApp Business and a Zapier account. I want to open ChatGPT on my iPhone at any time, ask which WhatsApp messages need a reply, read those messages and reply directly from ChatGPT using my existing business number.\n\nWhat I need\n\n* Ask ChatGPT on demand to show messages that need a reply and flag anything urgent. No scheduled emails or reports.\n* Draft a reply in ChatGPT, show me the recipient and exact wording, and send it from my WDI WhatsApp number once I approve it.\n* Update the list when I reply from either ChatGPT or the WhatsApp Business app.\n* Keep my existing number, chat history and access to the WhatsApp Business app on my iPhone.\n\nPrice and handover\n\nPlease bid one fully inclusive fixed price for setup, testing and handover. I’m inviting you to quote your price. Your bid must cover everything needed for the agreed scope, with no extra charges, new subscriptions or paid plan upgrades later. Please confirm your solution works with my current ChatGPT Plus account and state what Zapier plan it requires before I accept your bid.\n\nPayment will be released once you demonstrate the full workflow on my iPhone. A test enquiry comes into my WDI WhatsApp, ChatGPT identifies it as needing a reply, I approve and send the reply in ChatGPT, the recipient receives it from my WDI number, and the enquiry clears from the list. Please also show that replying from the WhatsApp app clears a conversation.\n\nIn your bid, briefly explain how you’d build it, give your fixed price and estimated turnaround, and confirm all communication will stay on Freelancer.",
-  "budget": 250.0,
-  "budget_min": 20.0,
-  "currency": "GBP",
-  "posted_at": "2026-12-01T22:42:04+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "automation",
-   "score": 5,
-   "summary_ru": "Клиент из Великобритании хочет подключить WhatsApp Business к ChatGPT на iPhone через Zapier: по запросу получать список сообщений, требующих ответа, и отправлять согласованные ответы со своего номера. Фиксированный бюджет 250 GBP, но интеграция требует уточнения технических ограничений WhatsApp.",
-   "reply": "You want to ask ChatGPT on your iPhone which WhatsApp enquiries need a reply, then approve and send drafted answers from your existing WDI number, with the list updating when you reply from either ChatGPT or the WhatsApp Business app. I'd build this as a small service that reads incoming messages through the WhatsApp Cloud API, using Meta's coexistence setup so your number, chat history and Business app stay in place. ChatGPT Plus would call the service as a custom GPT action, so you get on-demand urgency flags and an approval step without scheduled reports. Zapier can handle some of the glue, but I need to check whether its built-in WhatsApp actions cover the read, reply and status-sync requirements. Estimated turnaround is 5–7 working days, including the iPhone demo. Two questions: do you already have a verified Meta Business Manager account for WDI Group, and which Zapier plan are you on now? You can see live demos of my work at https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вы хотите спрашивать у ChatGPT на iPhone, какие обращения в WhatsApp требуют ответа, а затем подтверждать и отправлять подготовленные ответы со своего номера WDI, при этом список будет обновляться, когда вы ответите из ChatGPT или из приложения WhatsApp Business. Я бы сделал это как небольшой сервис, который читает входящие сообщения через WhatsApp Cloud API с использованием режима coexistence от Meta, чтобы ваш номер, история чатов и приложение Business остались на месте. ChatGPT Plus будет обращаться к сервису как к пользовательскому действию custom GPT, поэтому вы получите проверку срочности по запросу и шаг подтверждения без регулярных отчетов. Zapier может взять на себя часть связующей логики, но мне нужно проверить, покрывают ли его встроенные действия WhatsApp требования по чтению, отправке и синхронизации статусов. Ориентировочный срок — 5–7 рабочих дней, включая демонстрацию на iPhone. Два вопроса: есть ли у WDI Group уже подтвержденный аккаунт Meta Business Manager и на каком тарифе Zapier вы сейчас работаете? Живые демо моих работ: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Есть ли у WDI Group уже подтвержденный аккаунт Meta Business Manager?",
-    "На каком тарифе Zapier вы сейчас работаете?"
-   ]
-  },
-  "found_at": "2026-12-01T22:56:29+00:00"
- },
- {
-  "id": "freelancer:40845638",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/web-development/Build-Online-Store-40845638",
-  "title": "Build My Online Store",
-  "description": "I’m ready to take my range of physical products online and need a complete e-commerce website built from scratch. The store must feel clean and intuitive, making it easy for visitors to browse, search, and filter items, then create an account so they can track their orders after checkout and shipment.\n\nTo keep us both clear on what success looks like, here’s what I expect to receive:\n\n• Fully designed, mobile-responsive storefront with product search and category filters in place \n• Secure customer account area that shows order history and real-time order tracking updates \n• Simple admin dashboard where I can add or edit products, manage inventory, and fulfil shipments \n• Basic on-page SEO setup so new pages are index-ready \n\nYou’re free to suggest the platform or tech stack you feel is best—Shopify, WooCommerce, custom Laravel builds, or another solution—so long as it delivers the features above and can scale as my catalogue grows.\n\nOnce the build is complete, I’ll need a quick walkthrough (video call or recorded screen share) so I know where to update products and view orders.\n\nIf this sounds like a project you can deliver smoothly, please share relevant live store examples and let’s get started.",
-  "budget": 37500.0,
-  "budget_min": 12500.0,
-  "currency": "INR",
-  "posted_at": "2026-12-01T22:08:57+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "shop",
-   "score": 6,
-   "summary_ru": "Клиент хочет запустить интернет-магазин с нуля для физических товаров: удобный каталог с поиском и фильтрами, личный кабинет с историей заказов и отслеживанием доставки, простая админка для товаров, остатков и отправок, а также базовое SEO. Бюджет умеренный для такого объёма.",
-   "reply": "You want a clean storefront where customers can search and filter products, then log in to see their orders and shipment updates, plus an admin panel to manage products, stock and fulfilment. I'd build it as a custom app on a modern stack rather than a heavy theme, so the catalogue can grow without slowing down. Shopify would also work if you'd rather avoid hosting work. My plan: first agree on the product data structure and order statuses, then build the storefront and account area, then the admin dashboard, with SEO basics (meta tags, sitemap, clean URLs) included from the start. With AI-assisted development I can deliver a working version in about 2–3 weeks, including the walkthrough at the end. Do you already have a product list and categories I can start from? And how do you currently update shipment status: manually, or through a courier integration?\n\nCheck our portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен аккуратный витринный сайт, где покупатели могут искать и фильтровать товары, затем входить в личный кабинет и видеть свои заказы и статусы доставки, а также админка для управления товарами, остатками и отправками. Я бы делал это как собственное приложение на современном стеке, а не на тяжёлой готовой теме, чтобы каталог мог расти без потери скорости. Shopify тоже подойдёт, если хотите избежать работы с хостингом. План такой: сначала согласуем структуру данных о товарах и статусы заказов, затем делаем витрину и личный кабинет, после этого админку, а базовое SEO (мета-теги, sitemap, понятные URL) закладываем с самого начала. С помощью ИИ-ассистентов в разработке я могу выдать рабочую версию примерно за 2–3 недели, включая разбор системы в конце. Есть ли у вас уже список товаров и категории, с которых можно начать? И как сейчас обновляется статус отправки: вручную или через интеграцию с курьерской службой?\n\nПосмотрите наше портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Есть ли у вас уже список товаров и категории, с которых можно начать?",
-    "Как сейчас обновляется статус отправки: вручную или через интеграцию с курьерской службой?"
-   ]
-  },
-  "found_at": "2026-12-01T22:56:29+00:00"
- },
- {
-  "id": "freelancer:40845633",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/chatbot/Chatbot-WhatsApp-para-Atenci-Autom",
-  "title": "Chatbot WhatsApp para Atención Automática",
-  "description": "Necesito poner en marcha un asistente virtual en WhatsApp que responda de forma automática las preguntas frecuentes de mis clientes. \n\nAlcance esencial \n• Configurar y desplegar el chatbot con la API oficial de WhatsApp (o una solución compatible). \n• Entrenarlo usando tres fuentes que ya tengo: \n – un documento con preguntas y respuestas ya preparado; \n – la información pública de mi página web y redes sociales; \n – historiales de conversaciones anteriores con clientes. \n\n• Diseñar la lógica de escalado para que: \n – detenga la respuesta automática cuando no encuentre una respuesta clara; \n – avise inmediatamente a un humano frente a quejas, problemas o solicitudes especiales. \n\nEntregables esperados \n1. Chatbot operativo en mi número de WhatsApp Business. \n2. Panel o método sencillo para actualizar el set de preguntas y respuestas. \n3. Guía breve donde me indiques cómo pausar, reiniciar o revisar conversaciones. \n4. Breve sesión de traspaso para probar juntos casos típicos y los escenarios de escalado. \n\nA futuro me interesa que el sistema pueda evolucionar (ej. tomar pedidos o reservas), así que valoro una implementación que admita mejoras sin rehacer todo. Si ya has trabajado con Dialogflow, ManyChat, Twilio o herramientas similares, mencionalo en tu propuesta.",
-  "budget": 100000.0,
-  "budget_min": 100000.0,
-  "currency": "USD",
-  "posted_at": "2026-12-01T22:03:27+00:00",
-  "lang": "es",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "tg_bot",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 7,
-   "summary_ru": "Нужен чат-бот в WhatsApp Business на официальном API, который автоматически отвечает на частые вопросы клиентов, обучен на готовом документе Q&A, сайте, соцсетях и истории переписок. Бот должен останавливаться при неясных вопросах и сразу передавать жалобы и особые запросы человеку, а также допускать будущее расширение (заказы, брони).",
-   "reply": "Entiendo que necesita un asistente en su WhatsApp Business que responda las preguntas frecuentes a partir de su documento de Q&A, su web, sus redes y el historial de chats, y que pase la conversación a una persona cuando haya quejas o casos especiales. Lo haría con la API oficial de WhatsApp a través de un proveedor compatible, con una base de conocimiento editable para actualizar preguntas y respuestas sin tocar código, un umbral de confianza que detenga la respuesta automática y reglas de escalado con aviso inmediato al equipo. La arquitectura quedaría modular para añadir pedidos o reservas después. Calculo unas 2–3 semanas para una primera versión operativa, incluyendo la guía de uso y la sesión de pruebas. ¿Ya tiene verificada la cuenta de WhatsApp Business y el número listo? ¿Cuántas consultas diarias espera manejar? Puede ver ejemplos de mis proyectos con demos en vivo: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Понимаю, что вам нужен ассистент в вашем WhatsApp Business, который отвечает на частые вопросы на основе вашего документа Q&A, сайта, соцсетей и истории переписок, а при жалобах или особых случаях передаёт диалог человеку. Я бы сделал это через официальное API WhatsApp с помощью совместимого провайдера: редактируемая база знаний для обновления вопросов и ответов без правки кода, порог уверенности, при котором автоответ останавливается, и правила эскалации с немедленным уведомлением команды. Архитектура будет модульной, чтобы позже добавить заказы или брони. Оцениваю около 2–3 недель до первой рабочей версии, включая инструкцию и сессию тестирования. Аккаунт WhatsApp Business и номер уже подтверждены? Сколько обращений в день вы ожидаете?  Примеры моих проектов с живыми демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Аккаунт WhatsApp Business и номер уже подтверждены, или их нужно настроить с нуля?",
-    "Сколько обращений в день ожидается и на каких языках будут общаться клиенты?",
-    "Нужна ли интеграция с вашей CRM или таблицами для передачи заявок человеку?"
-   ]
-  },
-  "found_at": "2026-12-01T22:56:29+00:00"
  }
 ]
