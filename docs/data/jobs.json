@@ -1,5 +1,304 @@
 [
  {
+  "id": "freelancer:40847932",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/java/ShopEase-Full-Stack-Commerce-Platform",
+  "title": "ShopEase: Full-Stack E-Commerce Platform",
+  "description": "ShopEase: Full-Stack E-Commerce Platform\nJava 17, Spring Boot 3, Spring Security (JWT), MySQL 8, Flyway, React 18, Vite, Docker, Nginx, Playwright\n\nBuilt a full-stack e-commerce platform with a Spring Boot REST API (layered controller, service and repository design, Spring Data JPA, Flyway-managed MySQL schema) and a React SPA covering the catalog, cart, wishlist, address book, coupons, checkout and order tracking.\nImplemented stateless JWT authentication with role-based access (Customer, Admin, Super Admin). It includes email verification, password reset with hashed single-use tokens, per-user token versioning to invalidate sessions instantly, and IP-based rate limiting on auth endpoints.\nDesigned transaction-safe order and payment flows: row-level inventory locking to prevent overselling, stock reservation and release on cancel, and Razorpay integration with signature verification, webhooks, automatic refunds and expiry of unpaid orders. It also generates PDF invoices.\nBuilt an admin dashboard with sales analytics, order workflow management, and product, coupon and review moderation. Containerized the app with Docker Compose and Nginx (HTTPS via Let's Encrypt, automated database and upload backups), and tested it with JUnit unit tests, Vitest component tests and Playwright end-to-end tests.",
+  "budget": 1250.0,
+  "budget_min": 750.0,
+  "currency": "INR",
+  "posted_at": "2026-12-03T04:55:19+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "shop",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "shop",
+   "score": 3,
+   "summary_ru": "Заказчик описывает полноценную платформу интернет-магазина: REST API на Spring Boot с JWT-авторизацией, MySQL, React SPA с каталогом, корзиной и заказами, админ-панель и деплой через Docker и Nginx. Бюджет очень низкий (1250 INR), а конкретный объём работ не сформулирован.",
+   "reply": "From the brief, you need a full-stack online shop: a Spring Boot 3 REST API with JWT auth and roles, a MySQL schema managed with Flyway, a React 18 SPA covering catalog, cart, checkout and order tracking, an admin panel, and Docker/Nginx deployment. I build with a modern stack and AI-assisted tooling, so the timeline is shorter than usual. With a budget of 1250 INR, the whole platform won't fit, so I'd suggest a first milestone: product catalog, cart, checkout and basic order management in the admin panel. I estimate about 1–2 weeks for that, with the rest added in stages. Are you starting from scratch or extending an existing codebase? Which features are must-haves for the first release?\n\nYou can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Судя по описанию, нужен полноценный интернет-магазин: REST API на Spring Boot 3 с JWT-авторизацией и ролями, схема MySQL с миграциями Flyway, React 18 SPA с каталогом, корзиной, оформлением и отслеживанием заказов, админ-панель и деплой через Docker и Nginx. Я работаю на современном стеке с ИИ-ассистентами в разработке, поэтому сроки короче обычных. При бюджете 1250 INR вся платформа не поместится, поэтому предлагаю первый этап: каталог товаров, корзину, оформление заказа и базовое управление заказами в админ-панели. На него я оцениваю 1–2 недели, остальное можно добавлять поэтапно. Вы начинаете с нуля или нужно доработать существующий проект? Какие функции обязательны для первого релиза?\n\nПосмотреть живые демо можно в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Нужно создать магазин с нуля или доработать существующий проект?",
+    "Какие функции обязательны для первого релиза, а что можно добавить позже?"
+   ]
+  },
+  "found_at": "2026-12-03T05:06:10+00:00"
+ },
+ {
+  "id": "freelancer:40847925",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/analog-electronics/Buck-Converter-PWM-Design",
+  "title": "Buck Converter PWM Design",
+  "description": "I need a buck converter design with adjustable output voltage. \n\nRequirements:\n- Dual power supply input, 15V each\n- Output: Adjustable voltage, supporting 5W\n- Full bridge rectifier integration (included)\n- PWM control with gate driver (included)\n\nIdeal Skills & Experience:\n- Power electronics design\n- PWM control knowledge\n- Experience with gate drivers and rectifiers",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-12-03T04:47:42+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "api_integration",
+   "score": 1,
+   "summary_ru": "Заказчик ищет инженера по силовой электронике для проектирования понижающего DC-DC преобразователя (buck converter) с регулируемым выходным напряжением на 5 Вт, с двухполярным входом 15 В, мостовым выпрямителем и ШИМ-управлением через драйвер затвора. Это аппаратная разработка, не программный проект.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли вам только схемотехника и расчёт, или также прошивка микроконтроллера для управления ШИМ?"
+   ]
+  },
+  "found_at": "2026-12-03T05:06:10+00:00"
+ },
+ {
+  "id": "freelancer:40847923",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/b2b-marketing/Independent-Referral-Partner-Commission",
+  "title": "Independent Referral Partner, Commission Only (Australia)",
+  "description": "Intian is a B2B SaaS platform for org design and workforce planning. It maps every activity delivered to what it costs, why it exists and who owns it, all to improve workforce and operational efficiency. The platform works alongside an organisation's existing systems, giving leaders a clear view of the work their teams deliver, the effort behind it, whether the right skills are in place and how it all connects to their strategy.\n\nIntian is looking for independent introducers across Australia who have strong relationships with board members, CEOs, business owners and HR or people leaders across a variety of organisations, including businesses and not-for-profits of 20 to 300+ people. You decide which channels to use and how to approach your network, and you can run conversations and demos yourself, with Intian supporting you through onboarding and ongoing client support.\n\nYou earn 10% of what Intian bills each referred client, paid monthly for as long as they stay subscribed, up to their first 12 months. Commission is paid once the client has paid, with no upfront or hourly payments. The role is commission only with no cap and no targets, so you choose how and when you work, and the budget shown reflects the commission range per referred client.\n\nThis suits business coaches, board members and directors, HR and people advisors, recruiters, fractional executives, payroll and HRIS consultants, and anyone with an established network of organisational decision makers looking for another option to offer the people they work with.\n\nApplicants must be based in Australia and will need an active ABN, an existing network across Australian organisations, and examples of results from similar referral or commission arrangements. To apply, send a short note about your network and the types of organisations you could introduce.",
+  "budget": 3240.0,
+  "budget_min": 30.0,
+  "currency": "AUD",
+  "posted_at": "2026-12-03T04:46:00+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "saas"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "saas",
+   "score": 1,
+   "summary_ru": "Австралийская B2B SaaS-платформа для проектирования организаций и планирования рабочей силы ищет независимых партнёров по рефералам, которые будут получать 10% комиссии с привлечённых клиентов. Это не разработка, а комиссионная партнёрская роль с требованием активного ABN и сети контактов в Австралии.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужно ли вообще рассматривать эту вакансию, учитывая, что это комиссионная партнёрская роль без разработки?",
+    "Есть ли у проекта вакансии для разработчиков, например на доработку платформы или интеграции с существующими системами клиентов?"
+   ]
+  },
+  "found_at": "2026-12-03T05:06:10+00:00"
+ },
+ {
+  "id": "freelancer:40847914",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/lead-qualification/Qualify-Interested-Leads-via-Calls",
+  "title": "Qualify Interested Leads via Calls",
+  "description": "I have a list of prospects who have already shown interest in our B2B solution. Your task is to call each of them and determine whether they are genuinely ready to take the next step. The single metric that matters on every call is how interested they still are and how willing they are to speak with our sales team soon.\n\nYou will:\n\n• Place outbound calls to the contacts provided (all of them opted-in previously). \n• Hold a short, natural conversation that confirms their current level of interest and readiness to talk further. \n• Record clear, concise notes in the CRM: “ready now,” “needs follow-up,” or “not interested.” \n\nNo hard selling is needed; the goal is qualification only. A successful outcome is an accurate status update for every lead so our closers can prioritize their time.",
+  "budget": 30.0,
+  "budget_min": 10.0,
+  "currency": "USD",
+  "posted_at": "2026-12-03T04:37:09+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "crm"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "crm",
+   "score": 2,
+   "summary_ru": "Заказчик ищет исполнителя для обзвона уже заинтересованных B2B-лидов с квалификацией и записью статусов в CRM («готов сейчас», «нужен фоллоу-ап», «не интересен»). Это ручная работа по звонкам, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли здесь разработка, например автоматизация статусов или интеграция с CRM, или требуется только ручной обзвон?"
+   ]
+  },
+  "found_at": "2026-12-03T05:06:10+00:00"
+ },
+ {
+  "id": "freelancer:40847894",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/sales/Part-Time-Marketer-for-Clinic",
+  "title": "Part-Time Marketer for Clinic App",
+  "description": "***For people living in and around Electronic City, Bengaluru***\nI need a self-driven marketing executive based in Electronic City, Bengaluru who can dedicate a few hours each weekday to walk into nearby clinics, speak with the doctor, and leave with a confirmed slot for an online product demo of CoreeyCare—our AI-powered clinic-management app built for independent practices.\n\nScope of visits \n• Ten clinics per week within Electronic City and surrounding neighbourhoods. \n• Target profiles: dental clinics, general physician clinics, and niche specialists such as dermatology, paediatrics, or ophthalmology—hospitals are out of scope.\n\nHow you’ll present CoreeyCare \nI will supply a working account on the app plus printable brochures. You will use your phone or laptop to give a quick hands-on walkthrough, hand over the leaflet, highlight key benefits (digital queue, AI case notes, easy billing), and secure a time for the full demo that I or our product team will run later.\n\nWeekly deliverables \n• List of the ten clinics visited (name, doctor, specialty, contact). \n• Number of demo bookings achieved with date and time. \n• Brief feedback or objections heard so we can refine the pitch.\n\nSuccess is measured strictly by demos booked, not by leaflets distributed. If you are personable, organised, and comfortable speaking to doctors in English or Kannada, let’s talk and get you started this week.",
+  "budget": 1250.0,
+  "budget_min": 750.0,
+  "currency": "INR",
+  "posted_at": "2026-12-03T04:21:29+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "booking"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "booking",
+   "score": 1,
+   "summary_ru": "Нужен оффлайн-маркетолог в Electronic City (Бангалор), который будет ходить по клиникам, знакомить врачей с приложением CoreeyCare и договариваться о демо. Это полевые продажи и ручной труд, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": []
+  },
+  "found_at": "2026-12-03T05:06:10+00:00"
+ },
+ {
+  "id": "freelancer:40847887",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/customer-service/Spain-Email-Calendar-Assistant",
+  "title": "Spain Email & Calendar Assistant",
+  "description": "You will take full ownership of my inbox, calendar, and daily appointment scheduling while giving Spanish-only customer support across every contact point my clients prefer. \n\nCore focus \n• Keep email, phone, live chat and social-media messages clear, friendly and answered within two business hours. \n• Maintain a zero-inbox policy and flag anything that truly needs my personal input. \n• Schedule, confirm, or reschedule meetings on the shared Google Calendar so I can walk into each day prepared. \n\nKey deliverables \n- End-of-day inbox report showing pending items, completed actions, and follow-ups. \n- Accurate, conflict-free calendar with all invitations sent and reminders set. \n- Weekly log summarising recurring questions, escalations, and opportunities to improve our responses. \n\nEverything is handled in Spanish; no English replies are required. I’m on CEST, Monday to Friday, and I’ll provide access to Google Workspace, WhatsApp Business, and the help-desk software we already use. Clear communication and reliability outweigh the number of hours you’ve clocked before—if you can keep my digital life organised and my customers happy, we’ll be a great fit.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-12-03T04:14:03+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "booking"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "booking",
+   "score": 1,
+   "summary_ru": "Заказчик ищет ассистента на постоянную работу с почтой, календарём и поддержкой клиентов на испанском языке: ответы в мессенджерах и соцсетях, согласование встреч и ежедневные отчёты. Это удалённая административная работа, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли здесь разработка каких-либо инструментов или это только ручная работа ассистента?"
+   ]
+  },
+  "found_at": "2026-12-03T05:06:10+00:00"
+ },
+ {
+  "id": "flru:5531317",
+  "source": "flru",
+  "url": "https://www.fl.ru/projects/5531317/otrisovat-v-vektore-maketyi-iz-ii-rastra.html",
+  "title": "Отрисовать в векторе макеты из ИИ растра",
+  "description": "Для последующей верстки, нужно отрисовать в векторе 1 к 1 по слоям, как генерит дизайн в растре ИИ модель.\nфигма, или любой другой вариант которые можно конвертнуть в верстку и...",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "Thu, 03 Dec 2026 04:48:50 GMT",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "site_template",
+   "score": 2,
+   "summary_ru": "Клиент просит отрисовать в векторе по слоям растровые макеты, сгенерированные ИИ, чтобы потом использовать их для верстки. Это работа дизайнера, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужно ли только векторизовать макеты или также готовить их под верстку, например с разбивкой на компоненты и адаптивные версии?",
+    "Сколько макетов и экранов предстоит перевести в вектор?"
+   ]
+  },
+  "found_at": "2026-12-03T05:06:10+00:00"
+ },
+ {
+  "id": "flru:5531311",
+  "source": "flru",
+  "url": "https://www.fl.ru/projects/5531311/integratsiya-comfyui-generatsiya-i-skleyka-4k-video-i-dorabotka-animatsii-mimiki-3d-avatara.html",
+  "title": "Интеграция ComfyUI (генерация и склейка 4K-видео) и доработка анимации/мимики 3D-аватара",
+  "description": "Этап 3:\nИнтегрировать локальный движок Stable Diffusion / ComfyUI напрямую в интерфейс диалога, чтобы персонаж по запросу пользователя в реальном времени генерировал графику и...",
+  "budget": 196000.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "Thu, 03 Dec 2026 04:46:39 GMT",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "api_integration",
+   "fixes"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 5,
+   "summary_ru": "Нужно встроить локальный ComfyUI / Stable Diffusion в диалоговый интерфейс, чтобы 3D-персонаж по запросу пользователя генерировал графику и склеивал 4K-видео, а также доработать анимацию и мимику аватара. Описание обрывается на этапе 3, поэтому объём работ и требования пока неясны.",
+   "reply": "You want ComfyUI wired into the dialog so the character can generate graphics and stitch 4K video on request, plus improved animation and facial expressions for the 3D avatar. I'd start by mapping the current pipeline: how ComfyUI runs, which API to call from the backend, and where the latency bottleneck is. Then I'd set up a task queue with async messaging to the frontend so the interface stays responsive during generation, and handle the mimic and animation sync separately. For this stage I'd estimate 3–4 weeks, which I can narrow down after reviewing the code and hardware. Which 3D avatar stack are you using, and do you have a GPU server available? What generation delay would you consider acceptable?\n\nLive demos are in the portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы хотите встроить ComfyUI в диалог, чтобы персонаж по запросу генерировал графику и склеивал 4K-видео, а также доработать анимацию и мимику 3D-аватара. Я бы начал с разбора текущего пайплайна: как запущен ComfyUI, какой API использовать из бэкенда и где узкое место по времени отклика. Затем выстроил бы очередь задач и асинхронный обмен с фронтендом, чтобы интерфейс не зависал во время генерации, а синхронизацию мимики и анимации вынес в отдельный блок. Ориентировочно этап 3 займёт 3–4 недели, точнее скажу после просмотра кода и требований к железу. Какой стек используется для 3D-аватара и есть ли доступ к серверу с GPU? Какую задержку генерации вы считаете приемлемой?\n\nЖивые демо есть в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какой стек используется для 3D-аватара и какой у него сейчас формат анимации и мимики?",
+    "Есть ли доступ к серверу с GPU для ComfyUI, или его нужно подбирать?",
+    "Какую задержку генерации вы считаете приемлемой и где должна проходить склейка 4K-видео: на сервере или на клиенте?"
+   ]
+  },
+  "found_at": "2026-12-03T05:06:10+00:00"
+ },
+ {
+  "id": "kwork:3276948",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3276948",
+  "title": "Разработка CMS-платформы для создания сайтов",
+  "description": "Нужен разработчик для создания серверной части CMS-платформы: сайты госучреждений РФ. Далее — интеграция в госорганы. После профессионального отклика вышлю полное ТЗ.\nЧто нужно сделать (базовый объём):\nядро CMS: структура сайта (разделы, страницы, меню), публикация материалов, версионирование с откатом;\nроли и права доступа (админ, редактор, автор, модератор) + журнал действий пользователей;\nмультисайтовость: одна инсталляция — десятки сайтов;\nполнотекстовый поиск (OpenSearch или встроенный поиск PostgreSQL);\nфайловое хранилище с разграничением доступа;\nREST API.\nСтек (жёстко): PHP 8.x плюс Yii2, PostgreSQL (Postgres Pro / Tantor), nginx, Node.js для фоновых задач, OpenSearch. Развёртывание на Astra Linux / РЕД ОС / Alt Linux.\nКритично:\nвесь код — с передачей исключительных прав, сторонние библиотеки только под Apache 2.0 / MIT / BSD / MPL (без SSPL, AGPL, BSL);\nцель проекта — включение ПО в реестр Минцифры, код хранится в российском репозитории;\nобязательна совместимость с российскими ОС и СУБД.\nЖду информацию в отклике:\nОпыт с Yii2 и PostgreSQL — годы, примеры проектов.\nОпыт с мультисайтовостью и ролевой моделью (RBAC).\nОпыт развёртывания на российских ОС — да/нет.\nОриентировочная оценка сроков и бюджета базового объёма.\nГотовность к передаче исключительных прав на код.\nУсловия: этапы работ с приёмкой, полное ТЗ и макеты после обсуждения. Рассматриваю только исполнителей с релевантным опытом, отклики без ответов на пункты выше не рассматриваю.",
+  "budget": 10000.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-12-03 07:33:00",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 3,
+   "summary_ru": "Заказчик ищет разработчика серверной части CMS для сайтов госучреждений: ядро со структурой и версионированием, RBAC с журналом действий, мультисайтовость, поиск, файловое хранилище и REST API на PHP 8/Yii2 с PostgreSQL и развёртыванием на российских ОС. Бюджет 10 000 ₽ заметно ниже объёма, а от исполнителя требуются подтверждённый опыт Yii2, мультисайтовости и российских ОС.",
+   "reply": "Вы описываете серверную часть CMS для госсайтов: ядро со структурой разделов и версионированием, RBAC с журналом действий, мультисайтовость, поиск, файловое хранилище и REST API на PHP 8 и Yii2 с PostgreSQL, с развёртыванием на Astra Linux или РЕД ОС. Честно скажу: прямого опыта с Yii2, мультисайтовостью и развёртыванием на российских ОС у меня нет, поэтому не буду называть сроки и бюджет как подтверждённые. При бюджете 10 000 ₽ базовый объём получается заметно меньше его реальной трудоёмкости, но я могу предложить первый этап (структура, роли и права, REST API) с оценкой после получения ТЗ и приёмкой по этапам.\n\nКакой объём вы хотели бы закрыть на первом этапе и в какой бюджет укладываетесь?\nМожно ли получить ТЗ до старта, чтобы точнее оценить сроки?\n\nПосмотреть мои работы с живыми демо можно здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы описываете серверную часть CMS для госсайтов: ядро со структурой разделов и версионированием, RBAC с журналом действий, мультисайтовость, поиск, файловое хранилище и REST API на PHP 8 и Yii2 с PostgreSQL, с развёртыванием на Astra Linux или РЕД ОС. Честно скажу: прямого опыта с Yii2, мультисайтовостью и развёртыванием на российских ОС у меня нет, поэтому не буду называть сроки и бюджет как подтверждённые. При бюджете 10 000 ₽ базовый объём получается заметно меньше его реальной трудоёмкости, но я могу предложить первый этап (структура, роли и права, REST API) с оценкой после получения ТЗ и приёмкой по этапам.\n\nКакой объём вы хотели бы закрыть на первом этапе и в какой бюджет укладываетесь?\nМожно ли получить ТЗ до старта, чтобы точнее оценить сроки?\n\nПосмотреть мои работы с живыми демо можно здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какой объём работ и какой бюджет вы закладываете на первый этап?",
+    "Можно ли получить ТЗ до старта, чтобы точнее оценить сроки?"
+   ]
+  },
+  "found_at": "2026-12-03T05:06:10+00:00"
+ },
+ {
+  "id": "kwork:3276964",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3276964",
+  "title": "Доработка сайта на вордпресс",
+  "description": "Есть сайт на вордпресс, нужно перевести его на английский язык. Не смогла связаться с тем кто делал сайт. Перевода нет,нужно перевести самому или с помощью ии,но повнимательнее чтобы не менялся смысл текста. Доступ к админке предоставлю.",
+  "budget": 500.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-12-03 07:18:43",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "crm",
+   "site_template",
+   "fixes"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "fixes",
+   "score": 2,
+   "summary_ru": "Клиенту нужно перевести на английский язык текст существующего сайта на WordPress, без потери смысла. Доступ к админке будет предоставлен, бюджет 500 рублей.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужен ли только перевод текстов или также настройка англоязычной версии сайта (например, через плагин мультиязычности)?",
+    "Сколько страниц и примерно какой объём текста нужно перевести?"
+   ]
+  },
+  "found_at": "2026-12-03T05:06:10+00:00"
+ },
+ {
   "id": "freelancer:40847860",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/web-design/Lead-Generating-Service-Landing-Page",
@@ -14904,308 +15203,5 @@
    ]
   },
   "found_at": "2026-12-01T07:49:52+00:00"
- },
- {
-  "id": "kwork:3276592",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3276592",
-  "title": "Аудит, настройка и запуск рекламы в Яндекс Директе",
-  "description": "Провести аудит старых кампаний: что оставить, что доработать, что отключить. \nНастроить и запустить Поиск, РСЯ и ретаргетинг отдельными кампаниями в нашем кабинете. Запуск — после согласования. \nНастроить Метрику, цели и UTM-метки. На тестовом заказе проверить, что источник определяется, сумма передаётся верно, а заказ учитывается один раз. \nВ первые 14 дней после запуска проверить поисковые запросы и площадки, добавить минус-слова и исключения. Сдать короткий отчёт: расходы, заказы, стоимость заказа и что изменили. \nУказать сроки и разбивку цены: аудит, настройка и запуск, первые 14 дней, дальнейшее ведение. \n Возможные правки сайта указать отдельно",
-  "budget": 25000.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-12-01 10:37:16",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "fixes"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "fixes",
-   "score": 2,
-   "summary_ru": "Заказчик просит провести аудит старых кампаний в Яндекс Директе, настроить и запустить Поиск, РСЯ и ретаргетинг, подключить Метрику с целями и UTM-метками, а затем 14 дней вести кампании и сдать отчёт. По сути это рекламное ведение, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли только техническая часть (настройка Метрики, целей, UTM и проверка передачи данных), или вам важно именно ведение и оптимизация рекламы?",
-    "Какой сайт и какая CRM или система учёта заказов используются, чтобы передавать сумму и подтверждать заказ?"
-   ]
-  },
-  "found_at": "2026-12-01T07:49:52+00:00"
- },
- {
-  "id": "kwork:3276487",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3276487",
-  "title": "Ищем опытного программиста - вайбкодера для ERP системы",
-  "description": "Мы продаём на российских маркетплейсах. Ищем опытного разработчика, который использует ИИ-инструменты и поможет создать ERP-систему для управления нашим бизнесом. \nОсновные направления: складской учёт, сборка заказов FBS и FBO, работа с ТСД и принтерами этикеток, закупки, продажи, реклама, и интеграции с API маркетплейсов. \nРазработка будет проводиться по маленьким задачам небольшой стоимости. На каждую задачу будем выделять определённое количество времени. А если задачу будем выполнять, до одного дня, соответственно, будем закрывать заказ быстрее. \nСначала из всей системы нам нужно доделать FBS и FBO подразделы. Можно все обсудить на созвоне, по системе. Код на гитхабе. \nНужен специалист, который умеет не только генерировать код с помощью ИИ, но и самостоятельно разбираться в нём, проверять логику, находить ошибки и доводить функциональность до стабильной работы. \nПервая задача - ускорить выдачу этикетки на печать при сканировании штрихкода заказа. \nВАЖНО: Общаться я хочу с человеком, а не с ИИ агентом. Мне важно, чтобы чтобы проект вёл человек понимаю задачу, и строил логику самостоятельно. \nВ отклике обязательно напишите: \n1. Какими инструментами, редакторами и ИИ-моделями пользуетесь при разработке.2. Есть ли опыт создания ERP, складских систем или интеграций с маркетплейсами. Приложите примеры, если есть. \n2. Готовы ли на выполнение всей системы? При использовании множества маленьких заказов.",
-  "budget": 1000.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-12-01 10:25:26",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "api_integration",
-   "fixes"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "fixes",
-   "score": 5,
-   "summary_ru": "Заказчик продаёт на российских маркетплейсах и ищет разработчика, который доделает подразделы FBS и FBO в их ERP-системе на GitHub. Первая задача: ускорить выдачу этикетки при сканировании штрихкода заказа. Бюджет низкий, но работа идёт маленькими задачами, и проект может вырасти.",
-   "reply": "Вы хотите ускорить выдачу этикетки при сканировании штрихкода заказа и затем доделать FBS и FBO в вашей ERP. Сначала посмотрю код в репозитории и найду, где теряется время: запрос к базе, генерация этикетки или отправка на принтер. Для первой задачи реально уложиться в 1–2 дня, после правок прогоню сценарии сканирования на тестовых заказах. Маленькие задачи подходят: каждую оценю отдельно и согласую срок заранее. Из опыта в профиле: CRM-системы и интеграции по API. Отдельных ERP-проектов для маркетплейсов в портфолио нет, поэтому ориентируйтесь на демо.\n\nВопросы:\n1. Какой принтер и формат этикеток используете (ZPL, PDF, PNG), и сканирование идёт через ТСД или через ПК?\n2. Можно ли получить доступ к репозиторию и тестовой базе?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вы хотите ускорить выдачу этикетки при сканировании штрихкода заказа и затем доделать FBS и FBO в вашей ERP. Сначала посмотрю код в репозитории и найду, где теряется время: запрос к базе, генерация этикетки или отправка на принтер. Для первой задачи реально уложиться в 1–2 дня, после правок прогоню сценарии сканирования на тестовых заказах. Маленькие задачи подходят: каждую оценю отдельно и согласую срок заранее. Из опыта в профиле: CRM-системы и интеграции по API. Отдельных ERP-проектов для маркетплейсов в портфолио нет, поэтому ориентируйтесь на демо.\n\nВопросы:\n1. Какой принтер и формат этикеток используете (ZPL, PDF, PNG), и сканирование идёт через ТСД или через ПК?\n2. Можно ли получить доступ к репозиторию и тестовой базе?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какой принтер и формат этикеток вы используете (ZPL, PDF, PNG), и сканирование идёт через ТСД или через ПК?",
-    "Можно ли получить доступ к репозиторию на GitHub и тестовой базе для проверки?"
-   ]
-  },
-  "found_at": "2026-12-01T07:49:52+00:00"
- },
- {
-  "id": "telegram:FreelancehuntProjects/911032",
-  "source": "telegram",
-  "url": "https://t.me/FreelancehuntProjects/911032",
-  "title": "Потрібен дизайн проект приватного будинку в Києві",
-  "description": "Потрібен дизайн проект приватного будинку в Києві\n🛠\n#дизайн_интерьеров\nПотрібен дизайн проект будинку 200м кв в Києві, інтер єр і фасад  Цікавить стиль Сучасна розкіш з елементами Арт деко та Contemporary.\nВ будинку багато косих стель, треба якесь ефектне рішення для них",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "2026-12-01T07:05:37+00:00",
-  "lang": "ru",
-  "project_type": null,
-  "direct": true,
-  "topics": [
-   "fixes"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "fixes",
-   "score": 1,
-   "summary_ru": "Клиент ищет дизайн-проект интерьера и фасада приватного дома площадью 200 м² в Киеве в стиле «современная роскошь» с элементами ар-деко и contemporary, а также решение для многочисленных скошенных потолков. Это дизайнерская работа, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Есть ли у вас уже планировки дома и фасад, или нужна разработка с нуля?",
-    "Какой у вас примерный бюджет и сроки на проект?"
-   ]
-  },
-  "found_at": "2026-12-01T07:49:52+00:00"
- },
- {
-  "id": "freelancer:40844384",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/data-entry/PDF-Contact-Data-Extraction",
-  "title": "PDF Contact Data Extraction",
-  "description": "I have a batch of PDFs that contain contact information in mixed layouts. I want every piece of usable data captured—names, job titles, company names, email addresses, phone numbers, physical addresses, websites, social links, anything that qualifies as contact detail—and entered into a Google Sheet that I’ll share with you at the start of the job. \n\nPlease organise the sheet so each row represents one unique person or organisation. When the same individual or company appears more than once, consolidate their information into a single row instead of leaving duplicates scattered throughout. Consistency in column naming and formatting is important, as the file will be fed directly into a CRM once we sign off.\n\nDeliverable \n• A Google Sheet containing all extracted contacts, fully merged and cleaned, with no empty placeholder rows. \n\nAcceptance criteria \n• Random spot-checks on at least 10% of the entries show no missed details from the source PDFs and no unmerged duplicates. \n• The sheet opens without warnings and respects standard UTF-8 encoding so special characters display correctly.\n\nIf you prefer to use Python (PyPDF2, pdfminer), R, or specialised OCR tools for scanned pages, that’s fine as long as the final output is accurate.",
-  "budget": 37500.0,
-  "budget_min": 12500.0,
-  "currency": "INR",
-  "posted_at": "2026-12-01T06:28:12+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "crm"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "crm",
-   "score": 5,
-   "summary_ru": "Нужно извлечь все контактные данные (имена, должности, компании, email, телефоны, адреса, сайты, соцсети) из пачки PDF с разной версткой, объединить дубликаты и вывести результат в Google Sheet для загрузки в CRM.",
-   "reply": "You need every contact detail from a batch of PDFs with mixed layouts pulled into one Google Sheet, with duplicate people and companies merged into single rows so the file can go straight into your CRM. I would build a Python pipeline: pdfplumber for text-based pages, Tesseract OCR for scanned ones, and regex plus rules for emails, phones, websites and social links. Before writing to Sheets through the Google API as UTF-8, I would normalise the data (lowercased emails, consistent phone format) so duplicates match reliably. I would share a sample sheet for your review before the full run. A first version for a batch like this should take about 2-3 days, with fixes after your spot-check. Two questions: roughly how many PDFs are there, and how many are scanned images rather than selectable text? Do you already have a column list for the CRM, or should I propose one?\n\nSee the portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужно собрать все контактные данные из пачки PDF с разной версткой в одну Google-таблицу и объединить дубликаты людей и компаний в одну строку, чтобы файл сразу можно было загрузить в CRM. Я бы сделал пайплайн на Python: pdfplumber для страниц с текстом, Tesseract OCR для сканов, а для email, телефонов, сайтов и соцссылок использовал бы регулярные выражения и правила. Перед записью в Sheets через Google API в UTF-8 я бы нормализовал данные (email в нижнем регистре, единый формат телефонов), чтобы дубликаты надёжно совпадали. Перед полной обработкой могу показать вам образец таблицы для проверки. Первая версия для такого объёма займёт около 2–3 дней, с правками после вашей выборочной проверки. Два вопроса: сколько примерно PDF-файлов и сколько из них являются сканами, а не текстом с возможностью выделения? Есть ли у вас готовый список колонок для CRM, или предложить свой?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Сколько примерно PDF-файлов в пачке и сколько из них являются сканами, а не текстом?",
-    "Есть ли готовый список колонок для CRM или предложить свой вариант?"
-   ]
-  },
-  "found_at": "2026-12-01T06:53:36+00:00"
- },
- {
-  "id": "freelancer:40844353",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/api/Dashboard-Balas-WhatsApp",
-  "title": "Dashboard Balas WhatsApp",
-  "description": "Saya membutuhkan sebuah sistem ringan yang memungkinkan tim kami membalas seluruh chat pelanggan yang masuk ke satu nomor WhatsApp Bisnis dari satu dashboard terpusat. Fokus utamanya adalah efisiensi—admin cukup login, melihat daftar percakapan yang tersusun rapi, lalu membalas atau mencari riwayat chat dengan cepat.\n\nRuang lingkup inti \n• Integrasi ke satu nomor WhatsApp Bisnis (melalui WhatsApp Business API, Twilio, 360dialog, atau solusi serupa). \n• Tampilan daftar chat real-time lengkap dengan kolom pencarian percakapan. \n• Panel percakapan dua kolom (daftar chat di kiri, isi chat di kanan) agar admin dapat membalas instan. \n• Hak akses dasar untuk satu atau beberapa admin (boleh hard-coded pada fase awal). \n• Deploy berbasis web (preferensi: Node.js, Laravel, atau stack modern sejenis—saya terbuka jika Anda punya rekomendasi).\n\nAlur kerja yang saya bayangkan \n1. Pesan masuk ke nomor WhatsApp Bisnis. \n2. Sistem menarik pesan dan menampilkannya di dashboard. \n3. Admin memilih chat, menulis balasan, dan mengirim. \n4. Pesan terkirim ke pelanggan serta tercatat di riwayat. \n\nKeluaran yang saya harapkan \n• Source code lengkap dengan README singkat berisi cara instalasi dan environment variables yang diperlukan. \n• URL demo (staging) untuk uji coba. \n• Panduan singkat pengguna (maks. 1 halaman) agar admin kami langsung bisa memulai. \n\nJika Anda juga mampu menambahkan template balasan cepat atau label pelanggan, sebutkan biaya tambahan dan estimasi waktunya—fitur itu mungkin kami perlu di fase berikut. \n\nPrioritas saya adalah tampilan sederhana, stabil, dan mudah dipelihara. Beri tahu stack yang Anda usulkan, perkiraan durasi pengerjaan, serta contoh proyek serupa yang pernah Anda bangun.",
-  "budget": 25.0,
-  "budget_min": 15.0,
-  "currency": "USD",
-  "posted_at": "2026-12-01T06:01:00+00:00",
-  "lang": "id",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 4,
-   "summary_ru": "Нужен веб-дашборд для команды, чтобы отвечать на все чаты с одного номера WhatsApp Business: список диалогов в реальном времени с поиском, двухколоночная панель, базовый доступ для админов, деплой и документация. Бюджет низкий (25 USD) для такого объёма.",
-   "reply": "Halo, saya sudah membaca brief Anda: Anda membutuhkan dashboard web sederhana untuk membalas chat dari satu nomor WhatsApp Bisnis, dengan daftar percakapan real-time, pencarian, panel dua kolom, dan riwayat pesan. Saya akan membangunnya dengan Node.js (Express) dan frontend ringan, lalu menghubungkannya ke WhatsApp Cloud API melalui webhook untuk menerima pesan dan mengirim balasan. Riwayat disimpan di database SQLite atau PostgreSQL, dan akses admin awalnya hard-coded. Perkiraan pengerjaan sekitar 5–7 hari kerja untuk versi staging lengkap dengan README dan panduan pengguna. Apakah Anda sudah memiliki akun Meta Business dan nomor WhatsApp Bisnis yang terverifikasi? Dan sudah memilih provider (Meta langsung, Twilio, atau 360dialog)?\nContoh proyek saya bisa dilihat di https://grachoffprod.github.io/portfolio/\nYakov",
-   "reply_ru": "Здравствуйте, я изучил ваш бриф: вам нужен простой веб-дашборд, чтобы отвечать на чаты с одного номера WhatsApp Business, с живым списком диалогов, поиском, двухколоночной панелью и историей сообщений. Я бы сделал это на Node.js (Express) с лёгким фронтендом и подключил WhatsApp Cloud API через webhook для приёма сообщений и отправки ответов. История хранится в SQLite или PostgreSQL, доступ админов на первом этапе захардкожен. Ориентировочный срок — около 5–7 рабочих дней для полной staging-версии с README и руководством пользователя. Есть ли у вас аккаунт Meta Business и верифицированный номер WhatsApp Business? И выбран ли провайдер (Meta напрямую, Twilio или 360dialog)?\nПримеры моих работ с живыми демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\nYakov",
-   "questions": [
-    "Есть ли у вас уже аккаунт Meta Business и верифицированный номер WhatsApp Business?",
-    "Какой провайдер вы планируете использовать: Meta напрямую, Twilio или 360dialog?"
-   ]
-  },
-  "found_at": "2026-12-01T06:53:36+00:00"
- },
- {
-  "id": "freelancer:40844357",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/mobile-app-development/Barcode-System-Technical-Mentor",
-  "title": "Barcode System Technical Mentor",
-  "description": "I have a complete set of functional requirements for a barcode-based manufacturing tracking system. My in-house team will build a mobile app that runs on the shop floor and must talk seamlessly to barcode scanners, label printers, and weighing scales. \n\nYour role is to act as a hands-on technical mentor who keeps us moving fast and in the right direction. I will rely on you to:\n\n• Validate the overall architecture for production order creation, unique batch-ID assignment, real-time activity tracking across workstations, weight capture, quality inspection recording, packaging, and inventory updates. \n• Help the team wire up hardware interfaces (USB, Bluetooth, or network as appropriate) so barcode generation, scanning, label printing, and scale readings flow into the central database without latency or data loss. \n• Review code, spot bottlenecks early, and suggest proven patterns for offline data sync, fail-safe transactions, and batch-wise reporting. \n• Troubleshoot roadblocks quickly via walkthroughs, screen-shares, or short prototype snippets so the team stays on schedule. \n\nAcceptance criteria \n– Architecture and interface designs are signed off by you before coding starts. \n– Each hardware device can be discovered, paired, and exercised from the app with sample data you approve. \n– A walk-through build demonstrates creation of a production order, barcode label print, workstation scan, weight capture, and automatic inventory update without errors. \n– All critical paths pass your final review, allowing us to move into full implementation with confidence. \n\nIf you have delivered similar shop-floor tracking solutions and enjoy coaching developers toward a tight, time-bound release, I would like to start weekly mentoring sessions immediately.",
-  "budget": 250.0,
-  "budget_min": 20.0,
-  "currency": "GBP",
-  "posted_at": "2026-12-01T05:59:45+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "mvp"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "mvp",
-   "score": 3,
-   "summary_ru": "Заказчик ищет технического ментора на регулярной основе для внутренней команды, которая разрабатывает мобильное приложение учёта производства по штрихкодам (сканеры, принтеры этикеток, весы). Ментор должен утверждать архитектуру, помогать с интеграцией оборудования, ревьюить код и проводить сессии по решению проблем.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли вам разработка самого приложения или только менторинг и ревью команды?",
-    "Сколько часов в неделю требуется и на какой срок рассчитан проект до релиза?",
-    "Какая платформа и стек выбраны для мобильного приложения и какое оборудование будет подключаться?"
-   ]
-  },
-  "found_at": "2026-12-01T06:53:36+00:00"
- },
- {
-  "id": "flru:5531111",
-  "source": "flru",
-  "url": "https://www.fl.ru/projects/5531111/prodvijenie-sayta-na-tilde.html",
-  "title": "Продвижение сайта на Тильде",
-  "description": "-Настройка Яндекс.Директ и запуск рекламной компании\n-СЕО продвижение сайта на Тильде по тематике Ремонт квартир",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "Tue, 01 Dec 2026 06:33:15 GMT",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "landing"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "landing",
-   "score": 1,
-   "summary_ru": "Нужно настроить рекламную кампанию в Яндекс.Директ и выполнить SEO-продвижение существующего сайта на Тильде по тематике ремонта квартир. Это маркетинговая работа, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужно ли также вносить изменения в дизайн или структуру самого сайта на Тильде, или задача только в рекламе и продвижении?",
-    "Какой регион и какой бюджет на рекламу в Яндекс.Директ планируется?"
-   ]
-  },
-  "found_at": "2026-12-01T06:53:36+00:00"
- },
- {
-  "id": "flru:5531101",
-  "source": "flru",
-  "url": "https://www.fl.ru/projects/5531101/optimizirovat-filtr-na-vordpress.html",
-  "title": "Оптимизировать фильтр на вордпресс",
-  "description": "Интернет-магазин на WordPress, около 6 000 товаров. Самописный фильтр по 4 произвольным полям грузит страницу по 5–7 секунд, в логах медленных запросов висит тяжёлый WP_Query с...",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "Tue, 01 Dec 2026 06:05:40 GMT",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "shop",
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "shop",
-   "score": 7,
-   "summary_ru": "Нужно ускорить самописный фильтр в интернет-магазине на WordPress с примерно 6 000 товарами. Сейчас страница грузится 5–7 секунд из-за тяжёлого WP_Query по 4 произвольным полям. Описание в объявлении обрезано, поэтому детали уточню.",
-   "reply": "Судя по описанию, проблема в WP_Query с фильтрацией по 4 произвольным полям: на 6 000 товарах meta_query без нормальных индексов и с лишними подсчётами даёт 5–7 секунд загрузки. Я бы сначала разобрал медленный запрос и план выполнения, затем решил, что выгоднее: добавить индексы и переписать выборку, вынести значения фильтра в отдельную таблицу или кешировать результаты и счётчики. Ориентировочный срок — 3–5 рабочих дней после доступа к сайту и логам. Какой у вас хостинг и есть ли Redis или объектный кеш? Фильтр работает на WooCommerce или на собственных типах записей?\n\nПосмотреть живые демо можно в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Судя по описанию, проблема в WP_Query с фильтрацией по 4 произвольным полям: на 6 000 товарах meta_query без нормальных индексов и с лишними подсчётами даёт 5–7 секунд загрузки. Я бы сначала разобрал медленный запрос и план выполнения, затем решил, что выгоднее: добавить индексы и переписать выборку, вынести значения фильтра в отдельную таблицу или кешировать результаты и счётчики. Ориентировочный срок — 3–5 рабочих дней после доступа к сайту и логам. Какой у вас хостинг и есть ли Redis или объектный кеш? Фильтр работает на WooCommerce или на собственных типах записей?\n\nПосмотреть живые демо можно в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какой у вас хостинг и есть ли Redis или объектный кеш?",
-    "Фильтр работает на WooCommerce или на собственных типах записей?",
-    "Можете прислать полное описание задачи и доступ к сайту или логам медленных запросов?"
-   ]
-  },
-  "found_at": "2026-12-01T06:53:36+00:00"
- },
- {
-  "id": "flru:5531102",
-  "source": "flru",
-  "url": "https://www.fl.ru/projects/5531102/zakazat-eda-otzyiv.html",
-  "title": "Заказать еда отзыв",
-  "description": "1)Переходим по ссылке \n2)Нажимаем сверху Самовывоз\n3)Выбираем 1 любой соус добавляем в корзину\n4)Нажимаем к оплате, ТИП ОПЛАТЫ ВЫБИРАЕМ НАЛИЧНЫЕ\n5)Нажимаем заказать, ждем когда...",
-  "budget": 50.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "Tue, 01 Dec 2026 06:05:14 GMT",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 1,
-   "summary_ru": "Заказчик предлагает выполнять задания за 50 рублей: оформлять самовывоз заказа еды на сайте с выбором наличной оплаты и получать отзыв. Это не проектная разработка, а накрутка заказов и отзывов.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли здесь разработка сайта или интеграция, или задача только в выполнении заказов и отзывов?"
-   ]
-  },
-  "found_at": "2026-12-01T06:53:36+00:00"
- },
- {
-  "id": "kwork:3276584",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3276584",
-  "title": "Переписать тексты после ии",
-  "description": "Есть лендинг, я вместе с ии написали тексты. Все блоки там где должны быть, смысл передают правильный, но звучит местами не по человечески. Нужна редактура. Прочитать, переписать другими словами. Если вы прочитали задачу, укажите в отклике \"Привет, я прочитал\".",
-  "budget": 2000.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-12-01 09:24:46",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "landing"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "landing",
-   "score": 2,
-   "summary_ru": "Нужно отредактировать тексты уже готового лендинга, написанные с помощью ИИ: переписать их живым языком, сохранив смысл и структуру блоков. Это работа с текстом, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужно ли сохранять текущую верстку и структуру блоков без изменений?",
-    "Есть ли требования к тону текста или целевой аудитории?"
-   ]
-  },
-  "found_at": "2026-12-01T06:53:36+00:00"
  }
 ]
