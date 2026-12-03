@@ -1,5 +1,488 @@
 [
  {
+  "id": "freelancer:40848992",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/flutter/Sproutshare-Mobile-App",
+  "title": "Sproutshare Mobile App",
+  "description": "I am building Sproutshare, an easy-to-use mobile platform where gardeners can sell/ buy plants, seeds items right from their phones. The project is mobile-first, so every screen, workflow, and backend decision should be optimized for iOS and Android from day one.\n\nCore experience \nUsers create a profile, photograph their plants or seeds, post a listing, and instantly see who nearby is offering or requesting similar items on an interactive map. They can start an in-app chat, agree on a price, choose a pickup window through a simple calendar selector, pay securely in app, and then confirm once the hand-off is complete. The entire transaction loop must feel seamless and familiar to anyone who has used modern marketplace apps.\n\nKey deliverables \n• Native or cross-platform mobile app (iOS & Android) \n• Secure user authentication and profile management \n• Plant listing creation with photos, descriptions, and status tags \n• Real-time map of nearby offers/requests (GPS-based)\n• Filtering/ search tool for finding the specific available item for sale in the app\n• One-to-one messaging with push notifications \n• Calendar picker for scheduling pickup windows \n• Integrated payment gateway (Stripe preferred, open to others) to the app bank account\n• Order lifecycle: place order → accept/decline → payment hold → confirmation for both parties \n• Upon confirmation of the satisfactory closed deal, payment to the seller after app commission deduction\n• Simple admin console for moderating users and listings \n• Deployment to App Store and Google Play, with guidance on approvals\n\nTech stack is flexible—Flutter, React Native, or swift/kotlin paired with a lightweight Node, Django, or Firebase backend are all acceptable as long as performance, security, and maintainability are addressed. Clean, modular code, thorough documentation, and a short video walkthrough will be part of the hand-off.\n\nIn your proposal, include a brief outline of your recommended architecture, a timeline with milestones, and links to any marketplace or peer-to-peer apps you have shipped. I’m ready to move quickly once the right partner is found and look forward to growing Sproutshare together.",
+  "budget": 1500.0,
+  "budget_min": 750.0,
+  "currency": "CAD",
+  "posted_at": "2026-12-03T17:21:58+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 3,
+   "summary_ru": "Заказчик хочет создать мобильное маркетплейс-приложение для iOS и Android, где садоводы продают и покупают растения и семена: с картой, чатом, пуш-уведомлениями, календарём самовывоза, сценарием заказа и админ-панелью. Бюджет 1500 CAD явно не покрывает весь объём, поэтому проект подойдёт только при разбивке на этапы.",
+   "reply": "Sproutshare is a mobile marketplace where gardeners list and find plants and seeds nearby, with a map view, chat, pickup scheduling and a full order flow. I would build it with React Native (Expo) so one codebase covers iOS and Android, and use Firebase for auth, data, photo storage, push notifications and location queries, plus a small admin web panel. The full scope is larger than 1500 CAD, so I would suggest a first phase: auth, listings with photos, map search, chat and push notifications, in about 4 to 5 weeks. Order handling and store release would follow as separate milestones. Which features are must-have for the first launch, and do you already have designs or a target date?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Sproutshare — мобильный маркетплейс, где садоводы выставляют и находят растения и семена рядом с собой: с картой, чатом, выбором времени самовывоза и полным сценарием заказа. Я бы сделал его на React Native (Expo), чтобы один код работал на iOS и Android, а для авторизации, данных, хранения фото, пуш-уведомлений и геопоиска использовал Firebase, плюс небольшую веб-панель администратора. Полный объём больше 1500 CAD, поэтому предлагаю первый этап: авторизация, объявления с фото, поиск на карте, чат и пуш-уведомления, примерно за 4–5 недель. Обработка заказов и публикация в сторах пойдут отдельными этапами. Какие функции обязательны для первого запуска и есть ли у вас готовый дизайн или целевая дата?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какие функции обязательны для первого запуска, а какие можно отложить на следующие этапы?",
+    "Есть ли у вас готовый дизайн или прототип, и к какому сроку хотите запустить приложение?"
+   ]
+  },
+  "found_at": "2026-12-03T17:22:52+00:00"
+ },
+ {
+  "id": "freelancer:40848989",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/javascript/Complete-Neela-Speak-Onboarding-Flow",
+  "title": "Complete Neela Speak Onboarding Flow",
+  "description": "Neela Speak 2.0 Final Milestone — Welcome, Speaking Check, and Guided Lesson\nProject description\nI’m looking for a developer to complete the final planned milestone for Neela Speak 2.0, an existing English-speaking practice web app. It helps adults who learned English as a second language and want to speak more confidently in everyday and professional situations. Many of our intended learners speak Indian English.\n\nThe app already has Free Conversation, Coach Me as I Speak, and How do I say…?, with audio replay and slower playback. This project adds a simple path for first-time learners so they can understand what Neela does, find a starting point, and complete their first practice lesson independently.\n1. First-time welcome\n- Add a short, friendly introduction that explains how to use Free Conversation and Coach Me as I Speak. Make the welcome readable before the learner starts a voice session.\n- Give learners two choices: Try a speaking check or Start practicing. Make the welcome easy to reopen through How to use Neela.\n- Keep the tone warm and practical. The goal is to help learners speak clearly and confidently in their own voice, with encouragement and one step at a time.\n2. Optional speaking check\n- Ask the learner to read one short sentence aloud, then answer one everyday question in their own words. For example, “Imagine it’s your first day with a new team. How would you introduce yourself?”\n- Give a short result based on what the learner actually said: one strength, one skill to work on, and a button to open the recommended practice. With one lesson in this milestone, tailor the practice focus within that lesson to the learner’s answer.\n- Let the learner retry if the audio is unclear or skip the check and go straight to practice. Present the result as a suggested starting point. Formal proficiency levels and detailed pronunciation scores can be quoted separately if requested later.\n3. One guided lesson — Introduce yourself in a meeting\n- Neela models a short introduction. Reuse Replay and Say Slowly where practical.\n- The learner introduces themselves in their own words. Neela gives one specific, encouraging tip when useful, says the improved wording aloud, and offers an optional second try.\n- End with a brief recap showing one thing the learner did well and one phrase they can use in a real meeting. Make the lesson available directly from Practice as well as from the speaking-check result.\n4. Testing and handoff\n- Deliver the work on the existing test site. Keep the live app available as it is until I review and approve the test build.\n- Demonstrate the complete first-time path and the skip path on a desktop and a mobile browser. Check microphone permissions, retry after unclear audio, replay, and the existing daily voice allowance and reset. Verify that learners can still open Free Conversation and Coach mode directly.\n- Provide the test link, the final source code in the project repository, brief deployment notes, and a short summary of the checks performed.\nWhat to include in your bid\nPlease provide your fixed price, estimated delivery time, and relevant experience with web voice apps or OpenAI Realtime. Briefly explain what you can reuse from the existing app. If you recommend any new paid service, list its setup and ongoing costs separately.\n\nSuggested skills\nReact, JavaScript, TypeScript, OpenAI API, WebRTC, and web application testing.",
+  "budget": 30.0,
+  "budget_min": 10.0,
+  "currency": "USD",
+  "posted_at": "2026-12-03T17:19:37+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration",
+   "saas"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "saas",
+   "score": 4,
+   "summary_ru": "Нужно доработать существующее веб-приложение Neela Speak: добавить приветственный экран для новых пользователей, необязательную проверку речи и один направляемый урок «Представьтесь на встрече» с использованием голосового ИИ (OpenAI Realtime) и тестированием на десктопе и мобильных устройствах. Бюджет 30 USD при таком объёме выглядит низким.",
+   "reply": "You want a first-time path added to Neela Speak: a welcome screen with two entry points, an optional speaking check that gives one strength and one focus area based on what the learner actually said, and one guided lesson on introducing yourself in a meeting, reachable from both Practice and the check result. I would build these as new screens on top of the existing Coach and Replay components, leave Free Conversation and Coach mode untouched, and deploy everything to the test site for your review. Most of the effort goes into connecting the voice session to the answer analysis and lesson logic, plus the desktop and mobile checks you listed. I can start with the welcome and check flow so you can review early. I'll estimate the timeline and confirm whether 30 USD covers the full scope once I've seen the repository. Portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы хотите добавить в Neela Speak путь для новых пользователей: приветственный экран с двумя вариантами входа, необязательную проверку речи, которая даёт одну сильную сторону и один навык для работы на основе того, что ученик действительно сказал, и один направляемый урок «Представьтесь на встрече», доступный и из Practice, и из результата проверки. Я бы сделал эти экраны на базе существующих компонентов Coach и Replay, не трогая Free Conversation и режим Coach, и выкатил бы всё на тестовый сайт для вашей проверки. Основная работа — связать голосовую сессию с анализом ответов и логикой урока, а также проверки на десктопе и мобильных устройствах, которые вы перечислили. Я могу начать с приветствия и проверки, чтобы вы смогли посмотреть результат раньше. Сроки и то, покрывает ли 30 USD весь объём, я уточню после изучения репозитория. Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Можете ли вы предоставить доступ к репозиторию и тестовому сайту, чтобы я оценил текущую архитектуру голосовой сессии?",
+    "Где сейчас проверяется дневной лимит голосовых сессий: на сервере или на клиенте?"
+   ]
+  },
+  "found_at": "2026-12-03T17:22:52+00:00"
+ },
+ {
+  "id": "freelancer:40848981",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/shopify-development/Premium-Shopify-Store-for-Urban",
+  "title": "Premium Shopify Store for Urban Matter",
+  "description": "# Shopify Website Development for Premium Tech Accessories Brand – Urban Matter\n\n## Project Overview\n\nWe are looking for an experienced Shopify Website Developer to design and develop a premium e-commerce website for our brand, **Urban Matter**.\n\nOur brand focuses on premium iPhone cases and technology accessories. We want a clean, modern, minimalist website that delivers a premium shopping experience, inspired by brands like DailyObjects.\n\n## Project Requirements\n\n1. Shopify store setup and development.\n2. Customization of Shopify Dawn theme.\n3. Premium and minimalist homepage design.\n4. Professional product listing and product detail pages.\n5. Product variants for iPhone 15, 16, 17 and 18 series, including Pro and Pro Max models.\n6. Mobile-responsive design and smooth navigation.\n7. Shopping cart and checkout setup.\n8. Payment gateway and shipping integration.\n9. About Us, Contact Us, FAQ, Return Policy and Shipping Policy pages.\n10. Basic SEO and website speed optimization.\n\n## What We Expect\n\n- Strong experience in Shopify website development.\n- Experience creating premium D2C e-commerce websites.\n- Good understanding of UI/UX and conversion-focused design.\n- Ability to customize the Dawn theme professionally.\n- Clean, scalable and easy-to-manage website structure.\n\n## Please Share\n\n- Your previous Shopify projects and portfolio.\n- Estimated project cost.\n- Expected delivery timeline.\n- Confirmation that you will customize the Shopify Dawn theme.\n- Confirmation that complete Shopify store admin ownership and access will remain with us.\n\n## Long-Term Opportunity\n\nWe are looking for a reliable and experienced freelancer for this project, with potential for long-term collaboration as our brand grows.\n\n**Project Title:** Shopify Website Development for Premium Tech Accessories Brand – Urban Matter",
+  "budget": 37500.0,
+  "budget_min": 12500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-03T17:15:06+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "shop",
+   "score": 5,
+   "summary_ru": "Нужно разработать премиальный минималистичный интернет-магазин на Shopify для бренда Urban Matter, продающего аксессуары для iPhone. Работы включают кастомизацию темы Dawn, варианты товаров для линеек iPhone 15–18, страницы политик, базовое SEO и оптимизацию скорости. Бюджет скромный (37 500 INR), а объём работы довольно большой.",
+   "reply": "You're looking for a clean, premium Shopify store for Urban Matter, with a customized Dawn theme, product variants for the iPhone 15–18 lineup (including Pro and Pro Max), policy pages, and basic SEO and speed work. I'd start from Dawn, restyle the homepage and product pages for a minimalist, conversion-focused look, and set up the variant structure so each model is easy to manage from the admin. The store would be built under your account, so you keep full admin ownership. Using a modern stack and AI-assisted development, I'd estimate about 2–3 weeks for a first full version, including a short handover for your team.\n\nHow many products and variants do you plan to launch with, and do you already have photos and copy for the product pages?\n\nYou can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен чистый премиальный магазин на Shopify для бренда Urban Matter: с кастомизированной темой Dawn, вариантами товаров для линейки iPhone 15–18 (включая Pro и Pro Max), страницами политик, базовым SEO и оптимизацией скорости. Я бы начал с темы Dawn, переработал главную и карточки товаров в минималистичном стиле, ориентированном на конверсию, и настроил структуру вариантов так, чтобы каждой моделью было легко управлять из админки. Магазин создается в вашем аккаунте, поэтому полный доступ к админке остается у вас. Используя современный стек и разработку с ИИ-ассистентами, я оцениваю первую полную версию примерно в 2–3 недели, включая короткую передачу проекта вашей команде.\n\nСколько товаров и вариантов вы планируете запустить и есть ли у вас уже фото и тексты для карточек товаров?\n\nЖивые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Сколько товаров и вариантов (модели iPhone, цвета, материалы) нужно загрузить на старте?",
+    "Есть ли у вас готовые фото, описания товаров и логотип, или их нужно подготовить?",
+    "Нужна ли интеграция с конкретным платёжным шлюзом или службой доставки, которую вы уже используете?"
+   ]
+  },
+  "found_at": "2026-12-03T17:22:52+00:00"
+ },
+ {
+  "id": "freelancer:40848963",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/excel/project-40848963",
+  "title": "บันทึกข้อมูลพร้อมรายงานสรุป",
+  "description": "งานนี้คือการรวบรวมและบันทึกข้อมูลที่กระจายอยู่ในไฟล์ Excel หรือ Google Sheets รวมถึงข้อมูลที่ส่งผ่านระบบออนไลน์และอีเมล จากนั้นจัดทำรายงานที่อ่านง่ายและตรวจสอบย้อนกลับได้สองรูปแบบหลัก \n\n1. รายงานสรุปยอดแบบรายวัน รายสัปดาห์ และรายเดือน \n2. ตารางแยกรายละเอียดข้อมูลแต่ละรายการ \n\nขั้นตอนงานที่ต้องการ \n• สร้างหรือปรับเทมเพลตสำหรับใส่ข้อมูลให้เป็นมาตรฐานเดียวกัน \n• ตรวจสอบความถูกต้องของตัวเลขและข้อความก่อนบันทึก \n• ใช้สูตร Excel/Google Sheets (เช่น SUMIF, VLOOKUP, Pivot Table) เพื่อเร่งการประมวลผล \n• จัดรูปแบบรายงานให้อ่านง่าย พร้อมหัวข้อและตัวกรองค้นหาง่าย \n• ส่งออกไฟล์รายงานตามรอบเวลา พร้อมเวอร์ชันที่แก้ไขได้ \n\nเกณฑ์ยอมรับงาน \n• ข้อมูลครบถ้วน ถูกต้อง และไม่ตกหล่น \n• สรุปยอดตรงกับตารางรายละเอียด \n• ไฟล์เปิดใช้งานได้ทั้งใน Excel และ Google Sheets โดยไม่เพี้ยน \n\nฉันจะเตรียมไฟล์ต้นทางและสิทธิ์เข้าถึงระบบที่เกี่ยวข้องให้ครบถ้วน พร้อมคู่มือย่อเกี่ยวกับชื่อคอลัมน์และรหัสรายการต่าง ๆ เมื่อรับงานแล้วโปรดส่งตัวอย่างชิ้นแรกเพื่อยืนยันรูปแบบก่อนทำชุดเต็ม หากต้องปรับแก้เพียงเล็กน้อยหลังส่งมอบ ฉันพร้อมให้ข้อเสนอแนะและยืนยันการปิดงานทันทีเมื่อทุกจุดลงตัว",
+  "budget": 10.0,
+  "budget_min": 2.0,
+  "currency": "USD",
+  "posted_at": "2026-12-03T17:01:19+00:00",
+  "lang": "th",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "automation",
+   "score": 2,
+   "summary_ru": "Заказчик просит собрать и занести данные из Excel, Google Sheets, онлайн-систем и писем в единый шаблон, а затем подготовить сводные отчёты по дням, неделям и месяцам. По сути это ручная работа с таблицами и учёт, а не разработка, при бюджете 10 USD.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": []
+  },
+  "found_at": "2026-12-03T17:22:52+00:00"
+ },
+ {
+  "id": "freelancer:40848957",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/app-development/Web-App-Bug-Fix",
+  "title": "Web App Bug-Fix & QA",
+  "description": "Our app is in the final stage of development, and we need 5 skilled freelancers to help us fix remaining issues and test it before launch.\n\nWhat you will do:\n\nFind and fix bugs in the existing app\nTest features and user flows on different devices\nReport issues clearly and suggest improvements\nMake sure everything works smoothly before release\n\nWork schedule and pay:\n\nPart-time: a few days per week\nPaid weekly\nLong-term work is possible for strong performers\n\nWhat we're looking for:\n\nProven experience in app development and/or QA testing\nStrong debugging skills\nGood communication and reliability\nAbility to meet deadlines\n\nHow to apply:\nIf you're confident in your skills, please complete our Round 1 screening questions here: auragengroup.online\n\nPlease include your Freelancer username in the form so we can match your application.\n\nOnce we have selected all 5 candidates, we will contact you right away.\n\nThank you, and we look forward to working with you!",
+  "budget": 25.0,
+  "budget_min": 15.0,
+  "currency": "USD",
+  "posted_at": "2026-12-03T16:54:39+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "saas",
+   "fixes"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "fixes",
+   "score": 2,
+   "summary_ru": "Заказчик ищет 5 фрилансеров для части-тайм работы по поиску багов и ручному тестированию почти готового веб-приложения за 25 USD с еженедельной оплатой. Отбор идёт через внешнюю анкету, где просят указать имя пользователя Freelancer.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Это разовый проект с фиксированным объёмом работ или регулярная занятость с еженедельной оплатой?",
+    "Какой стек и какой доступ к коду нужен для исправления багов, и что входит в тестирование на устройствах?",
+    "Почему отбор проходит во внешней анкете, а не в самом проекте на платформе?"
+   ]
+  },
+  "found_at": "2026-12-03T17:22:52+00:00"
+ },
+ {
+  "id": "freelancer:40848951",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/academic-writing/IGCSE-Global-Perspectives-Report",
+  "title": "IGCSE Global Perspectives Report Revision",
+  "description": "I need assistance in improving a completed draft of my IGCSE Global Perspectives individual report. The topic is centered on health, education, or inequality. \n\nIdeal Skills and Experience:\n- Strong understanding of IGCSE Global Perspectives criteria\n- Excellent writing and structuring skills\n- Ability to enhance research quality and source integration\n\nLooking for someone who can provide clear, actionable feedback and help elevate my report to meet and exceed the marking criteria.",
+  "budget": 1500.0,
+  "budget_min": 600.0,
+  "currency": "INR",
+  "posted_at": "2026-12-03T16:52:41+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "api_integration",
+   "score": 1,
+   "summary_ru": "Заказчик просит отредактировать и улучшить готовый черновик отчёта по IGCSE Global Perspectives на тему здравоохранения, образования или неравенства. Это академическая редактура и написание текста, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": []
+  },
+  "found_at": "2026-12-03T17:22:52+00:00"
+ },
+ {
+  "id": "freelancer:40848944",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/google-sheets/Weekly-Bookkeeping-Reporting-Support",
+  "title": "Weekly Bookkeeping & Reporting Support",
+  "description": "I keep all of my financial data in Excel and Google Sheets and need a detail-oriented professional to take over the weekly upkeep. Your core focus will be:\n\n• Entering and organizing every new income and expense \n• Creating invoices, tracking each payment as it comes in, and flagging anything overdue \n• Preparing clear weekly financial reports and keeping the spreadsheets current \n\nAccuracy is critical; I rely on these sheets to make day-to-day decisions, so numbers must reconcile and formulas stay intact. Timeliness matters just as much—updates and reports should be ready at the same point each week.\n\nIf you are comfortable working directly in shared spreadsheets, can spot discrepancies quickly, and deliver polished summaries without hand-holding, we’ll be a great fit. I’m happy to answer process or formatting questions up front so you can hit the ground running and keep the books in perfect order week after week.",
+  "budget": 37500.0,
+  "budget_min": 12500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-03T16:47:14+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "automation",
+   "score": 2,
+   "summary_ru": "Клиенту нужен человек для еженедельного ведения бухгалтерии в Excel и Google Sheets: ввод доходов и расходов, выставление счетов, отслеживание платежей и подготовка отчётов. Это ручная работа с таблицами, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли автоматизация этого процесса, например скрипты для импорта платежей или сборка отчётов, или клиент ищет исполнителя для регулярного ручного ведения таблиц?",
+    "Какие источники данных используются для доходов и расходов (банк, платёжные системы, выгрузки в CSV) и есть ли к ним API-доступ?"
+   ]
+  },
+  "found_at": "2026-12-03T17:22:52+00:00"
+ },
+ {
+  "id": "freelancer:40848942",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/woocommerce/Modernize-Three-WordPress-Sites",
+  "title": "Modernize Three WordPress Sites",
+  "description": "I have three independent WordPress stores that need a full design and UX overhaul. One needs to run on Zoho Commerce, another on WooCommerce, and the third is a simple webiste with forms. Your work must respect each brand’s identity—no cookie-cutter themes—while giving every site the same level of polish and performance. Only supervised development will be allowed on a remote connection with no sharing of usernames or passwords.\n\nCore objective \nI want every visitor to feel the sites are fast, clean, and effortless to shop. That means modern visuals, intuitive navigation, and a friction-free checkout on both desktop and mobile.\n\nKey areas to address \n• Homepage, menus, and overall page layout \n• Product pages, shopping cart, and checkout flows \n• Mobile view, page speed, and general ease of use \n\nScope of work \n– Redesign or rebuild the current themes to achieve a fresh, contemporary look aligned with each brand. \n– Audit all existing plugins, replace or reconfigure where needed, and ensure full compatibility with Zoho Commerce and WooCommerce extensions. \n– Optimise performance (caching, minification, image compression, Core Web Vitals). \n– Harden security and set up automated updates/backups. \n– Migrate the revamped sites to staging, run cross-browser/mobile testing, then deploy to live with zero downtime.\n_Domain migration, hosting knowledge very important\n\nDeliverables \n1. Three fully responsive WordPress sites in production, each on its own branded theme. \n2. Documented list of active plugins and custom code with version notes. \n3. Page-speed report showing measurable improvement over current baselines. \n4. Post-launch support window for any quick fixes.\n\nIf you’re fluent in WordPress, PHP, Zoho Commerce, WooCommerce, and the usual plugin ecosystem—and you care as much about UX as clean code—I’d love to see your plan for tackling this revamp.",
+  "budget": 3000.0,
+  "budget_min": 1500.0,
+  "currency": "NZD",
+  "posted_at": "2026-12-03T16:45:25+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop",
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "shop",
+   "score": 5,
+   "summary_ru": "Нужно полностью переработать дизайн и UX трёх сайтов: два интернет-магазина на Zoho Commerce и WooCommerce и один сайт с формами. Каждый сайт должен сохранить собственный фирменный стиль, а также получить высокую скорость, адаптивность и удобный чекаут. В задачу входят аудит плагинов, оптимизация Core Web Vitals, безопасность, бэкапы, миграция на staging и запуск на продакшн.",
+   "reply": "You're asking for three separate redesigns: two shops on Zoho Commerce and WooCommerce, plus a form-driven site, each keeping its own brand while meeting the same standards for speed, mobile use, and checkout. My plan is to audit the current themes, plugins, and Core Web Vitals first, then rebuild the front-end templates for each brand, simplify the product and cart flow, and move every site through staging with cross-browser and mobile testing before a switchover. My rough estimate is 3–4 weeks for all three, plus a short support window after launch.\n\nTwo questions: will I have access to a staging copy and the current hosting, and does the Zoho Commerce store's plan allow custom code, or are changes limited to theme-level edits?\n\nYou can see live demos of my work here: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы описываете три отдельных редизайна: два магазина на Zoho Commerce и WooCommerce и сайт с формами. Каждый должен сохранить свой фирменный стиль и при этом соответствовать одинаковым требованиям к скорости, работе с мобильных и удобству оформления заказа. Мой план: сначала провести аудит тем, плагинов и Core Web Vitals, затем перестроить фронтенд-шаблоны под каждый бренд, упростить путь от товара до корзины и оплаты, и прогнать каждый сайт через staging с тестированием в разных браузерах и на мобильных устройствах перед переключением. Примерная оценка — 3–4 недели на все три сайта, плюс короткий период поддержки после запуска.\n\nДва вопроса: будет ли у меня доступ к staging-копии и текущему хостингу, и позволяет ли тариф магазина Zoho Commerce вносить пользовательский код, или изменения ограничены правками темы?\n\nЖивые демо моих работ здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Будет ли у меня доступ к staging-копии и текущему хостингу для миграции?",
+    "Позволяет ли тариф Zoho Commerce вносить пользовательский код или изменения ограничены темой?"
+   ]
+  },
+  "found_at": "2026-12-03T17:22:52+00:00"
+ },
+ {
+  "id": "freelancer:40848923",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/bluetooth/Ultra-Compact-Bluetooth-Calling-Earbud",
+  "title": "Ultra-Compact Bluetooth Calling Earbud",
+  "description": "I’m developing a single in-ear device so small it fits inside a 4 mm diameter n 8–9 mm length shell and still handles two-way phone calls. The goal is a clean, stable Bluetooth link with both Android and iPhone while letting the user adjust volume from the phone only—no buttons on the earbud itself.\n\nKey performance targets \n• 35 minutes talk time on one charge \n• Rechargeable micro-cell with safe charge circuitry \n• Integrated MEMS mic and micro speaker powerful enough for clear speech at that size \n• Custom PCB, antenna, and firmware tuned for voice quality and low power\n\nI already have the dimensional envelope; what I need now is the full electrical and mechanical design, component selection, firmware, and a proof-of-concept prototype that demonstrates pairing, call audio in both directions, and the specified battery life.\n\nDeliverables \nAn earpiece that meets the requirements above fully built and ready for use if it goes well and It’s what I’m looking for I will purchase 40 more units)\n\nI have added a fully working prototype of this example in the files below\n\nExperience with ultra-miniature wearables, RF tuning in cramped spaces, and battery management at sub-10 mAh scale will be indispensable. If you’ve squeezed Bluetooth hardware into impossibly tight footprints before, let’s talk.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "GBP",
+  "posted_at": "2026-12-03T16:32:36+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "mvp"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "mvp",
+   "score": 2,
+   "summary_ru": "Клиент ищет инженера для разработки сверхкомпактного Bluetooth-наушника для телефонных звонков: кастомная печатная плата, антенна, выбор компонентов, прошивка и рабочий прототип с ограничениями по размеру и времени работы от батареи. Это аппаратная разработка, которая не входит в услуги Yakov.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": []
+  },
+  "found_at": "2026-12-03T17:22:52+00:00"
+ },
+ {
+  "id": "freelancer:40848922",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/web-design/Safarkaro-Travel-Crew-Landing-Page",
+  "title": "Safarkaro Travel Crew Landing Page",
+  "description": "Build a modern, mobile-first, single-page landing website for a startup called \"Safarkaro\".\n\nABOUT THE STARTUP\nSafarkaro is a social travel platform for India. Travelers post where and when they are going, get matched with other solo travelers or groups with a similar vibe, and then chat and travel together. Local \"captains\" in each destination share live updates (weather, crowd, events, trending spots, stay availability) and lead group trips. Users can also join full, half or selective trip packages (food, adventure, sightseeing) and find ongoing parties and events nearby.\n\nTagline: \"Safarkaro: Find your travel crew.\"\nLaunch focus: weekend trips from Delhi-NCR (Noida, Greater Noida, Gurgaon, Delhi) to Rishikesh, with Manali and Mussoorie coming next.\n\nTARGET USERS\nSolo travelers, backpackers and corporate employees aged 20-35 who want company, safe group trips and easy planning.\n\nTONE AND DESIGN\nYouthful, adventurous, friendly and trustworthy. Use simple English with a light touch of Hindi (like \"Chalo!\"). Vibrant but clean design with warm travel colors (sunset orange, deep teal, white). Large travel photography placeholders, rounded cards, smooth scroll animations. Must look great on mobile first, and fully responsive. Support light and dark mode.\n\nSECTIONS (in this order)\n1. Hero: headline \"Don't travel alone. Find your crew.\", a short subheading, and a main button \"Join the waitlist\" plus a secondary button \"See how it works\".\n2. The problem: 3 short points (solo travel feels lonely, planning is a hassle, safety with strangers is a worry).\n3. How it works: 4 steps (Post your trip, Match by vibe, Chat and plan, Travel together).\n4. Features: cards for Travel Partner Matching, Live Place Insights, Local Captains, Trip Packages (full, half, selective), Parties and Events, Safety First.\n5. Who it's for: three cards for Solo Travelers, Backpackers, Working Professionals.\n6. Safety: a short section on verified travelers, group-first trips, captain support and reporting.\n7. Launch destinations: Rishikesh (live soon), Manali and Mussoorie (coming soon).\n8. Waitlist form (see below).\n9. Become a Captain and Partner With Us: two simple call-to-action boxes with their own short forms for locals, hostels, cafes and trip operators.\n10. FAQ: 5 questions (Is it safe? How does matching work? Is it free? Which cities? How do I become a captain?).\n11. Footer: Instagram link placeholder, contact email placeholder, links to Terms, Privacy and Refund Policy pages.\n\nWAITLIST FORM FIELDS\nName, WhatsApp number, City (dropdown: Noida, Greater Noida, Delhi, Gurgaon, Other), Travel style (Solo, Backpacker, Friends group, Corporate), Next destination of interest, Preferred travel dates (optional). Include a consent checkbox. Show a thank-you message after submission.\n\nTECHNICAL REQUIREMENTS\n- One clean, self-contained file (HTML, CSS and JavaScript together), with fast load and good SEO basics (title, meta description, Open Graph tags).\n- Form submissions should be easy to connect to a Google Sheet or form service (add clear comments showing where to plug in the endpoint).\n- Add a sticky \"Join the waitlist\" button on mobile.\n- Do not use fake statistics, fake testimonials or fake user counts. Use clearly marked placeholders where real content will go.\n- Use accessible contrast and alt text.",
+  "budget": 12500.0,
+  "budget_min": 1500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-03T16:31:40+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "landing"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "landing",
+   "score": 7,
+   "summary_ru": "Нужен мобильный одностраничный лендинг для стартапа Safarkaro (социальные поездки по Индии) с 11 секциями, формой предварительной записи, подключением к Google Sheets и поддержкой светлой и тёмной темы. Бюджет 12 500 INR.",
+   "reply": "Safarkaro needs a single-file, mobile-first landing page with all 11 sections, a waitlist form wired to a Google Sheet, a sticky mobile CTA and light/dark mode. I would build it as one self-contained HTML file with vanilla CSS and JS, so it loads fast and stays easy to edit. The form will have clearly marked endpoint placeholders, and the page will include the SEO basics: title, meta description and Open Graph tags. Photos, Instagram and contact details will be marked placeholders, with no invented stats or testimonials. Using a modern stack and AI-assisted workflow, I can deliver a full first version within 3-4 days, then refine it after your feedback. See my portfolio with live demos: https://grachoffprod.github.io/portfolio/ Which form service or Google Sheet setup do you plan to use? Do you already have the travel photos, or should I leave placeholders for now? Yakov",
+   "reply_ru": "Safarkaro нужен мобильный одностраничный лендинг в одном файле со всеми 11 секциями, формой предварительной записи, которая подключается к Google Sheets, липкой кнопкой на мобильных и светлой/тёмной темой. Я бы сделал один самодостаточный HTML-файл на чистых CSS и JS, чтобы страница быстро загружалась и её было легко править. В форме будут понятные места для подключения эндпоинта, а также базовое SEO: title, meta description и Open Graph теги. Фото, Instagram и контакты будут отмечены как плейсхолдеры, без выдуманной статистики и отзывов. Благодаря современному стеку и работе с ИИ-ассистентами могу сдать первую полную версию за 3-4 дня, а затем доработать по вашим комментариям. Посмотреть живые демо можно в портфолио: https://grachoffprod.github.io/portfolio/ Какой сервис для форм или таблицу Google Sheets вы планируете использовать? Есть ли у вас уже фото для путешествий или оставить плейсхолдеры пока?",
+   "questions": [
+    "Какой сервис для форм или таблицу Google Sheets вы планируете использовать для заявок?",
+    "Фото путешествий и контакты уже есть или оставить плейсхолдеры?"
+   ]
+  },
+  "found_at": "2026-12-03T17:22:52+00:00"
+ },
+ {
+  "id": "freelancer:40848915",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/full-stack-development/Plattform-Steuerkanzlei-Full-Stack",
+  "title": "KI-Plattform Steuerkanzlei Full-Stack",
+  "description": "Ich plane eine KI-gestützte Plattform, die den Arbeitsalltag in Steuerkanzleien spürbar erleichtert. Dafür suche ich eine:n erfahrene:n Full-Stack-Entwickler:in, der oder die mich vom ersten Architekturentwurf bis zum lauffähigen MVP begleitet – komplett remote.\n\nWorum es geht \n• Aufbau einer skalierbaren Web-Applikation mit klarer Rollen­verteilung für Mitarbeitende, Mandanten und Kanzlei­leitung. \n• Integration moderner AI-Services (z. B. OpenAI, LangChain) über eine schlanke Service-Schicht, damit wir später Funktionen wie Dokumenten­analyse, Fristen­management oder automatisierte Antworten flexibel nachrüsten können. \n• Saubere Datenhaltung – bevorzugt PostgreSQL – inklusive DSGVO-konformer Authentifizierung und Verschlüsselung. \n• Front-End in React/Next.js (TypeScript) oder vergleichbar; Back-End in Python (FastAPI/Django) oder Node.js – ich bin offen für begründete Tech-Entscheidungen. \n• Containerisierte Bereitstellung (Docker, optional Kubernetes) und CI/CD-Pipeline in GitHub/GitLab.\n\nDein erstes Ziel \n1. Technische Gesamt­architektur skizzieren und Stack festlegen. \n2. Basis-MVP entwickeln: Login, Rollen­management, ein Dashboard sowie eine erste AI-Funktion als Proof-of-Concept. \n3. Kurze Entwickler­dokumentation und README, damit wir das Projekt gemeinsam iterativ ausbauen können.\n\nWas ich mir wünsche \n• Mehrjährige Praxis in Full-Stack-Entwicklung und Cloud-Deployments. \n• Erfahrung mit LLM-APIs, Prompt-Engineering und gängiger AI-Toolchain. \n• Clean Code, automatisierte Tests und transparente Kommunikation auf Deutsch oder Englisch.\n\nWenn dir das Setup zusagt, skizziere mir bitte kurz deinen bevorzugten Stack, deine geschätzte Umsetzungs­dauer bis zum MVP und verweise auf zwei relevante Referenzprojekte. Ich freue mich auf unsere Zusammenarbeit!",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "EUR",
+  "posted_at": "2026-12-03T16:27:42+00:00",
+  "lang": "de",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration",
+   "mvp"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "mvp",
+   "score": 5,
+   "summary_ru": "Заказчик хочет создать KI-платформу для налоговых контор с ролями для сотрудников, клиентов и руководства. Нужны архитектура, MVP с логином, управлением ролями, дашбордом и первой AI-функцией, а также документация и README. Бюджет 750 EUR при широком объёме работ.",
+   "reply": "Sie möchten eine KI-gestützte Plattform für Steuerkanzleien mit klaren Rollen für Mitarbeitende, Mandanten und Kanzleileitung, vom Architekturentwurf bis zu einem lauffähigen MVP mit Login, Rollenverwaltung, Dashboard und einer ersten KI-Funktion. Mein Vorschlag wäre Next.js mit TypeScript im Frontend, FastAPI im Backend mit einer schlanken Service-Schicht für OpenAI bzw. LangChain, PostgreSQL, Docker und eine GitHub-Actions-Pipeline. Authentifizierung und Verschlüsselung plane ich von Anfang an DSGVO-konform. Mit einem modernen Stack und KI-Assistenten in der Entwicklung rechne ich mit etwa 2–3 Wochen bis zum MVP, inklusive README und Entwicklerdokumentation.\n\nZwei Fragen: Gibt es Vorgaben zum Hosting in einer EU-Region oder zu den Datenkategorien, etwa Mandantenakten? Und welche KI-Funktion soll der Proof-of-Concept zuerst zeigen, Dokumentenanalyse oder Fristenmanagement?\n\nLaufende Demos finden Sie hier: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы хотите создать платформу на базе ИИ для налоговых контор с чёткими ролями для сотрудников, клиентов и руководства: от проектирования архитектуры до рабочего MVP с логином, управлением ролями, дашбордом и первой AI-функцией. Я бы предложил Next.js с TypeScript на фронтенде, FastAPI на бэкенде с лёгким сервисным слоем для OpenAI или LangChain, PostgreSQL, Docker и пайплайн в GitHub Actions. Аутентификацию и шифрование планирую сразу делать в соответствии с GDPR. С современным стеком и ИИ-ассистентами в разработке я оцениваю срок до MVP примерно в 2–3 недели, включая README и документацию для разработчиков.\n\nДва вопроса: есть ли требования к хостингу в регионе ЕС или к категориям данных, например к файлам клиентов? И какую AI-функцию должен показать proof-of-concept в первую очередь: анализ документов или управление сроками?\n\nДемо-проекты можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Есть ли требования к хостингу в регионе ЕС или к категориям данных, например к файлам клиентов?",
+    "Какую AI-функцию proof-of-concept нужно показать в первую очередь: анализ документов или управление сроками?"
+   ]
+  },
+  "found_at": "2026-12-03T17:22:52+00:00"
+ },
+ {
+  "id": "hn:50748941",
+  "source": "hn",
+  "url": "https://news.ycombinator.com/item?id=50748941",
+  "title": "Topcalls (https://www.topcalls.ai) | Independent Sales Rep, AI Voice Calling Software (Commission Only) | REMOTE | Contract (1099)",
+  "description": "Commission only. You are an independent contractor (1099 for US reps). No base, no draw, no fees to you.\n10% of the cash Topcalls collects from every customer you bring, for that customer's first 12 months.\nPaid monthly by the 15th for the month before, after the cash has arrived. Refunds and chargebacks come off the next payout.\nExample: a customer who spends $1,000 a month pays you $100 a month, $1,200 in the first year.\nTopcalls is software that makes and answers phone calls with AI. A company gives it a list or a phone number, and AI agents call, qualify, follow up and book appointments, in up to 78 languages. Customers pay by the minute from a prepaid balance. Calls start at $0.25 a minute, billed by the second. There are no seat fees and no setup fee, and every new company gets $10 of free credit to test it.\nYou run the whole sale yourself: find the company, reach the person who decides, show them a demo, and get them signed up and funded. Our markets are the United States, Latin America, the GCC and Europe.\nWhat you get from us: documentation at docs.topcalls.ai, $10 of free test credit for each company you bring, and a 30-minute call with our team when a prospect wants pricing worked out for their call volume. You bring your own leads.\nWhat the money looks like: 10% of what your customers spend, for their first year. It is a small percentage on a pay-per-minute product, so the reps who do well here sign companies that make a lot of calls. If you want a salary or a draw, this is not the role.\nWho fits: you already sell to businesses that spend real time on the phone (sales teams, lead follow-up, appointment booking, reception). You can run a demo yourself and you are comfortable speaking with an owner or a department head. Spanish, Arabic or another second language is a plus.\nTo apply, email hello@topcalls.ai with two lines: who you sell to today, and the first company you would call about Topcalls.",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "2026-12-03T17:09:39.000Z",
+  "lang": "en",
+  "project_type": null,
+  "direct": true,
+  "topics": [
+   "booking"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "booking",
+   "score": 1,
+   "summary_ru": "Вакансия независимого продавца (комиссия 10% от платежей клиентов за первый год) для AI-платформы голосовых звонков Topcalls. Это работа по продажам, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли разработка или интеграция для этого проекта, или это только предложение по продажам?",
+    "Есть ли у проекта техническое задание, которое выходит за рамки описанной роли продавца?"
+   ]
+  },
+  "found_at": "2026-12-03T17:22:52+00:00"
+ },
+ {
+  "id": "kwork:3270779",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3270779",
+  "title": "Копия сайта mos-gsm.ru",
+  "description": "Добрый день, уважаемые фрилансеры! \nМне необходима копия сайта mos-gsm. ru \nНеобходимо все выполнить на движке Wordpress с конструктором Elementor. \nСайт должен работать как на ПК, так и на мобильной версии. \nПосле создания копии- размещение на моем хостинге. \nПросьба выслать свои предложения по ценам и срокам. Если на страничке нет готовых работ, то при наличии таковых показать свое портфолио.",
+  "budget": 5000.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-12-03 20:14:46",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "site_template",
+   "score": 3,
+   "summary_ru": "Заказчик хочет получить копию сайта mos-gsm.ru на WordPress с конструктором Elementor, адаптивную под ПК и мобильные устройства, с размещением на его хостинге. Бюджет 5000 ₽.",
+   "reply": "Здравствуйте! Вы хотите повторить структуру и внешний вид сайта mos-gsm.ru на WordPress с Elementor, адаптивно для ПК и мобильных, и разместить его на вашем хостинге. Могу разобрать макет и блоки, перенести их на сайт и проверить адаптивность. Примерный срок при бюджете 5000 ₽ — от 3 до 5 дней, в зависимости от количества страниц. Перед стартом уточню: у вас есть права на контент и изображения исходного сайта? И готовы ли вы к реализации именно на WordPress и Elementor, или подойдёт аналогичный результат на другом стеке? Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Здравствуйте! Вы хотите повторить структуру и внешний вид сайта mos-gsm.ru на WordPress с Elementor, адаптивно для ПК и мобильных, и разместить его на вашем хостинге. Могу разобрать макет и блоки, перенести их на сайт и проверить адаптивность. Примерный срок при бюджете 5000 ₽ — от 3 до 5 дней, в зависимости от количества страниц. Перед стартом уточню: у вас есть права на контент и изображения исходного сайта? И готовы ли вы к реализации именно на WordPress и Elementor, или подойдёт аналогичный результат на другом стеке? Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Есть ли у вас права на контент, тексты и изображения сайта mos-gsm.ru, или их нужно будет заменить?",
+    "Обязательно ли использовать WordPress и Elementor, или подойдёт аналогичный результат на другом стеке?",
+    "Сколько страниц нужно перенести и есть ли на сайте формы, каталог или другие динамические функции?"
+   ]
+  },
+  "found_at": "2026-12-03T17:22:52+00:00"
+ },
+ {
+  "id": "kwork:3277125",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3277125",
+  "title": "Доработка сайта на DLE: меню, шаблоны, квиз, Telegram",
+  "description": "Ищем специалиста по DataLife Engine (DLE) для доработки сайта оконной компании (Йошкар-Ола, хостинг Рег ру). Приложены визуальные эскизы по всем блокам.\nЧто нужно сделать:\n1. Шапка и 2-уровневое меню (адаптив под ПК/смартфоны):\n— Верх: Главная, Цены и рассрочка, О компании, Наши работы, Отзывы, Акции, Видео, Контакты. Оставить один актуальный номер (передадим в чате) и иконки MAX, Telegram, VK (устаревшие удалить).\n— Каталог с выпадающими списками (7 разделов): Окна (ПВХ Rehau и Brusbox, Алюминиевые, Нестандартные), Балконы и лоджии (4 подраздела), Двери и перегородки (4), Дома, террасы и фасады (4), Ремонт окон (3), Жалюзи (4), Юрлицам.\n2. Главная и раздел «Окна» (по эскизам, без слов «изготовление/производство»):\n— Главная: статичный первый экран с H1, 2 кнопками (скролл к квизу и вызов замерщика), сетка 7 карточек услуг, виджеты оценок с карт, встроенный готовый квиз Marquiz (код передадим) вместо старой формы.\n— Страница «Окна»: правка 4 карточек (только размер и профиль Rehau Blitz), виджеты карт, кнопка квиза, сетка 6 остальных услуг, встроенный квиз.\n3. Универсальный шаблон внутренних страниц:\n— Сверстать шаблон услуги (описание, таблица, фото, FAQ, кнопка нужной ветки квиза) и создать 14 страниц (тексты дадим).\n4. Подвал, заявки и SEO:\n— Лого OKHA LUMEN, ссылки на 7 разделов, иконки MAX/Telegram/VK.\n— Дублирование заявок с форм в Telegram и MAX. Проверка карты сайта, файлов индексации и микроразметки.\nУкажите опыт работы с DLE (2–3 примера), точную цену и срок.",
+  "budget": 15000.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-12-03 20:04:35",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "calculator",
+   "site_template",
+   "fixes"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "fixes",
+   "score": 4,
+   "summary_ru": "Доработка существующего сайта оконной компании на DLE: новая шапка с двухуровневым меню и адаптивом, главная и страница «Окна» по эскизам с встроенным квизом Marquiz, универсальный шаблон услуги для 14 страниц, а также дублирование заявок в Telegram и MAX и проверка SEO. Бюджет 15 000 ₽ на такой объём выглядит занижённым.",
+   "reply": "Вижу задачу так: нужно доработать существующий сайт на DLE. Перестроить шапку с двухуровневым меню и адаптивом, переделать главную и страницу «Окна» по эскизам, встроить готовый квиз Marquiz вместо старой формы, сделать универсальный шаблон услуги и на его основе 14 страниц, настроить дублирование заявок в Telegram и MAX и проверить карту сайта и микроразметку. Сначала посмотрю текущую вёрстку и шаблоны, затем сделаю по этапам: шапка и меню, главная с квизом, шаблон и страницы, уведомления и SEO. Ориентировочный срок — 2–3 недели, уточню после просмотра сайта и эскизов. Живые демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nПодскажите, есть ли доступ к админке DLE и хостингу Рег ру? И входит ли 15 000 ₽ во весь перечисленный объём или сдача возможна поэтапно?\n\nYakov",
+   "reply_ru": "Вижу задачу так: нужно доработать существующий сайт на DLE. Перестроить шапку с двухуровневым меню и адаптивом, переделать главную и страницу «Окна» по эскизам, встроить готовый квиз Marquiz вместо старой формы, сделать универсальный шаблон услуги и на его основе 14 страниц, настроить дублирование заявок в Telegram и MAX и проверить карту сайта и микроразметку. Сначала посмотрю текущую вёрстку и шаблоны, затем сделаю по этапам: шапка и меню, главная с квизом, шаблон и страницы, уведомления и SEO. Ориентировочный срок — 2–3 недели, уточню после просмотра сайта и эскизов. Живые демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nПодскажите, есть ли доступ к админке DLE и хостингу Рег ру? И входит ли 15 000 ₽ во весь перечисленный объём или сдача возможна поэтапно?\n\nYakov",
+   "questions": [
+    "Есть ли доступ к админке DLE и хостингу Рег ру (FTP или панель)?",
+    "Входит ли бюджет 15 000 ₽ во весь перечисленный объём или возможна поэтапная сдача?",
+    "Есть ли готовые тексты для 14 страниц и код квиза Marquiz?"
+   ]
+  },
+  "found_at": "2026-12-03T17:22:52+00:00"
+ },
+ {
+  "id": "kwork:3277124",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3277124",
+  "title": "Кабинет проверки домашних заданий для онлайн-школы",
+  "description": "Нужен senior fullstack-разработчик для небольшого кабинета онлайн-школы. Задания и правки сейчас ходят по чатам. Кураторы тратят время на поиск последней версии, а ученики не всегда понимают, на каком этапе проверка.\nУченик видит список заданий, прикрепляет ссылку на работу и получает комментарий куратора. Куратор видит очередь работ, принимает задание или возвращает его на доработку. После повторной сдачи должны быть доступны предыдущие версии и комментарии. На старте запускаем кабинет для одного курса. Видео и уроки остаются на текущей платформе.\nВ отклике укажите сроки, стоимость и стек. Коротко опишите, как организуете хранение версий работы и доступы ученика, куратора и администратора.",
+  "budget": 75000.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-12-03 20:02:13",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "fixes"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "fixes",
+   "score": 6,
+   "summary_ru": "Нужен кабинет для онлайн-школы, где ученики сдают домашние задания ссылками, а кураторы принимают работы или возвращают их на доработку. Все версии и комментарии должны сохраняться, а доступ разграничен для ученика, куратора и администратора. Видео и уроки остаются на текущей платформе.",
+   "reply": "You want to stop the homework back-and-forth in chats. Students submit a link in the cabinet, curators see a queue and accept or return each piece of work, and every version and comment stays in one history. For the first course I would build the student list, version submissions, review statuses, and three roles (student, curator, admin) with access checks enforced on the server. Stack: Next.js with TypeScript, PostgreSQL with Prisma, and email-based auth. Each submission is an immutable record with a version number, link, date, and author, and comments are tied to a specific version. Rough timeline is 3–4 weeks, and the work fits your budget. Could you tell me whether students will submit links to external services or upload files? Should login go through your current platform, or do you want separate accounts?\n\nYou can see similar live demos in the portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы хотите убрать переписку по домашним заданиям в чатах. Ученик отправляет ссылку на работу в кабинете, куратор видит очередь и принимает задание или возвращает его на доработку, а все версии и комментарии хранятся в одной истории. Для первого курса я бы сделал список заданий, отправку версий, статусы проверки и три роли (ученик, куратор, администратор) с проверкой доступа на сервере. Стек: Next.js с TypeScript, PostgreSQL с Prisma, вход по email. Каждая сдача — неизменяемая запись с номером версии, ссылкой, датой и автором, а комментарии привязаны к конкретной версии. Ориентировочный срок — 3–4 недели, работа укладывается в ваш бюджет. Подскажите, работы будут ссылками на внешние сервисы или нужна загрузка файлов? Вход должен идти через текущую платформу или нужны отдельные аккаунты?\n\nПохожие живые демо можно посмотреть в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Работы будут ссылками на внешние сервисы или нужна загрузка файлов в кабинет?",
+    "Вход должен идти через текущую платформу школы или нужны отдельные аккаунты?"
+   ]
+  },
+  "found_at": "2026-12-03T17:22:52+00:00"
+ },
+ {
+  "id": "kwork:3277129",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3277129",
+  "title": "Доработка сервиса такси до успешного пилота",
+  "description": "Есть миллионный город с 2000 профессиональными водителями такси без приложения для его вызова. Есть работающий, но сыроватый сервис который из устраивает функционально и не имеет прямых аналогов в стране. Надо довести его до кондиции, провести нагрузочное тестирование и пилот без багов, которые закрываются более дня. Договоренность о запуске пилота достигнута. Но нормальная оплата работы возможна только после коммерчески успешного пилота. Т.е. в проекте нет сейчас денег. Фронт на реакт.ts бэк на пхп",
+  "budget": 500.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-12-03 19:57:06",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "fixes"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "fixes",
+   "score": 2,
+   "summary_ru": "Нужно довести до стабильного пилота существующий сервис вызова такси в миллионном городе: React TS на фронте, PHP на бэке, нагрузочное тестирование и исправление багов. Бюджет 500 RUB, оплата только после успешного пилота.",
+   "reply": "You describe a working but rough taxi-calling service for a city with 2,000 drivers, built with React TS and PHP. It needs to be brought to a stable pilot, load-tested, and cleaned of bugs that currently take more than a day to close. I would start with an audit: list the issues, separate what blocks the pilot from what can wait, and load-test the core flows of ordering a ride and dispatching drivers. With a modern stack and AI-assisted development, the work can move quickly, but I would give an exact estimate only after reviewing the code and the bug list. Live demos of my work are here: https://grachoffprod.github.io/portfolio/\n\nDo you have access to the repository and a staging environment? And which items do you consider mandatory before the pilot?\n\nYakov",
+   "reply_ru": "Вы описываете работающий, но сырой сервис вызова такси для города с 2000 водителями, написанный на React TS и PHP. Его нужно довести до стабильного пилота, провести нагрузочное тестирование и исправить баги, которые сейчас закрываются дольше дня. Я начал бы с аудита: собрал бы список проблем, отделил то, что блокирует пилот, от того, что можно отложить, и проверил бы нагрузкой основные сценарии заказа поездки и распределения водителей. На современном стеке с ИИ-ассистентами работа может идти быстро, но точную оценку сроков я дам только после просмотра кода и списка багов. Живые демо моих работ здесь: https://grachoffprod.github.io/portfolio/\n\nЕсть ли у вас доступ к репозиторию и тестовому стенду? И какие задачи вы считаете обязательными до пилота?\n\nYakov",
+   "questions": [
+    "Есть ли доступ к репозиторию, тестовому стенду и текущему списку багов?",
+    "Какие задачи вы считаете обязательными до запуска пилота, а какие можно отложить?",
+    "Как будет организована оплата и какие условия по ней вы видите?"
+   ]
+  },
+  "found_at": "2026-12-03T17:22:52+00:00"
+ },
+ {
   "id": "freelancer:40848898",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/customer-service/Admin-WhatsApp-Layanan-Pelanggan-40848898",
@@ -14693,498 +15176,5 @@
    ]
   },
   "found_at": "2026-12-01T21:59:59+00:00"
- },
- {
-  "id": "flru:5531190",
-  "source": "flru",
-  "url": "https://www.fl.ru/projects/5531190/odnorazovyiy-parsing-kodov-domofonov-srochno-.html",
-  "title": "одноразовый парсинг кодов домофонов срочно",
-  "description": "собрать коды домафонов по регионам я проверю их на актулаьность и после уже можно бота делать просто много написало людей",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "Tue, 01 Dec 2026 19:27:47 GMT",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "automation",
-   "score": 1,
-   "summary_ru": "Клиент просит собрать коды домофонов по регионам, проверить их на актуальность и затем сделать на их основе бота. Судя по описанию, это сбор кодов доступа к чужим подъездам, и я за такой проект не берусь.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Откуда планируется брать коды домофонов и есть ли согласие владельцев или управляющих компаний на их сбор и использование?"
-   ]
-  },
-  "found_at": "2026-12-01T21:59:59+00:00"
- },
- {
-  "id": "flru:5531177",
-  "source": "flru",
-  "url": "https://www.fl.ru/projects/5531177/obnovit-komponent-php-na-servere-bitriks.html",
-  "title": "Обновить компонент PHP на сервере Битрикс",
-  "description": "В админке пришло письмо что разработчики PHP выпустили обновление и нужно обновить PHP на сервере. Инструкцию прикрепили. \nИ закончилась лицензия битрикс нужно продлить",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "Tue, 01 Dec 2026 17:24:36 GMT",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "crm"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "crm",
-   "score": 2,
-   "summary_ru": "Нужно обновить версию PHP на сервере с 1С-Битрикс по инструкции от разработчиков и продлить истёкшую лицензию Битрикс. Это задача системного администрирования, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Какая версия PHP сейчас установлена и на какую её нужно обновить?",
-    "Сервер ваш собственный (VPS/выделенный) или хостинг, и есть ли у вас доступ по SSH?"
-   ]
-  },
-  "found_at": "2026-12-01T21:59:59+00:00"
- },
- {
-  "id": "freelancer:40845543",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/nodejs/Responsive-React-Web-App",
-  "title": "Responsive React Web App",
-  "description": "I want to transform my idea into a sleek, production-ready web application. The core flow is straightforward: visitors sign up or log in, then land on a private dashboard where they can view and edit their personal profile and account settings. Everything—from landing page to dashboard—must be mobile-first, fast, and visually appealing.\n\nThe build stack is React with clean, component-based HTML / CSS / JavaScript. If server-side work is needed, please wire it up so authentication and profile storage run smoothly (Node.js or another mainstream option is fine as long as the front-end remains React). All code should be tidy, well-commented, and easy for another developer to extend.\n\nDeliverables \n• Modern UI/UX mockups (Figma, Sketch, or comparable) \n• Responsive React front-end with sign-up, login, and protected routes \n• Private dashboard containing editable personal profile & account settings \n• Any back-end or API integration necessary for authentication and data persistence \n• Source code and brief setup documentation\n\nThe finished site must load quickly, navigate intuitively, and look great on phones, tablets, and desktops.",
-  "budget": 1250.0,
-  "budget_min": 750.0,
-  "currency": "INR",
-  "posted_at": "2026-12-01T20:45:31+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "landing",
-   "api_integration",
-   "saas"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "saas",
-   "score": 3,
-   "summary_ru": "Клиент хочет адаптивное React-приложение с регистрацией, входом, защищёнными маршрутами и личным кабинетом, где пользователь редактирует профиль и настройки. Нужен также бэкенд для аутентификации и хранения данных, а бюджет очень маленький (1250 INR) при большом объёме работ.",
-   "reply": "You want a mobile-first React app with sign-up, login, protected routes, and a private dashboard where users can edit their profile and account settings, backed by authentication and profile storage. I would build the front-end as reusable, commented React components with route guards, and add a small Node.js API for auth and data persistence, so another developer can extend it easily. With a modern stack and AI-assisted development, I can deliver a working version with setup documentation in about 5–7 days. Two questions before I start: is email/password login enough, or do you also need social login? And do you have a preferred database, or should I choose one?\n\nYou can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужно мобильно-ориентированное React-приложение с регистрацией, входом, защищёнными маршрутами и личным кабинетом, где пользователь может редактировать профиль и настройки аккаунта, с аутентификацией и хранением данных профиля. Я бы сделал фронтенд из переиспользуемых компонентов React с комментариями и защитой маршрутов, а также добавил небольшой API на Node.js для авторизации и сохранения данных, чтобы другой разработчик мог легко продолжить работу. Благодаря современному стеку и разработке с помощью ИИ-ассистентов я могу сдать рабочую версию с документацией по настройке примерно за 5–7 дней. Два вопроса перед стартом: достаточно ли входа по email и паролю или нужна авторизация через соцсети? И есть ли у вас предпочтительная база данных, или её выбрать мне?\n\nЖивые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Достаточно ли входа по email и паролю или нужна авторизация через соцсети (Google, Telegram и т.п.)?",
-    "Есть ли предпочтительная база данных или хостинг, или выбор стека можно оставить за мной?",
-    "Нужны ли готовые макеты в Figma, или достаточно того, что интерфейс будет реализован сразу в коде?"
-   ]
-  },
-  "found_at": "2026-12-01T21:04:06+00:00"
- },
- {
-  "id": "freelancer:40845529",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/shopify-development/Shopify-Theme-Upgrade-Migration",
-  "title": "Shopify Theme Upgrade & Migration",
-  "description": "I am ready to move our store to the latest release of the same Shopify theme, but every line of custom code we rely on—product-page options and bundles, dynamic discounts and checkout upsells, bespoke forms, customer areas, and other hand-built sections—must survive the jump intact. The visual language should remain recognisably ours; the goal is to tighten usability and polish the mobile flow rather than stage a full redesign.\n\nYou will work in a staging copy of the shop, upgrade the theme, re-implement or port any custom Liquid, JSON templates, metafields, and app integrations that the automatic upgrade leaves behind, and then verify that each customised area behaves exactly as it does today. I expect clean, well-commented code and a short hand-off guide so my team can manage future tweaks confidently.\n\nDeliverables I will use as acceptance criteria:\n• Up-to-date theme installed on a staging branch, merged only after approval \n• All existing product options, bundle logic, and subscription hooks functioning without regression \n• Cart and checkout scripts for discounts, free gifts, and upsells tested end-to-end \n• Custom pages, forms, and customer-only sections fully operational \n• Responsive checks confirming improved mobile layout on common breakpoints \n• Brief documentation of files touched, plus guidance for future theme updates\n\nExperience with Shopify CLI, Git, and theme migration best practices is essential; please share examples of similar upgrade projects you have completed.",
-  "budget": 250.0,
-  "budget_min": 30.0,
-  "currency": "USD",
-  "posted_at": "2026-12-01T20:29:38+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "shop",
-   "score": 4,
-   "summary_ru": "Клиент хочет перевести магазин Shopify на новую версию той же темы с сохранением всех кастомных функций: опций товаров, бандлов, динамических скидок, апсейлов в чекауте, форм и разделов для клиентов. Также нужно улучшить мобильную версию, при этом бюджет 250 USD для такого объёма работ довольно низкий.",
-   "reply": "You want to move your Shopify store to the latest release of the same theme while keeping the custom product options, bundles, dynamic discounts, checkout upsells, forms and customer areas working exactly as they do now, with a tighter mobile flow. I would start by comparing your current theme with the new release to list every custom file, metafield and app hook the automatic upgrade would break. Then I would rebuild those parts on a staging branch in clean, commented Liquid and JSON templates, test the cart and checkout scripts end-to-end, and run responsive checks on common breakpoints. A realistic estimate is about 1–2 weeks, depending on how much custom code there is.\n\nCould you share the current theme name and version, and which subscription or bundle apps are involved?\n\nSee my recent work with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вы хотите перевести магазин Shopify на новый релиз той же темы, сохранив работу кастомных опций товаров, бандлов, динамических скидок, апсейлов в чекауте, форм и разделов для клиентов, и при этом улучшив мобильный сценарий. Я бы начал с сравнения текущей темы с новым релизом, чтобы составить список всех кастомных файлов, метафилдов и интеграций с приложениями, которые автоматическое обновление сломает. Затем я бы пересобрал эти части на staging-ветке в чистом, прокомментированном Liquid и JSON-шаблонах, протестировал скрипты корзины и чекаута от начала до конца и проверил адаптивность на основных брейкпоинтах. Ориентировочный срок — 1–2 недели, в зависимости от объёма кастомного кода.\n\nНе могли бы вы сообщить название и версию текущей темы и какие приложения для подписок или бандлов используются?\n\nПосмотреть мои работы с живыми демо можно здесь: https://grachoffprod.github.io/portfolio/\n\nЯков",
-   "questions": [
-    "Как называется текущая тема Shopify и какая у неё версия?",
-    "Какие приложения для подписок или бандлов сейчас используются в магазине?"
-   ]
-  },
-  "found_at": "2026-12-01T21:04:06+00:00"
- },
- {
-  "id": "freelancer:40845507",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/web-development/Rental-Boyfriend-Marketplace-Platform",
-  "title": "Rental Boyfriend Marketplace Platform",
-  "description": "I need a complete, production-ready platform where women can browse and book a “rental boyfriend,” service providers can build rich profiles, and all parties can communicate safely before an eventual in-person meet-up. \n\nCore user flows \n• Guests land on the site or app, filter profiles, read bios, rates and availability, then reserve a time slot. \n• After payment, the booking automatically unlocks in-platform text chat and one-to-one video calling so the pair can get comfortable and arrange the in-person date details. \n• Men who want to offer their time create an account, complete basic email + phone verification, write a bio, upload photos, set pricing, and manage a calendar. \n\nSecurity & trust \nAt minimum every user passes both email and SMS verification. I also want an audit-friendly log of all conversations and the option to suspend or ban accounts from an admin dashboard.\n\nFunctional expectations \n- Responsive web front end plus the code framework for a companion mobile app. \n- Real-time chat and HD video (WebRTC, Twilio or comparable). \n- Booking engine with time-zone handling and automatic confirmations. \n- Stripe (or similar) split payments so the site fee is collected instantly. \n- Admin panel to review bookings, verify identities, handle disputes, and pull analytics.\n\nDelivery \nHand over source code, database schemas, deployment scripts and a short maintenance guide. A brief staging demo will act as acceptance: I load sample data, complete a test booking, verify chat and video work, and process a dummy payment end-to-end.",
-  "budget": 400.0,
-  "budget_min": 100.0,
-  "currency": "INR",
-  "posted_at": "2026-12-01T20:07:59+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "crm",
-   "booking",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "booking",
-   "score": 1,
-   "summary_ru": "Заказчик хочет разработать платформу для бронирования платных «арендных партнёров» с оплатой через Stripe, чатом, видеозвонками и админ-панелью. Бюджет 400 INR (около $5) несопоставим с объёмом работ, а модель предполагает платные личные встречи, что создаёт серьёзные правовые риски.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Какой реальный бюджет и сроки заложены под проект такого масштаба?",
-    "Как вы планируете соответствовать законодательству о платных встречах и защите пользователей в стране запуска?"
-   ]
-  },
-  "found_at": "2026-12-01T21:04:06+00:00"
- },
- {
-  "id": "freelancer:40845502",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/nextjs/Desarrollador-Fullstack-Node-Next",
-  "title": "Desarrollador Fullstack Node.js/Next.js — E-commerce (sincronización de productos y app de pedidos)",
-  "description": "Descripción general\n\nTenemos una aplicación consolidada de comercio electrónico: sitio corporativo, catálogo con precios por sucursal, carrito, checkout, pagos con tarjeta y pasarela de pago externa, cuentas de cliente y panel de administración. Funciona correctamente en entorno local/demo.\n\nEl proyecto está dividido en dos partes:\n\n- __Backend:__ API REST con Node.js, Express, TypeScript y PostgreSQL. Usa `pg` directamente (no TypeORM), JWT, bcryptjs y SDK de pasarela de pago.\n- __Frontend:__ Next.js + React + TypeScript + Tailwind CSS con App Router.\n\nEl frontend se encuentra en buen estado, pero requiere trabajo coordinado con el backend para completar los módulos de negocio pendientes.\n\nNecesitamos un freelance __fullstack por hora__ para implementar nuevas funcionalidades, específicamente:\n\n1. __Sincronización de productos y control de stock__ (catálogo real, precios por sucursal, disponibilidad, reemplazo gradual de datos de ejemplo/mock).\n2. __Verificar que las compras funcionen correctamente__ end-to-end (órdenes, estados, pagos, checkout, claves de entrega).\n3. __Crear un módulo de app de pedidos__ para el cliente dentro del mismo entorno (mis pedidos, detalle, estados y seguimiento).\n4. Refactorizar servicios y componentes heredados que obstaculicen la nueva funcionalidad.\n\nTrabajarás sobre el repositorio actual, con acceso al código, variables de entorno y documentación de arquitectura del proyecto.\n\n---\n\nAlcance del trabajo\n\nBackend (prioridad)\n\n- Auditar las rutas de Express y las capas de acceso a datos (`pg` pool, servicios por dominio) para comprender el flujo de datos existente.\n- Diseñar e implementar las funcionalidades adicionales de la API: sincronización de productos/stock, verificación de flujos de compra y módulo de app de pedidos, siguiendo las convenciones de código y tipos de TypeScript existentes.\n- Refactorizar servicios/controladores heredados que obstaculicen la nueva funcionalidad o no cumplan con buenas prácticas actuales.\n- Validar montos y precios en el servidor antes de cobrar (hoy algunos valores llegan desde el navegador).\n\nFrontend (coordinado)\n\n- Implementar la __app de pedidos del cliente__ (listado de pedidos, detalle, estados de pago, clave de entrega, seguimiento).\n- Verificar y corregir el flujo de compra desde el frontend: carrito → dirección → pago (tarjeta/pasarela externa) → confirmación → vaciado de carrito → redirección post-pago.\n- Sincronizar el catálogo de productos con la API del backend (precios reales por sucursal, stock, disponibilidad).\n- Refactorizar componentes y clientes de API heredados si es necesario.\n\nTransversal (según se acuerde)\n\n- Crear pruebas unitarias y de integración básica para los nuevos endpoints y componentes (el proyecto actualmente no tiene Jest).\n- Actualizar la documentación de la API (OpenAPI/Swagger) para que el equipo de front-end y back-end integren los cambios sin ambigüedades. Actualmente no existe ruta `/docs` ni Swagger.\n\n---\n\nCriterios de aceptación\n\n- Todos los endpoints nuevos o modificados deben devolver respuestas tipadas e incluir manejo de errores adecuado.\n- Todos los componentes y flujos nuevos del frontend deben estar tipados con TypeScript e incluir manejo de errores.\n- No debe haber regresiones en la funcionalidad existente (catálogo, checkout, pagos, panel admin).\n- La app de pedidos debe mostrar correctamente los órdenes del cliente, estados de pago y claves de entrega.\n- Los precios y stock mostrados en productos deben sincronizarse con la API del backend (precios por sucursal).\n- El flujo de compra debe funcionar end-to-end: carrito → dirección → pago → confirmación → vaciado de carrito → clave de entrega.\n- Las consultas a la base de datos deben mantener buen rendimiento (tiempo de respuesta inferior a 100 ms en pruebas de carga).\n- Si se acuerda documentación Swagger, debe estar disponible en la ruta `/docs` existente o la que se defina.\n\n---\n\nTecnologías\n\n__Backend:__ Node.js, Express, TypeScript, PostgreSQL, `pg` (pool de conexión), JWT, bcryptjs, SDK de pasarela de pago.\n\n__Frontend:__ Next.js, React, TypeScript, Tailwind CSS, App Router.\n\n__Nota importante:__ el proyecto actualmente __no utiliza TypeORM, Jest ni Swagger en el frontend__. Estos stacks se evaluarán agregar solo si se acuerda explícitamente.\n\n---\n\nPago por meta\n\n---\n\nQué proporcionamos\n\n- Acceso al repositorio de código (backend y frontend).\n- Variables de entorno y credenciales de base de datos.\n- Documentación de arquitectura del proyecto.\n- Soporte para dudas sobre el flujo de datos y los endpoints existentes.",
-  "budget": 30.0,
-  "budget_min": 10.0,
-  "currency": "USD",
-  "posted_at": "2026-12-01T20:03:25+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "shop",
-   "score": 5,
-   "summary_ru": "Нужен фуллстек-разработчик по почасовой оплате для существующего интернет-магазина на Node.js/Express/PostgreSQL и Next.js: синхронизация товаров, цен по филиалам и остатков, проверка сквозного процесса покупки, серверная валидация сумм и модуль заказов для клиентов. Бюджет указан 30 USD, а объём работ большой, поэтому отклик оценён средним.",
-   "reply": "You need a fullstack developer to take over an existing Express/PostgreSQL API and Next.js frontend: syncing products, per-branch prices and stock, verifying the end-to-end purchase flow, moving price validation to the server, and building a customer order app. I'd start with an audit of the routes and the pg data layer, then do the backend price/stock sync and checkout verification, followed by the order app on the frontend and typed endpoints with Swagger docs. A first milestone (audit plus server-side price validation) could be done within a few days, with the rest estimated per milestone once I've seen the repo.\n\nTwo questions: is the 30 USD budget per hour or for the full scope, and can you share the architecture docs and gateway sandbox access?\n\nSee live demos in my portfolio: https://grachoffprod.github.io/portfolio/",
-   "reply_ru": "Нужен фуллстек-разработчик, который возьмёт на себя существующий API на Express/PostgreSQL и фронтенд на Next.js: синхронизация товаров, цен по филиалам и остатков, проверка сквозного процесса покупки, перенос валидации цен на сервер и создание модуля заказов для клиентов. Я начну с аудита маршрутов и слоя доступа к данным pg, затем сделаю синхронизацию цен и остатков на бэкенде и проверку оформления заказа, после чего займусь модулем заказов на фронтенде и типизированными эндпоинтами с документацией Swagger. Первый этап (аудит и серверная валидация цен) можно выполнить за несколько дней, а остальное оценю по этапам после知 изучения репозитория.\n\nДва вопроса: бюджет 30 USD указан за час работы или за весь объём? И можно ли получить архитектурную документацию и доступ к песочнице платёжного шлюза?\n\nЖивые демо моих работ смотрите в портфолио: https://grachoffprod.github.io/portfolio/",
-   "questions": [
-    "Бюджет 30 USD указан за час работы или за весь объём задач?",
-    "Можно ли получить архитектурную документацию проекта и доступ к песочнице платёжного шлюза?"
-   ]
-  },
-  "found_at": "2026-12-01T20:07:29+00:00"
- },
- {
-  "id": "freelancer:40845491",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/web-development/commerce-Reservas-Barber",
-  "title": "E-commerce y Reservas Barbería",
-  "description": "Busco poner en línea todo mi negocio de barbería y perfumería. \nNecesito una solución integral que combine: \n\n• Una tienda virtual donde los clientes compren productos para barba, cabello y mis perfumes, con pasarela de pago segura, control de inventario y opciones de envío. \n• Un apartado de reservas para la barbería que permita al usuario elegir día, hora y servicio; si es posible, también seleccionar barbero favorito y pagar un anticipo. \n• Diseño limpio, adaptable a móvil y optimizado para buscadores, con textos e imágenes que reflejen la esencia de la barbería. \n• Integración con redes sociales para compartir productos, promociones y abrir el canal de atención por WhatsApp o similar. \n• Panel administrativo claro para que yo pueda añadir productos, gestionar citas y ver reportes de ventas sin complicaciones. \n\nEntrego descripciones de servicios, lista inicial de productos y referencia de estilo; requiero la configuración completa y una breve guía de uso. Espero una solución funcional, estable y lista para crecer junto con mi negocio.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-12-01T19:53:09+00:00",
-  "lang": "es",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "shop",
-   "score": 6,
-   "summary_ru": "Клиент хочет объединить интернет-магазин средств для бороды, волос и парфюмерии с онлайн-записью в барбершоп: каталог с инвентарём и доставкой, выбор дня, времени, услуги и мастера, адаптивный дизайн, SEO, интеграция с соцсетями и WhatsApp, а также простая админ-панель. Бюджет 750 USD на такой объём работ скромный.",
-   "reply": "I understand you want one site that combines a store for beard, hair and perfume products with online booking for your barbershop, all managed from a simple admin panel. I would build it as a single web application: a catalog with inventory control and shipping options, a booking module where clients pick the day, time, service and preferred barber, and a clean admin area for products, appointments and sales reports. The design would be responsive and SEO-friendly, with links to your social networks and a WhatsApp button. Using a modern stack and AI tools in development, I can deliver a working first version in about 3–4 weeks, with a short usage guide included. To fine-tune the scope: how many products and barbers do you expect at launch?\n\nYou can see live demos here: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Я понимаю, что вам нужен один сайт, который объединяет магазин средств для бороды, волос и парфюмерии с онлайн-записью в барбершоп, и всё это управляется из простой админ-панели. Я бы сделал единое веб-приложение: каталог с контролем остатков и вариантами доставки, модуль записи, где клиент выбирает день, время, услугу и предпочтительного барбера, и понятную админ-панель для товаров, записей и отчётов по продажам. Дизайн будет адаптивным и дружелюбным к SEO, с ссылками на ваши соцсети и кнопкой WhatsApp. Используя современный стек и ИИ-инструменты в разработке, я могу сдать рабочую первую версию примерно за 3–4 недели и приложить короткую инструкцию по использованию. Чтобы уточнить объём: сколько товаров и барберов вы ожидаете на старте?\n\nЖивые демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Сколько товаров и барберов planned на старте проекта?",
-    "Нужны ли отдельные графики работы для каждого барбера или общее расписание для всех?"
-   ]
-  },
-  "found_at": "2026-12-01T20:07:29+00:00"
- },
- {
-  "id": "freelancer:40845486",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/webflow/Add-Physical-Product-Webflow",
-  "title": "Add Physical Product in Webflow",
-  "description": "I have an existing Webflow site with e-commerce enabled, and I’m ready to offer a new physical product that requires shipping. All core assets are ready on my side—high-resolution photos, final pricing, a written description, and the shipping details we already use for other items.\n\nHere’s what I need from you:\n• Set up the new product inside Webflow Ecommerce, matching the look and feel of my current store.\n• Configure Stripe from scratch so customers can pay by card, then run a test order in Stripe’s test mode to be certain the entire checkout flow—cart, shipping, taxes, confirmation email—works smoothly.\n• Hand over a brief note on anything I should know for future product additions or Stripe settings.\n\nI’ll provide immediate access to the Webflow Designer, the site’s Ecommerce settings, and my Stripe account once we start. A clean, fully functional product page and a successful test purchase will be the key acceptance criteria.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-12-01T19:48:20+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "shop",
-   "score": 7,
-   "summary_ru": "Добавление физического товара в существующий магазин на Webflow Ecommerce: создание карточки товара и страницы в стиле сайта, настройка доставки и налогов, проверка всего процесса покупки тестовым заказом. Бюджет 750 USD, бриф понятный, все материалы у клиента готовы.",
-   "reply": "You want a new physical product added to your existing Webflow store, with a product page that matches the current design and a checkout flow that works end to end: cart, shipping, taxes, and the confirmation email, verified with a test order. Since your photos, pricing, copy, and shipping rules are ready, I would start by duplicating your current product template in the Designer so the layout stays consistent. Then I would create the product in Ecommerce, set up shipping rates and tax rules to match your other items, and run a full test purchase before handing over a short note on managing future products. I can have it live and tested within 2–3 days.\n\nYou can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nTwo questions: do your current products use weight-based or flat-rate shipping? Does this item come in variants like size or color?\n\nYakov",
-   "reply_ru": "Вам нужно добавить новый физический товар в существующий магазин на Webflow, со страницей товара в том же дизайне и рабочим процессом покупки от корзины до письма с подтверждением: доставка, налоги, всё проверяется тестовым заказом. Так как фото, цены, описание и правила доставки у вас готовы, я бы начал с дублирования текущего шаблона товара в Designer, чтобы сохранить единый вид. Затем создал бы товар в Ecommerce, настроил тарифы доставки и налоговые правила как у других позиций и провёл полную тестовую покупку. После этого передал бы короткую памятку по добавлению товаров в будущем. Могу запустить и протестировать всё за 2–3 дня.\n\nЖивые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nДва вопроса: у ваших текущих товаров доставка рассчитывается по весу или по фиксированному тарифу? Есть ли у этого товара варианты, например размер или цвет?\n\nYakov",
-   "questions": [
-    "У ваших текущих товаров доставка рассчитывается по весу или по фиксированному тарифу?",
-    "Есть ли у нового товара варианты, например размер или цвет?"
-   ]
-  },
-  "found_at": "2026-12-01T20:07:29+00:00"
- },
- {
-  "id": "freelancer:40845472",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/api/Real-Time-Call-Analytics-Reporting",
-  "title": "Real-Time Call Analytics & Reporting Dashboard—Avaya SMDR Analytics",
-  "description": "Turn Your Avaya IP Office SMDR Stream Into a Real-Time Call Analytics & Reporting Dashboard—With Zero Monthly Cloud Fees.\n\nStop digging through raw text logs or paying expensive recurring SaaS fees for basic call tracking. This lightweight, self-hosted Call Accounting & SMDR Reporting Suite connects directly to your Avaya IP Office controller over TCP/IP and gives managers, receptionists, and IT teams instant visibility into every inbound, outbound, and internal call.\n\nDesigned to run 24/7 on an affordable Raspberry Pi (or any existing Windows WAMP/LAMP server) on your local network—100% offline-capable with full data privacy.\n\nKey Features\n24/7 Background TCP Listener: Captures real-time SMDR call records directly from Avaya IP Office (Port 9000) as a reliable Linux systemd background service with automatic duplicate filtering.\n\nLive \"Today\" Dashboard & Auto-Refresh: Opens directly to today's call activity with silent background auto-refresh (5s, 10s, 30s, or 60s intervals)—no manual page reloads required.\n\nExecutive KPI Summary Cards: Track Total Calls, Inbound, Outbound, Internal, Missed/Unanswered Calls, Total Talk Time, and Average Call Duration at a glance.\n\nVisual Analytics (Chart.js): Interactive Hourly Call Volume Distribution (stacked Inbound/Outbound/Internal) and Top Active Extensions bar charts.\n\nFast Multi-Criteria Filtering: Filter instantly by Today, Yesterday, Last 7 Days, This Month, custom date ranges, call direction, answered/missed status, extension number, caller ID, or account code.\n\nOne-Click Exports & Print Reports: Export filtered call logs directly to CSV or Microsoft Excel (.xls), or print clean landscape call detail reports.\n\nBuilt-In Login Security: Session-based username and password authentication protects your call logs from unauthorized LAN access.\n\nSystem Requirements\nPBX: Avaya IP Office (any release supporting SMDR over TCP/IP)\n\nServer Hardware: Raspberry Pi 3 / 4 / 5 (Raspberry Pi OS) OR Windows PC/Server (WAMP/XAMPP)\n\nSoftware Stack: Apache, PHP 8.x, and MariaDB / MySQL\n\nFlexible Subscription Plans (Start with a Free 7-Day Trial!)\nEvery installation includes an automatic 7-Day Full-Featured Free Trial. When you are ready to activate, simply copy your Server Machine ID from the dashboard and choose the license tier that fits your budget:\n\n7-Day Free Trial — $0 (Included out of the box)\n\n1 Month Plan — Flexible short-term licensing\n\n3 Months Plan — Quarterly billing option\n\n6 Months Plan — Semi-annual plan\n\n1 Year Plan — Best value for annual IT budgets\n\n2 Years Plan — Multi-year coverage\n\nLifetime License — One-time payment, permanent local activation\n\nWhat's Included in Your Download\nComplete Web Reporting Dashboard (index.php, export.php, auth.php)\n\n24/7 TCP SMDR Collector Daemon (smdr_listener.php + systemd service template)\n\nIndexed MariaDB / MySQL Database Schema (schema.sql)\n\nStep-by-Step Installation & Avaya IP Office Configuration Guide\n\n(Note: After checkout, send your Server Machine ID displayed on the dashboard activation screen to receive your hardware-locked license key.)",
-  "budget": 37500.0,
-  "budget_min": 12500.0,
-  "currency": "INR",
-  "posted_at": "2026-12-01T19:37:59+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "saas"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "saas",
-   "score": 2,
-   "summary_ru": "Описание готового self-hosted продукта для аналитики звонков Avaya IP Office через SMDR (PHP 8, MariaDB, Raspberry Pi/Windows) с лицензионной моделью. Это предложение продажи существующего ПО, а не запрос на разработку.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Вы ищете разработчика, который создаст или доработает такой дашборд под ваши задачи, или хотите купить готовый продукт?",
-    "Если нужна разработка, какие функции из списка обязательны, а какие можно упростить или исключить?"
-   ]
-  },
-  "found_at": "2026-12-01T20:07:29+00:00"
- },
- {
-  "id": "freelancer:40845463",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/backend-development/Build-Role-Based-University-Management",
-  "title": "Build Role-Based University Management System -- 2",
-  "description": "The student logs in using their university code (e.g., 2023001) and password 1234. They have eight screens in the sidebar:\n\nWhat they do on each screen:\n\nMy Profile (Overview): Welcome, name, cumulative and semester GPA, passed and remaining credit hours, number of registered courses, attendance percentage, personal information (code, email, program, year of enrollment, academic advisor), today's lectures, and course cards.\nMy Courses: For each registered course: code, name, credit hours, section number, instructor, lecture days and times, halls, and total published grades.\nMy Attendance: For each course: Present/Absent/Excused/Percentage, a progress bar compared to the absence limit (25% default), and \"How many sessions were recorded out of each?\"\nMy Grades: Only published grades — after approval and posting by the dean. Any grade that isn't yet recorded will appear as \"Not entered,\" not zero.\n\nMy Schedule: The complete weekly schedule with days, times, rooms, and instructors.\nMy Exams: Exams: Date, time, room, committee, and seat number.\nLecture Files: Lecture files specific to the student's courses; these can be opened/downloaded to a new tab.\nMy Requests: Submits: Excuse for absence / Grade appeal / Registration request / Other requests. Select the course and view the request status and the administration's response.\nImportant points for the student:\n\nThe student cannot view another student's file, record grades, or upload files (the server returns a 403 error if attempted).\n\n\"Not recorded\" (the instructor hasn't started the class yet) is not considered an absence and is not included in the percentage calculation.\n\n\"Excused\" (with an excuse) is not counted as an absence.\n\nIf the student is nearing the absence limit, a red \"Above limit\" or yellow \"Near limit\" badge will appear. 2) The professor (Faculty member) logs in with ahmed/1234 (also Mona, Khaled, and Sara). They can only view their own sections and have 8 screens:\n\nWhat they do on each screen:\n\nOverview: Section cards (number of registered students/capacity, number of recorded sessions, number of assessments) + quick buttons: Take attendance / Grades / Files\n\nMy Students: Students in their sections only, with attendance calculated based on their own sessions\n\nAttendance: Records a session: date, type (Lecture/Section/Lab), duration, and assigns Present/Absent/Excused status to each student. They can view or delete session details.\n\nGrades: Creates an assessment (Quiz/Assignment/Midterm/Final/Practical/Other) with a final grade and a weight out of 100, and records student grades. They cannot approve or publish grades—that is the dean's prerogative. The empty grade is stored as Null, not zero.\nLecture Files: Uploads lecture files (up to 25MB), specifies the section, title, and type, and can delete its files.\nMy Schedule: Only its own schedule (without any modifications).\nExams: Section exams, and prints the Committee sheet (committee list with seating numbers).\nAdvising: Records an academic advising session for students it supervises: reason, procedure, status.\nImportant points for the instructor:\n\nCannot change the schedule, rooms, or add exams—this is the Dean's responsibility.\n\nEvery change made on the server confirms that it is for the instructor's section; otherwise, a 403 error occurs.\nThe instructor's attendance percentage is shown to the Dean as: Recorded classes ÷ Expected classes from the schedule (x 6 weeks).\n\n3) Dean: Full privileges.\nAccessed with dean/dean123. It has 10 screens:\n\nWhat each screen does:\n\nOverview: General statistics: number of students, faculty members, courses/sections, student attendance rate, average professor registration adherence, open requests, missing grades, pending evaluations + absence alerts (students nearing or exceeding the limit) + hall conflicts\n\nStudents: All students with search by code/name/program + access to any student's complete file (courses, attendance, grades, requests, advising, retake courses)\n\nCourses & Enrollment: Courses divided by section, supervising professor, registered/capacity, and a Class list button (registered/withdrawn)\n\nAttendance: Attend any section, register for classes, delete classes, and adjust the absence limit (%) for the entire system\n\nGrades: All evaluations: Approve then Publish for students, with the published weight percentage and missing grades\n\nSchedule & Rooms: Add/delete classes from the schedule + hall conflict report (same hall, same time) — modification here is for the dean Only\nExams & Committees: Add an exam (date/room/committee/proctor) and automatically generate seating numbers for all registered students + print the committee list.\nAcademic Advising: Track all students (GPA, passed/remaining credit hours), advising record, and retake courses.\nRequests: All excuses, appeals, and requests, filtered by status, and respond to and change status (New → In review → Approved/Rejected).\nFaculty: Faculty members, their departments, number of their sections and students, and their attendance rate.\nCommon features across the entire system.\nPermissions are applied to the server (API), not just the interface — meaning even if someone tampers with the page, the server will reject it.\nLogin: Session with cookie + encrypted password (bcrypt). Sessions are in memory, so any server restart requires a new login.\n\nExperimental data: 12 students, 4 professors, 6 courses, 7 sections, 18 assessments, 14 weekly classes, 7 exams, 6 requests. To run: `bun run start` then `http://127.0.0.1:3000` (or `bun run dev` with `hot reload`).\n\nRegarding the \"Teaching Assistant\" role: The Teaching Assistant role is not currently available. If you want to add it, the most suitable format (and one I can implement) is a fourth role with limited permissions:\n\nThey can view only the sections taught by the assigned professor.\n\nThey can record attendance for sections/labs.\n\nThey can upload files (section/lab) — or require the professor's approval.\n\nThey cannot record final grades, approve, publish, or modify schedules.\n\nThey have access to the \"Section Students\" and \"Files\" screens.",
-  "budget": 250.0,
-  "budget_min": 30.0,
-  "currency": "USD",
-  "posted_at": "2026-12-01T19:35:18+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration",
-   "calculator"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 4,
-   "summary_ru": "Нужно сделать ролевую систему для университета с тремя типами пользователей: студенты, преподаватели и декан. У каждой роли свой набор экранов и ограничения доступа, включая учёт посещаемости, оценки, расписание, экзамены и заявки. Бюджет 250 USD для такого объёма узкий, поэтому стоит согласовать приоритетные экраны.",
-   "reply": "You need a role-based university portal with three logins: students (eight screens covering courses, attendance against the 25% absence limit, published grades only, schedule, exams, files and requests), faculty (own sections only, recording sessions and grades without publishing), and a dean with full oversight, alerts and hall-conflict checks. The tricky parts are enforcing permissions on every server call, keeping the attendance math right (excused and not-recorded sessions excluded), and storing empty grades as null rather than zero.\n\nI would build one backend with role-checked endpoints and a sidebar UI per role, using a modern stack and AI-assisted development to keep timelines short. A working first version of the student and faculty flows could be ready in about 2 weeks, with the dean dashboard after that. With a 250 USD budget, we should agree on priority screens first.\n\nWhich screens must be in the first milestone? Should login stay with demo credentials, or do you need real authentication?\n\nLive demos are in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужна ролевая система для университета с тремя типами входа: студенты (восемь экранов: курсы, посещаемость с лимитом пропусков 25%, только опубликованные оценки, расписание, экзамены, файлы и заявки), преподаватели (только свои секции, запись занятий и оценок без публикации) и декан с полным доступом, уведомлениями и проверкой конфликтов аудиторий. Сложности: проверка прав при каждом запросе к серверу, корректный расчёт посещаемости (уважительные и не отмеченные занятия не учитываются) и хранение пустых оценок как null, а не как ноль.\n\nЯ бы сделал один бэкенд с проверкой роли в каждом эндпоинте и отдельный интерфейс с боковым меню для каждой роли. Современный стек и разработка с помощью ИИ-ассистентов помогают держать сроки короткими. Рабочая первая версия потоков для студентов и преподавателей может быть готова примерно за 2 недели, панель декана — после этого. При бюджете 250 USD сначала стоит согласовать приоритетные экраны.\n\nКакие экраны должны войти в первый этап? Оставить вход с демо-учётными данными или нужна настоящая авторизация?\n\nЖивые демо есть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какие экраны обязательно должны войти в первый этап разработки?",
-    "Нужна ли настоящая авторизация или достаточно демо-учётных данных из ТЗ?"
-   ]
-  },
-  "found_at": "2026-12-01T20:07:29+00:00"
- },
- {
-  "id": "freelancer:40845454",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/web-development/Powered-WordPress-Shopify-Developer",
-  "title": "AI-Powered WordPress & Shopify Developer",
-  "description": "We are a design studio that builds WordPress, Elementor, and Shopify websites. We use AI tools like Claude Code to build faster. We need a full-time developer who already builds with AI every day, not someone who wants to learn it.\n\nYou will set up new sites, build pages and custom sections, connect forms and plugins, fix speed and technical problems, and get sites ready to launch. You will work on both WordPress and Shopify.\n\nThis is a full-time role: 40 hours per week, fixed monthly pay. Part-time applicants will not be reviewed.\n\nA paid trial is required before hiring. Everyone takes the trial. No exceptions.\n\nStart your proposal with the word \"Harbor.\" Then answer these 4 questions:\n\nThree live sites you built. At least one must be WordPress and one must be Shopify. For each site, tell us exactly what you built yourself.\nWhich AI tools do you use to build websites? Describe one real site where AI did part of the work. What did you ask it to do, what did it get wrong, and how did you find the mistake?\nOne real problem on a live WordPress or Shopify site. How did you find it, and how did you fix it?\nYour time zone, and confirm you can work 40 hours per week.\n\nProposals that do not start with \"Harbor\" or do not answer all 4 questions will not be reviewed.",
-  "budget": 15.0,
-  "budget_min": 8.0,
-  "currency": "USD",
-  "posted_at": "2026-12-01T19:31:40+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "shop",
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "site_template",
-   "score": 1,
-   "summary_ru": "Дизайн-студия ищет full-time разработчика WordPress/Elementor и Shopify на 40 часов в неделю с фиксированной месячной оплатой, с обязательным оплачиваемым пробным заданием и ответом на 4 вопроса в предложении, начинающемся со слова «Harbor». Это вакансия на постоянную занятость, а не проект на фриланс.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Это полная занятость с фиксированной зарплатой или возможен разовый проектный контракт с оплатой за результат?",
-    "Есть ли у вас возможность работать с разработчиком на почасовой или проектной основе без требования 40 часов в неделю?"
-   ]
-  },
-  "found_at": "2026-12-01T20:07:29+00:00"
- },
- {
-  "id": "freelancer:40845435",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/flutter/Mobile-News-Reader-App",
-  "title": "Mobile News Reader App",
-  "description": "I need a clean, lightweight mobile app that lets people browse news on their phones and quickly save any article to a personal “read-later” list. The reading-later queue is the non-negotiable feature of this first release; users should be able to tap a button on any story and find it again even after closing the app.\n\nI will supply the list of news sources or an API key once development starts, so please keep the content layer flexible. The app should run smoothly on current iOS and Android devices—whether you code natively or with a cross-platform framework such as Flutter or React Native is up to you, as long as performance and modern UI standards are met. If offline access to saved articles can be added without much overhead, that would be a welcome extra.\n\nDeliverables\n• Source code and all project files \n• Buildable app packages ready for App Store / Google Play submission \n• Brief setup documentation so I can compile the project locally and update the source list in the future \n\nLet me know your preferred tech stack and a realistic timeline so we can get started.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-12-01T19:24:58+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 5,
-   "summary_ru": "Заказчик хочет легковесное мобильное приложение для чтения новостей с функцией «прочитать позже», которая сохраняет статьи даже после закрытия приложения. Источники новостей будут подключаться позже через API или список источников, поэтому слой контента нужно сделать гибким. Нужны исходники, сборки для App Store и Google Play и документация по сборке.",
-   "reply": "You need a lightweight news reader where any story can be saved to a read-later list that survives app restarts, with the content layer kept flexible so you can plug in your sources or API key later. I would build the first release in React Native (or Flutter, if you prefer), with a pluggable content adapter, local storage for the reading queue, and a simple offline cache for saved articles. Timeline: about 3–4 weeks for a first version with store-ready builds, plus setup documentation for compiling locally and updating the source list. Two questions: do you already have a news API provider in mind, or should I compare options? And should saved items stay on the device in this release, or do you need user accounts and sync?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужна легковесная новостная программа для чтения, где любую статью можно сохранить в список «прочитать позже», и список не пропадает после перезапуска приложения. Слой контента я сделаю гибким, чтобы вы могли подключить свои источники или API-ключ позже. Я бы сделал первую версию на React Native (или на Flutter, если предпочтёте), с подключаемым адаптером контента, локальным хранилищем очереди чтения и простым офлайн-кэшем сохранённых статей. Срок: около 3–4 недель до версии с готовыми сборками для сторов, плюс документация по локальной сборке и обновлению списка источников. Два вопроса: есть ли у вас уже провайдер новостного API или сравнить варианты? И должны ли сохранённые статьи храниться только на устройстве в этом релизе, или нужны аккаунты пользователей и синхронизация?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Есть ли у заказчика уже выбранный провайдер новостного API или нужно сравнить варианты?",
-    "Сохраняются ли статьи только на устройстве или нужны аккаунты пользователей и синхронизация между устройствами?"
-   ]
-  },
-  "found_at": "2026-12-01T20:07:29+00:00"
- },
- {
-  "id": "telegram:FreelancehuntProjects/911076",
-  "source": "telegram",
-  "url": "https://t.me/FreelancehuntProjects/911076",
-  "title": "Консультация по Шопифай",
-  "description": "Консультация по Шопифай\n💰\n 2000 UAH\n🛠\n#интернет_магазины_и_электронная_коммерция\n#создание_сайта_под_ключ\nЦель консультации Необходима профессиональная техническая консультация по созданию, настройке и дальнейшему развитию интернет-магазина на платформе Shopify.\nИмеется действующий интернет-магазин. Планируется создание нового сайта с учётом существующего ассортимента, требований SEO, интеграции…",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "2026-12-01T19:52:00+00:00",
-  "lang": "ru",
-  "project_type": null,
-  "direct": true,
-  "topics": [
-   "shop",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "shop",
-   "score": 5,
-   "summary_ru": "Заказчик ищет техническую консультацию по созданию нового интернет-магазина на Shopify вместо действующего, с учётом существующего ассортимента, SEO и интеграций. Бюджет 2000 UAH (около 50 USD), заказ размещён на платформе для поиска исполнителей.",
-   "reply": "Вы хотите перенести действующий магазин на Shopify и заложить в новый сайт SEO и нужные интеграции, сохранив текущий ассортимент. Я бы начал с разбора существующего магазина: структуры каталога, URL, которые важно сохранить для SEO, и систем, с которыми он уже работает (оплата, доставка, CRM). По итогам дам конкретные рекомендации по архитектуре и план внедрения. Обычно такая консультация занимает 1–2 созвона и короткое письменное резюме, это 1–2 дня.\n\nДва вопроса: сколько товаров в каталоге и какие сервисы уже подключены к текущему магазину? Нужна только консультация или дальше понадобится сопровождение разработки?\n\nОплатить можно в USDT (TRC20 / TON) или другим удобным способом, обсудим.\n\nПосмотреть живые демо можно в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вы хотите перенести действующий магазин на Shopify и заложить в новый сайт SEO и нужные интеграции, сохранив текущий ассортимент. Я бы начал с разбора существующего магазина: структуры каталога, URL, которые важно сохранить для SEO, и систем, с которыми он уже работает (оплата, доставка, CRM). По итогам дам конкретные рекомендации по архитектуре и план внедрения. Обычно такая консультация занимает 1–2 созвона и короткое письменное резюме, это 1–2 дня.\n\nДва вопроса: сколько товаров в каталоге и какие сервисы уже подключены к текущему магазину? Нужна только консультация или дальше понадобится сопровождение разработки?\n\nОплатить можно в USDT (TRC20 / TON) или другим удобным способом, обсудим.\n\nПосмотреть живые демо можно в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Сколько товаров в каталоге и есть ли у текущего магазина важные SEO-страницы, которые нужно сохранить?",
-    "Какие сервисы уже подключены к текущему магазину (оплата, доставка, CRM, склад)?",
-    "Нужна только разовая консультация или дальше понадобится сопровождение разработки?"
-   ]
-  },
-  "found_at": "2026-12-01T20:07:29+00:00"
- },
- {
-  "id": "freelancer:40845417",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/blockchain/Flash-USDT-Token-Script-Development",
-  "title": "Flash USDT Token Script Development",
-  "description": "I want to turn my outline for a Flash-style USDT token script into a clear, build-ready solution. The work starts with firming up the exact functional and security requirements, then moves straight into coding a compact, well-documented script that can be deployed and tested on the appropriate blockchain network (ERC-20 or equivalent).\n\nHere is what I need from you:\n\n• A concise technical requirements document that captures the full transaction flow, edge-case handling, and safety checks. \n• The complete, commented source code for the script, written in a language that cleanly integrates with common wallet libraries. \n• Step-by-step instructions to deploy and test the script on a public testnet, including any config files or helper utilities. \n• A short verification report confirming that each requirement in the spec is met, plus notes on how to extend the script for production use.\n\nSolid experience with token contracts, Web3 libraries, and wallet integration is essential. Clear communication is just as important—I’ll be reviewing each milestone as we go, and I expect straightforward explanations of every design choice. If you can take a rough concept and return a polished, secure implementation, let’s get started.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-12-01T19:07:34+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "api_integration",
-   "score": 1,
-   "summary_ru": "Клиент просит разработать скрипт «Flash USDT» для токена ERC-20: технические требования, код, развертывание в тестовой сети и отчет. Судя по описанию, это имитация USDT, которая показывает баланс без реальных средств, а такие схемы используются для мошенничества. Проект не подходит.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Может ли клиент объяснить, как работает токен и какие реальные активы за ним стоят?"
-   ]
-  },
-  "found_at": "2026-12-01T19:11:00+00:00"
- },
- {
-  "id": "freelancer:40845381",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/elementor/Fix-WordPress-Links-Elementor-Blocks",
-  "title": "Fix WordPress Links and Elementor Blocks",
-  "description": "Need wordpress person to do small changes in already build website.\nLike some page connectivity problem\nSmall block need to be made with help of elemenator on home page\nBroken link problem",
-  "budget": 1500.0,
-  "budget_min": 600.0,
-  "currency": "INR",
-  "posted_at": "2026-12-01T18:27:23+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "site_template",
-   "score": 5,
-   "summary_ru": "Нужно исправить битые ссылки и проблемы со связями между страницами на готовом сайте WordPress и добавить небольшой блок на главную страницу через Elementor. Бюджет низкий (1500 INR), задача небольшая, но описание неконкретное.",
-   "reply": "From your brief, there are two things to fix on your WordPress site: some pages aren't linking correctly, including a few broken links, and a small new block needs to be added to the home page with Elementor. I'd start by auditing the site to find every broken link, then correct or redirect each one. After that I'd build the home page block so it matches the existing design and stays easy for you to edit. For a job this size I'd estimate 1–2 days, including a quick check on mobile. Could you send the list of pages with the problem and describe what the home page block should show? You can see my live demos at https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Судя по описанию, на вашем сайте WordPress нужно исправить две вещи: некоторые страницы некорректно связаны между собой, включая несколько битых ссылок, а на главную страницу нужно добавить небольшой новый блок через Elementor. Я начну с аудита сайта, чтобы найти все битые ссылки, и затем исправлю или перенаправлю каждую из них. После этого сделаю блок на главной странице так, чтобы он соответствовал текущему дизайну и оставался удобным для редактирования. Для задачи такого размера оценка составляет 1–2 дня, включая проверку на мобильных устройствах. Пришлите, пожалуйста, список страниц с проблемой и опишите, что должен показывать блок на главной. Примеры моих живых демо: https://grachoffprod.github.io/portfolio/\n\nЯков",
-   "questions": [
-    "Какие страницы сайта затронуты проблемой со ссылками и есть ли список битых ссылок?",
-    "Что должен показывать новый блок на главной странице: текст, изображения, кнопки или что-то ещё?",
-    "Будет ли у меня доступ к админке WordPress и Elementor для внесения изменений?"
-   ]
-  },
-  "found_at": "2026-12-01T19:11:00+00:00"
- },
- {
-  "id": "freelancer:40845377",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/api/Polymarket-Crypto-Trading-Bot-Signals",
-  "title": "Polymarket & Crypto Trading Bot Signals",
-  "description": "I’m building an automation layer that watches both Polymarket and the major crypto exchanges, decides when a trade looks attractive, then pings me for approval before any order is actually sent. The core need is a bot that can connect to Polymarket’s API alongside exchange REST/WebSocket endpoints such as Binance or Kraken, ingest real-time order-book data, apply my rule set, and deliver a clear “buy / sell” signal via Telegram, Discord, or email.\n\nYou’ll handle the full pipeline: data collection, strategy logic, risk checks, and the notification mechanism. I should be able to tweak parameters (markets, thresholds, position sizes) from a simple config file or lightweight web UI. Once I green-light a signal, the system must be ready to place the trade instantly, so the architecture should already hold authenticated keys and prepared order templates in memory.\n\nKey deliverables\n• Production-ready bot that runs 24/7 on a Linux VPS \n• Integration with Polymarket API plus at least one leading crypto exchange API \n• Modular strategy engine coded in Python or Node.js (open to your preference) \n• Secure approval flow that routes signals to my preferred channel and executes only after my confirmation \n• Clear documentation and a short video walkthrough showing setup, config, and everyday use\n\nClean, well-commented code and test coverage are essential acceptance criteria; I want to extend this project as new markets open, so readability matters as much as raw performance.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-12-01T18:26:09+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "automation",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "automation",
-   "score": 4,
-   "summary_ru": "Заказчик хочет 24/7 бота на Linux VPS, который отслеживает рынки Polymarket и крупной биржи (Binance или Kraken), анализирует стакан по своим правилам и присылает сигналы buy/sell в Telegram, Discord или на email. Сделки выполняются только после его подтверждения. В работе также нужны конфиг-управление, риск-проверки, документация, тесты и видеоинструкция.",
-   "reply": "You want a 24/7 service that watches Polymarket and a major exchange like Binance or Kraken, checks live order-book data against your rules, and sends buy/sell signals to Telegram or Discord. Nothing goes out until you approve it. I'd build this in Python with separate connectors for Polymarket and the exchange, a strategy module driven by a config file, risk checks (position limits, max exposure), and an approval layer that keeps authenticated clients and order templates ready in memory and sends an order only after your confirmation. The code will be modular and covered by tests, with documentation and a short video walkthrough. A first version with one market and one exchange should take about 2–3 weeks, and new markets can be added later.\n\nWhich entry and exit conditions do you want the strategy to use, and do you have a preferred exchange?\n\nYou can see live demos of my work at https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен сервис, который работает 24/7, отслеживает Polymarket и крупную биржу вроде Binance или Kraken, проверяет стакан по вашим правилам и присылает сигналы buy/sell в Telegram или Discord. Ничего не отправляется без вашего подтверждения. Я бы сделал это на Python: отдельные коннекторы для Polymarket и биржи, модуль стратегии с настройкой через конфиг, риск-проверки (лимиты позиции, максимальная экспозиция) и слой подтверждения, который держит авторизованные клиенты и шаблоны ордеров в памяти и отправляет ордер только после вашего одобрения. Код будет модульным и покрыт тестами, с документацией и коротким видео-обзором. Первая версия с одним рынком и одной биржей займёт примерно 2–3 недели, новые рынки можно добавлять позже.\n\nКакие условия входа и выхода должна использовать стратегия и есть ли предпочтительная биржа?\n\nЖивые демо моих работ: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какие условия входа и выхода (пороги, индикаторы, правила стакана) должна использовать стратегия?",
-    "Какую биржу вы предпочитаете: Binance, Kraken или другую?",
-    "Какие рынки Polymarket нужно отслеживать в первой версии?"
-   ]
-  },
-  "found_at": "2026-12-01T19:11:00+00:00"
  }
 ]
