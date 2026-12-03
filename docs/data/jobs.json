@@ -1,5 +1,369 @@
 [
  {
+  "id": "freelancer:40848440",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/embedded-systems/PCB-redesign-prototype-ordering-testing",
+  "title": "PCB redesign, prototype ordering and testing: RK3588S compute-module board (JLCPCB)",
+  "description": "We are Smarteye3i Technologies, a DPIIT-recognised assistive-tech startup in India. We need a hardware engineer to redesign, source, order, assemble and test the main board of our product PathPal, a handheld device for visually impaired users that runs AI detection and OCR on a Rockchip RK3588S compute module.\n\nWHAT WE HAVE\n• Gerbers, BOM, CPL and impedance sheet of the current board (4-layer, 71.8 x 122.7 mm, 1.6 mm)\n• Schematic PDF (no editable source files, so the design must be recreated)\n• Pinouts and schematics of the new modules, plus our pin comparison\n\nSCOPE OF WORK\n1) Recreate the current design in a professional PCB tool (Altium, OrCAD, EasyEDA Pro or similar).\n2) Module change: main module ArmSoM CM7s (3 x 100-pin DF40C, 55 x 40 mm, 5 V). The board must also accept the Radxa CM5 (4 V) through 0 ohm option resistors and two BOM variants. Orange Pi CM5 should fit the CM7s variant.\n3) Battery upgrade: 2S 18650 pack, USB-C PD input, buck-boost charger (BQ25798 or similar), fuel gauge, protection, low standby current, BOM-selectable 4 V / 5 V module supply.\n4) Replace the AJ-SR04M ultrasonic sensors with A02YYUW UART sensors.\n5) Keep camera (MIPI CSI), audio codec and amplifier, USB-C OTG flashing and other peripherals.\n6) Optional: USB Wi-Fi/Bluetooth chip.\n7) Impedance-controlled routing for MIPI and USB pairs. In-stock LCSC/JLC parts with alternates.\n8) Sourcing and ordering: final BOM, cost quote for our approval, then order PCB assembly (JLCPCB), components, modules, batteries and sensors for 5 prototypes. Material costs are paid by us or reimbursed against invoices, separate from your fee.\n9) Assembly and testing: power rails, boot on both module variants, PD charging, charge/discharge cycle, fuel gauge, protections, standby current, runtime, camera, audio, sensors, thermal check under AI load. Fix any design errors.\n\nDELIVERABLES\n• Editable design files, schematic PDF, STEP model\n• Gerbers, BOM and CPL for both variants, JLCPCB-ready\n• Final BOM with costs, suppliers and alternates\n• 5 assembled and tested boards shipped to New Delhi\n• Test report with measurements, photos and fixes\n• Corrected design files if testing finds errors\n\nMILESTONES\n1) Current board recreated\n2) New schematic approved\n3) Layout and manufacturing files done\n4) BOM approved and orders placed\n5) Boards assembled, both variants boot\n6) Testing done, report delivered, boards shipped\n7) Design fixes if needed\n\nREQUIREMENTS\n• Experience designing and bringing up RK3588, RK3568 or Raspberry Pi CM4/CM5 carrier boards (share examples)\n• Li-ion charging, USB-C PD and high-speed layout experience\n• Own lab: power supply, oscilloscope, multimeter, electronic load, hot-air station\n• Based in India, Delhi-NCR preferred\n• NDA required. All files and IP belong to Smarteye3i Technologies Pvt Ltd\n\nTO APPLY, ANSWER\n1) Which carrier boards have you designed and brought up?\n2) Which PCB tool do you use?\n3) Which charger IC have you used for 2S Li-ion with USB-C PD?\n4) How would you fit two modules with different pinouts on one footprint?\n5) What test equipment do you have and where are you located?\n6) Timeline per milestone.\n7) Fixed price excluding material costs, and the extra cost for Wi-Fi/Bluetooth.",
+  "budget": 12500.0,
+  "budget_min": 1500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-03T10:44:36+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "mvp"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "mvp",
+   "score": 1,
+   "summary_ru": "Заказчик из Индии ищет инженера-схемотехника для переработки печатной платы носимого устройства PathPal на модуле RK3588S: пересборка схемы, подбор компонентов, заказ и сборка 5 прототипов, тестирование и доработка. Задача аппаратная, требует собственной лаборатории и присутствия в Дели-NCR, поэтому не соответствует услугам разработки ПО.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли удалённая разработка схемы и платы без физического тестирования и сборки прототипов?",
+    "Есть ли у заказчика готовый исполнитель в Дели-NCR с лабораторным оборудованием, и требуется ли программная часть (прошивка, приложение) вместо аппаратной?"
+   ]
+  },
+  "found_at": "2026-12-03T10:45:41+00:00"
+ },
+ {
+  "id": "freelancer:40848438",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/inventory-management/Shopify-Grocery-Store-Development",
+  "title": "Shopify Grocery Store Development",
+  "description": "I need a skilled Shopify developer to create and maintain an online grocery store. \n\nKey requirements:\n- Customers should choose between delivery or store pickup.\n- Live stock availability is a must.\n\nThe user did not provide how to handle delivery areas and fees, so a flexible solution will be required.\n\nIdeal skills and experience:\n- Proficiency in Shopify development.\n- Experience with grocery or e-commerce websites.\n- Strong understanding of inventory management systems.\n- Ability to set up customizable delivery and pickup options.\n\nPlease provide a portfolio showcasing similar projects.",
+  "budget": 400.0,
+  "budget_min": 100.0,
+  "currency": "INR",
+  "posted_at": "2026-12-03T10:43:07+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "shop"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "shop",
+   "score": 3,
+   "summary_ru": "Клиент ищет разработчика Shopify для онлайн-магазина продуктов, где покупатель выбирает доставку или самовывоз, а остатки товаров обновляются в реальном времени. Зоны и тарифы доставки пока не определены, поэтому нужна гибкая настройка. Бюджет очень низкий: 400 INR.",
+   "reply": "You need an online grocery store where customers choose between delivery and store pickup, with live stock levels and delivery zones and fees that can be configured later. The core work is a catalog with real-time inventory, a checkout flow that switches between delivery and pickup, and admin settings where you can change zones and fees without a developer. I'd use AI-assisted development to move quickly, so a first working version could be ready in about 1–2 weeks, depending on catalog size and integrations.\n\nTwo questions: do you already have a Shopify store with products loaded, and where should stock levels come from (POS, ERP, or a spreadsheet)?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен онлайн-магазин продуктов, где покупатель выбирает доставку или самовывоз, видит актуальные остатки, а зоны и тарифы доставки можно настроить позже. Основная работа: каталог с остатками в реальном времени, оформление заказа с переключением между доставкой и самовывозом и админ-настройки, с помощью которых можно менять зоны и тарифы без участия разработчика. Я использую разработку с помощью ИИ-ассистентов, поэтому смогу быстро сделать первую рабочую версию, примерно за 1–2 недели в зависимости от размера каталога и количества интеграций.\n\nДва вопроса: есть ли у вас уже магазин на Shopify с загруженными товарами и откуда должны браться остатки (POS, ERP или таблица)?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Есть ли у вас уже магазин на Shopify с загруженным каталогом товаров?",
+    "Откуда должны браться остатки товаров: из POS-системы, ERP или таблицы?",
+    "Какой примерно объем каталога (количество товаров и SKU)?"
+   ]
+  },
+  "found_at": "2026-12-03T10:45:41+00:00"
+ },
+ {
+  "id": "freelancer:40848333",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/ecommerce/Business-Website-with-Commerce",
+  "title": "Business Website with E-Commerce",
+  "description": "I’m launching a new site and need someone to take it from concept to live, focusing on four core pages—Home, Online Shop, About and Contact—plus everything behind the scenes that makes them work smoothly.\n\nHere’s what I’m after:\n• A clean, mobile-responsive design that reflects a modern, trustworthy brand. \n• A fully functional Online Shop with product listings, cart, secure checkout and payment-gateway integration (Stripe, PayPal or a similar solution—open to your recommendation). \n• An intuitive content management system so I can add or edit products, images and copy without touching code. \n• Basic on-page SEO, performance optimisation and security hardening baked in from day one. \n• Launch support and a quick walkthrough so I know how to handle day-to-day updates.\n\nI’ll supply logo files, product details and copy once we get started. You’ll handle everything else—design, build, testing and deployment to my hosting. If you’ve shipped similar WordPress + WooCommerce, Shopify or comparable builds and can show live examples, let’s talk.",
+  "budget": 1250.0,
+  "budget_min": 750.0,
+  "currency": "INR",
+  "posted_at": "2026-12-03T10:36:20+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "shop",
+   "api_integration",
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "shop",
+   "score": 3,
+   "summary_ru": "Нужен сайт-визитка с четырьмя страницами (главная, интернет-магазин, о нас, контакты), адаптивным дизайном, простой CMS для товаров и текстов, SEO, безопасностью и запуском на хостинге клиента. Бюджет очень низкий (1250 INR, около $15) при большом объёме работ.",
+   "reply": "You're looking for a four-page business site with a working online shop, a simple content editor for products and copy, and a clean mobile-friendly design that goes live on your hosting. I'd build it on a modern stack with a lightweight admin panel so you can manage products, images and text without touching code, and set up basic SEO, fast loading and security from the start. Design, build, testing and deployment would take about 2–3 weeks, depending on the number of products. Portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nTwo quick questions: roughly how many products will you start with, and do you already have hosting, or would you like advice on choosing it?\n\nYakov",
+   "reply_ru": "Вам нужен сайт-визитка из четырёх страниц с рабочим интернет-магазином, простой редактор для товаров и текстов и чистым адаптивным дизайном, который будет запущен на вашем хостинге. Я бы собрал его на современном стеке с лёгкой админ-панелью, чтобы вы могли управлять товарами, изображениями и текстами без работы с кодом, и сразу заложил базовое SEO, быструю загрузку и безопасность. Дизайн, разработка, тестирование и деплой займут примерно 2–3 недели в зависимости от количества товаров. Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nДва быстрых вопроса: сколько товаров планируется добавить на старте и есть ли у вас уже хостинг, или нужна консультация по его выбору?\n\nYakov",
+   "questions": [
+    "Сколько товаров планируется добавить на старте?",
+    "Есть ли у клиента уже хостинг, или нужна помощь с его выбором?"
+   ]
+  },
+  "found_at": "2026-12-03T10:45:41+00:00"
+ },
+ {
+  "id": "freelancer:40848427",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/fashion-modeling/Home-Based-Fashion-Modeling-40848427",
+  "title": "Home-Based Fashion Modeling",
+  "description": "I need women of every size, shape, and background to model a new line of clothing and accessories from the comfort of their own homes—or any relaxed indoor space you already love. Experience is welcome but absolutely not required; if you can strike a pose in good light and feel confident in front of a camera, that’s perfect.\n\nhttps://job-description.onepage.me/",
+  "budget": 15.0,
+  "budget_min": 8.0,
+  "currency": "USD",
+  "posted_at": "2026-12-03T10:33:17+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "landing"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "landing",
+   "score": 1,
+   "summary_ru": "Приглашение женщин разных типов фигуры и происхождения позировать в домашних условиях для показа новой линии одежды и аксессуаров. Это работа модели, а не разработка, поэтому проект не подходит.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Есть ли в этом проекте какая-либо часть, связанная с разработкой сайта или лендинга для показа коллекции?"
+   ]
+  },
+  "found_at": "2026-12-03T10:45:41+00:00"
+ },
+ {
+  "id": "freelancer:40848426",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/virtual-assistant/Rideshare-Virtual-Admin-Assistant-Needed",
+  "title": "Rideshare Virtual Admin Assistant Needed",
+  "description": "RYDORA RIDESHARE is seeking an affordable, dependable, and experienced virtual administrative assistant to help manage the daily operations of our private transportation and rideshare business.\n\nWe are looking for someone who takes initiative, completes assignments independently, and requires minimal supervision.\n\nResponsibilities:\n\n* Create and send professional invoices through Stripe.\n* Prepare and send transportation agreements and electronic signature requests.\n* Follow up on outstanding payments and unsigned agreements.\n* Respond to customer emails and transportation inquiries.\n* Manage ride reservations, scheduling, and confirmations.\n* Manage Grasshopper business phone services, voicemail, and missed calls.\n* Configure and manage FareBookings.\n* Assist with website updates and booking system integrations.\n* Maintain accurate customer and reservation records.\n* Assist with social media and promotions.\n* Provide regular reports on completed assignments.\n\nRequirements:\n\n* Previous virtual assistant experience.\n* Excellent written and spoken English.\n* Strong customer service and administrative skills.\n* Experience with Stripe and online booking systems preferred.\n* Ability to troubleshoot technical issues independently.\n* Professional, trustworthy, organized, and dependable.\n* Strict confidentiality regarding customer and business information.\n\nCompensation:\n\n* $3–$5 USD per hour, depending on experience.\n* Part-time, flexible schedule.\n* Long-term opportunity with potential for increased hours.\n\nPlease provide your experience, hourly rate, availability, and familiarity with transportation booking systems.\n\nSelected candidates will complete a short paid trial assignment before being considered for an ongoing position.\n\nCompany: RYDORA RIDESHARE\nWebsite: https://rydorarideshare.cc",
+  "budget": 8.0,
+  "budget_min": 2.0,
+  "currency": "USD",
+  "posted_at": "2026-12-03T10:31:39+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "booking",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "booking",
+   "score": 1,
+   "summary_ru": "Компания RYDORA RIDESHARE ищет виртуального administrative assistant на неполный рабочий день за $3–5 в час для ведения счетов, переписки с клиентами, бронирований и телефонии. Это работа ассистента, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": []
+  },
+  "found_at": "2026-12-03T10:45:41+00:00"
+ },
+ {
+  "id": "freelancer:38522043",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/website-design/commerce-Website-Design-Expert-Needed-38522043",
+  "title": "E-commerce Website Design Expert Needed",
+  "description": "I am in need of a highly skilled professional with expertise in HTML5, CSS3, and Bootstrap for designing a comprehensive E-commerce website.\n\nKey Features of the Project:\n- The website will cater to the sale of both physical and digital products.\n- It will include essential E-commerce functionalities such as product filtering and sorting, user reviews and ratings, and wishlist functionality.\n\nIdeal Skills and Experience:\n- Proficient in HTML5, CSS3, and Bootstrap.\n- Prior experience in designing E-commerce websites.\n- Familiarity with implementing features like user reviews, product filtering, and the wishlist.",
+  "budget": 12500.0,
+  "budget_min": 1500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-03T10:26:21+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "shop",
+   "score": 6,
+   "summary_ru": "Нужен адаптивный интернет-магазин для физических и цифровых товаров на HTML5, CSS3 и Bootstrap, с фильтрацией и сортировкой, отзывами с рейтингом и списком желаемого. Бюджет небольшой (12500 INR), но задача хорошо описана и попадает в профиль.",
+   "reply": "You need a responsive online store for both physical and digital products, built with HTML5, CSS3 and Bootstrap, with product filtering and sorting, reviews with ratings, and a wishlist. I would structure it as reusable page templates (catalog, product page, cart, wishlist), with filtering and sorting in plain JavaScript and a review block that shows ratings and a simple submission form. Using modern tooling and AI-assisted development, I can deliver a working first version in about 2–3 weeks, followed by a round of revisions after your review.\n\nTwo questions: should reviews and the wishlist be tied to user accounts with login, or is a guest version enough for now? Do you already have brand colors or a design reference I should follow?\n\nYou can check my portfolio with live demos here: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен адаптивный интернет-магазин для физических и цифровых товаров на HTML5, CSS3 и Bootstrap, с фильтрацией и сортировкой товаров, отзывами с рейтингом и списком желаемого. Я бы построил его из переиспользуемых шаблонов страниц (каталог, карточка товара, корзина, список желаемого), сделал фильтрацию и сортировку на чистом JavaScript, а блок отзывов сделал с отображением рейтинга и простой формой добавления. Используя современные инструменты и разработку с ИИ-ассистентами, я могу подготовить рабочую первую версию примерно за 2–3 недели, затем внести правки после вашей проверки.\n\nДва вопроса: должны ли отзывы и список желаемого быть привязаны к аккаунтам пользователей с логином или на первом этапе достаточно гостевой версии? Есть ли у вас фирменные цвета или образец дизайна, которого нужно придерживаться?\n\nМое портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Отзывы и список желаемого должны быть привязаны к аккаунтам пользователей с логином или на первом этапе достаточно гостевой версии?",
+    "Есть ли у вас фирменные цвета или образец дизайна, которого нужно придерживаться?"
+   ]
+  },
+  "found_at": "2026-12-03T10:45:41+00:00"
+ },
+ {
+  "id": "freelancer:40848390",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/seo/Amazon-SmartBiz-Store-Setup-for",
+  "title": "Amazon SmartBiz Store Setup for YORIK",
+  "description": "# Hiring: Amazon SmartBiz Website Designer & Product Listing Expert for YORIK\n\n**Project Budget:** ₹5,000 – ₹10,000 \n**Product Count:** 50–100 Products \n**Platform:** Amazon SmartBiz \n**Brand:** YORIK – Home Furnishing Brand \n**Project Type:** Fixed Price\n\n### About Our Brand\nYORIK is a home furnishing brand specializing in bedsheets, curtains, doormats and pooja mats. We are looking for an experienced freelancer to design our Amazon SmartBiz website and upload 50–100 products professionally.\n\n### Scope of Work\n\n**1. Complete Website Designing**\n- Design a professional and attractive YORIK brand website on Amazon SmartBiz.\n- Create an attractive homepage and category sections.\n- Create product collection/category pages.\n- Ensure mobile-friendly and responsive design.\n- Maintain consistent brand identity and professional appearance.\n\n**2. Product Listing (50–100 Products)**\n- Upload 50–100 products.\n- Create SEO-friendly product titles and descriptions.\n- Add product specifications, features and highlights.\n- Upload product images and infographics.\n- Organize products into relevant categories.\n- Check product details and listing accuracy.\n\n**3. Website Optimization**\n- Basic SEO-friendly website content.\n- Proper navigation and category structure.\n- Professional product presentation.\n- Test website on desktop and mobile.\n\n### Required Skills\n- Previous experience with Amazon SmartBiz.\n- E-commerce website designing.\n- Product catalog and listing management.\n- SEO-friendly product content writing.\n- Image editing and product presentation.\n\n### Budget & Timeline\n- Fixed budget: ₹5,000–₹10,000.\n- Expected completion: 7–12 days.\n- Payment will be released in milestones after work approval.\n\n### Important\nPlease share:\n1. Your previous Amazon SmartBiz website portfolio.\n2. Examples of websites you have designed.\n3. Experience in uploading bulk products.\n4. Total project cost.\n5. Estimated delivery time.\n\n**Only apply if you have relevant e-commerce website designing and product listing experience.**\n\nWe are looking for a reliable freelancer for potential long-term collaboration with YORIK.",
+  "budget": 12500.0,
+  "budget_min": 1500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-03T10:24:03+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "shop",
+   "score": 2,
+   "summary_ru": "Заказчик ищет фрилансера, который настроит магазин для бренда YORIK на Amazon SmartBiz: сделает дизайн страниц, загрузит 50–100 товаров и напишет SEO-описания. Работа в основном состоит из ручного наполнения каталога, копирайтинга и редактирования изображений, а не разработки, и требуется опыт именно с Amazon SmartBiz.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли кастомная разработка или достаточно стандартных шаблонов платформы Amazon SmartBiz?",
+    "Какой объём работы предполагается по загрузке товаров: вы будете предоставлять готовые данные и изображения или их нужно будет собирать с нуля?"
+   ]
+  },
+  "found_at": "2026-12-03T10:45:41+00:00"
+ },
+ {
+  "id": "kwork:3277049",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3277049",
+  "title": "Настройка 2 кампаний в РСЯ в Яндекс.Директ, фитнес-клуб",
+  "description": "Добрый день! Настройка для районного фитнес-клуба в Москве (один клуб, не сеть, без бассейна). Срок: сегодня 03.12.26 до 20:00 МСК.\nНужно собрать две отдельные кампании с показами только в РСЯ (тип — ЕПК, не Простой старт и не Мастер кампаний. Без креативов. \n1. На квиз Marquiz. Основная цель: отправка контактов (`marquiz-finish`). Рассматриваем `marquiz-form` (дошёл до формы). Предложите, какие цели (в т.ч. возможно не марквизные) использовать в стратегии, какие оставить для анализа и нужны ли другие.\n2. На сайт с акцией. Цели: отправка формы Tilda и первичный целевой звонок Calltouch.\nДля каждой кампании подберите географию и аудитории, соберите группы и объявления, настройте условия показа. Подберите ключевые фразы, минус-фразы и стартовые исключения по площадкам. Подготовьте стратегию и недельный бюджет, кратко обоснуйте выбор.\nСамостоятельно подготовьте заголовки, тексты и призывы к действию с использованием предоставленной информации по акции, а также с учетом эффективных методов продвижения. Дайте рекомендации по изображениям и видео с референсами. Материалы изготовим сами.\nПредоставим: доступ в отдельный (новый, пустой) кабинет Директа Про, ссылки, адрес клуба и условия предложений . Кампании соберите и оставьте без запуска. Метрику и цели подключим сами. По итогам список важных шагов перед запуском.\nВ отклике просьба указать стоимость выполнения задачи, подтвердить срок, кратко расскажите об опыте с фитнес-клубами или локальным бизнесом, если он есть. Спасибо.",
+  "budget": 8000.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-12-03 13:43:20",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "landing",
+   "calculator"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "landing",
+   "score": 1,
+   "summary_ru": "Заказчик просит настроить две кампании в РСЯ (Яндекс.Директ, ЕПК) для районного фитнес-клуба в Москве: квиз на Marquiz и акционный сайт на Tilda с Calltouch. Нужны ключевые фразы, стратегия, бюджет и тексты объявлений, а кампании остаются без запуска. Это рекламная настройка и маркетинг, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли вам также доработка самого сайта или интеграция форм Tilda и Calltouch с CRM, или задача ограничивается настройкой рекламы?"
+   ]
+  },
+  "found_at": "2026-12-03T10:45:41+00:00"
+ },
+ {
+  "id": "kwork:3277047",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3277047",
+  "title": "Ищу технического специалиста по Tilda",
+  "description": "Нужно оптимизировать сайт и добиться ускорения его работы https://gokon.fastlife.su/. В частности на главной странице. Хотелось бы увеличить оценку гугла по скорости загрузки в мобильном до 70 -80 баллов. \nВ отклике оцените пожалуйста, сможем ли прийти к такому результату?\nВ частности, интересно:\n- какие проблемы вы видите\n- что может замедлять загрузку\n- что можно оптимизировать именно на стороне Tilda\n- стоимость работы/услуг",
+  "budget": 1000.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-12-03 13:36:41",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "landing"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "landing",
+   "score": 4,
+   "summary_ru": "Нужно ускорить главную страницу сайта на Tilda (gokon.fastlife.su) и поднять мобильную оценку Google PageSpeed до 70–80 баллов. Бюджет низкий (1000 ₽), задача описана в общих словах.",
+   "reply": "Вы хотите поднять мобильную оценку Google PageSpeed главной страницы gokon.fastlife.su до 70–80 баллов. Обычно в Tilda просадку дают тяжёлые изображения и фоновое видео на первом экране, большое количество скриптов и сторонние виджеты (чаты, пиксели, карты, шрифты). Сначала сделаю аудит главной по PageSpeed и выясню, что именно тормозит, а затем оптимизирую средствами самой Tilda: сжатие и правильные размеры картинок, ленивую загрузку, удаление лишних блоков и скриптов, перенос тяжёлых виджетов. Аудит займёт около дня, правки ещё 1–2 дня. Заранее 80 баллов не обещаю, но 70 на мобильном обычно достижимо, окончательно скажу после аудита.\n\nНа первом экране главной есть видео или слайдер? Какие сторонние скрипты подключены (аналитика, чаты, карты)?\n\nПосмотреть примеры работ с живыми демо можно здесь: https://grachoffprod.github.io/portfolio/\n\nЯков",
+   "reply_ru": "Вы хотите поднять мобильную оценку Google PageSpeed главной страницы gokon.fastlife.su до 70–80 баллов. Обычно в Tilda просадку дают тяжёлые изображения и фоновое видео на первом экране, большое количество скриптов и сторонние виджеты (чаты, пиксели, карты, шрифты). Сначала сделаю аудит главной по PageSpeed и выясню, что именно тормозит, а затем оптимизирую средствами самой Tilda: сжатие и правильные размеры картинок, ленивую загрузку, удаление лишних блоков и скриптов, перенос тяжёлых виджетов. Аудит займёт около дня, правки ещё 1–2 дня. Заранее 80 баллов не обещаю, но 70 на мобильном обычно достижимо, окончательно скажу после аудита.\n\nНа первом экране главной есть видео или слайдер? Какие сторонние скрипты подключены (аналитика, чаты, карты)?\n\nПосмотреть примеры работ с живыми демо можно здесь: https://grachoffprod.github.io/portfolio/\n\nЯков",
+   "questions": [
+    "На первом экране главной есть видео, слайдер или большие фоновые изображения?",
+    "Какие сторонние скрипты и виджеты подключены к сайту (аналитика, чаты, карты, пиксели)?"
+   ]
+  },
+  "found_at": "2026-12-03T10:45:41+00:00"
+ },
+ {
+  "id": "freelance_ru:17097",
+  "source": "freelance_ru",
+  "url": "https://freelance.ru/task/view/17097",
+  "title": "AI Sports Bot для поиска ценной информации для спортивного беттинга",
+  "description": "## Разработка AI-бота для поиска и анализа спортивных новостейНеобходимо разработать автоматизированную систему поиска, фильтрации и анализа спортивных новостей с использованием искусственного интеллекта.**Основная задача:** находить нестандартные информационные событ...",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "03.12.2026 13:38",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "tg_bot"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "tg_bot",
+   "score": 5,
+   "summary_ru": "Нужно разработать AI-систему, которая собирает спортивные новости, отфильтровывает шум и выделяет нестандартные события для спортивного беттинга. Описание обрезано, поэтому не ясно, будет ли основной интерфейс Telegram-ботом и каков бюджет.",
+   "reply": "Судя по описанию, нужна система, которая собирает спортивные новости из разных источников, отсеивает шум и выделяет нестандартные события, например травмы, смену состава или инсайды перед матчем, а затем присылает подборку с краткой AI-выжимкой. Я бы делал это так: парсеры или подключение к RSS и API источников, фильтрация по ключевым словам и классификация через LLM, суммаризация, и Telegram-бот с подписками на лиги и команды. MVP с одним-двумя источниками и базовой фильтрацией можно сделать примерно за 1–2 недели, полный объём оценю после уточнения.\n\nПодскажите, пожалуйста, какие источники новостей планируется использовать и нужна ли веб-админка для настройки фильтров или достаточно управления через бота?\n\nПримеры моих работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Судя по описанию, нужна система, которая собирает спортивные новости из разных источников, отсеивает шум и выделяет нестандартные события, например травмы, смену состава или инсайды перед матчем, а затем присылает подборку с краткой AI-выжимкой. Я бы делал это так: парсеры или подключение к RSS и API источников, фильтрация по ключевым словам и классификация через LLM, суммаризация, и Telegram-бот с подписками на лиги и команды. MVP с одним-двумя источниками и базовой фильтрацией можно сделать примерно за 1–2 недели, полный объём оценю после уточнения.\n\nПодскажите, пожалуйста, какие источники новостей планируется использовать и нужна ли веб-админка для настройки фильтров или достаточно управления через бота?\n\nПримеры моих работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какие источники новостей планируется использовать: сайты, RSS, Telegram-каналы или API?",
+    "Нужна ли веб-админка для настройки фильтров или достаточно управления через бота?",
+    "Какой примерный бюджет и сроки проекта?"
+   ]
+  },
+  "found_at": "2026-12-03T10:45:41+00:00"
+ },
+ {
+  "id": "freelance_ru:17096",
+  "source": "freelance_ru",
+  "url": "https://freelance.ru/task/view/17096",
+  "title": "яндекс диск, обмен файлами, через программу,   отредактировать,  через скрипты 2 компа идет обмен",
+  "description": "Яндекс диск подключить \"дав\" , обмен файлами, через программу,   отредактировать ( там уже есть скрипты),  через скрипты два компьютера меняются файлами ...",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "03.12.2026 13:34",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "automation",
+   "score": 6,
+   "summary_ru": "Нужно подключить Яндекс Диск к существующей программе и доработать готовые скрипты, чтобы два компьютера обменивались файлами через облако. Бюджет не указан, а описание короткое, поэтому объём работ пока неясен.",
+   "reply": "Здравствуйте! Правильно понимаю задачу: нужно подключить Яндекс Диск (через WebDAV или API) к вашей программе и доработать существующие скрипты, чтобы два компьютера обменивались файлами через диск. Сначала я бы посмотрел на текущий код, нашёл, что нужно поправить, затем настроил синхронизацию и протестировал обмен между машинами. По срокам для такого объёма ориентировочно 1–3 дня, точнее скажу после просмотра скриптов. Какой язык и ОС используются на компьютерах? Что сейчас не работает или чего не хватает? Примеры моих работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Здравствуйте! Правильно понимаю задачу: нужно подключить Яндекс Диск (через WebDAV или API) к вашей программе и доработать существующие скрипты, чтобы два компьютера обменивались файлами через диск. Сначала я бы посмотрел на текущий код, нашёл, что нужно поправить, затем настроил синхронизацию и протестировал обмен между машинами. По срокам для такого объёма ориентировочно 1–3 дня, точнее скажу после просмотра скриптов. Какой язык и ОС используются на компьютерах? Что сейчас не работает или чего не хватает? Примеры моих работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "На каком языке написаны существующие скрипты и какие ОС стоят на обоих компьютерах?",
+    "Что сейчас не работает или какой результат нужен от обмена файлами?",
+    "Есть ли доступ к коду и к аккаунту Яндекс Диска для тестирования?"
+   ]
+  },
+  "found_at": "2026-12-03T10:45:41+00:00"
+ },
+ {
+  "id": "telegram:FreelancehuntProjects/911150",
+  "source": "telegram",
+  "url": "https://t.me/FreelancehuntProjects/911150",
+  "title": "Редизайн и техническая интеграция нового дизайна на действующий сайт Wordpress",
+  "description": "Редизайн и техническая интеграция нового дизайна на действующий сайт Wordpress\n🛠\n#дизайн_сайтов\n#сопровождение_сайтов\nИмеется действующий сайт, дизайн которого необходимо обновить.\nИщу специалиста для редизайна существующего сайта и технической интеграции нового дизайна с сохранением текущего функционала, структуры и контента, СЕО\nНеобходимо рассчитать стоимость двух вариантов работы:\n1. Разработка и внедрение…",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "2026-12-03T10:28:07+00:00",
+  "lang": "ru",
+  "project_type": null,
+  "direct": true,
+  "topics": [
+   "api_integration",
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "site_template",
+   "score": 6,
+   "summary_ru": "Нужно обновить дизайн действующего сайта на WordPress и технически внедрить его, сохранив функционал, структуру, контент и SEO. Заказчик просит оценить два варианта работы, но описание обрывается на первом пункте, поэтому объём пока не ясен.",
+   "reply": "Вижу задачу так: на WordPress-сайте нужно обновить визуал и аккуратно внедрить новый дизайн, не трогая функционал, структуру страниц, контент и SEO-метаданные. Подойду к этому через дочернюю тему и копию сайта на тестовом домене: сначала верстаю новый дизайн, проверяю формы, шаблоны, URL и разметку, и только потом переношу изменения на боевой сайт. Ориентировочные сроки зависят от количества страниц и готовности макетов, обычно это 1–3 недели. Оплату можно обсудить, например, в USDT (TRC20 / TON) или другим удобным способом.\n\nЧтобы точнее оценить стоимость, уточните, пожалуйста: какие именно два варианта работы вы имеете в виду, и есть ли готовые макеты или дизайн нужно будет разрабатывать с нуля? Также какие плагины и функции сейчас задействованы на сайте (например, WooCommerce, формы, конструктор страниц)?\n\nПримеры моих работ с живыми демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вижу задачу так: на WordPress-сайте нужно обновить визуал и аккуратно внедрить новый дизайн, не трогая функционал, структуру страниц, контент и SEO-метаданные. Подойду к этому через дочернюю тему и копию сайта на тестовом домене: сначала верстаю новый дизайн, проверяю формы, шаблоны, URL и разметку, и только потом переношу изменения на боевой сайт. Ориентировочные сроки зависят от количества страниц и готовности макетов, обычно это 1–3 недели. Оплату можно обсудить, например, в USDT (TRC20 / TON) или другим удобным способом.\n\nЧтобы точнее оценить стоимость, уточните, пожалуйста: какие именно два варианта работы вы имеете в виду, и есть ли готовые макеты или дизайн нужно будет разрабатывать с нуля? Также какие плагины и функции сейчас задействованы на сайте (например, WooCommerce, формы, конструктор страниц)?\n\nПримеры моих работ с живыми демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какие именно два варианта работы нужно оценить? Описание обрывается на пункте «Разработка и внедрение…».",
+    "Есть ли готовые макеты нового дизайна или его нужно разработать с нуля?",
+    "Какие плагины и функции задействованы на сайте (например, WooCommerce, формы, конструктор страниц)?"
+   ]
+  },
+  "found_at": "2026-12-03T10:45:41+00:00"
+ },
+ {
   "id": "freelancer:40848336",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/digital-marketing/Real-Estate-Sales-Executive-Needed",
@@ -14825,365 +15189,5 @@
    ]
   },
   "found_at": "2026-12-01T12:34:07+00:00"
- },
- {
-  "id": "freelancer:40844856",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/sewing/Women-Lingerie-Pattern-Sample",
-  "title": "Women’s Lingerie Pattern & Sample Development",
-  "description": "I am launching a completely new women’s intimate-apparel brand and would like to start with an eye-catching range of panties and coordinated lingerie sets. The creative direction, branding, and aesthetic concepts are already defined—I now need a technical partner who can turn those ideas into production-ready reality.\n\nYour main focus will be making accurate patterns, building fit-perfect samples, and preparing the full specification packs a factory can work from with minimal back-and-forth. If the collaboration is a good fit I’m open to deeper, long-term involvement, including a potential equity share in the label.\n\nTo help me evaluate quickly, please share examples of comparable work you have completed for other lingerie or swimwear brands, especially projects that moved successfully from prototype to bulk production.\n\nKey deliverables \n• Digital and/or paper patterns graded across the initial size range \n• Sewn samples reflecting final fabrics, trims, and construction details \n• Comprehensive tech packs: BOM, stitching, measurement charts, and QC checkpoints \n• Advice on cost-efficient materials or construction tweaks that preserve design intent\n\nOnce the samples are approved I may also ask for light assistance liaising with manufacturers, but the immediate priority is rock-solid patterns and samples. Looking forward to seeing your past work and discussing how we can build something exceptional together.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-12-01T11:39:02+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "mvp"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "mvp",
-   "score": 1,
-   "summary_ru": "Заказчик ищет технического партнёра для лекал, градирования по размерам и пошивки образцов нижнего белья для нового бренда, плюс техпаки для фабрики. Это швейное и конструкторское производство, а не разработка ПО, поэтому под услуги Якова не подходит.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли вам какая-либо цифровая часть проекта, например онлайн-калькулятор размеров или каталог с выбором размеров?",
-    "Есть ли у вас уже готовые техзадания или эскизы, которые нужно перевести в лекала и образцы?"
-   ]
-  },
-  "found_at": "2026-12-01T12:34:07+00:00"
- },
- {
-  "id": "kwork:3276660",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3276660",
-  "title": "Создание сайта по образцу",
-  "description": "Необходимо создать сайт с админкой и сео оптимизацией, на сайте будут отображаться карточки вакансий. Всё должно быть редактируемо через админку. Детали при переписке.",
-  "budget": 3000.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-12-01 15:13:30",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "crm"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "crm",
-   "score": 4,
-   "summary_ru": "Нужно создать сайт с карточками вакансий и SEO-оптимизацией, где весь контент редактируется через админ-панель. Ориентир — существующий сайт-образец, детали обсуждаются в переписке. Бюджет небольшой (3000 ₽), а задача описана кратко.",
-   "reply": "Вам нужен сайт со списком вакансий, где карточки и SEO-данные можно менять через админку без участия разработчика. Я бы сделал публичную часть с чистой семантической разметкой, мета-тегами, sitemap и понятными URL, а админку для добавления, редактирования и удаления вакансий, включая SEO-поля для каждой страницы. Ориентировочный срок — 3–5 дней после согласования деталей. Чтобы оценить объём точнее, уточню пару моментов.\n\nКакой сайт взять за образец и сколько вакансий планируется публиковать одновременно? Посмотреть похожие решения с живыми демо можно в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен сайт со списком вакансий, где карточки и SEO-данные можно менять через админку без участия разработчика. Я бы сделал публичную часть с чистой семантической разметкой, мета-тегами, sitemap и понятными URL, а админку для добавления, редактирования и удаления вакансий, включая SEO-поля для каждой страницы. Ориентировочный срок — 3–5 дней после согласования деталей. Чтобы оценить объём точнее, уточню пару моментов.\n\nКакой сайт взять за образец и сколько вакансий планируется публиковать одновременно? Посмотреть похожие решения с живыми демо можно в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какой сайт вы хотите взять за образец (ссылка) и что в нём нужно повторить, а что изменить?",
-    "Сколько вакансий примерно будет на сайте одновременно и какие поля есть у карточки (зарплата, город, формат работы и т. д.)?"
-   ]
-  },
-  "found_at": "2026-12-01T12:34:07+00:00"
- },
- {
-  "id": "kwork:3276659",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3276659",
-  "title": "Настройка и ведение Яндекс Директ",
-  "description": "Есть интернет магазин в категории \"оборудование\". Сварочное, садовое, силовое. Нужен специалист, который сможет настроить РК и привести квал лиды, а не просто открутить бюджет.",
-  "budget": 10000.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-12-01 15:13:22",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 2,
-   "summary_ru": "Заказчику с интернет-магазином оборудования (сварочное, садовое, силовое) нужен специалист по настройке и ведению рекламных кампаний в Яндекс Директ для привлечения квалифицированных лидов. Это рекламная услуга, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Какие товары сейчас приносят больше всего заказов и какой средний чек?",
-    "Есть ли подключённая аналитика (Метрика, CRM) и настроенные цели для отслеживания заявок?"
-   ]
-  },
-  "found_at": "2026-12-01T12:34:07+00:00"
- },
- {
-  "id": "telegram:FreelancehuntProjects/911053",
-  "source": "telegram",
-  "url": "https://t.me/FreelancehuntProjects/911053",
-  "title": "Сделать копию моего сайта - WordPress",
-  "description": "Сделать копию моего сайта - WordPress\n🛠\n#создание_сайта_под_ключ\nДобрый день!\nНеобходимо сделать копию сайта - заменить услугу по вывозу мусора на услугу демонтежных работ через WordPress, заменить текст (пришлю), цвета и тд, чтобы гуугл идентифицировал как новый сайт по сео. Реализовать можно например через all in one wp migration или duplicator",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "2026-12-01T12:03:05+00:00",
-  "lang": "ru",
-  "project_type": null,
-  "direct": true,
-  "topics": [
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "site_template",
-   "score": 6,
-   "summary_ru": "Клиент хочет перенастроить существующий WordPress-сайт под другую нишу: заменить услугу вывоза мусора на демонтажные работы, обновить тексты, цвета и оформление, а также сделать так, чтобы поисковики воспринимали проект как новый сайт. Бюджет не указан, задача небольшая.",
-   "reply": "Нужно перенастроить существующий WordPress-сайт под новую нишу: убрать вывоз мусора, добавить демонтажные работы, заменить тексты, цвета и оформление. Сделаю это через All-in-One WP Migration или Duplicator: клонирую сайт на новый домен, переведу контент, обновлю дизайн и настрою SEO-метаданные, sitemap и редиректы. Для поисковиков важнее уникальный контент и чистая техническая база, чем сама копия, поэтому тексты под новую услугу лучше сделать полностью своими. Ориентировочно 3–5 рабочих дней, если тексты придут сразу. Оплату можно обсудить, в том числе USDT.\n\nПодскажите, пожалуйста: новый сайт будет на отдельном домене? И есть ли доступ к текущему хостингу и админке WordPress?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nЯков",
-   "reply_ru": "Нужно перенастроить существующий WordPress-сайт под новую нишу: убрать вывоз мусора, добавить демонтажные работы, заменить тексты, цвета и оформление. Сделаю это через All-in-One WP Migration или Duplicator: клонирую сайт на новый домен, переведу контент, обновлю дизайн и настрою SEO-метаданные, sitemap и редиректы. Для поисковиков важнее уникальный контент и чистая техническая база, чем сама копия, поэтому тексты под новую услугу лучше сделать полностью своими. Ориентировочно 3–5 рабочих дней, если тексты придут сразу. Оплату можно обсудить, в том числе USDT.\n\nПодскажите, пожалуйста: новый сайт будет на отдельном домене? И есть ли доступ к текущему хостингу и админке WordPress?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nЯков",
-   "questions": [
-    "Новый сайт будет на отдельном домене или поддомене?",
-    "Есть ли доступ к текущему хостингу и админке WordPress?",
-    "Сколько страниц нужно перенести и когда примерно будут готовы тексты?"
-   ]
-  },
-  "found_at": "2026-12-01T12:34:07+00:00"
- },
- {
-  "id": "telegram:FreelancehuntProjects/911054",
-  "source": "telegram",
-  "url": "https://t.me/FreelancehuntProjects/911054",
-  "title": "Сделать копию моего сайта - WordPress",
-  "description": "Сделать копию моего сайта - WordPress\n🛠\n#создание_сайта_под_ключ\nДобрый день!\nНеобходимо сделать копию сайта (\nhttps://prugivedutallinn.ee/\n) - заменить услугу по вывозу мусора на услугу демонтежных работ через WordPress, заменить текст (пришлю), цвета и тд, чтобы гуугл идентифицировал как новый сайт по сео. Реализовать можно например через  all in one wp migration…",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "2026-12-01T12:11:09+00:00",
-  "lang": "ru",
-  "project_type": null,
-  "direct": true,
-  "topics": [
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "site_template",
-   "score": 6,
-   "summary_ru": "Клиент хочет создать на WordPress новый сайт на основе существующего: заменить услугу вывоза мусора на демонтажные работы, поменять текст, цвета и оформление. Перенос предлагается сделать через All-in-One WP Migration.",
-   "reply": "Понял задачу: нужно взять за основу существующий сайт на WordPress, перенести его на новый домен и переработать под демонтажные работы: заменить услугу вывоза мусора, обновить тексты, цвета и оформление. Чтобы поисковики воспринимали проект как самостоятельный, я перепишу тексты и мета-теги, пересоберу структуру страниц и настрою корректные редиректы и канонические ссылки для нового домена. Перенос можно сделать через All-in-One WP Migration, а затем аккуратно переделать страницы под новую услугу. Ориентировочный срок: 3–5 рабочих дней после получения текстов. Оплата возможна в USDT (TRC20/TON) или другим удобным способом, обсудим.\n\nПодскажите, пожалуйста: новый сайт будет на отдельном домене? И есть ли доступ к хостингу и админке исходного сайта?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Понял задачу: нужно взять за основу существующий сайт на WordPress, перенести его на новый домен и переработать под демонтажные работы: заменить услугу вывоза мусора, обновить тексты, цвета и оформление. Чтобы поисковики воспринимали проект как самостоятельный, я перепишу тексты и мета-теги, пересоберу структуру страниц и настрою корректные редиректы и канонические ссылки для нового домена. Перенос можно сделать через All-in-One WP Migration, а затем аккуратно переделать страницы под новую услугу. Ориентировочный срок: 3–5 рабочих дней после получения текстов. Оплата возможна в USDT (TRC20/TON) или другим удобным способом, обсудим.\n\nПодскажите, пожалуйста: новый сайт будет на отдельном домене? И есть ли доступ к хостингу и админке исходного сайта?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Новый сайт будет на отдельном домене и каком именно?",
-    "Есть ли доступ к хостингу и админке исходного сайта, и какая тема и версия WordPress используются?",
-    "Вы являетесь владельцем контента и исходного сайта, и готовы ли прислать тексты для новой услуги?"
-   ]
-  },
-  "found_at": "2026-12-01T12:34:07+00:00"
- },
- {
-  "id": "freelancer:40844845",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/business-development/Event-Promotion-Business-Development",
-  "title": "Event Promotion & Business Development Freelancers",
-  "description": "Freelancers Wanted – Event Promotion & Business Development\n\nRemote Work | Work from Home | Immediate Joining | 30-Day Campaign\n\nWe are looking for enthusiastic and self-motivated freelancers to join an upcoming event promotion and ticket-booking campaign.\n\nWe have opportunities for individuals interested in sales, business development, digital marketing and customer engagement.\n\n1. Business Development & Event Listing\n- Identify hotels, resorts, restaurants, clubs and event organisers.\n- Contact business owners and decision-makers.\n- Introduce an online event listing and ticket-booking platform.\n- Help interested organisers register and publish their events.\n- Follow up with potential clients and convert enquiries into successful listings.\n\n 2. Digital Promotion & Customer Acquisition\n- Promote events through Instagram, Facebook and WhatsApp.\n- Connect with local influencers, colleges and community groups.\n- Share event information and booking links.\n- Generate customer enquiries and encourage online ticket bookings.\n- Assist customers with basic booking-related queries.\n\n Who Can Apply?\n- Freelancers, students, freshers and experienced professionals.\n- Good communication and networking skills.\n- Knowledge of social media and online promotion.\n- Kannada, Hindi and English language skills preferred.\n- Ability to work independently and achieve targets.\n\n Compensation\n- Performance-based earning opportunities.\n- Incentives for successful event listings.\n- Referral rewards for completed ticket bookings.\n- Flexible freelance engagement.\n\n Work Details\n- Work from anywhere in India.\n- Initial 30-day campaign.\n- Immediate joining.\n- Remote coordination and reporting.",
-  "budget": 12500.0,
-  "budget_min": 1500.0,
-  "currency": "INR",
-  "posted_at": "2026-12-01T11:30:48+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "booking"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "booking",
-   "score": 1,
-   "summary_ru": "Заказчик ищет фрилансеров для продвижения событий и привлечения клиентов в 30-дневной кампании: поиск площадок, продажи, продвижение в соцсетях и WhatsApp. Это работа в сфере продаж и маркетинга, а не разработка, а оплата строится на результатах.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли здесь разработка каких-либо инструментов, например сайта или системы бронирования, или речь только о продажах и продвижении?",
-    "Фиксированная ли оплата или только процент от результатов и бонусы за листинги и бронирования?"
-   ]
-  },
-  "found_at": "2026-12-01T11:37:58+00:00"
- },
- {
-  "id": "freelancer:40844842",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/content-marketing/Ecommerce-SEO-Sales-Boost",
-  "title": "Ecommerce SEO Sales Boost",
-  "description": "My ecommerce store is up and running, but organic traffic from Google is not translating into enough orders. I want a specialist who can concentrate on Google search to drive sales, starting with my current best-selling products and targeting a single country market.\n\nHere is what I need from you: \n• A concise SEO strategy that pinpoints the high-intent keywords my best sellers already hint at. \n• On-page improvements (titles, meta descriptions, structured data, internal links) that speak directly to shoppers in the chosen country. \n• Content or landing-page tweaks that push visitors toward checkout. \n• White-hat link-building and any technical fixes required to keep pages fast and crawlable. \n• Clear, regular reporting so I can see rankings, traffic, and—most importantly—orders.\n\nPlease attach examples of ecommerce sites you have taken from low visibility to measurable revenue gains through Google search. Screenshots or case studies that show keyword growth, conversion lifts, or order increases will help me choose quickly. \n\nIf you are comfortable focusing on one geographic market and maximising sales for proven best sellers, I would like to hear how soon you can begin and your typical timeline for seeing the first uptick in orders.",
-  "budget": 12500.0,
-  "budget_min": 1500.0,
-  "currency": "INR",
-  "posted_at": "2026-12-01T11:27:19+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "landing",
-   "shop"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 2,
-   "summary_ru": "Клиент хочет SEO-продвижение существующего интернет-магазина в Google для одной страны: стратегия ключевых слов, on-page оптимизация, правки лендингов под покупку, ссылочное продвижение и регулярная отчетность по заказам. Это маркетинговая услуга, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли только SEO-консультация и продвижение или также техническая доработка сайта под ваши задачи?",
-    "Какой у вас стек и платформа магазина (например, Shopify, WooCommerce или собственная разработка)?"
-   ]
-  },
-  "found_at": "2026-12-01T11:37:58+00:00"
- },
- {
-  "id": "freelancer:40844782",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/fashion-modeling/Remote-Female-Product-Modeling",
-  "title": "Remote Female Product Modeling",
-  "description": "I’m looking for female models who can shoot lifestyle photos from home. I’ll courier small fashion items—phones, handbags, perfumes, shoes and the occasional dress—directly to you. After the shoot, the products are yours to keep.\n\nProject Details: https://workdetails.onepage.me",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-12-01T10:51:33+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "landing"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "landing",
-   "score": 1,
-   "summary_ru": "Заказчик ищет девушек-моделей для домашней фотосъёмки лайфстайл-фото с мелкими товарами (телефоны, сумки, парфюм, обувь) за оплату товарами, которые остаются у модели. Это не разработка, поэтому проект не подходит.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужно ли в этом проекте что-либо разрабатывать, например сайт или веб-приложение для проекта?"
-   ]
-  },
-  "found_at": "2026-12-01T11:37:58+00:00"
- },
- {
-  "id": "freelancer:40844784",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/seo/shop",
-  "title": "E-shop Ρουχισμού & Προώθηση Πωλήσεων",
-  "description": "Θέλω να λανσάρω ένα ολοκληρωμένο e-shop ρούχων που θα απευθύνεται σε πελάτες σε όλη την Ευρώπη και να το υποστηρίξω με στοχευμένη online διαφήμιση, με κύριο στόχο την αύξηση των online πωλήσεων.\n\nΤι χρειάζομαι\n• Σχεδίαση και ανάπτυξη ενός πλήρως λειτουργικού e-shop για γυναικεία, ανδρικά και παιδικά ρούχα. \n• Φιλικό UX/UI, mobile-first προσέγγιση και γρήγορη ταχύτητα φόρτωσης. \n• Διασύνδεση με ασφαλείς τρόπους πληρωμής (κάρτες, PayPal, Apple/Google Pay) και αυτοματοποιημένους υπολογισμούς αποστολών σε όλη την Ευρώπη. \n• Πολυγλωσσικό & πολυνομισματικό setup, ώστε να προσαρμόζεται σε διαφορετικές αγορές. \n• Εύχρηστο σύστημα διαχείρισης προϊόντων, αποθεμάτων και προσφορών. \n• Εγκατάσταση Google Analytics 4, Meta Pixel και conversion tracking για λεπτομερή αναφορά πωλήσεων.\n\nDigital προώθηση\n• Δημιουργία αποδοτικών καμπανιών Performance Marketing (Google Ads, Facebook/Instagram Ads, remarketing). \n• Βασική on-page SEO βελτιστοποίηση για καλύτερη ορατότητα σε ευρωπαϊκές αγορές. \n• Στήσιμο email marketing αυτοματισμών (καλάθι που εγκαταλείφθηκε, νέες συλλογές, VIP προσφορές). \n• Συνεχής παρακολούθηση KPI’s και μηνιαίες αναφορές με προτάσεις βελτιστοποίησης.\n\nΠαράδοση\n– Ζωντανό e-shop στον επιλεγμένο domain. \n– Οδηγός χρήσης back-office & σύντομη εκπαίδευση. \n– Τριάντα ημέρες τεχνικής υποστήριξης μετά το launch. \n– Πλάνο διαφημιστικών ενεργειών για το πρώτο τρίμηνο, έτοιμο προς υλοποίηση.\n\nΑναζητώ συνεργάτη με αποδεδειγμένη εμπειρία σε e-commerce πλατφόρμες (Shopify, WooCommerce ή αντίστοιχο), Performance Marketing και βέλτιστες πρακτικές CRO. Αν έχεις αντίστοιχα έργα που δείχνουν αυξημένες πωλήσεις, θα εκτιμηθεί ιδιαίτερα. Ανυπομονώ να ακούσω την πρότασή σου!",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "EUR",
-  "posted_at": "2026-12-01T10:51:01+00:00",
-  "lang": "el",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "shop",
-   "score": 5,
-   "summary_ru": "Нужно разработать мультиязычный и мультивалютный интернет-магазин одежды для покупателей в Европе с мобильной версией, back-office для товаров и остатков, автоматическим расчетом доставки и настройкой GA4, Meta Pixel и конверсий. Заказчик также просит рекламу, SEO и email-автоматизацию, но это выходит за рамки разработки.",
-   "reply": "Καλησπέρα. Διαβάζω ότι χρειάζεστε ένα πλήρως λειτουργικό e-shop ρούχων για γυναικεία, ανδρικά και παιδικά προϊόντα, με mobile-first σχεδίαση, πολυγλωσσικό και πολυνομισματικό setup, αυτοματοποιημένο υπολογισμό αποστολών στην Ευρώπη, back-office για προϊόντα, αποθέματα και προσφορές, καθώς και εγκατάσταση GA4, Meta Pixel και conversion tracking. Θα αναπτύξω το κατάστημα με σύγχρονο stack και με τη βοήθεια ΑΙ-εργαλείων, ώστε να είναι έτοιμο για launch σε περίπου 3–4 εβδομάδες, με τριάντα ημέρες τεχνικής υποστήριξης μετά. Οι διαφημιστικές καμπάνιες και το SEO δεν είναι η δική μου ειδίκευση, οπότε θα εστιάσω στην υλοποίηση και στα εργαλεία μέτρησης. Πόσα προϊόντα και ποιες γλώσσες/αγορές θέλετε να καλύψετε στην αρχή; Έχετε ήδη επιλέξει domain;\n\nΧαρτοφυλάκιο με ζωντανά demo: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Добрый вечер. Понимаю, что вам нужен полноценный интернет-магазин одежды для женщин, мужчин и детей с мобильной версией, мультиязычностью и мультивалютностью, автоматическим расчетом доставки по Европе, back-office для товаров, остатков и акций, а также подключением GA4, Meta Pixel и отслеживанием конверсий. Я разработаю магазин на современном стеке с помощью ИИ-инструментов, чтобы он был готов к запуску примерно за 3–4 недели, и включу тридцать дней технической поддержки после запуска. Рекламные кампании и SEO не являются моей специализацией, поэтому сосредоточусь на реализации и инструментах измерения. Сколько товаров и какие языки/рынки вы планируете охватить на старте? Домен уже выбран?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Сколько товаров и вариантов (размеры, цвета) планируется на старте?",
-    "Какие языки и рынки нужно покрыть в первую очередь и есть ли уже выбранный домен?"
-   ]
-  },
-  "found_at": "2026-12-01T11:37:58+00:00"
- },
- {
-  "id": "freelancer:40844779",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/data-cleansing/Customer-Data-Cleanup-Validation",
-  "title": "Customer Data Cleanup & Validation",
-  "description": "I have an existing spreadsheet-style database filled with customer and contact details, and it needs a careful clean-up. Every record must be reviewed so names, phone numbers, email addresses, and any other fields follow consistent spelling and formatting, obvious typos are corrected, and duplicate or incomplete lines are handled properly. \n\nYou will receive the current file along with the field guidelines. Work in Excel, Google Sheets, Access, or any data-quality tool you prefer—just keep the original column structure intact. \n\nDeliverables \n• The same file returned with all entries corrected and standardised \n• A short changelog noting duplicates removed, formats unified, and any assumptions flagged for my review \n\nAccuracy outweighs speed, so please double-check before handing the file back. If you have prior data-hygiene experience, let me know how you verify your work so I can be confident the list is truly reliable.",
-  "budget": 37500.0,
-  "budget_min": 12500.0,
-  "currency": "INR",
-  "posted_at": "2026-12-01T10:48:04+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "automation",
-   "score": 2,
-   "summary_ru": "Клиенту нужно вручную проверить и привести к единому формату таблицу с контактами: имена, телефоны, email, удалить дубликаты и неполные записи, с отчётом об изменениях. По сути это ручная проверка каждой записи, а не разработка, поэтому проект не подходит.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Есть ли у вас правила форматирования полей, и можно ли часть проверок (телефоны, email, дубликаты) выполнить скриптом?"
-   ]
-  },
-  "found_at": "2026-12-01T11:37:58+00:00"
- },
- {
-  "id": "freelancer:40844777",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/odoo/Odoo-Custom-Integration-Specialist",
-  "title": "Odoo Custom Integration Specialist",
-  "description": "I need an experienced Odoo integrator to connect Odoo with another business system or custom app. The integration should keep data updated in both systems.\n\nData to sync includes:\n- POS Setup \n- Customers and contact details\n- Products, stock, and prices\n- Orders, invoices, and payments\n\nIdeal skills and experience:\n- Proven Odoo integration expertise\n- Familiarity with various business systems and custom apps\n- Strong understanding of data synchronization and management\n- Ability to ensure data accuracy and consistency across platforms\n- Problem-solving skills and attention to detail\n\nPlease provide relevant experience and approach.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-12-01T10:47:03+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 6,
-   "summary_ru": "Нужна двусторонняя синхронизация Odoo с другой бизнес-системой или кастомным приложением: POS, клиенты, товары с остатками и ценами, заказы, счета и платежи. Бюджет 750 USD, второй системы в описании не названо.",
-   "reply": "Hi, from your brief you need Odoo synced both ways with another system, covering POS setup, customers, products with stock and prices, and orders with invoices and payments. The main risk is duplicate or conflicting updates, so I'd first map each entity and decide which system owns each field. The connector would run over Odoo's external API with a queue, retries, and a sync log, so any mismatch is visible instead of silent. I'd deliver customers, products, and stock first, then orders, invoices, and POS, roughly 3 weeks for the full scope depending on the second system. Two questions: which system needs to connect, and does it expose an API or webhooks? Is your Odoo cloud-hosted or self-hosted? You can see live demos of my work at https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Здравствуйте! Из описания понятно, что нужно двусторонне синхронизировать Odoo с другой системой: POS, клиенты, товары с остатками и ценами, заказы со счетами и платежами. Главный риск здесь дубли и конфликты обновлений, поэтому сначала я бы разобрал каждую сущность и определил, какая система отвечает за каждое поле. Коннектор работал бы через внешний API Odoo с очередью, повторными попытками и журналом синхронизации, чтобы любое расхождение было видно, а не проходило незаметно. Сначала я бы сделал клиентов, товары и остатки, затем заказы, счета и POS, примерно за 3 недели на полный объём в зависимости от второй системы. Два вопроса: какую систему нужно подключить и есть ли у неё API или вебхуки? Ваш Odoo работает в облаке или на своём сервере? Живые демо моих работ можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какую именно систему или приложение нужно подключить к Odoo и есть ли у неё API или вебхуки?",
-    "Odoo работает в облаке (Odoo.sh или Odoo Online) или на вашем сервере, и какая версия используется?"
-   ]
-  },
-  "found_at": "2026-12-01T11:37:58+00:00"
- },
- {
-  "id": "flru:5531142",
-  "source": "flru",
-  "url": "https://www.fl.ru/projects/5531142/1sut-115-obuchenie-sotrudnikov-postanovka-uchta-i-proektirovanie-biznes-protsessov-torgovoy-kompanii.html",
-  "title": "1СУТ 11.5 обучение сотрудников, постановка учёта и проектирование бизнес-процессов торговой компании",
-  "description": "Ищем опытного специалиста, консультанта-аналитика или команду специалистов по 1С:Управление торговлей 11.5 для проведения цикла обучающих и консультационных мероприятий с последующим возможным участием во внедрении полноценной системы учёта.\n\nО компании\nКомпания занимается импортом товаров из Китая и их последующей реализацией через маркетплейсы.\nОсновные бизнес-процессы:\nЗакупка товаров в Китае.\nДоставка контейнеров железнодорожным транспортом в Россию.\nТаможенное оформление.\nПриёмка и хранение товаров на собственном складе, расположенном на арендованных площадях.\nПередача товаров на склады Ozon по системе FBO.\nРеализация товаров со склада компании по системе FBS.\nКомплектация, упаковка и отгрузка заказов.\nУчёт продаж, возвратов, остатков и взаиморасчётов.\n\nТекущее состояние\nВ организации используются:\n1С:Бухгалтерия.\n1С:Управление торговлей 11.5.\nТерминалы сбора данных Hikvision DS-MD200 (Android 11), Newland NLS-MT65.\nИмеется лицензия 2шт (без маркировки, поэтому под вопросом) на программный продукт «Клеверенс: Склад 15». Однако мы не привязаны к обязательному использованию данного продукта.\nНа текущий момент основной учёт ведётся в 1С:Бухгалтерии. В 1С:УТ ведётся работа с номенклатурой и выполняются отдельные операции, однако система ещё не введена в полноценную промышленную эксплуатацию.\n\nЗначительная часть складского учёта осуществляется вручную.\n\nОсновная задача\nНеобходимо провести цикл практических обучающих и консультационных мероприятий для руководства, главного бухгалтера, системного администратора и профильных сотрудников компании.\nЦель — не просто изучить интерфейс и возможности программы, а понять, как правильно организовать систему оперативного, складского и управленческого учёта применительно к нашей деятельности.\n\nПредварительная программа обучения\nОбзор возможностей 1С:УТ и архитектура учётной системы.\nНоменклатура и нормативно-справочная информация.\nЗакупки, импорт, товары в пути и таможенное оформление.\nФормирование себестоимости и распределение дополнительных расходов.\nОрганизация складского учёта.\nАдресное хранение, ТСД и инвентаризация.\nРабота с маркетплейсами по системам FBO и FBS.\nФинансы и управленческая отчётность.\nВзаимодействие 1С:УТ и 1С:Бухгалтерии.\nРаспределение обязанностей, ответственности и прав доступа сотрудников.\nСквозной практический сценарий от закупки товара до его реализации.\nФормирование плана дальнейшего внедрения.\nПредложенную программу готовы обсуждать и корректировать с учётом рекомендаций специалиста.\n\nОжидаемый результат\nПонимание возможностей штатного функционала 1С:УТ.\nФормирование целевой модели учёта в организации.\nОпределение последовательности выполнения хозяйственных операций.\nРаспределение функций и зон ответственности сотрудников.\nОпределение порядка взаимодействия между подразделениями.\nРазграничение функций между УТ и Бухгалтерией.\nОпределение необходимости дополнительных программ, интеграций и доработок.\nФормирование рекомендаций по переходу к полноценной эксплуатации системы.\nПриоритетным является использование штатных возможностей 1С:УТ. Дополнительные программные продукты и доработки рассматриваем при наличии обоснованной необходимости.\n\nТребования к исполнителю\nГлубокое знание 1С:Управление торговлей 11.5.\nПрактический опыт внедрения 1С:УТ в торговых компаниях.\nОпыт работы с импортными закупками и формированием себестоимости.\nПонимание складского учёта и адресного хранения.\nОпыт автоматизации работы с маркетплейсами FBO и FBS.\nОпыт организации взаимодействия УТ и Бухгалтерии.\nУмение анализировать и проектировать бизнес-процессы.\nУмение объяснять сложные вопросы понятным языком сотрудникам без технической подготовки.\n\nФормат работы\nУдалённо, посредством видеоконференций с демонстрацией экрана и практических сценариев в 1С.\nРассматриваем долгосрочное сотрудничество, включая дальнейшее участие специалиста в настройке, внедрении и сопровождении учётной системы.\n\nВ отклике просим указать:\n\nВаш опыт работы с 1С:УТ.\nПримеры аналогичных реализованных проектов.\nОпыт работы с импортом и маркетплейсами.\nПредлагаемый подход к решению нашей задачи.\nПредварительную программу мероприятий.\nОриентировочную продолжительность обучения.\nСтоимость часа и/или стоимость всего комплекса мероприятий.\nБюджет обсуждается индивидуально.\n\nИщем не просто программиста 1С или преподавателя, а специалиста, способного помочь организации выстроить грамотную и практически применимую систему учёта.",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "Tue, 01 Dec 2026 11:31:02 GMT",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "automation",
-   "api_integration",
-   "fixes"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "automation",
-   "score": 2,
-   "summary_ru": "Компания импортирует товары из Китая и продаёт их через Ozon (FBO и FBS). Нужны обучение сотрудников, консультации и проектирование учёта в 1С:УТ 11.5, с возможным дальнейшим внедрением. Это консалтинг и обучение по 1С, а не разработка, и в требованиях прямо указан опыт внедрения 1С:УТ.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": []
-  },
-  "found_at": "2026-12-01T11:37:58+00:00"
  }
 ]
