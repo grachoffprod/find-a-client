@@ -1,5 +1,303 @@
 [
  {
+  "id": "freelancer:40849564",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/3d-animation/Interactive-Rubik-Cube-Game",
+  "title": "Interactive Rubik’s Cube Game",
+  "description": "I want to launch an interactive 3D Rubik’s Cube that people can actually play, seamlessly embedding it on my website and later packaging the same build for iOS and Android. Touch or mouse gestures should let users rotate any face, with real-time feedback, a move counter, and an optional timer. A “Scramble” button mixes the cube randomly; a separate “Solve” or “Hint” mode shows the optimal solution step-by-step.\n\nAlongside the playable build, I also need a short promo video that starts with the cube fully scrambled, then shows it being solved in one continuous, visually appealing sequence. This clip will live on the landing page and in app-store previews.\n\nKey points you’ll handle:\n• Modern WebGL or similar tech (Three.js, Babylon.js, Unity WebGL, or another lightweight engine) for smooth performance on desktop and mobile browsers. \n• Clean, well-commented source code plus clear deployment instructions so I can host it on a standard HTTPS server and export to native wrappers later. \n• A high-quality MP4/WEBM video (≈15–30 seconds) of the cube scramble-to-solve animation, matching the in-game visuals. \n• Final deliverables packaged and sent through Freelancer’s hand-over system.\n\nIf you’ve built interactive 3D puzzles, casual games, or WebGL apps before, this should be right up your alley.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-12-04T03:24:13+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "landing"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "landing",
+   "score": 5,
+   "summary_ru": "Клиент хочет интерактивный 3D-кубик Рубика для браузера: вращение граней касанием или мышью, счётчик ходов, таймер, кнопки перемешивания и пошаговой подсказки решения, а также промо-видео сборки и решения. Нужна версия для сайта с возможностью последующей упаковки для iOS и Android. Бюджет 750 USD.",
+   "reply": "You want a Rubik's Cube that people can play right in the browser: drag to turn any face, a move counter and optional timer, a scramble button, and a step-by-step solve hint. I'd build it with Three.js because it's lightweight and runs smoothly on desktop and mobile. Pointer events would handle touch and mouse the same way, and the cube state would live in a separate logic layer that drives both the scramble and the hint mode. The hint would use a near-optimal solver (Kociemba-style), animated one move at a time. For the promo clip, I'd render the same scene with a fixed camera path and export MP4/WEBM. The code will be commented, with deployment notes for HTTPS hosting and a structure ready for native packaging later. Rough timeline: 2–3 weeks for the playable build and 3–4 days for the video.\n\nTwo questions: should the hint show the shortest possible solution, or a beginner-friendly layer-by-layer method? And should the iOS/Android packaging be part of this scope or handled in a later phase?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен кубик Рубика, в который можно играть прямо в браузере: вращение любой грани перетаскиванием, счётчик ходов и необязательный таймер, кнопка перемешивания и пошаговая подсказка решения. Я бы сделал это на Three.js: он лёгкий и плавно работает на десктопе и мобильных устройствах. Pointer events одинаково обрабатывают касания и мышь, а состояние кубика хранилось бы в отдельном слое логики, который управляет и перемешиванием, и режимом подсказки. Подсказка использовала бы близкий к оптимальному солвер (в стиле Kociemba) и анимировала бы каждый ход отдельно. Для промо-ролика я бы отрисовал ту же сцену по фиксированной траектории камеры и экспортировал её в MP4/WEBM. Код будет с комментариями, с инструкцией по развёртыванию на HTTPS-хостинге, а структура будет готова к последующей упаковке в нативные приложения. Ориентировочные сроки: 2–3 недели на играбельную версию и 3–4 дня на видео.\n\nДва вопроса: подсказка должна показывать кратчайшее возможное решение или более простой послойный метод для новичков? И входит ли упаковка под iOS/Android в этот объём или её делаем отдельным этапом?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Подсказка должна показывать кратчайшее возможное решение или более простой послойный метод для новичков?",
+    "Входит ли упаковка под iOS и Android в этот бюджет или её делаем отдельным этапом?"
+   ]
+  },
+  "found_at": "2026-12-04T03:42:21+00:00"
+ },
+ {
+  "id": "freelancer:40849561",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/flutter/Informative-Mobile-App-Development",
+  "title": "Informative Mobile App Development",
+  "description": "I need a mobile app that lets users open the app and immediately reach the information and simple tools I will provide. The core idea is clarity and speed: clean navigation, quick load times, and an intuitive interface so people of any tech level can find what they need without digging through menus.\n\nScope\n• End-to-end development for iOS and Android (cross-platform frameworks such as Flutter or React Native are fine if they keep delivery efficient).\n• Basic account system (email or social login) only if required for saving user preferences; otherwise guest access is acceptable.\n• A searchable, well-structured information section with categories I can update from a simple admin panel or a connected Google Sheet / lightweight CMS.\n• Two or three in-app “tools” (simple calculators or checklists) that run locally—nothing heavy or server-intensive.\n• Push notifications for occasional tips or updates.\n• Smooth hand-off: full source code, build instructions, and short documentation on how to add new content.\n\nAcceptance criteria\n1. Both Android and iOS builds install and run without crashes on current OS versions.\n2. All information pages and tools load in under two seconds on a normal 4G connection.\n3. Content can be updated by me without touching code.\n4. Source, assets, and build steps are delivered and compile cleanly.\n\nIf you already have a proven UI kit or component library that speeds things up, mention it. I’m ready to provide wireframes and exact content once development starts, so focus now on architecture, tech stack, and timeline.",
+  "budget": 75000.0,
+  "budget_min": 37500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-04T03:20:04+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "crm",
+   "calculator"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "calculator",
+   "score": 6,
+   "summary_ru": "Нужно мобильное приложение для iOS и Android с быстрым доступом к информационному разделу, который клиент сможет обновлять без кода. В приложение также войдут 2–3 локальных инструмента (калькулятора или чек-листа) и push-уведомления.",
+   "reply": "You want a fast, clutter-free app where people land on the information and tools they need right away, with content you can edit yourself. I'd build it in Flutter so one codebase covers iOS and Android, and pull the information section from a Google Sheet, caching it on the device so pages open quickly even on a weak 4G connection. The calculators and checklists would run fully locally, with guest access by default and push notifications handled through Firebase. For this scope, I estimate about 3–4 weeks from wireframes to store-ready builds, including a short guide for adding content. Would you prefer a Google Sheet or a lightweight CMS for editing content? And do you already have developer accounts for the App Store and Google Play?\n\nSee my live demos in the portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужно быстрое приложение без лишних элементов, где люди сразу попадают к нужной информации и инструментам, а контент можно редактировать самостоятельно. Я бы сделал его на Flutter, чтобы одна кодовая база работала на iOS и Android. Информационный раздел подгружался бы из Google Sheets и кэшировался на устройстве, поэтому страницы открывались бы быстро даже при слабом 4G. Калькуляторы и чек-листы работали бы полностью локально, по умолчанию был бы гостевой доступ, а push-уведомления обрабатывались бы через Firebase. Для такого объёма я оцениваю работу примерно в 3–4 недели от вайрфреймов до готовых сборок для сторов, включая короткую инструкцию по добавлению контента. Что вам удобнее для редактирования контента: Google Sheets или лёгкая CMS? И есть ли у вас уже аккаунты разработчика в App Store и Google Play?\n\nПосмотреть живые демо можно в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Что вам удобнее для редактирования контента: Google Sheets или лёгкая CMS?",
+    "Есть ли у вас уже аккаунты разработчика в App Store и Google Play?",
+    "Какие именно два-три инструмента (калькуляторы или чек-листы) нужны в приложении?"
+   ]
+  },
+  "found_at": "2026-12-04T03:42:21+00:00"
+ },
+ {
+  "id": "freelancer:40849559",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/customer-support/SaaS-Support-Specialist-Needed",
+  "title": "SaaS Support Specialist Needed",
+  "description": "SaaS Customer Support Specialist – Long-Term, On-Demand\n\nWe are a growing software company looking for an experienced, reliable customer support specialist for a long-term working relationship.\n\nResponsibilities:\n\nProvide professional customer support via phone and email.\n\nLearn our software thoroughly and become an expert in its functionality.\n\nAssist customers with onboarding, setup, and training.\n\nTroubleshoot issues independently.\n\nReproduce and document bugs and communicate with our development team.\n\nAssist with software testing and documentation as needed.\n\nRequirements:\n\nExcellent spoken and written English.\n\nPrevious SaaS customer support experience.\n\nStrong technical understanding and problem-solving skills.\n\nProfessional, patient, and personable phone manner.\n\nAbility to learn complex software quickly.\n\nAbility to work independently without constant supervision.\n\nAvailability and Compensation:\n\nThis is not a traditional full-time position. Initially, the actual workload is expected to be relatively low. However, we need someone consistently available during agreed-upon US Eastern business hours who can respond to customer inquiries within 15–30 minutes.\n\nWe are open to a small recurring availability retainer plus hourly compensation for actual work performed. You may work with other clients, provided you can reliably meet our response-time expectations.\n\nTraining will be paid. There is significant potential for increased hours and responsibilities as our customer base grows.\n\nWhen applying, please include:\n\nYour previous SaaS support experience.\n\nYour availability in US Eastern Time.\n\nYour expected hourly rate and availability retainer.\n\nHow you would ensure consistent responsiveness while working with other clients.\n\nWhether you are comfortable providing live phone support and customer training.",
+  "budget": 15.0,
+  "budget_min": 8.0,
+  "currency": "USD",
+  "posted_at": "2026-12-04T03:19:17+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "saas"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "saas",
+   "score": 1,
+   "summary_ru": "Требуется специалист технической поддержки SaaS-продукта на долгосрочной основе: ответы клиентам по телефону и email, онбординг, обучение, воспроизведение багов. Это найм на роль поддержки с ожиданием ответа за 15–30 минут в часы работы US Eastern, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Есть ли в проекте задачи по разработке или доработке самого ПО, например, интеграции, скрипты или инструменты для поддержки?",
+    "Рассматриваете ли вы разовые проекты на разработку, а не постоянную позицию поддержки с телефонными дежурствами?"
+   ]
+  },
+  "found_at": "2026-12-04T03:42:21+00:00"
+ },
+ {
+  "id": "freelancer:40849516",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/data-visualization/Interactive-KPI-Dashboard-Development",
+  "title": "Interactive KPI Dashboard Development",
+  "description": "I’m looking for help turning a series of large, ever-growing spreadsheets (Excel and Google Sheets) into a living dashboard that lets me monitor operations, costs and staff performance at a glance. My priority is real-time visibility into the numbers that actually run the business, with the flexibility to slice, drill down and compare trends whenever management questions come up.\n\nHere’s what I have and what I need: the raw data is already structured in multiple sheets; what’s missing is a polished, interactive layer—built in Power BI, Tableau, Looker Studio or a similar platform—that can pull the data automatically, refresh on a schedule and present the metrics clearly. Visual cues for variances, heat-mapping of costs, and quick filters by location or team will turn routine reviews into genuine insight instead of manual number crunching.\n\nDeliverables \n• Fully interactive dashboard focused on key operational, cost and workforce KPIs \n• Automated data connection to my existing Excel/Google Sheets, with scheduled refresh \n• Clean, intuitive layout that works on desktop and tablet \n• A brief hand-off guide or video so I can maintain and expand it myself \n\nThis is an ongoing, casual engagement: once the first version is live I’ll want periodic tweaks and additional views as new questions arise, so I value clear communication and a collaborative mindset. If you’re comfortable wrangling complex spreadsheets into streamlined visuals, I’d love to see examples of similar work and discuss next steps.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "AUD",
+  "posted_at": "2026-12-04T02:52:21+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "automation",
+   "score": 6,
+   "summary_ru": "Клиент хочет превратить большие растущие таблицы Excel и Google Sheets в интерактивный дашборд KPI по операциям, затратам и персоналу с автообновлением по расписанию, фильтрами и инструкцией для самостоятельной поддержки. Проект рассчитан на продолжение с регулярными доработками.",
+   "reply": "You need your scattered Excel and Google Sheets data turned into a live dashboard covering operations, costs and staff KPIs, with scheduled refresh and a guide so you can extend it yourself. My approach: connect the sheets directly to a clean data model in Looker Studio or Power BI, depending on what your team already uses. We'd agree on the KPI definitions first, then build the views with variance indicators, cost heat maps and location/team filters, and check the layout on desktop and tablet. A first working version can be ready in about 1–2 weeks, followed by a short recorded hand-off. Ongoing tweaks suit this kind of collaboration well. Which platform does your management use, and how often do the sheets get updated? Live demos of my automation and integration work: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужно превратить разрозненные данные из Excel и Google Sheets в живой дашборд с KPI по операциям, затратам и персоналу, с автообновлением по расписанию и инструкцией, чтобы вы могли развивать его сами. Мой подход: подключить таблицы напрямую к чистой модели данных в Looker Studio или Power BI, в зависимости от того, что уже использует ваша команда. Сначала согласуем определения KPI, затем построим представления с индикаторами отклонений, тепловыми картами затрат и фильтрами по локациям и командам, и проверим раскладку на десктопе и планшете. Первая рабочая версия может быть готова примерно за 1–2 недели, затем короткая записанная инструкция для передачи. Регулярные доработки хорошо подходят для такой совместной работы. Какой платформой пользуется ваше руководство и how часто обновляются таблицы? Живые демо моих работ по автоматизации и интеграциям: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какой инструмент (Looker Studio, Power BI или Tableau) уже используется вашим руководством и предпочтителен для дашборда?",
+    "Как часто обновляются таблицы и сколько строк в них сейчас, и есть ли уже список ключевых KPI, которые нужно отслеживать?"
+   ]
+  },
+  "found_at": "2026-12-04T03:42:21+00:00"
+ },
+ {
+  "id": "pph:4533401",
+  "source": "pph",
+  "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/e-commerce-cms-development/build-e-commerce-website-for-my-coffee-sales-business-4533401",
+  "title": "Build e-commerce website for my coffee sales business",
+  "description": "I’m looking for someone to help me with my vision of making a visually stunning but classy website to showcase my coffee and chocolate truffles. It must give me ability to change sales stock easily, email, and seo ready. I have AI imag s and text ready to go. Timescale is up to April 2027 to go live.",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": null,
+  "lang": "en",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "shop"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "shop",
+   "score": 7,
+   "summary_ru": "Клиент хочет эффектный, но строгий сайт для продажи кофе и шоколадных трюфелей с простым управлением остатками, email-рассылками и SEO-готовностью. Готовые ИИ-изображения и тексты есть, запуск нужен до апреля 2027 года.",
+   "reply": "You want a visually striking, classy site for coffee and chocolate truffles where you can update stock easily, handle email, and rank well in search. I'd build it as an online shop with a simple admin panel for products, prices and inventory, styled around your AI imagery and copy. SEO basics would be covered from the start: clean URLs, meta tags, sitemap, and fast loading. Order notifications and newsletter sign-ups would be connected to your email service. With your April 2027 deadline there's room to work in stages: design concept first, then catalog and admin, then testing and launch. Once the content is ready, I estimate roughly 4–6 weeks. Two questions: do you need order emails and a newsletter tool connected, or just a subscription form? And roughly how many products do you plan to list at launch?\n\nCheck out live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы хотите эффектный, но строгий сайт для продажи кофе и шоколадных трюфелей, где можно легко менять остатки, работать с email и хорошо ранжироваться в поиске. Я бы сделал это как интернет-магазин с простой админ-панелью для товаров, цен и остатков, оформленный в стиле ваших ИИ-изображений и текстов. Базовое SEO заложил бы с самого начала: понятные URL, мета-теги, карта сайта и быстрая загрузка. Уведомления о заказах и подписка на рассылку были бы подключены к вашему email-сервису. До апреля 2027 года есть время работать поэтапно: сначала концепция дизайна, затем каталог и админка, потом тестирование и запуск. Когда контент будет готов, оценочно потребуется около 4–6 недель. Два вопроса: нужно ли подключать письма о заказах и инструмент рассылки или достаточно формы подписки? И примерно сколько товаров вы планируете выложить к запуску?\n\nПосмотреть живые демо можно в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Нужно ли подключать письма о заказах и инструмент рассылки или достаточно формы подписки?",
+    "Сколько примерно товаров планируется выложить к запуску?"
+   ]
+  },
+  "found_at": "2026-12-04T03:42:21+00:00"
+ },
+ {
+  "id": "pph:4533382",
+  "source": "pph",
+  "url": "https://www.peopleperhour.com/freelance-jobs/marketing-branding-sales/sales-calls/website-sales-and-seo-4533382",
+  "title": "Website Sales and SEO!",
+  "description": "Hi,\n\nI'm looking for a professional cold-calling and lead-generation team to help generate new business in the Bolton construction industry.\n\nI want to target construction-related businesses and offer them professional website design, website development and SEO services.\n\nI'm looking for a team that can provide:\n\n1. **1,000 targeted prospects** – Construction businesses in Bolton that don't currently have a website or have an outdated website.\n2. **Cold Calling** – Contact these businesses to introduce our services and generate genuine interest.\n3. **Sales Target** – Aim for at least 50 qualified sales opportunities per month.\n4. **Lead Qualification** – Identify businesses actively looking for a new website or better Google rankings.\n5. **Reporting** – Provide regular updates on calls, interested prospects, appointments and sales.\n\nOur target industries include builders, roofers, electricians, plumbers, bricklayers, landscapers, plasterers, groundworkers, joiners and other construction trades.\n\nCould you please confirm:\n\n- Can you source the 1,000 targeted prospects?\n- Can you handle the cold calling and generate sales?\n- Can you achieve 50 qualified opportunities per month?\n- Do you offer appointment setting or complete sales closing?\n- What are your monthly charges?\n\nI'm looking for a reliable long-term partnership that can consistently generate new customers.\n\nI look forward to hearing from you.",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": null,
+  "lang": "en",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "booking"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "booking",
+   "score": 1,
+   "summary_ru": "Заказчик ищет команду для холодных звонков и генерации лидов: сбор 1000 контактов строительных компаний в Болтоне, звонки, продажа веб-дизайна и SEO, 50 квалифицированных лидов в месяц. Это продажи и лидогенерация, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": []
+  },
+  "found_at": "2026-12-04T03:42:21+00:00"
+ },
+ {
+  "id": "pph:4533380",
+  "source": "pph",
+  "url": "https://www.peopleperhour.com/freelance-jobs/design/web-design/build-a-wordpress-website-from-a-finished-design-4533380",
+  "title": "Build a WordPress website from a finished design",
+  "description": "I need a WordPress developer to build my firm's website from a completed design. All the copy, layout and images are done, and I'll provide the HTML file plus desktop and mobile screenshots.\n\nThe job:\n\n9 pages and 4 blog posts, matching the design on desktop and mobile\nClean URLs, a Services dropdown menu and a mobile menu\nFree Guides page with 18 PDF downloads behind a name and email form\nContact form, Yoast or Rank Math SEO set up, and fast-loading images\nEasy for me to edit and add blog posts afterwards\n\nPlease include: 2–3 sites you've built, the page builder you'd use, and a fixed price and timescale.",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": null,
+  "lang": "en",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "site_template",
+   "score": 6,
+   "summary_ru": "Нужно сверстать сайт на WordPress по готовому дизайну (HTML и скриншоты desktop/mobile): 9 страниц, 4 статьи в блоге, раздел с 18 PDF-гайдами за форму с именем и email, контактная форма, SEO-настройка и быстрая загрузка. Бюджет не указан, нужна фиксированная цена и сроки.",
+   "reply": "You need a 9-page WordPress site and four blog posts built to match your finished design on desktop and mobile, with a Services dropdown, a mobile menu, and a Guides page where 18 PDFs unlock after a name and email form. I'd build it on WordPress with a custom theme based on your HTML, set up clean permalinks, compress and lazy-load images for speed, and configure Yoast or Rank Math for every page. The gated downloads can use a form plugin that collects the details before delivering each file, and I'd keep the blog and page templates simple so you can add posts yourself. Based on what you've described, I'd estimate about 2–3 weeks from receiving your files, depending on feedback rounds. Once I know a few details, I can confirm a fixed price.\n\nWhich page builder or editor would you prefer, or are you happy for me to choose? Should the PDFs be sent automatically after the form, or do you want to approve each request?\n\nYou can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Нужно сделать сайт на WordPress из 9 страниц и 4 статей блога, точно по готовому дизайну для desktop и mobile, с выпадающим меню Services, мобильным меню и разделом Guides, где 18 PDF открываются после формы с именем и email. Я бы собрал сайт на WordPress с кастомной темой на основе вашего HTML, настроил чистые ЧПУ-ссылки, сжатие и ленивую загрузку изображений для скорости, а также Yoast или Rank Math для каждой страницы. Для закрытых загрузок можно использовать плагин форм, который собирает данные перед выдачей файла. Шаблоны блога и страниц сделаю простыми, чтобы вы могли добавлять статьи самостоятельно. По описанию я оцениваю работу примерно в 2–3 недели с момента получения файлов, в зависимости от количества раундов правок. Как только уточним несколько деталей, смогу назвать фиксированную цену.\n\nКакой конструктор страниц или редактор вы предпочитаете или я могу выбрать сам? PDF должны отправляться автоматически после формы или вы хотите подтверждать каждый запрос?\n\nЖивые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какой конструктор страниц или редактор вы предпочитаете для WordPress, или можно выбрать мне?",
+    "PDF-гайды должны отправляться автоматически после заполнения формы или вы хотите подтверждать каждый запрос вручную?"
+   ]
+  },
+  "found_at": "2026-12-04T03:42:21+00:00"
+ },
+ {
+  "id": "pph:4533333",
+  "source": "pph",
+  "url": "https://www.peopleperhour.com/freelance-jobs/technology-programming/website-development/e-commerce-website-for-retail-sole-trader-ongoing-maintena-4533333",
+  "title": "E-commerce website for retail sole trader + ongoing maintenance",
+  "description": "I need a developer to build a new e-commerce website for a small UK retail business. It should be mobile-friendly and have product listings, a cart, secure checkout (Stripe/PayPal) and an easy admin area for managing products and stock. I'm happy to use Shopify, WooCommerce or whatever you recommend. I also need ongoing maintenance after launch. When you apply, please send examples of e-commerce sites you've built, a fixed price for the build, a monthly price for maintenance and your timeline. I want to go live as soon as possible and I'm ready to hire quickly.",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": null,
+  "lang": "en",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "shop",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "shop",
+   "score": 6,
+   "summary_ru": "Нужен мобильный интернет-магазин для небольшого розничного бизнеса в Великобритании: каталог товаров, корзина, оформление заказа и админка для управления товарами и остатками, плюс поддержка после запуска. Бюджет не указан, клиент хочет быстрый запуск.",
+   "reply": "You need a mobile-friendly online shop for your UK retail business: product listings, a cart, checkout, and an admin area where you can update products and stock yourself, plus ongoing support after launch. For a store of this scope, I'd compare Shopify and WooCommerce based on how you plan to manage content and how much customisation you need, then set up the theme, products and stock, and test the full purchase flow on phones before launch. With a modern stack and AI-assisted development, I can usually get a first version live in about 2–3 weeks. Maintenance can be a simple monthly plan covering updates, backups and small changes. Once I know the scope, I'll send a fixed price. Could you tell me roughly how many products you'll start with, and whether you already have photos and descriptions ready? You can see live demos of my work at https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен мобильный интернет-магазин для розничного бизнеса в Великобритании: каталог товаров, корзина, оформление заказа и админка, где вы сами сможете обновлять товары и остатки, плюс поддержка после запуска. Для магазина такого масштаба я бы сравнил Shopify и WooCommerce, исходя из того, как вы планируете управлять контентом и насколько нужна кастомизация. Затем настрою тему, товары и остатки и протестирую весь путь покупки на телефонах перед запуском. Благодаря современному стеку и разработке с помощью ИИ-ассистентов обычно можно выпустить первую версию примерно за 2–3 недели. Поддержку можно оформить как простой ежемесячный план: обновления, резервные копии и небольшие правки. Как только станет понятен объём, пришлю фиксированную цену. Подскажите, пожалуйста, примерно сколько товаров вы хотите добавить на старте и есть ли уже фото и описания? Живые демо моих работ здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Примерно сколько товаров планируется добавить на старте и есть ли уже фото и описания?",
+    "Есть ли предпочтение между Shopify и WooCommerce или у вас уже есть сайт или домен, которые нужно учитывать?"
+   ]
+  },
+  "found_at": "2026-12-04T03:42:21+00:00"
+ },
+ {
+  "id": "pph:4533322",
+  "source": "pph",
+  "url": "https://www.peopleperhour.com/freelance-jobs/digital-marketing/sem-google-ads-ppc/landing-page-implementation-and-google-ads-optimisation-4533322",
+  "title": "— Landing-Page Implementation and Google Ads Optimisation",
+  "description": "I’m looking for a highly experienced UK-based freelancer to implement an already-prepared landing page and contact form for Kent Mastics, then manage and optimise Google Ads for three months.\n\nThe landing-page design, copy, contact-form requirements and filtering logic have already been prepared in an approved preview. The work is to implement these faithfully on my existing WordPress website, check everything works correctly and resolve any technical issues.\n\nScope:\n\n• Implement the approved landing page and contact form, including the agreed validation and conditional logic, with a reliable mobile experience.\n• Check enquiry email delivery, customer acknowledgements and spam protection.\n• Check and test conversion tracking, consent settings and the full enquiry journey so genuine submissions are recorded correctly without duplicate conversions.\n• Keep the existing page live until the replacement has been tested and approved.\n• Manage and optimise Google Ads for three months, focusing on reducing wasted spend and improving the cost of suitable enquiries and booked jobs.\n• Review keywords and match types, explain proposed changes and obtain my written approval before changing them.\n\nPlease provide a fixed implementation price, a fixed monthly fee for the three months of Google Ads management, proposed milestones and a realistic timescale. There must be no automatic rolling renewal.\n\nPlease include relevant examples demonstrating your experience with WordPress, WPForms, Google Ads and conversion tracking. I need someone competent who can take responsibility for implementation and testing, communicate clearly and explain any additional costs in advance.\n\nThe approved preview and detailed requirements will be supplied. We can discuss the finer points by video call.\n\nFor scheduled calls, I’m available later on weekday evenings or at weekends, UK time. Daytime calls may also be possible at short notice, but require flexibility because my on-site work and finishing times",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": null,
+  "lang": "en",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "landing",
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "landing",
+   "score": 5,
+   "summary_ru": "Клиент ищет фрилансера из Великобритании, чтобы внедрить уже утверждённый лендинг и форму обратной связи на существующем сайте WordPress (WPForms), настроить отслеживание конверсий и управлять Google Ads в течение трёх месяцев. Бюджет не указан, нужны фиксированные цены и сроки.",
+   "reply": "You need the approved Kent Mastics landing page and contact form built on your existing WordPress site, with the agreed validation, conditional filtering, spam protection, email notifications and conversion tracking that records each genuine enquiry once, while the current page stays live until the new one is approved. I would build the page and form from the approved preview, then run a full test pass on mobile and desktop covering email delivery, customer acknowledgements, consent and tracking. Google Ads management is outside what I offer, so I would focus purely on the implementation. Realistically this is about one to two weeks, depending on how complete the preview and requirements are. Which form setup and hosting are you currently using, and is conversion tracking set up through GA4 or directly in Google Ads? For live demos of my work, see https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужно внедрить утверждённый лендинг и контактную форму Kent Mastics на существующем сайте WordPress с согласованной валидацией, условной фильтрацией, защитой от спама, уведомлениями на почту и отслеживанием конверсий, которое фиксирует каждую реальную заявку один раз. Пока новая страница не утверждена, текущая должна оставаться активной. Я бы создал страницу и форму по утверждённому превью, затем провёл полное тестирование на мобильных устройствах и десктопе: доставка писем, подтверждения клиентам, настройки согласий и трекинг. Ведение Google Ads не входит в то, что я предлагаю, поэтому я бы сосредоточился только на внедрении. Ориентировочно это от одной до двух недель, в зависимости от полноты превью и требований. Какой плагин формы и хостинг вы сейчас используете и настроено ли отслеживание через GA4 или напрямую в Google Ads? Живые демо моих работ: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какой хостинг и плагин формы (WPForms) вы используете сейчас и есть ли доступ к админке сайта?",
+    "Отслеживание конверсий настроено через GA4 или напрямую в Google Ads и есть ли уже рабочие события?"
+   ]
+  },
+  "found_at": "2026-12-04T03:42:21+00:00"
+ },
+ {
+  "id": "pph:4533275",
+  "source": "pph",
+  "url": "https://www.peopleperhour.com/freelance-jobs/writing-translation/technical-writing/sports-league-data-compiler-historical-record-book-manager-4533275",
+  "title": "Sports League Data Compiler & Historical Record Book Manager",
+  "description": "I need individual and team statistics created for a fantasy football league. \n\nOverview:\nWe are seeking a meticulous data analyst / spreadsheet specialist to compile, audit, and maintain the official historical and seasonal record book for the RCFL (a custom football league) starting from Season 01. You will process box scores strictly in chronological order—season by season—and update nine interconnected historical databases before advancing to the next year.\n\nKey Responsibilities & Deliverables (Per Season)\n\nAfter processing a season's box scores, you will update all 9 Core Views:\n1. Master All-Time Roster & Tenure Ledger: A chronological grid logging every player and coach's team, exact position/role, and All-Pro honors across an unbroken career timeline (no missed seasons allowed).\n2. Single-Season Full Leaderboards: Complete rankings for all qualifying players, teams, and coaches across primary stats and three additive positional sub-lists (TE, FL/PB/XB, and OB).\n3. Annual Top 10 Leaderboards: Season-by-season Top 10 summaries across every major statistical category.\n4. Annual Crown Matrix: A compact champion log tracking the #1 seasonal leader in the five core position groups (QB, RB, WR, PK, PR).\n5. Annual All-Pro Teams (1st & 2nd Team): Seasonal honors rosters for all players and all coaches using a 2x roster rule (double the standard single-team slot count per role, split evenly between 1st Team and 2nd Team).\n6. All-Time Career Leaders: Lifetime cumulative stats for players and coaches across all franchises.\n7. All-Time Single-Season Records (\"Immortal Marks\"): Dynamic historical rankings maintained in both a Quick-Reference Top 10 and a Full-Page Printable Top 30–35 for individuals and teams.\n8. First-N-Seasons Pace Leaderboards: Rolling career-start cumulative records (First 1 Season, First 2 Seasons, First N Seasons) in both Top 10 and Top 30–35 formats.\n9. Sanctuary of Legends & Legacy Credits Ledger: Annual and career Hall-of-Fame eligibility tracking.\n\nCritical League Rules You Must Follow\n\n• Strict Chronological Workflow: Complete all updates for Season N before moving to Season N+1.\n• Hybrid & Displaced Position Logic: Accurately track multi-role designations (OB, XB, WB, FL, PB/BB) and enforce strict eligibility restrictions for displaced roles (ZB* and UB*).\n• Franchise Isolation & Name Standardization: Maintain Last Name, First Name formatting across all sheets and track separate team-specific record books that isolate stats earned strictly with that franchise.\n\nIdeal Candidate Qualifications\n\n• Advanced proficiency in Excel or Google Sheets (dynamic ranking formulas, INDEX/MATCH or XLOOKUP, conditional filtering, multi-tab data validation).\n• High attention to detail with complex rule sets and multi-position eligibility logic.\n• Passion for football statistics, historical record books, or sim-league management.\n\nYou must understand American Football\n\nThe compensation for this project is $1,000.00. Please request only the minimum deposit ($300.00).\n\nThe breakdown of the compensation is $750.00 for the sorting and another $250.00 for clarifications with the Freelancer on format and progress from season to season, where applicable. \n\nThe overwhelming majority of this project is sorting data from a primary spreadsheet file. \n\nThere will be no partial payments. The Freelancer will not be paid until the entire project is complete.\n\nThe compensation is not negotiable. \n\nI have attached a document with the expanded instructions. \n\nThe primary spreadsheet will be provided to the hired Freelancer via a DropBox link.\n\nThis project will likely take you a number of weeks to complete.\n\nThere are 100 seasons to account for in the fantasy football league.",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": null,
+  "lang": "en",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "automation",
+   "score": 2,
+   "summary_ru": "Заказчик ищет специалиста по таблицам, который вручную обработает box score за 100 сезонов фэнтези-футбольной лиги и поддерживает 9 исторических баз. Это ручная сортировка данных в Excel/Google Sheets, а не разработка, и бюджет низкий ($1000 за весь объём).",
+   "reply": "",
+   "reply_ru": "",
+   "questions": []
+  },
+  "found_at": "2026-12-04T03:42:21+00:00"
+ },
+ {
   "id": "freelancer:40849486",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/roblox/Roblox-Developer-Needed-Industrial",
@@ -14839,311 +15137,6 @@
     "Какое оборудование уже установлено: конкретная модель ПЛК, датчики и исполнительные механизмы?",
     "Нужен ли только логический алгоритм управления или также SCADA/HMI-интерфейс и удалённый мониторинг?",
     "Будет ли работа выполняться на объекте или удалённо, и есть ли у вас доступ к среде разработки и ПЛК?"
-   ]
-  },
-  "found_at": "2026-12-02T06:26:23+00:00"
- },
- {
-  "id": "freelancer:40846169",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/content-creation/Grow-CASI-Community",
-  "title": "Grow CASI’s AI Community",
-  "description": "# Social Media & Growth Marketer for an AI Agent (YouTube, LinkedIn , Instragram & X)\n\n### About the Project\n\nWe’re **Qloud Technologies**, a quantum cybersecurity company, launching **CASI (Collective Artificial Super Intelligence)** – a live AI agent that interacts with people, answers questions about our products and technologies, and hosts live Ask Me Anything (AMA) sessions.\n\nWe’re looking for a creative and growth-oriented social media marketer who can build an audience around CASI, increase brand awareness and bring real users to our platform.\n\n**Our main goal is to get people to discover CASI, interact with the AI agent and explore Qloud's products.**\n\n### What You'll Do\n\n- Plan and manage content calendars for YouTube, LinkedIn and X (Twitter).\n- Create YouTube Shorts, product demos, explainers and AMA highlights.\n- Write engaging LinkedIn posts and carousels targeting B2B and enterprise audiences.\n- Create catchy X posts, threads and community discussions.\n- Build the \"Meet CASI\" story around the AI agent's personality and capabilities.\n- Promote live AMA sessions before, during and after events.\n- Actively engage with AI, cybersecurity, Web3 and technology communities.\n- Track performance and provide weekly growth reports.\n\n### What We're Looking For\n\n- Proven experience growing organic social media accounts on at least two of the three platforms.\n- Experience in AI, technology, cybersecurity, Web3 or SaaS marketing.\n- Strong English writing and communication skills.\n- Experience with short-form video content and tools like CapCut or Canva.\n- Understanding of organic growth, audience engagement and traffic generation.\n- Creative thinking, reliability and ability to meet deadlines.\n\n### Ground Rules\n\n- CASI must always be clearly presented as an AI agent.\n- All product and cybersecurity claims must be accurate and approved by our team.\n- Content must be approved before publishing.\n- You'll work directly with the Qloud Technologies marketing team.\n\n### How We'll Measure Success\n\n- Organic follower and subscriber growth.\n- Views, reach and engagement.\n- Traffic generated to CASI.live.\n- Number of users interacting with CASI.\n- AMA participation and genuine product enquiries.\n\n### To Apply, Please Include\n\n1. Links to 3 relevant social media accounts or campaigns you've managed, with results.\n2. Your approach in 5 lines: How would you grow CASI in the first 30 days?\n3. A sample LinkedIn post or X thread announcing: **\"Meet CASI, the AI that answers your questions about Qloud.\"**\n4. Your relevant experience, availability and proposed monthly rate.\n\n**We're not just looking for someone to manage social media. We want someone who can build a community around CASI and turn that audience into real users.**",
-  "budget": 37500.0,
-  "budget_min": 12500.0,
-  "currency": "INR",
-  "posted_at": "2026-12-02T05:49:06+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "saas"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "saas",
-   "score": 2,
-   "summary_ru": "Клиент ищет SMM и growth-маркетолога для продвижения AI-агента CASI на YouTube, LinkedIn, Instagram и X: контент-план, видео, посты и продвижение AMA. Это маркетинговая работа, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Есть ли в проекте задачи по разработке, например доработка сайта CASI.live или интеграции AI-агента?"
-   ]
-  },
-  "found_at": "2026-12-02T06:26:23+00:00"
- },
- {
-  "id": "freelancer:40846153",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/web-development/Build-Luxury-Bilingual-Oud-Store",
-  "title": "Build Luxury Bilingual Oud Store",
-  "description": "Project Brief: Almaha Oud – Bilingual E-Commerce Website\n\nWe need a professional, premium e-commerce website for Almaha oud (@almaha_oudd), an Oman-based Instagram fragrance and oud store.\n\nThe objective is to transform the Instagram store into a fully operational online shopping platform where customers can browse products, place orders, pay online, and track their purchases.\n\n1. Design & Branding\n\n* Luxury, elegant, and minimalist visual identity.\n* Design inspired by premium Arabian oud and fragrance brands.\n* Arabic and English languages with full RTL/LTR support.\n* Fully responsive and optimized for mobile devices.\n* Smooth navigation and fast loading.\n\n2. Online Store\n\n* Product catalog with categories and collections.\n* Individual product pages with multiple images, descriptions, prices, and sizes.\n* Product search and filtering.\n* Shopping cart and checkout.\n* Related products and recommendations.\n* Wishlist functionality.\n* Promotional banners and featured collections.\n\n3. Online Payments\n\n* Integration with a payment gateway operating in Oman.\n* Support for Visa and Mastercard.\n* Explore local payment options such as Thawani.\n* Cash on Delivery option.\n* Automated payment confirmation and order creation.\n* Secure payment processing.\n\nWe do not currently have a registered payment gateway and would appreciate assistance selecting and setting one up.\n\n4. Inventory Management\n\n* Real-time stock tracking.\n* Automatic inventory deduction after successful purchases.\n* Low-stock alerts.\n* Product variations, sizes, and quantities.\n* Ability to mark products as out of stock.\n* Inventory reports and stock history.\n\n5. Admin Dashboard\n\nA centralized dashboard that allows the owner to manage the entire store independently:\n\n* Add, edit, and delete products.\n* Upload product photos and update descriptions.\n* Manage prices, discounts, and promotions.\n* View and manage orders.\n* Update order and delivery statuses.\n* Monitor revenue, sales, and inventory.\n* Manage customer information.\n* View business performance reports.\n\n6. Orders & Delivery\n\n* Customer registration and guest checkout.\n* Customer contact details and delivery addresses.\n* Delivery fee configuration by location within Oman.\n* Order tracking and status updates.\n* WhatsApp notifications and customer support integration.\n* Order history for registered customers.\n\n7. Marketing & SEO\n\n* Instagram integration with @almaha_oudd.\n* WhatsApp Business integration.\n* Google SEO optimization.\n* Google Analytics.\n* Discount codes and promotional campaigns.\n* Social media sharing.\n\n8. Technical Requirements\n\n* Secure HTTPS connection and SSL certificate.\n* Reliable database and automated backups.\n* Fast performance and image optimization.\n* Secure admin login and permissions.\n* Scalable architecture for future expansion.\n\n9. Ownership & Handover\n\n* Full ownership of the website and its source code.\n* Full administrative access.\n* Domain and hosting setup.\n* Website deployment and testing.\n* Training on managing products, inventory, and orders.\n* Post-launch support and maintenance.\n\nExpected Deliverable\n\nA complete, production-ready bilingual e-commerce platform, not merely a landing page or product showcase.\n\nThe store owner must be able to independently operate the business, manage inventory, receive online payments, process orders, and monitor sales without requiring technical assistance for daily operations.\n\nPlease provide a proposed development approach, technology stack, estimated delivery time, total cost, and ongoing maintenance fees.",
-  "budget": 250.0,
-  "budget_min": 30.0,
-  "currency": "USD",
-  "posted_at": "2026-12-02T05:42:53+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "landing",
-   "shop",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "shop",
-   "score": 3,
-   "summary_ru": "Заказчик хочет двуязычный (арабский/английский, RTL/LTR) премиальный интернет-магазин парфюмерии и уда для Almaha Oud с каталогом, корзиной, оформлением заказа, складом, админ-панелью, доставкой по Оману и интеграциями с Instagram и WhatsApp. Объём работ очень большой, а бюджет всего 250 USD, поэтому проект подходит только при разбивке на этапы.",
-   "reply": "You need a bilingual (Arabic/English, RTL/LTR) online store for Almaha Oud where customers can browse, order and track purchases, and where you can manage products, stock and orders yourself from an admin panel. I'd build it on a modern stack with AI-assisted development, which helps keep timelines short. With a $250 budget, I'd suggest a first phase: bilingual catalog with collections, product pages, cart and checkout, and a basic admin for products, inventory and orders, delivered in about 2–3 weeks. Reports, WhatsApp automation, discount campaigns and advanced delivery rules can follow in later phases.\n\nIs the $250 meant only for the first phase, and which features are must-have at launch?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен двуязычный (арабский/английский, RTL/LTR) интернет-магазин для Almaha Oud, где клиенты смогут смотреть товары, оформлять заказы и отслеживать покупки, а вы сами будете управлять товарами, остатками и заказами через админ-панель. Я бы сделал его на современном стеке с использованием ИИ-ассистентов в разработке, что помогает держать сроки короткими. При бюджете 250 USD предлагаю первый этап: двуязычный каталог с коллекциями, страницы товаров, корзина и оформление заказа, а также базовая админка для товаров, остатков и заказов. Срок — примерно 2–3 недели. Отчёты, автоматизация WhatsApp, промо-кампании и расширенные правила доставки можно добавить на следующих этапах.\n\nБюджет 250 USD предназначен только для первого этапа и какие функции обязательны к запуску?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nЯков",
-   "questions": [
-    "Бюджет 250 USD относится только к первому этапу или ко всему проекту?",
-    "Какие функции обязательны к запуску, а какие можно добавить позже (отчёты, WhatsApp-уведомления, промокоды, доставка по регионам)?"
-   ]
-  },
-  "found_at": "2026-12-02T06:26:23+00:00"
- },
- {
-  "id": "freelancer:40846151",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/wordpress-design/Build-Student-Friendly-WordPress",
-  "title": "Build Student-Friendly WordPress Storefront",
-  "description": "Our foundation is supporting 10 graduating high school students, and we need a simple WordPress website for each of them as they transition to college and launch their own small businesses.\n\nEach student is essentially a walking closet of their own brand, selling items such as clothing, shoes, jewelry, glasses, and other lifestyle products to fellow students and members of the public.\n\nWe are not looking for anything overly coded or complicated. The websites must be easy enough for a college student to manage on their own, including updating products, photos, inventory, and prices.\n\nThe site should be beautiful, mobile-friendly, and include online purchasing and payment capabilities.\n\nTo start, we will hire you to build the first WordPress website. If we are satisfied with the quality, communication, creativity, and ease of use, you will be given the opportunity to build the remaining nine websites as well. Please note that we do not want all websites to look the same. Each student's brand should have its own unique identity and style.\n\nPlease show examples of clean, modern WordPress e-commerce websites you have built in the past that are easy for busy students to manage.\n\nThank you, and we look forward to reviewing your portfolio.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-12-02T05:39:45+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop",
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "shop",
-   "score": 7,
-   "summary_ru": "Заказчик — благотворительный фонд — хочет получить простые, красивые WordPress-магазины с онлайн-оплатой для 10 выпускников, которые будут сами вести свой бизнес. Первый сайт заказывают на 750 USD, при успехе — ещё девять, каждый с уникальным стилем.",
-   "reply": "You're looking for a simple, good-looking WordPress store that a college student can run alone, with its own visual identity for each brand. For the first site I'd set up WordPress with WooCommerce, start from a lightweight theme and customize colors, fonts and layout to the student's brand, and organize products into clear categories. I'd also make sure prices, stock and photos can be updated in a few clicks, and check every page on mobile. I'd add a short written guide on managing products so the handover is easy. Estimated timeline for the first site is about 5–7 business days after I receive the brand materials. The remaining sites can reuse the same setup, so each one gets its own look through theme settings rather than a rebuild. You can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nTwo questions: roughly how many products will the first store launch with, and do they need size or color variations? Also, does the student already have a domain and hosting, or should I include that setup?\n\nYakov",
-   "reply_ru": "Вам нужен простой и красивый магазин на WordPress, которым студент сможет управлять самостоятельно, с собственным визуальным стилем для каждого бренда. Для первого сайта я бы настроил WordPress с WooCommerce, взял легковесную тему и адаптировал цвета, шрифты и макет под бренд студента, а товары разбил на понятные категории. Также я бы обеспечил быстрое обновление цен, остатков и фото и проверил каждую страницу на мобильных устройствах. Добавлю короткую инструкцию по управлению товарами, чтобы передача проекта была простой. Ориентировочный срок для первого сайта — около 5–7 рабочих дней после получения материалов по бренду. Остальные сайты можно сделать на той же основе, а уникальность каждого достигается настройками темы, без переделки с нуля. Живые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nДва вопроса: сколько товаров будет в первом магазине при запуске и нужны ли варианты размеров или цветов? Также есть ли у студента домен и хостинг или их нужно настроить в рамках проекта?\n\nYakov",
-   "questions": [
-    "Сколько товаров будет в первом магазине при запуске и нужны ли варианты (размеры, цвета)?",
-    "Есть ли у студента домен и хостинг или их нужно настроить в рамках проекта?"
-   ]
-  },
-  "found_at": "2026-12-02T06:26:23+00:00"
- },
- {
-  "id": "freelancer:40846149",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/business-development/Fabric-Sales-Specialist",
-  "title": "Fabric Sales Specialist",
-  "description": "I'm looking to sell fabric primarily for clothing and fashion. The fabrics will be available for purchase by the meter or yard.\n\nKey Requirements:\n- Experience in sourcing and selling clothing fabrics\n- Knowledge of current fashion trends\n- Ability to set up an efficient sales platform\n\nIdeal Skills:\n- Strong sales and negotiation skills\n- Background in textiles or fashion\n- Experience with e-commerce platforms\n\nLooking for someone who can help me establish and manage this fabric selling venture.",
-  "budget": 30.0,
-  "budget_min": 10.0,
-  "currency": "USD",
-  "posted_at": "2026-12-02T05:38:12+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 2,
-   "summary_ru": "Заказчик ищет специалиста по продажам тканей для одежды (продажа на метры или ярды), который будет находить поставщиков, вести продажи и настроить площадку для продаж. Основной упор на закупки, переговоры и управление бизнесом, а не на разработку, и бюджет очень низкий (30 USD).",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли вам только техническая часть (интернет-магазин с каталогом и оплатой), или также поиск поставщиков и ведение продаж?",
-    "Какой объём работ вы предполагаете за 30 USD и какие сроки?"
-   ]
-  },
-  "found_at": "2026-12-02T06:26:23+00:00"
- },
- {
-  "id": "freelancer:40846145",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/ai-consulting/Consultant-Streamline-Operations",
-  "title": "AI Consultant to Streamline Operations",
-  "description": "I run a growing software startup and I’m ready to bring Grok and other practical AI tools into the heart of our business. My first priority is streamlining operations and finance—especially the time-consuming work around reporting, planning, and team workflows. \n\nHere is what I’m looking for: \n• A clear-headed audit of our current processes and tech stack. \n• A step-by-step AI adoption roadmap focused on Grok plus any complementary tools you trust for workflow automation, data consolidation, and financial insights. \n• A lightweight implementation plan I can hand to my team, including recommended integrations (e.g., APIs, Zapier, Slack bots) and a timeline that shows early wins and longer-term scale-ups. \n• Guidance on change-management so the rollout sticks—suggested KPIs, coaching ideas, and checkpoints for continuous improvement. \n\nYour experience is the key factor in selection, so please highlight projects where you have already used AI to cut reporting or planning time, or simplified cross-team operations. If you’ve deployed Grok specifically, call that out. I’m happy to share further details about our current tools once we connect; for now, let me see how you would approach a fast-moving SaaS company that wants measurable efficiency gains without drowning in consultancy fluff.",
-  "budget": 400.0,
-  "budget_min": 100.0,
-  "currency": "INR",
-  "posted_at": "2026-12-02T05:34:21+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "automation",
-   "api_integration",
-   "saas"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "automation",
-   "score": 2,
-   "summary_ru": "Клиент ищет AI-консультанта для аудита процессов и стека, дорожной карты внедрения Grok и смежных инструментов, а также плана change-management для SaaS-компании. Задача в основном стратегическая и консалтинговая, а бюджет составляет 400 INR.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли только консультация и документ с рекомендациями, или вы также ожидаете реализацию интеграций (Zapier, Slack-бот, API) с моей стороны?",
-    "Какие текущие инструменты и системы используются для отчетности и финансов (например, таблицы, CRM, бухгалтерская система)?"
-   ]
-  },
-  "found_at": "2026-12-02T06:26:23+00:00"
- },
- {
-  "id": "flru:5531203",
-  "source": "flru",
-  "url": "https://www.fl.ru/projects/5531203/verstka-sayta-proizvoditelya-dgu-podbor-i-generatsiya-foto-rabota-s-nashimi-video.html",
-  "title": "Верстка сайта производителя ДГУ: подбор и генерация фото, работа с нашими видео",
-  "description": "Мы - производитель дизельных электростанций (ДГУ) серии 3S до 1000 кВт: на раме, в кожухе, в контейнере, на прицепе. Красноярск.\n\nКОГО ИЩЕМ\nСпециалиста по верстке сайта с...",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "Wed, 02 Dec 2026 06:03:34 GMT",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "site_template",
-   "score": 5,
-   "summary_ru": "Нужен верстальщик для сайта производителя дизельных электростанций серии 3S (Красноярск): вёрстка страниц, подбор и генерация фото, интеграция их видео. Бюджет не указан, описание обрезано.",
-   "reply": "Вы ищете верстальщика, который переведёт макет сайта производителя ДГУ серии 3S в рабочие страницы, подберёт и сгенерирует фото для каталога и встроит ваши видео. Я бы начал с разбора макета и структуры страниц, затем сделал адаптивную вёрстку на современном стеке, где ИИ-ассистенты ускоряют работу. Фото и видео оптимизирую, чтобы страницы быстро грузились. По срокам ориентировочно 1–2 недели в зависимости от числа страниц. Есть ли готовый макет в Figma и сколько страниц нужно? Какую CMS или хостинг планируете?\n\nЖивые демо смотрите в портфолио: https://grachoffprod.github.io/portfolio/\n\nЯков",
-   "reply_ru": "Вы ищете верстальщика, который переведёт макет сайта производителя ДГУ серии 3S в рабочие страницы, подберёт и сгенерирует фото для каталога и встроит ваши видео. Я бы начал с разбора макета и структуры страниц, затем сделал адаптивную вёрстку на современном стеке, где ИИ-ассистенты ускоряют работу. Фото и видео оптимизирую, чтобы страницы быстро грузились. По срокам ориентировочно 1–2 недели в зависимости от числа страниц. Есть ли готовый макет в Figma и сколько страниц нужно? Какую CMS или хостинг планируете?\n\nЖивые демо смотрите в портфолио: https://grachoffprod.github.io/portfolio/\n\nЯков",
-   "questions": [
-    "Есть ли готовый макет в Figma или другом формате и сколько страниц нужно сверстать?",
-    "Какую CMS или хостинг планируете использовать и какой объём каталога ДГУ будет на сайте?"
-   ]
-  },
-  "found_at": "2026-12-02T06:26:23+00:00"
- },
- {
-  "id": "kwork:3276789",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3276789",
-  "title": "Разработчика / вайб-кодер",
-  "description": "Ищем разработчика / вайб-кодера для создания программы онлайн-учёта готовой продукции и складских остатков на производстве. \nРазработать внутреннюю систему, которая будет автоматически отслеживать движение готовых изделий и показывать актуальные остатки в режиме онлайн. \nОсновные задачи: \n• Интеграция с рабочим чатом, в который склад отправляет информацию о количестве полностью упакованных изделий с указанием артикулов. \n• Автоматическое считывание сообщений и фиксация поступления готовой продукции на склад. \n• Ведение актуальных остатков готовой продукции по каждому артикулу. \n• Интеграция с маркетплейсами Wildberries, Ozon и Яндекс Маркет для получения информации об отгрузках товаров. \n• Автоматическое списание отгруженной продукции с остатков собственного склада и учёт перемещений на склады маркетплейсов. \n• Отображение актуальных остатков отдельно по собственному складу и каждой торговой площадке. \n• Формирование единой таблицы движения и остатков продукции с возможностью просмотра в онлайн-режиме. \nЕсли полноценная интеграция с маркетплейсами невозможна, рассматриваем вариант ручной загрузки отчётов Excel / CSV с автоматическим обновлением данных. \nЧто ожидаем от исполнителя: \nПредложить техническое решение, оценить стоимость и сроки разработки, указать дополнительные расходы на серверы, API и обслуживание. \nВажно: исходный код, база данных и все доступы должны принадлежать заказчику. \nПодробное техническое задание и примеры рабочих данных предоставим исполнителю для оценки проекта.",
-  "budget": 500.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-12-02 08:51:36",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 3,
-   "summary_ru": "Нужна внутренняя система учёта готовой продукции: автоматическое считывание сообщений о поступлении упаковок из рабочего чата, ведение остатков по артикулам и списание отгрузок с Wildberries, Ozon и Яндекс Маркет с раздельными остатками по каждой площадке. Бюджет 500 рублей явно не соответствует объёму работ.",
-   "reply": "Вы описываете систему, которая принимает от склада сообщения о готовых упаковках из рабочего чата, сама фиксирует поступления по артикулам, а затем списывает остатки по отгрузкам с Wildberries, Ozon и Яндекс Маркет с раздельным учётом по каждой площадке. Предлагаю начать с ядра: разбор сообщений чата с подтверждением спорных записей, таблица остатков с онлайн-просмотром, а маркетплейсы подключить через API или загрузку Excel/CSV с автообновлением. Такой первый этап, по моей оценке, реально собрать за 2–3 недели на современном стеке с ИИ-ассистентами. Бюджет 500 рублей не покрывает объём, поэтому готов сначала подготовить оценку по ТЗ, а разработку вести отдельным этапом. Какой мессенджер используется для рабочего чата и есть ли примеры сообщений от склада? Нужны ли доступы к API маркетплейсов уже сейчас или на первом этапе достаточно выгрузок?\n\nПримеры работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вы описываете систему, которая принимает от склада сообщения о готовых упаковках из рабочего чата, сама фиксирует поступления по артикулам, а затем списывает остатки по отгрузкам с Wildberries, Ozon и Яндекс Маркет с раздельным учётом по каждой площадке. Предлагаю начать с ядра: разбор сообщений чата с подтверждением спорных записей, таблица остатков с онлайн-просмотром, а маркетплейсы подключить через API или загрузку Excel/CSV с автообновлением. Такой первый этап, по моей оценке, реально собрать за 2–3 недели на современном стеке с ИИ-ассистентами. Бюджет 500 рублей не покрывает объём, поэтому готов сначала подготовить оценку по ТЗ, а разработку вести отдельным этапом. Какой мессенджер используется для рабочего чата и есть ли примеры сообщений от склада? Нужны ли доступы к API маркетплейсов уже сейчас или на первом этапе достаточно выгрузок?\n\nПримеры работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какой мессенджер используется для рабочего чата и есть ли примеры сообщений от склада?",
-    "Нужны ли доступы к API маркетплейсов уже сейчас или на первом этапе достаточно выгрузок Excel/CSV?"
-   ]
-  },
-  "found_at": "2026-12-02T06:26:23+00:00"
- },
- {
-  "id": "kwork:3276788",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3276788",
-  "title": "Разработчик / вайб-кодер",
-  "description": "Ищем разработчика / вайб-кодера для создания программы автоматизации складского учёта на производстве. \nНеобходимо разработать внутреннюю программу, которая будет автоматически учитывать движение фурнитуры и формировать потребность в закупках. \nОсновные задачи: \n• Интеграция с рабочими чатами Telegram / VK. \n• Автоматическое считывание сообщений склада о количестве упакованных изделий. \n• Списание фурнитуры по заранее заданной комплектации каждого артикула изделия. \n• Считывание счетов поставщиков из рабочего чата (PDF, фото) и автоматическая фиксация поступлений фурнитуры. \n• Учёт фактических остатков и неприкосновенного резерва. \n• Контроль складских остатков с учётом закупок в пути. \n• Автоматическое формирование и отправка списка необходимых закупок каждый четверг. \nУ нас уже есть электронный журнал фурнитуры и база изделий с фиксированной комплектацией. \nЧто ожидаем от исполнителя: \nПредложить техническое решение, оценить стоимость и сроки разработки, указать дополнительные расходы на обслуживание. \nВажно: исходный код, база данных и все доступы должны принадлежать заказчику. \nПодробное техническое задание, примеры документов и исходные данные предоставим исполнителю для оценки проекта.",
-  "budget": 500.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-12-02 08:49:32",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "automation",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "automation",
-   "score": 3,
-   "summary_ru": "Нужна внутренняя программа для производства: она должна списывать фурнитуру по комплектации изделий из сообщений склада в Telegram/VK, распознавать счета поставщиков (PDF, фото), вести остатки с резервом и по четвергам отправлять список закупок. Бюджет 500 ₽ несоразмерен объёму задачи.",
-   "reply": "Вы хотите внутреннюю систему, которая по сообщениям склада в Telegram/VK списывает фурнитуру по комплектации изделий, распознаёт счета поставщиков (PDF и фото), ведёт остатки с учётом резерва и по четвергам отправляет список закупок. Предлагаю делать поэтапно: сначала ядро учёта и списание по комплектации на основе вашего журнала и базы изделий, затем подключение чатов и распознавание счетов, после этого еженедельная рассылка закупок. Код, база и доступы остаются у вас. Первый рабочий этап ориентировочно 2–3 недели, полный объём и стоимость уточню после получения ТЗ и исходных данных.\n\nКакие данные сейчас ведутся в журнале фурнитуры: таблица или отдельная система? И есть ли у поставщиков единый формат счетов или они присылают разные документы?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nЯков",
-   "reply_ru": "Вы хотите внутреннюю систему, которая по сообщениям склада в Telegram/VK списывает фурнитуру по комплектации изделий, распознаёт счета поставщиков (PDF и фото), ведёт остатки с учётом резерва и по четвергам отправляет список закупок. Предлагаю делать поэтапно: сначала ядро учёта и списание по комплектации на основе вашего журнала и базы изделий, затем подключение чатов и распознавание счетов, после этого еженедельная рассылка закупок. Код, база и доступы остаются у вас. Первый рабочий этап ориентировочно 2–3 недели, полный объём и стоимость уточню после получения ТЗ и исходных данных.\n\nКакие данные сейчас ведутся в журнале фурнитуры: таблица или отдельная система? И есть ли у поставщиков единый формат счетов или они присылают разные документы?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nЯков",
-   "questions": [
-    "В каком виде сейчас ведётся электронный журнал фурнитуры: Google-таблица, Excel или отдельная система?",
-    "Есть ли у поставщиков единый формат счетов или они присылают разные документы?"
-   ]
-  },
-  "found_at": "2026-12-02T06:26:23+00:00"
- },
- {
-  "id": "kwork:3276787",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3276787",
-  "title": "Юрист с опытом работы с SaaS-сервисами",
-  "description": "Необходима консультация юриста с опытом подготовки юридических документов для SaaS-продуктов и знанием законодательства РФ в области обработки персональных данных. \nРазрабатываем коммерческий онлайн-сервис для бизнеса в мессенджере MAX. Клиенты сервиса могут создавать формы сбора заявок, получать обращения, подключать Яндекс Метрику и анализировать эффективность рекламы. \nТакже в сервисе реализован конструктор, который автоматически формирует политики обработки персональных данных и согласия для клиентов на основании заполненных ими сведений. \nНеобходимо: \n- Определить, какие юридические документы необходимы для работы сервиса. \n- Проверить правомерность существующих механизмов обработки персональных данных и рекламной аналитики. \n- Оценить корректность конструктора юридических документов. \n- Проконсультировать по требованиям Роскомнадзора. \n- В дальнейшем подготовить или скорректировать необходимый комплект документов. \nИмеются технический аудит сервиса и предварительные проекты юридических документов. \nПросьба указать опыт работы с аналогичными проектами и стоимость первичной разработки списка документов, которые нужно будет в дальнейшем подготовить. \nОткликаться только с опытом работы с с SaaS-сервисами. \nЦену указал за первичную консультацию. Пишите свои предложения, все обсудим.",
-  "budget": 2000.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-12-02 08:48:15",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "saas"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "saas",
-   "score": 1,
-   "summary_ru": "Заказчик ищет юриста для консультации по персональным данным и юридическим документам для SaaS-сервиса в мессенджере MAX: проверка политики обработки данных, рекламной аналитики и конструктора документов, а также требования Роскомнадзора. Это юридическая работа, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли вам только консультация юриста, или предполагается и разработка технических решений для конструктора документов?",
-    "Планируется ли доработка самого конструктора или интеграция с сервисом в рамках проекта?"
-   ]
-  },
-  "found_at": "2026-12-02T06:26:23+00:00"
- },
- {
-  "id": "telegram:freelancce/16957",
-  "source": "telegram",
-  "url": "https://t.me/freelancce/16957",
-  "title": "Пахать 5/2 за 80 000 рублей в месяц",
-  "description": "❌\n Пахать 5/2 за 80 000 рублей в месяц\n✅\n Зарабатывать 200 тыс на удаленке \nПока кто-то едет на «любимую работу» к 8ч, ученики Влада собирают чат-ботов для бизнеса и делают +6 000 рублей за пару часов работы.\nЗаметьте, эти люди не программисты и у них нет высшего образования. Они всего лишь следуют \nпошаговому плану\n по сборке ботов, где нет ничего сложного:\nОткрыть инструкцию → Перенести бота → Проверить на работоспособность → Получить деньги\nНа старте, ученики Влада зарабатывают 30-60.000 рублей, а ребята поопытнее могут и 150.000 рублей в месяц.\nВсе, что нужно для старта \n— запустить этот бот.\nТам уже рассказали, как с помощью фриланса заработать несколько месячных зарплат и наконец уволиться из найма в 2026 году.",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "2026-12-02T06:00:04+00:00",
-  "lang": "ru",
-  "project_type": null,
-  "direct": true,
-  "topics": [
-   "tg_bot"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "tg_bot",
-   "score": 1,
-   "summary_ru": "Это рекламное сообщение курса по «сборке чат-ботов для бизнеса» с обещанием заработка на удалёнке. Реального заказчика и конкретного проекта для разработки здесь нет.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Есть ли у автора поста конкретный проект, для которого нужен бот, и какие у него задачи?",
-    "Речь о продаже обучающего курса или о реальном заказе на разработку?"
    ]
   },
   "found_at": "2026-12-02T06:26:23+00:00"
