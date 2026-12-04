@@ -1,5 +1,126 @@
 [
  {
+  "id": "freelancer:40850939",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/technical-documentation/Help-integrate-off-the-shelf",
+  "title": "Help integrate off-the-shelf battery/inverter modules into a custom portable power station (12V, 700W)",
+  "description": "I'm building a custom-enclosure portable power station (personal project, not commercial) and need help with the electrical integration — wiring, protection, and component selection. This is not custom circuit/PCB design — all major components are off-the-shelf modules that need to be correctly connected and protected.\n\nWhat I need help with:\n\n• Review/confirm my module selection (see below) is compatible and correctly rated\n• Design the wiring diagram: battery → fan/LED/Qi → inverter → AC output, and AC input → charger → battery\n• Specify correct wire gauge, fuses/breakers, and connectors for ~58A continuous at 12V\n• Advise on switch/relay placement for the hard on/off cutoff and load-sensing auto-on inverter behavior\n• Flag any safety issues in my module choices before I order parts\n\nPlanned components (already selected, open to your corrections):\n\n• 12V 50Ah LiFePO4 battery, built-in BMS (plug-and-play)\n• 12V DC → 230V AC pure sine inverter, 700W continuous / 800W peak\n• 230V AC → 12V smart charger module\n• 60mm 12V cooling fan\n• Qi wireless charging module (10-15W)\n• 2x Schuko AC sockets (in/out), SOC-driven LED indicator, rugged on/off switch\n\nEnclosure: Custom-built, ~40x21x36cm, ~8.5kg target weight — not your concern, just context for cable routing/connector placement.\n\nDeliverable: A clear wiring diagram (hand-drawn, Fritzing, or any tool is fine) + parts list with wire gauges, fuse ratings, and connector types, plus a short written note on anything you'd change in my component choices.\n\nBudget: 100euro/day\nTimeline: 5 days",
+  "budget": 18.0,
+  "budget_min": 12.0,
+  "currency": "EUR",
+  "posted_at": "2026-12-04T22:31:50+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "api_integration",
+   "score": 1,
+   "summary_ru": "Заказчик хочет получить консультацию по электрической схеме самодельной портативной электростанции 12V/700W: проверка совместимости модулей, схема подключения, подбор сечения проводов, предохранителей и разъёмов. Это проектирование электрики и железа, а не разработка ПО.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли вам только схема и список компонентов, или требуется помощь с реализацией в железе?",
+    "Есть ли у вас возможность проверить схему сертифицированным электриком перед подключением сети 230V?"
+   ]
+  },
+  "found_at": "2026-12-04T22:39:06+00:00"
+ },
+ {
+  "id": "freelancer:40850938",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/web-development/Secure-Legal-Client-Portal-Build",
+  "title": "Secure Legal Client Portal Build",
+  "description": "I want to give every existing client a private, password-protected space where they can log in 24/7 and immediately see three things:\n\n• A clear status bar that shows where their matter stands and any upcoming key dates. \n• All documents connected to the file—pleadings, letters, discovery, court notices, and the signed retainer—ready for download or in-browser viewing. \n• A running feed of the messages and notes I post so they never miss an update.\n\nThe portal must be encrypted end-to-end, sit behind two-factor authentication, and scale without exposing other clients’ data. A clean, mobile-responsive layout is essential; most of my clients check updates from their phone.\n\nI’m platform-agnostic as long as it meets typical law-firm security standards (role-based access, audit logs, SSL/TLS, regular backups). If you’re leaning toward WordPress with a hardened member-area plugin, a Laravel or Django build, or even a React frontend backed by Firebase or AWS Cognito, let me know—just explain how you’ll keep the data locked down and the interface intuitive.\n\nDeliverables \n• Fully functional web portal deployed to my hosting or cloud environment \n• Admin dashboard where my team can upload documents, add notes, and update case milestones \n• Client dashboard mirroring those entries in real time \n• Role and permission schema ensuring each user only sees their own file \n• Basic style guide so we can extend the design later \n\nAcceptance criteria: the portal must pass a penetration test, load in under two seconds on 4G, and allow me to add a new client—from account creation to first document upload—in under five minutes.\n\nIf you have relevant experience building HIPAA-, GDPR-, or SOC-compliant portals, highlight it; that mindset translates well to legal confidentiality. Looking forward to your plan and timeline.",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "USD",
+  "posted_at": "2026-12-04T22:30:06+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "site_template",
+   "score": 3,
+   "summary_ru": "Заказчик хочет защищённый портал для юридических клиентов с статусом дела, ключевыми датами, документами и лентой сообщений, с 2FA, ролями, аудитом и адаптивной вёрсткой. Бюджет 250 USD сильно не соответствует объёму, особенно с учётом требований к пентесту и шифрованию.",
+   "reply": "You need a private, mobile-first portal where each client sees their case status, key dates, documents and your updates, all behind 2FA with role-based access and audit logs. My plan is a React frontend on a Laravel or Django backend, with client data isolated at the query level, TLS throughout, and an admin area for uploads, notes and milestones. Because the scope is large for the budget, I'd suggest a first phase covering login with 2FA, the client dashboard and document access, which I could deliver in about 2–3 weeks. Encryption at rest, backups and the penetration test would follow as separate phases, since a pen test is usually done by an external tester. Which features are must-have for launch, and roughly how many clients and documents do you expect in the first year?\n\nYou can review live demos of my work here: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен защищённый портал, удобный с телефона, где каждый клиент видит статус дела, ключевые даты, документы и ваши обновления, всё за 2FA с ролевым доступом и журналом аудита. Мой план: фронтенд на React и бэкенд на Laravel или Django, изоляция данных каждого клиента на уровне запросов, TLS везде и админка для загрузки документов, заметок и этапов дела. Поскольку объём большой для бюджета, предлагаю первый этап: вход с 2FA, кабинет клиента и доступ к документам, это примерно 2–3 недели. Шифрование данных в покое, резервное копирование и пентест пойдут отдельными этапами, так как пентест обычно проводит внешний специалист. Какие функции обязательны для запуска и примерно сколько клиентов и документов вы ожидаете в первый год?\n\nЖивые демо моих работ можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какие функции обязательны для первого запуска, а какие можно добавить позже?",
+    "Сколько клиентов и документов ожидается в первый год?"
+   ]
+  },
+  "found_at": "2026-12-04T22:39:06+00:00"
+ },
+ {
+  "id": "freelancer:40850928",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/web-design/Landing-Page-Chat-WhatsApp",
+  "title": "Landing Page Chat WhatsApp",
+  "description": "Saya ingin membangun satu landing page WordPress baru dari nol yang berfokus pada satu hal: membuat pengunjung langsung menekan tombol WhatsApp untuk bertanya atau memesan. \n\nRuang lingkup utama \n• Desain modern satu halaman, responsif penuh di ponsel dan desktop. \n• Tombol chat/pesan WhatsApp terpampang jelas sebagai call-to-action utama. \n• Kecepatan pemuatan dioptimalkan; target PageSpeed & GTmetrix hijau. \n• Teks, gambar, dan elemen visual ditata rapi agar brand terlihat profesional. \n• Plugin penting (cache, keamanan, anti-spam) terpasang serta dikonfigurasi tanpa error. \n\nYang saya harapkan sebagai hasil akhir \n1. Landing page aktif di domain/hosting saya, siap menerima pesan WhatsApp. \n2. File tema anak atau page-builder template yang mudah saya edit sendiri. \n3. Dokumentasi singkat (pdf atau video singkat) cara mengganti teks, gambar, dan warna. \n4. Audit kecepatan & keamanan setelah live, berikut penyesuaian terakhir bila perlu. \n\nKonten dasar (logo, warna brand, copy singkat) sudah saya siapkan; Anda membantu merapikan tata letaknya agar optimal. Saya terbuka pada saran plugin atau tool desain yang Anda kuasai. Siap bekerja segera—silakan jelaskan pengalaman WordPress Anda dan perkiraan waktu penyelesaian.",
+  "budget": 5.0,
+  "budget_min": 3.0,
+  "currency": "USD",
+  "posted_at": "2026-12-04T22:15:56+00:00",
+  "lang": "id",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "landing",
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "landing",
+   "score": 4,
+   "summary_ru": "Нужно создать с нуля одностраничный лендинг на WordPress, где главная цель — чтобы посетители писали в WhatsApp. Включает адаптивный дизайн, высокую скорость загрузки, базовые плагины безопасности и короткую инструкцию по редактированию. Бюджет очень низкий (5 USD) при большом объёме работ.",
+   "reply": "Halo, saya sudah membaca brief Anda: satu landing page WordPress dari nol dengan tombol WhatsApp sebagai CTA utama, desain responsif, skor PageSpeed dan GTmetrix yang hijau, serta dokumentasi agar mudah diedit sendiri. Saya akan menyusun tata letak satu halaman dengan tombol chat yang menonjol di bagian atas dan bawah halaman, lalu memasang plugin cache, keamanan, dan anti-spam yang ringan agar performa tetap optimal. Dokumentasi singkat dalam bentuk PDF akan saya siapkan di akhir. Perkiraan pengerjaan sekitar 3–4 hari setelah konten dasar Anda diterima. Apakah hosting Anda sudah menggunakan WordPress, dan apakah Anda sudah punya page builder pilihan?\n\nContoh demo langsung bisa dilihat di portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Здравствуйте, я изучил ваше описание: нужен одностраничный лендинг на WordPress с нуля, где главный призыв к действию — кнопка WhatsApp, адаптивный дизайн, зелёные показатели PageSpeed и GTmetrix и документация, чтобы вы могли редактировать сайт сами. Я сверстаю одностраничную структуру с заметной кнопкой чата в верхней и нижней части страницы, затем установлю лёгкие плагины кэширования, безопасности и защиты от спама, чтобы производительность оставалась высокой. В конце подготовлю короткую инструкцию в PDF. Ориентировочный срок — 3–4 дня после получения ваших базовых материалов. WordPress уже стоит на вашем хостинге, и есть ли у вас выбранный конструктор страниц?\n\nПримеры живых демо можно посмотреть в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Есть ли у вас уже хостинг и домен с установленным WordPress, или их нужно настроить с нуля?",
+    "Какой page builder или тему вы предпочитаете (Elementor, Gutenberg, другой), или выбор остаётся за мной?"
+   ]
+  },
+  "found_at": "2026-12-04T22:39:06+00:00"
+ },
+ {
+  "id": "freelancer:40850913",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/css/Creaci-Web-Informativa-Empresarial",
+  "title": "Creación Web Informativa Empresarial",
+  "description": "Necesito poner en línea un sitio web responsive que represente a mi negocio y comunique con claridad quiénes somos, qué hacemos y cómo pueden contactarnos. No busco una tienda en línea ni funciones de carrito; la finalidad es puramente informativa y de posicionamiento de marca.\n\nEl contenido que debe quedar perfectamente maquetado incluye:\n• Inicio \n• Quiénes somos \n• Servicios / Productos \n• Galería \n• Testimonios \n• Ubicación y horarios \n• Formulario de contacto \n\nMe interesa un diseño limpio, optimizado para SEO básico y que cargue rápido tanto en escritorio como en móvil. Aprecio propuestas basadas en WordPress, Webflow o desarrollo a medida siempre que faciliten futuras actualizaciones sin depender de código complejo. \n\nEntrego logos, paleta de colores y textos preliminares; espero que el freelancer se encargue de la maquetación, integración y ajustes visuales necesarios hasta la puesta en producción en mi hosting. Si dominas buenas prácticas de accesibilidad y analítica (Google Analytics, Search Console), menciónalo: lo valoraré como plus.\n\nQuedo atento a tu enfoque, tiempos estimados y ejemplos de trabajos similares.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-12-04T22:01:39+00:00",
+  "lang": "es",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "site_template",
+   "score": 7,
+   "summary_ru": "Клиент хочет информативный адаптивный сайт для бизнеса без магазина и корзины: разделы «Инициатива», «Quiénes somos», услуги, галерея, отзывы, карта с часами работы и форма контакта. Нужны верстка, интеграция логотипа, палитры и текстов, базовое SEO, быстрая загрузка, публикация на хостинге клиента и, по желанию, аналитика и доступность.",
+   "reply": "Entiendo que necesitas un sitio informativo responsive con Inicio, Quiénes somos, Servicios, Galería, Testimonios, Ubicación y horarios y formulario de contacto, sin tienda ni carrito, con SEO básico y carga rápida en móvil. Propondría maquetarlo en WordPress o Webflow, según cómo prefieras gestionar las actualizaciones, para que puedas cambiar textos e imágenes sin tocar código. Incluiría optimización de velocidad, metaetiquetas, estructura de encabezados, accesibilidad básica y la configuración de Google Analytics y Search Console. Calculo entre 7 y 10 días hábiles desde que reciba logos, paleta y textos, incluida la puesta en producción en tu hosting.\n\n¿Ya tienes hosting y dominio listos y prefieres WordPress o Webflow?\n\nPuedes revisar ejemplos en vivo aquí: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Понимаю, что вам нужен информативный адаптивный сайт с разделами «Главная», «Кто мы», «Услуги», «Галерея», «Отзывы», «Расположение и часы работы» и формой контакта, без магазина и корзины, с базовым SEO и быстрой загрузкой на мобильных. Я бы сверстал его на WordPress или Webflow, в зависимости от того, как вам удобнее обновлять контент, чтобы вы могли менять тексты и изображения без работы с кодом. Добавил бы оптимизацию скорости, метатеги, правильную структуру заголовков, базовую доступность и настройку Google Analytics и Search Console. Оцениваю срок в 7–10 рабочих дней с момента получения логотипов, палитры и текстов, включая публикацию на вашем хостинге.\n\nУ вас уже есть хостинг и домен, и что предпочтительнее: WordPress или Webflow?\n\nПосмотреть живые примеры можно здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "У вас уже есть хостинг и домен, и где именно будет размещён сайт?",
+    "Что для вас важнее: WordPress или Webflow с точки зрения удобства обновлений?"
+   ]
+  },
+  "found_at": "2026-12-04T22:39:06+00:00"
+ },
+ {
   "id": "freelancer:40850889",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/web-development/Build-Online-Store-Website-40850889",
@@ -15052,130 +15173,5 @@
    ]
   },
   "found_at": "2026-12-03T05:06:10+00:00"
- },
- {
-  "id": "flru:5531311",
-  "source": "flru",
-  "url": "https://www.fl.ru/projects/5531311/integratsiya-comfyui-generatsiya-i-skleyka-4k-video-i-dorabotka-animatsii-mimiki-3d-avatara.html",
-  "title": "Интеграция ComfyUI (генерация и склейка 4K-видео) и доработка анимации/мимики 3D-аватара",
-  "description": "Этап 3:\nИнтегрировать локальный движок Stable Diffusion / ComfyUI напрямую в интерфейс диалога, чтобы персонаж по запросу пользователя в реальном времени генерировал графику и...",
-  "budget": 196000.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "Thu, 03 Dec 2026 04:46:39 GMT",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "api_integration",
-   "fixes"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 5,
-   "summary_ru": "Нужно встроить локальный ComfyUI / Stable Diffusion в диалоговый интерфейс, чтобы 3D-персонаж по запросу пользователя генерировал графику и склеивал 4K-видео, а также доработать анимацию и мимику аватара. Описание обрывается на этапе 3, поэтому объём работ и требования пока неясны.",
-   "reply": "You want ComfyUI wired into the dialog so the character can generate graphics and stitch 4K video on request, plus improved animation and facial expressions for the 3D avatar. I'd start by mapping the current pipeline: how ComfyUI runs, which API to call from the backend, and where the latency bottleneck is. Then I'd set up a task queue with async messaging to the frontend so the interface stays responsive during generation, and handle the mimic and animation sync separately. For this stage I'd estimate 3–4 weeks, which I can narrow down after reviewing the code and hardware. Which 3D avatar stack are you using, and do you have a GPU server available? What generation delay would you consider acceptable?\n\nLive demos are in the portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вы хотите встроить ComfyUI в диалог, чтобы персонаж по запросу генерировал графику и склеивал 4K-видео, а также доработать анимацию и мимику 3D-аватара. Я бы начал с разбора текущего пайплайна: как запущен ComfyUI, какой API использовать из бэкенда и где узкое место по времени отклика. Затем выстроил бы очередь задач и асинхронный обмен с фронтендом, чтобы интерфейс не зависал во время генерации, а синхронизацию мимики и анимации вынес в отдельный блок. Ориентировочно этап 3 займёт 3–4 недели, точнее скажу после просмотра кода и требований к железу. Какой стек используется для 3D-аватара и есть ли доступ к серверу с GPU? Какую задержку генерации вы считаете приемлемой?\n\nЖивые демо есть в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какой стек используется для 3D-аватара и какой у него сейчас формат анимации и мимики?",
-    "Есть ли доступ к серверу с GPU для ComfyUI, или его нужно подбирать?",
-    "Какую задержку генерации вы считаете приемлемой и где должна проходить склейка 4K-видео: на сервере или на клиенте?"
-   ]
-  },
-  "found_at": "2026-12-03T05:06:10+00:00"
- },
- {
-  "id": "kwork:3276948",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3276948",
-  "title": "Разработка CMS-платформы для создания сайтов",
-  "description": "Нужен разработчик для создания серверной части CMS-платформы: сайты госучреждений РФ. Далее — интеграция в госорганы. После профессионального отклика вышлю полное ТЗ.\nЧто нужно сделать (базовый объём):\nядро CMS: структура сайта (разделы, страницы, меню), публикация материалов, версионирование с откатом;\nроли и права доступа (админ, редактор, автор, модератор) + журнал действий пользователей;\nмультисайтовость: одна инсталляция — десятки сайтов;\nполнотекстовый поиск (OpenSearch или встроенный поиск PostgreSQL);\nфайловое хранилище с разграничением доступа;\nREST API.\nСтек (жёстко): PHP 8.x плюс Yii2, PostgreSQL (Postgres Pro / Tantor), nginx, Node.js для фоновых задач, OpenSearch. Развёртывание на Astra Linux / РЕД ОС / Alt Linux.\nКритично:\nвесь код — с передачей исключительных прав, сторонние библиотеки только под Apache 2.0 / MIT / BSD / MPL (без SSPL, AGPL, BSL);\nцель проекта — включение ПО в реестр Минцифры, код хранится в российском репозитории;\nобязательна совместимость с российскими ОС и СУБД.\nЖду информацию в отклике:\nОпыт с Yii2 и PostgreSQL — годы, примеры проектов.\nОпыт с мультисайтовостью и ролевой моделью (RBAC).\nОпыт развёртывания на российских ОС — да/нет.\nОриентировочная оценка сроков и бюджета базового объёма.\nГотовность к передаче исключительных прав на код.\nУсловия: этапы работ с приёмкой, полное ТЗ и макеты после обсуждения. Рассматриваю только исполнителей с релевантным опытом, отклики без ответов на пункты выше не рассматриваю.",
-  "budget": 10000.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-12-03 07:33:00",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 3,
-   "summary_ru": "Заказчик ищет разработчика серверной части CMS для сайтов госучреждений: ядро со структурой и версионированием, RBAC с журналом действий, мультисайтовость, поиск, файловое хранилище и REST API на PHP 8/Yii2 с PostgreSQL и развёртыванием на российских ОС. Бюджет 10 000 ₽ заметно ниже объёма, а от исполнителя требуются подтверждённый опыт Yii2, мультисайтовости и российских ОС.",
-   "reply": "Вы описываете серверную часть CMS для госсайтов: ядро со структурой разделов и версионированием, RBAC с журналом действий, мультисайтовость, поиск, файловое хранилище и REST API на PHP 8 и Yii2 с PostgreSQL, с развёртыванием на Astra Linux или РЕД ОС. Честно скажу: прямого опыта с Yii2, мультисайтовостью и развёртыванием на российских ОС у меня нет, поэтому не буду называть сроки и бюджет как подтверждённые. При бюджете 10 000 ₽ базовый объём получается заметно меньше его реальной трудоёмкости, но я могу предложить первый этап (структура, роли и права, REST API) с оценкой после получения ТЗ и приёмкой по этапам.\n\nКакой объём вы хотели бы закрыть на первом этапе и в какой бюджет укладываетесь?\nМожно ли получить ТЗ до старта, чтобы точнее оценить сроки?\n\nПосмотреть мои работы с живыми демо можно здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вы описываете серверную часть CMS для госсайтов: ядро со структурой разделов и версионированием, RBAC с журналом действий, мультисайтовость, поиск, файловое хранилище и REST API на PHP 8 и Yii2 с PostgreSQL, с развёртыванием на Astra Linux или РЕД ОС. Честно скажу: прямого опыта с Yii2, мультисайтовостью и развёртыванием на российских ОС у меня нет, поэтому не буду называть сроки и бюджет как подтверждённые. При бюджете 10 000 ₽ базовый объём получается заметно меньше его реальной трудоёмкости, но я могу предложить первый этап (структура, роли и права, REST API) с оценкой после получения ТЗ и приёмкой по этапам.\n\nКакой объём вы хотели бы закрыть на первом этапе и в какой бюджет укладываетесь?\nМожно ли получить ТЗ до старта, чтобы точнее оценить сроки?\n\nПосмотреть мои работы с живыми демо можно здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какой объём работ и какой бюджет вы закладываете на первый этап?",
-    "Можно ли получить ТЗ до старта, чтобы точнее оценить сроки?"
-   ]
-  },
-  "found_at": "2026-12-03T05:06:10+00:00"
- },
- {
-  "id": "kwork:3276964",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3276964",
-  "title": "Доработка сайта на вордпресс",
-  "description": "Есть сайт на вордпресс, нужно перевести его на английский язык. Не смогла связаться с тем кто делал сайт. Перевода нет,нужно перевести самому или с помощью ии,но повнимательнее чтобы не менялся смысл текста. Доступ к админке предоставлю.",
-  "budget": 500.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-12-03 07:18:43",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "crm",
-   "site_template",
-   "fixes"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "fixes",
-   "score": 2,
-   "summary_ru": "Клиенту нужно перевести на английский язык текст существующего сайта на WordPress, без потери смысла. Доступ к админке будет предоставлен, бюджет 500 рублей.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужен ли только перевод текстов или также настройка англоязычной версии сайта (например, через плагин мультиязычности)?",
-    "Сколько страниц и примерно какой объём текста нужно перевести?"
-   ]
-  },
-  "found_at": "2026-12-03T05:06:10+00:00"
- },
- {
-  "id": "freelancer:40847860",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/web-design/Lead-Generating-Service-Landing-Page",
-  "title": "Lead Generating Service Landing Page for SureBath",
-  "description": "I need a clean, conversion-oriented landing page that briefly showcases my services and, above all, drives visitors to reach out. The page’s single, clear call to action will be a prominently placed contact form that asks for a visitor’s name, email, phone number, and preferred contact time. \n\nThe look and feel should inspire trust—concise copy, engaging visuals, fast loading, and fully responsive on mobile. I’m open to WordPress, Webflow, or a lightweight HTML/CSS build; whichever you prefer, just ensure the form routes messages straight to my email and can be expanded later if I add more services. Basic on-page SEO (proper headings, meta tags, alt text) is expected so people searching locally can find me. \n\nPlease handle design, development, and deployment to my hosting. When the page is live and tested, hand over editable source files and a short walkthrough so I can update text or images myself. \n\nDeliverables: \n• One-page website/landing page, mobile responsive \n• Integrated contact form (name, email, phone, preferred time) with email notifications \n• Source files and quick update guide \n\nI’ll provide logo, service details, and any imagery you need as soon as we start.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-12-03T03:50:09+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "landing",
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "landing",
-   "score": 8,
-   "summary_ru": "Нужен одностраничный лендинг для SureBath с описанием услуг и формой обратной связи (имя, email, телефон, удобное время звонка). Заявки должны приходить на email заказчика, страница должна быть адаптивной, с базовым локальным SEO, а заказчику нужны исходники и инструкция по обновлению.",
-   "reply": "Hi, you need a one-page landing for SureBath that presents your services and moves visitors to a contact form (name, email, phone, preferred call time), with submissions sent straight to your inbox. I'd build it as a lightweight HTML/CSS page for fast loading and easy maintenance, with clear headings, meta tags, and alt text for local search, fully responsive on mobile. I'd set up the form with reliable email notifications so adding services later is simple, then deploy to your hosting and hand over the source files with a short update guide. Estimated timeline: about 5–7 days after I receive the logo, service details, and imagery. Two quick questions: do you already have a domain and hosting, and which city or region should the page target for local search? Live demos are at https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Здравствуйте, вам нужен одностраничный лендинг для SureBath, который покажет ваши услуги и приведёт посетителей к форме обратной связи (имя, email, телефон, удобное время для звонка), с отправкой заявок прямо на вашу почту. Я сделаю его на лёгком HTML/CSS для быстрой загрузки и простого обновления, с понятными заголовками, мета-тегами и alt-текстами для локального поиска, полностью адаптивным под мобильные устройства. Форму настрою с надёжными email-уведомлениями, чтобы потом было просто добавить новые услуги. Затем размещу сайт на вашем хостинге и передам исходники с короткой инструкцией по обновлению. Ориентировочный срок: около 5–7 дней после получения логотипа, описания услуг и изображений. Два быстрых вопроса: есть ли у вас уже домен и хостинг, и для какого города или региона продвигать страницу в локальном поиске? Живые демо здесь: https://grachoffprod.github.io/portfolio/\n\nЯков",
-   "questions": [
-    "Есть ли у вас уже домен и хостинг, или их нужно подключить и настроить?",
-    "Для какого города или региона нужно оптимизировать страницу под локальный поиск?"
-   ]
-  },
-  "found_at": "2026-12-03T04:10:10+00:00"
  }
 ]
