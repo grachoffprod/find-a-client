@@ -1,5 +1,129 @@
 [
  {
+  "id": "freelancer:40850978",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/web-development/commerce-Website-for-Jewellery-Sales",
+  "title": "E-commerce Website for Jewellery Sales",
+  "description": "I'm seeking an experienced web developer to create a user-friendly e-commerce website for my jewellery business. The site will feature a range of products including rings, necklaces, earrings, and bracelets. \n\nKey requirements:\n- Secure payment gateway for direct purchases\n- Options to choose size, metal colour, and quantity\n- Filters to sort products by type, price, and material\n- User accounts for saving favourites and tracking orders\n\nIdeal skills and experience:\n- Proven track record in building e-commerce websites\n- Strong understanding of UX/UI design principles\n- Experience with secure payment integrations\n- Familiarity with SEO best practices to enhance site visibility\n\nPlease provide examples of your previous work and an estimated timeline.",
+  "budget": 10000.0,
+  "budget_min": 10.0,
+  "currency": "GBP",
+  "posted_at": "2026-12-04T23:15:14+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "shop",
+   "score": 8,
+   "summary_ru": "Нужен интернет-магазин украшений с каталогом колец, ожерелий, серёг и браслетов, фильтрами по типу, цене и материалу, выбором размера, цвета металла и количества, а также личными кабинетами с избранным и историей заказов. Бюджет 10 000 GBP.",
+   "reply": "You need a jewellery shop where buyers can filter rings, necklaces, earrings and bracelets by type, price and material, choose size, metal colour and quantity, and keep favourites and order history in their own account. I'd build it on a modern stack and model product variants properly, so each size and metal combination has its own price and stock. The catalogue and product pages would be set up for SEO from the start (semantic markup, meta tags, optimised images). I'd begin with a short UX pass on the browsing and checkout flow, then deliver in review-friendly stages, with a working staging version in the first two weeks. Rough timeline: 4–6 weeks for the full scope. You can see live demos at https://grachoffprod.github.io/portfolio/\n\nTwo questions: roughly how many products and variants will you launch with, and do you have a platform in mind or would you prefer a custom build?\n\nYakov",
+   "reply_ru": "Вам нужен ювелирный интернет-магазин, где покупатели смогут фильтровать кольца, ожерелья, серьги и браслеты по типу, цене и материалу, выбирать размер, цвет металла и количество, а также сохранять избранное и историю заказов в личном кабинете. Я бы построил его на современном стеке и правильно организовал варианты товаров, чтобы у каждой комбинации размера и металла были своя цена и остаток. Каталог и страницы товаров сразу настраиваются под SEO (семантическая разметка, мета-теги, оптимизированные изображения). Сначала провёл бы короткий UX-анализ сценария просмотра и оформления, а затем вёл бы разработку этапами, которые удобно проверять, с рабочей тестовой версией в первые две недели. Ориентировочный срок: 4–6 недель на полный объём. Живые демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nДва вопроса: примерно сколько товаров и вариантов будет при запуске и есть ли у вас уже выбранная платформа или вы предпочитаете индивидуальную разработку?\n\nYakov",
+   "questions": [
+    "Сколько товаров и вариантов (размеры, металлы) планируется при запуске?",
+    "Есть ли уже выбранная платформа, или предпочтительна индивидуальная разработка?"
+   ]
+  },
+  "found_at": "2026-12-04T23:35:22+00:00"
+ },
+ {
+  "id": "freelancer:40850977",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/api/Kommo-CRM-Integrations-Repair",
+  "title": "Kommo CRM Integrations Repair",
+  "description": "I use Kommo as the main CRM and right now the integrations with Facebook / Instagram, Google Sheets and our ad tools are failing: the potential customers generated in Facebook and Instagram forms and in Google Ads campaigns never reach Kommo. This causes gaps in the database and unreliable reports.\n\nI need you to thoroughly review the current configuration, detect why leads get lost on the way and leave everything synchronized in real time. My scenario includes Meta webhooks, connections with Google Sheets and the Kommo API; therefore, I expect a detailed audit of each link point and the correction or rewriting of scripts where necessary. It is essential that all required fields are mapped exactly and that any subsequent updates are immediately reflected in both directions.\n\nI provide access to Kommo, advertising accounts and the spreadsheet involved. In return, I need:\n\n• Diagnostic report with the root cause of the failures on each platform\n\n• Integrations repaired or rebuilt, working and tested with real data\n\n• Clear documentation of changes (endpoints, keys, error controls)\n\n• Evidence record that shows that leads enter complete and in real time\n\nIf you handle the Kommo API, Meta webhooks, Google Ads / Sheets well and know how to ensure data consistency, this work will be straightforward. I remain attentive to your questions and your proposed action plan.",
+  "budget": 250.0,
+  "budget_min": 20.0,
+  "currency": "GBP",
+  "posted_at": "2026-12-04T23:12:03+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "crm",
+   "automation",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 7,
+   "summary_ru": "Клиент использует Kommo CRM, но лиды из форм Facebook/Instagram и кампаний Google Ads не попадают в CRM и не синхронизируются с Google Sheets. Нужен аудит интеграций (Meta webhooks, Google Sheets, Kommo API), исправление или перестройка скриптов, а также документация и подтверждение работы на реальных данных. Бюджет 250 GBP.",
+   "reply": "You're losing leads between Meta lead forms, Google Ads, Google Sheets and Kommo, so the job is to trace each hop, find where the data is dropped or mismatched, and make the flow real-time and consistent in both directions. I'd start with a read-only audit of the Kommo API calls, Meta webhook subscriptions and the Sheets/Ads connections, comparing logs against actual lead counts to pinpoint the root cause on each platform. Then I'd fix or rebuild the affected scripts with explicit field mapping, retries and error logging, and test end-to-end with real submissions. The diagnostic report should come within about 2 days, and the full repair with the evidence log within roughly 1–2 weeks, depending on what the audit finds. Two questions: do you already have Meta webhook subscriptions and Kommo pipeline and field IDs documented, and which Sheets tab is the source of truth for reporting?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Лиды теряются между формами Meta, Google Ads, Google Sheets и Kommo, поэтому задача в том, чтобы проследить каждый этап, найти место, где данные теряются или искажаются, и сделать поток синхронным в реальном времени в обе стороны. Я начну с аудита без изменений: проверю вызовы Kommo API, подписки Meta webhooks и подключения Sheets/Ads, сверив логи с фактическим количеством лидов, чтобы точно определить первопричину на каждой платформе. Затем исправлю или перестрою проблемные скрипты с явным маппингом полей, повторными попытками и логированием ошибок и протестирую весь путь на реальных заявках. Диагностический отчёт будет готов примерно за 2 дня, а полное исправление с журналом подтверждения займёт около 1–2 недель, в зависимости от результатов аудита. Два вопроса: есть ли у вас уже подписки Meta webhooks и задокументированные ID воронок и полей Kommo, и какой лист Sheets является основным источником для отчётности?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Есть ли у вас уже настроенные подписки Meta webhooks и задокументированные ID воронок и полей в Kommo?",
+    "Какой лист Google Sheets является основным источником данных для отчётности?"
+   ]
+  },
+  "found_at": "2026-12-04T23:35:22+00:00"
+ },
+ {
+  "id": "freelancer:40850966",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/flutter/Flutter-App-Code-Audit-Review",
+  "title": "Flutter App Code Audit & Review",
+  "description": "Project Title\nFlutter Application – Source Code Inspection & Technical Review\n\n Project Description\n\nI am looking for an experienced Flutter developer to independently inspect and assess an existing mobile application developed by another freelancer.\n\nI have received two source-code archives representing two development milestones. I need a qualified developer to examine the code, run the application where possible, and provide an independent assessment of the quality, completeness and technical condition of the work.\n\nThis is an inspection project, not a request to rebuild the application.\n\nScope of Work\n\nThe selected developer will be required to:\n\n1. Inspect the source code\n - Examine both source-code archives separately.\n - Check the project structure and organization.\n - Identify missing, incomplete or questionable files.\n - Assess whether the source code corresponds with the delivered application.\n\n2. Test the application\n - Attempt to build and run the application.\n - Check whether the implemented features work as expected.\n - Identify incomplete or non-functional features.\n\n3. Examine the technical infrastructure\n - Determine whether a backend has actually been implemented.\n - Identify whether the application uses local, simulated or remotely retrieved data.\n - Determine whether GPS tracking is implemented or simulated.\n - Review the packages, plugins and external dependencies being used.\n\n4. Assess future development\n - Determine whether the existing Flutter application can be continued and improved by another developer.\n - Identify technical problems that may affect future development.\n - Assess whether the current architecture can accommodate future backend integration and real-time GPS tracking.\n\nRequired Deliverable\n\nA written technical report covering:\n\n- Overall condition of the application.\n- Findings from both source-code archives.\n- Whether the source code matches the delivered application.\n- Backend and GPS implementation status.\n- Identified technical issues and missing components.\n- Dependencies and packages identified.\n- Whether the application is suitable for continued development.\n- Recommendations for necessary improvements.\n\nPlease distinguish between features that are implemented, partially implemented, simulated and not implemented.\n\nRequired Experience\n\n- Flutter and Dart development.\n- Mobile application debugging and testing.\n- Source-code inspection.\n- Backend and API integration.\n- GPS and location-based applications.\n\nPrevious experience reviewing applications developed by other developers is an advantage.\n\nTo Apply\n\nPlease include:\n\n1. Your relevant Flutter experience.\n2. Examples of similar work or technical reviews.\n3. Your proposed approach to inspecting the application.\n4. Estimated completion time.\n5. Your total quotation.\n\nThe selected developer must be willing to sign a Non-Disclosure Agreement (NDA) before receiving the source code.\n\n Important Conditions\n\n- All supplied source code and project materials are confidential.\n- The source code may only be used for the authorized inspection.\n- No copying for reuse, redistribution or unauthorized modification is permitted.\n- The inspection does not grant ownership or development rights over the application.\n- Any future development work will be considered under a separate agreement.\n\nFixed open bid\n\nPlease bid based on the inspection and reporting requirements above",
+  "budget": 30.0,
+  "budget_min": 10.0,
+  "currency": "USD",
+  "posted_at": "2026-12-04T23:05:59+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 3,
+   "summary_ru": "Нужен независимый аудит двух версий Flutter-приложения: проверка соответствия кода поставке, сборка и запуск, оценка реальности бэкенда и GPS-трекинга, письменный отчёт о пригодности проекта для дальнейшей разработки. Бюджет 30 USD при широком объёме работ, требуется NDA.",
+   "reply": "You want an independent read on two Flutter milestones: whether the code matches what was delivered, which features are real versus simulated, whether a backend and live GPS tracking exist, and whether the base is worth continuing. I would start by comparing the two archives to see what changed between milestones, then build and run both on an emulator or device. I would trace each data source (local, mocked, or remote) and the GPS logic, then write a report that labels every feature as implemented, partial, simulated, or missing, with dependencies and risks for the next developer. I can deliver a first version in about 2 days. Two questions: do you have the Flutter SDK version and any test backend access? Which platforms need testing, Android, iOS, or both?\n\nLive demos of my work are in the portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужна независимая оценка двух версий Flutter-приложения: соответствует ли код поставке, какие функции реальные, а какие симулированные, есть ли бэкенд и живой GPS-трекинг, и стоит ли продолжать работу на этой основе. Я начну со сравнения двух архивов, чтобы увидеть, что изменилось между версиями, затем соберу и запущу оба на эмуляторе или устройстве. Проверю источник данных каждой функции (локальные, замоканные или удалённые) и логику GPS, после чего подготовлю отчёт, где каждая функция отмечена как реализованная, частичная, симулированная или отсутствующая, с зависимостями и рисками для следующего разработчика. Первую версию отчёта могу сдать примерно за 2 дня. Два вопроса: есть ли у вас версия Flutter SDK и доступ к тестовому бэкенду? Какие платформы нужно проверить: Android, iOS или обе?\n\nЖивые демо моих работ есть в портфолио: https://grachoffprod.github.io/portfolio/\n\nЯков",
+   "questions": [
+    "Какая версия Flutter SDK используется и есть ли доступ к тестовому бэкенду или учётным данным для проверки?",
+    "Какие платформы нужно проверить: Android, iOS или обе?"
+   ]
+  },
+  "found_at": "2026-12-04T23:35:22+00:00"
+ },
+ {
+  "id": "freelancer:40850962",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/nodejs/Enhance-Cybersecurity-Monitoring",
+  "title": "Enhance AI Cybersecurity Monitoring Dashboard",
+  "description": "Full-Stack React / Node.js Developer Needed to Enhance an AI Monitoring Dashboard\n\nJob Description\n\nI'm looking for an experienced full-stack developer to review, enhance, and expand an existing AI monitoring and cybersecurity intelligence dashboard.\n\nThe application, SKYNET//MONITOR, tracks AI companies, cybersecurity incidents, software vulnerabilities, market valuations, and global threat levels through an interactive dashboard.\n\nThe existing application is built with React and Vite and includes automated data collection, threat classification, interactive maps, market charts, and customizable visual themes.\n\nI would like to take this project to the next level by improving its functionality, data accuracy, performance, and overall user experience.\n\nScope of Work\n\n1. Code Review and Optimization\n\nReview the existing codebase and application architecture.\nIdentify and resolve bugs and performance issues.\nUpdate outdated dependencies where necessary.\nImprove code quality, scalability, and maintainability.\n\n2. Data Collection and Processing\n\nImprove RSS feed and external API integrations.\nEnhance automated data collection and refresh mechanisms.\nImprove threat classification and duplicate detection.\nEnsure accurate company valuations and market statistics.\nImprove error handling and data validation.\nRestore or enhance automated GitHub Actions workflows.\n\n3. Dashboard Enhancements\n\nImprove the existing user interface and user experience.\nAdd advanced search and filtering capabilities.\nImplement historical threat analysis and trend charts.\nEnhance interactive world maps and data visualizations.\nAdd detailed company profiles and incident histories.\nImprove responsiveness across desktop and mobile devices.\n\n4. Additional Features\n\nExplore AI-powered incident summarization and risk assessment.\nEvaluate the need for a backend API and database to support historical data and future expansion.\nImprove application security and reliability.\n\n5. Testing and Deployment\n\nImplement automated testing.\nVerify existing and newly developed functionality.\nOptimize application performance.\nEnsure successful deployment.\nProvide technical documentation and maintenance instructions.\n\nRequired Qualifications\n\nStrong experience with React.js, JavaScript, and Node.js.\nExperience with REST API integration and data processing.\nExperience developing interactive dashboards and data visualization tools.\nStrong debugging and performance optimization skills.\nFamiliarity with GitHub Actions and CI/CD pipelines.\nAbility to review, maintain, and enhance existing applications.\nGood communication skills and attention to detail.\n\nExpected Deliverables\n\nUpdated, stable, and fully functional application.\nImproved data accuracy and automated monitoring capabilities.\nEnhanced dashboard and user experience.\nAgreed-upon additional features and integrations.\nClean, tested, and documented source code.\nSuccessful deployment and maintenance instructions.\n\nHow to Apply\n\nPlease include a brief introduction, relevant professional experience, examples of similar projects, your GitHub profile or portfolio, hourly rate, and current availability.\n\nI will provide the existing source code to qualified candidates for an initial assessment. I would also appreciate your recommendations on how to improve the application and introduce additional features.\n\nI'm looking for a proactive, reliable developer who can contribute technical expertise and creative ideas rather than simply follow instructions.\n\nI look forward to hearing from you!",
+  "budget": 25.0,
+  "budget_min": 15.0,
+  "currency": "USD",
+  "posted_at": "2026-12-04T23:03:21+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 3,
+   "summary_ru": "Клиент просит доработать React/Vite дашборд SKYNET//MONITOR: провести код-ревью, улучшить сбор данных из RSS и API, добавить поиск, фильтры, графики трендов, карты и настроить GitHub Actions. Бюджет 25 USD явно не соответствует полному объёму работ.",
+   "reply": "I read through the brief for SKYNET//MONITOR: a React/Vite dashboard that collects data from RSS feeds and APIs on AI companies, incidents, and vulnerabilities, with maps and charts. I would start with a review of the data pipeline: harden the collection and classification logic, add validation and duplicate detection, and restore the GitHub Actions refresh. After that I would move to the dashboard features (search, filters, trend charts, mobile layout) in short iterations, so you get working increments instead of one large delivery. A modern stack and AI-assisted development keep turnaround fast. A first milestone covering the pipeline could be ready within about a week. Portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nWhich part matters most to you right now, the data pipeline or the dashboard features? Could you share the repo and your current GitHub Actions setup so I can estimate more precisely?\n\nYakov",
+   "reply_ru": "Я изучил описание SKYNET//MONITOR: дашборд на React/Vite, который собирает данные из RSS-лент и API о компаниях в сфере ИИ, инцидентах и уязвимостях, с картами и графиками. Я бы начал с проверки конвейера данных: укрепил бы логику сбора и классификации, добавил валидацию и поиск дубликатов, а также восстановил бы автообновление через GitHub Actions. Затем перешёл бы к функциям дашборда (поиск, фильтры, графики трендов, мобильная верстка) короткими итерациями, чтобы вы получали рабочие результаты поэтапно, а не одной большой поставкой. Современный стек и разработка с ИИ-ассистентами позволяют работать быстро. Первый этап, охватывающий конвейер данных, мог бы быть готов примерно за неделю. Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nКакая часть сейчас важнее для вас: конвейер данных или функции дашборда? Не могли бы вы поделиться репозиторием и текущей настройкой GitHub Actions, чтобы я мог оценить сроки точнее?\n\nYakov",
+   "questions": [
+    "Какая часть сейчас важнее: конвейер данных или функции дашборда?",
+    "Не могли бы вы поделиться репозиторием и текущей настройкой GitHub Actions?",
+    "Какой бюджет и сроки вы закладываете на первый этап, учитывая широкий объём работ?"
+   ]
+  },
+  "found_at": "2026-12-04T23:35:22+00:00"
+ },
+ {
   "id": "freelancer:40850939",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/technical-documentation/Help-integrate-off-the-shelf",
@@ -15055,121 +15179,6 @@
    "questions": [
     "Нужно ли вообще рассматривать эту вакансию, учитывая, что это комиссионная партнёрская роль без разработки?",
     "Есть ли у проекта вакансии для разработчиков, например на доработку платформы или интеграции с существующими системами клиентов?"
-   ]
-  },
-  "found_at": "2026-12-03T05:06:10+00:00"
- },
- {
-  "id": "freelancer:40847914",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/lead-qualification/Qualify-Interested-Leads-via-Calls",
-  "title": "Qualify Interested Leads via Calls",
-  "description": "I have a list of prospects who have already shown interest in our B2B solution. Your task is to call each of them and determine whether they are genuinely ready to take the next step. The single metric that matters on every call is how interested they still are and how willing they are to speak with our sales team soon.\n\nYou will:\n\n• Place outbound calls to the contacts provided (all of them opted-in previously). \n• Hold a short, natural conversation that confirms their current level of interest and readiness to talk further. \n• Record clear, concise notes in the CRM: “ready now,” “needs follow-up,” or “not interested.” \n\nNo hard selling is needed; the goal is qualification only. A successful outcome is an accurate status update for every lead so our closers can prioritize their time.",
-  "budget": 30.0,
-  "budget_min": 10.0,
-  "currency": "USD",
-  "posted_at": "2026-12-03T04:37:09+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "crm"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "crm",
-   "score": 2,
-   "summary_ru": "Заказчик ищет исполнителя для обзвона уже заинтересованных B2B-лидов с квалификацией и записью статусов в CRM («готов сейчас», «нужен фоллоу-ап», «не интересен»). Это ручная работа по звонкам, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли здесь разработка, например автоматизация статусов или интеграция с CRM, или требуется только ручной обзвон?"
-   ]
-  },
-  "found_at": "2026-12-03T05:06:10+00:00"
- },
- {
-  "id": "freelancer:40847894",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/sales/Part-Time-Marketer-for-Clinic",
-  "title": "Part-Time Marketer for Clinic App",
-  "description": "***For people living in and around Electronic City, Bengaluru***\nI need a self-driven marketing executive based in Electronic City, Bengaluru who can dedicate a few hours each weekday to walk into nearby clinics, speak with the doctor, and leave with a confirmed slot for an online product demo of CoreeyCare—our AI-powered clinic-management app built for independent practices.\n\nScope of visits \n• Ten clinics per week within Electronic City and surrounding neighbourhoods. \n• Target profiles: dental clinics, general physician clinics, and niche specialists such as dermatology, paediatrics, or ophthalmology—hospitals are out of scope.\n\nHow you’ll present CoreeyCare \nI will supply a working account on the app plus printable brochures. You will use your phone or laptop to give a quick hands-on walkthrough, hand over the leaflet, highlight key benefits (digital queue, AI case notes, easy billing), and secure a time for the full demo that I or our product team will run later.\n\nWeekly deliverables \n• List of the ten clinics visited (name, doctor, specialty, contact). \n• Number of demo bookings achieved with date and time. \n• Brief feedback or objections heard so we can refine the pitch.\n\nSuccess is measured strictly by demos booked, not by leaflets distributed. If you are personable, organised, and comfortable speaking to doctors in English or Kannada, let’s talk and get you started this week.",
-  "budget": 1250.0,
-  "budget_min": 750.0,
-  "currency": "INR",
-  "posted_at": "2026-12-03T04:21:29+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "booking"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "booking",
-   "score": 1,
-   "summary_ru": "Нужен оффлайн-маркетолог в Electronic City (Бангалор), который будет ходить по клиникам, знакомить врачей с приложением CoreeyCare и договариваться о демо. Это полевые продажи и ручной труд, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": []
-  },
-  "found_at": "2026-12-03T05:06:10+00:00"
- },
- {
-  "id": "freelancer:40847887",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/customer-service/Spain-Email-Calendar-Assistant",
-  "title": "Spain Email & Calendar Assistant",
-  "description": "You will take full ownership of my inbox, calendar, and daily appointment scheduling while giving Spanish-only customer support across every contact point my clients prefer. \n\nCore focus \n• Keep email, phone, live chat and social-media messages clear, friendly and answered within two business hours. \n• Maintain a zero-inbox policy and flag anything that truly needs my personal input. \n• Schedule, confirm, or reschedule meetings on the shared Google Calendar so I can walk into each day prepared. \n\nKey deliverables \n- End-of-day inbox report showing pending items, completed actions, and follow-ups. \n- Accurate, conflict-free calendar with all invitations sent and reminders set. \n- Weekly log summarising recurring questions, escalations, and opportunities to improve our responses. \n\nEverything is handled in Spanish; no English replies are required. I’m on CEST, Monday to Friday, and I’ll provide access to Google Workspace, WhatsApp Business, and the help-desk software we already use. Clear communication and reliability outweigh the number of hours you’ve clocked before—if you can keep my digital life organised and my customers happy, we’ll be a great fit.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-12-03T04:14:03+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "booking"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "booking",
-   "score": 1,
-   "summary_ru": "Заказчик ищет ассистента на постоянную работу с почтой, календарём и поддержкой клиентов на испанском языке: ответы в мессенджерах и соцсетях, согласование встреч и ежедневные отчёты. Это удалённая административная работа, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли здесь разработка каких-либо инструментов или это только ручная работа ассистента?"
-   ]
-  },
-  "found_at": "2026-12-03T05:06:10+00:00"
- },
- {
-  "id": "flru:5531317",
-  "source": "flru",
-  "url": "https://www.fl.ru/projects/5531317/otrisovat-v-vektore-maketyi-iz-ii-rastra.html",
-  "title": "Отрисовать в векторе макеты из ИИ растра",
-  "description": "Для последующей верстки, нужно отрисовать в векторе 1 к 1 по слоям, как генерит дизайн в растре ИИ модель.\nфигма, или любой другой вариант которые можно конвертнуть в верстку и...",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "Thu, 03 Dec 2026 04:48:50 GMT",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "site_template",
-   "score": 2,
-   "summary_ru": "Клиент просит отрисовать в векторе по слоям растровые макеты, сгенерированные ИИ, чтобы потом использовать их для верстки. Это работа дизайнера, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужно ли только векторизовать макеты или также готовить их под верстку, например с разбивкой на компоненты и адаптивные версии?",
-    "Сколько макетов и экранов предстоит перевести в вектор?"
    ]
   },
   "found_at": "2026-12-03T05:06:10+00:00"
