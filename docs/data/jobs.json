@@ -1,5 +1,156 @@
 [
  {
+  "id": "freelancer:40851064",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/sales/FutureOS-Agents-Regional-Sales",
+  "title": "FutureOS Agents | U.S. Regional Sales Representatives",
+  "description": "FutureOS Agents is looking for independent regional sales representatives to introduce our AI automation platform to businesses across the United States. The platform helps teams create content, coordinate marketing campaigns, and track the work their AI agents complete.\n\nYou must currently live in the U.S. region you propose to represent. Tell us your city and state and name the metro area, counties, or states you can cover. We welcome proposals from all U.S. regions.\n\nYour work will include identifying local businesses that could use the platform, reaching the decision-maker, learning how their team currently handles marketing and follow-up, and arranging a relevant product demonstration. Keep a prospect list with the contact, business need, last conversation, and agreed next step so the FutureOS team can follow up.\n\nTo apply, describe one local B2B sales or business development assignment you handled and the result. Tell us which businesses you would approach first in your region, why FutureOS would be relevant to them, and when you could start.\n\nCompensation is CAD 500–750 for one regional prospecting assignment. Please quote a fixed fee for the assignment and outline the territory, deliverables, and timeline covered by your proposal.",
+  "budget": 750.0,
+  "budget_min": 500.0,
+  "currency": "CAD",
+  "posted_at": "2026-12-05T01:20:36+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "automation",
+   "score": 1,
+   "summary_ru": "Заказчик ищет независимых региональных торговых представителей в США, которые будут находить местный бизнес и продвигать AI-платформу FutureOS Agents за фиксированную оплату 500–750 CAD. Это задание на продажи и прospecting, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Есть ли в задании какая-либо техническая часть, например интеграция или доработка платформы, или это только работа с клиентами?",
+    "Нужен ли проект разработки или автоматизации, или заказчик ищет только торгового агента?"
+   ]
+  },
+  "found_at": "2026-12-05T01:27:34+00:00"
+ },
+ {
+  "id": "freelancer:40851053",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/mern/Razorpay-AutoPay-Trial-Integration",
+  "title": "Razorpay AutoPay Trial Integration",
+  "description": "#Title: Integrate AutoPay for Mern stack Website\n\nWe’re looking for a developer to add a **7-day free trial with the first automatic subscription payment scheduled for Day 8** to the Study Plan on our website. The project already uses Razorpay for one-time payments and has a payment webhook handler.\n\n## Scope of work\n\n1. **Set up Razorpay Subscriptions and AutoPay.** Integrate AutoPay authorization into the Study Plan checkout. Before users approve it, show the trial length, first billing date, subscription price, and renewal frequency. We’ll confirm the price and billing cycle before development.\n2. **Activate the free trial after authorization.** Give users seven full days of Study Plan access once the backend confirms the AutoPay authorization. Schedule the first subscription charge for Day 8, followed by automatic renewals on the agreed billing cycle.\n3. **Add self-service cancellation.** Let users cancel from their account and show the cancellation status. If they cancel before the first scheduled charge, they should pay no subscription fee. Also sync cancellations made through the user’s UPI app.\n4. **Keep Study Plan access in sync with billing.** Verify Razorpay webhook signatures on the backend. Handle successful payments, failed payments, renewals, and cancellations. Grant paid access only after payment is confirmed, and make sure repeated webhook deliveries cannot extend access twice.\n5. **Test and hand over the integration.** Test authorization, trial access, first billing, cancellation before billing, failed payments, and duplicate webhook events in Razorpay Test Mode. Verify that existing one-time checkout and purchased Study Plan access still work. Deliver the source code and brief instructions for Razorpay Dashboard setup, webhook configuration, and going live.\n\n## How to apply\n\nPlease share:\n\n- An example of a **Razorpay Subscriptions or UPI AutoPay** integration you’ve completed.\n- Estimated delivery timeline.",
+  "budget": 1500.0,
+  "budget_min": 600.0,
+  "currency": "INR",
+  "posted_at": "2026-12-05T01:00:53+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 4,
+   "summary_ru": "Интеграция Razorpay AutoPay в MERN-сайт: 7-дневный бесплатный триал Study Plan с первым списанием на 8-й день, автопродление, самостоятельная отмена без платы до списания и синхронизация доступа через подписанные вебхуки. Бюджет 1500 INR, объём работ большой.",
+   "reply": "You need a 7-day free trial on the Study Plan where AutoPay is authorized up front, the first charge lands on Day 8, renewals follow your cycle, and users can cancel with no fee before that first charge. I'd build it on Razorpay Subscriptions: a checkout step that shows trial length, first billing date and price before approval, a backend that verifies webhook signatures and grants access only after confirmed payment, and idempotent event handling keyed by event ID so duplicate deliveries can't extend access. The existing one-time checkout would stay untouched and get regression-tested. For this scope I'd estimate 5–7 working days, including Test Mode runs for each scenario you listed. Could you confirm the price and billing cycle, and whether the current user model already tracks Study Plan access? You can see live demos at https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен 7-дневный бесплатный триал Study Plan, где AutoPay авторизуется заранее, первое списание происходит на 8-й день, дальше идут продления по вашему циклу, а пользователи могут отменить подписку без платы до первого списания. Я бы сделал это на Razorpay Subscriptions: шаг оформления, где до подтверждения показываются длина триала, дата первого списания и цена; бэкенд, который проверяет подпись вебхуков и открывает доступ только после подтверждённой оплаты; и идемпотентную обработку событий по ID события, чтобы повторные доставки не продлевали доступ дважды. Текущая разовая оплата останется без изменений и будет проверена на регрессию. Для такого объёма работ я оцениваю срок в 5–7 рабочих дней, включая прогоны каждого сценария в Test Mode. Подскажите, пожалуйста, подтверждённые цену и цикл подписки, а также то, отслеживает ли текущая модель пользователя доступ к Study Plan? Живые демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какие итоговые цена и цикл подписки вы хотите (ежемесячно, ежегодно и т. д.)?",
+    "Отслеживает ли текущая модель пользователя доступ к Study Plan, и можно ли расширить её под подписку?"
+   ]
+  },
+  "found_at": "2026-12-05T01:27:34+00:00"
+ },
+ {
+  "id": "freelancer:40851052",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/sharepoint/Microsoft-Planner-Premium-Excel",
+  "title": "Microsoft Planner Premium & Excel Automated Bidirectional Synchronization",
+  "description": "mplementation with clearly defined deliverables, beginning with a technical feasibility assessment and a working bidirectional synchronization proof of concept.\nProject Objective\nThe ultimate objective is to establish a fully integrated engineering management ecosystem in which Excel serves as the management and decision-making platform, Microsoft Planner Premium serves as the engineering execution platform, and automation continuously synchronizes information between the two.\n\nThe completed system should allow engineering management to spend less time collecting and maintaining project information and more time managing performance, eliminating barriers, improving engineering productivity, and delivering projects on schedule.",
+  "budget": 1500.0,
+  "budget_min": 750.0,
+  "currency": "USD",
+  "posted_at": "2026-12-05T00:55:21+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "automation",
+   "mvp"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "automation",
+   "score": 6,
+   "summary_ru": "Заказчику нужна двусторонняя автоматическая синхронизация между Excel (управление и отчётность) и Microsoft Planner Premium (исполнение задач инженерных проектов). Начинается с оценки технической осуществимости и рабочего прототипа синхронизации.",
+   "reply": "You want Excel to act as the management layer and Planner Premium as the execution layer, with changes flowing both ways automatically. I would start with a short feasibility check of Microsoft Graph API access for Planner (tasks, buckets, plans, and the Premium fields you need), then build a proof of concept that syncs a small set of tasks in both directions, with conflict rules and a change log. Once the PoC is confirmed, I would extend it to the full field set and sync schedule. Using modern tooling and AI-assisted development, I can deliver the feasibility report and PoC in about 1–2 weeks, and the full system after that depending on scope. Two questions: which Planner fields must sync, and which side should win when both are edited at once? For live demos of my integration work, see https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы хотите, чтобы Excel был слоем управления, а Planner Premium — слоем исполнения, с автоматической синхронизацией изменений в обе стороны. Я бы начал с короткой проверки доступа к Planner через Microsoft Graph API (задачи, корзины, планы и нужные вам поля Premium), затем сделал бы прототип, который синхронизирует небольшой набор задач в обе стороны, с правилами разрешения конфликтов и журналом изменений. После подтверждения прототипа я бы расширил его на полный набор полей и расписание синхронизации. Используя современный стек и ИИ-ассистенты в разработке, могу подготовить отчёт о технической осуществимости и прототип примерно за 1–2 недели, а полную систему — после этого, в зависимости от объёма. Два вопроса: какие поля Planner должны синхронизироваться и какая сторона должна побеждать, если задачу одновременно изменили в обоих местах? Живые демо моих интеграционных работ — здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какие поля Planner Premium должны синхронизироваться с Excel (статусы, сроки, ответственные, трудозатраты, зависимости)?",
+    "Какая сторона должна иметь приоритет при конфликте, когда одну и ту же задачу изменили одновременно в Excel и в Planner?"
+   ]
+  },
+  "found_at": "2026-12-05T01:27:34+00:00"
+ },
+ {
+  "id": "freelancer:40851048",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/word-processing/Full-Page-Questionnaire-Screenshots",
+  "title": "Full-Page Questionnaire Screenshots Needed",
+  "description": "Access to the site will be supplied as soon as the project starts and the task must be finished within the next 24 hours.\n\nFor every question that appears after login, capture one single, full-page screenshot. Each image has to show the whole browser window, including the address bar, tab row and any visible chrome, so the source is clearly identifiable. No cropping or stitching—use a proper full-page capture tool or browser extension so everything fits in one file.\n\nThere are certain set of questions in each category. You need to create one word doc with screenshots of every question in that category separately. A short file name that reflects the questionnaire title is enough; no extra folder structure is necessary.\n\nNOTE: Number of questions to be captured: 550\n\nNote that to get to each question, you have to answer the question before you get to the next question. Select option A as the answer in all question and click continue to reach the next question.\n\nI will confirm the job complete once:\n• every questionnaire is represented by exactly one image in word file\n• resolution is sharp enough to read all text without zooming \n\nThat’s the entire scope—clean, accurate screenshots delivered in a single archive by the deadline.",
+  "budget": 1500.0,
+  "budget_min": 600.0,
+  "currency": "INR",
+  "posted_at": "2026-12-05T00:47:57+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "extension"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "extension",
+   "score": 1,
+   "summary_ru": "Заказчик просит вручную сделать 550 полноэкранных скриншотов вопросов анкеты после входа на сайт, отвечая на каждый вопрос вариантом A, и собрать их в Word-файл за 24 часа. Это ручная работа по съёмке экрана, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Для чего нужны скриншоты анкет и есть ли у вас право на их копирование и передачу?",
+    "Почему нужно пройти все 550 вопросов вручную, а не получить данные через доступ к системе или API?"
+   ]
+  },
+  "found_at": "2026-12-05T01:27:34+00:00"
+ },
+ {
+  "id": "freelancer:40851049",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/digital-marketing/Referral-Driven-Muslim-User-Growth",
+  "title": "Muslims Centric Platform User Growth",
+  "description": "Qabail.co - a Muslim social and Zawaj centric platform.\n\nI’m ready to accelerate sign-ups for a brand-new platform built exclusively for Muslims. The very first milestone is clear: grow verified registrations, not just impressions or clicks. \n\nThe audience is narrowly defined—people who already use the Jamaa app. Because they are comfortable with faith-based digital tools, they’re the fastest path to early traction. I want to reach them through a structured referral campaign that rewards current users for inviting friends and family.\n\nAdditional target markets: UK, CANADA, USA, Morocco, Algeria and Egypt\n\nHere’s what I need from you:\n\n• Target Jamaa app users with a completed registration on our platform. \n• A lightweight tracking setup—UTM tags, Google Analytics (or Mixpanel, Branch, etc.)—so we can see exactly which referrers drive the highest-quality sign-ups. \n• A clear rollout plan covering timing, launch channels, and any required integration touchpoints with our dev team. \n\nAcceptance criteria \n1. First 500 new verified users attributed to the referral links within 30 days of launch. \n2. Dashboard or report that shows referral source, conversion rate, and cost per acquisition. \n3. All copy and visuals respectful of Islamic values.\n\nIf you have run referral or ambassador programs before—particularly for faith-based, community, or niche apps—let’s talk.",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "CAD",
+  "posted_at": "2026-12-05T00:45:35+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "api_integration",
+   "score": 2,
+   "summary_ru": "Заказчик хочет привлечь первые 500 верифицированных пользователей для мусульманской платформы Qabail.co через реферальную кампанию среди пользователей приложения Jamaa. Нужны настройка UTM и аналитики, план запуска и отчёт по конверсии и стоимости привлечения. По сути это маркетинг и growth-кампания, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли вам техническая реализация реферальной системы (ссылки, учёт приглашений, начисление наград) или основная задача — маркетинговая кампания?",
+    "Есть ли у вас доступ к пользователям Jamaa через официальное партнёрство или интеграцию, или привлечение планируется через открытые каналы?"
+   ]
+  },
+  "found_at": "2026-12-05T01:27:34+00:00"
+ },
+ {
   "id": "freelancer:40851027",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/ai-app-development/SaaS-Development-Requirements",
@@ -15031,160 +15182,6 @@
     "Сколько страниц услуг нужно сделать и есть ли уже готовый список услуг?",
     "Есть ли у вас домен и хостинг или их нужно подключить с нуля?",
     "Что вам удобнее для записи: встраиваемый виджет в стиле Calendly или форма записи прямо на сайте?"
-   ]
-  },
-  "found_at": "2026-12-03T06:02:57+00:00"
- },
- {
-  "id": "freelancer:40847988",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/full-stack-development/Build-Brisbane-home-cleaning-marketplace",
-  "title": "Build a Brisbane home-cleaning marketplace | iOS, Android and web",
-  "description": "I’m a Brisbane-based founder building an Australian home-services marketplace. The first release is for residential cleaning in selected Brisbane suburbs. I have a clickable prototype and can show shortlisted applicants how the screens work. I’m looking for an experienced full-stack mobile developer or small team to take responsibility for development, testing and launch. I’ll handle the Australian business setup and operating policies. I’d like one technical contact who can explain choices in plain English.\n\nWhat a successful booking looks like\nA customer requests a three-hour clean, enters their address and preferred time, sees the hourly rate and estimated total in AUD, and confirms. Available, approved cleaners in that service area can accept or decline. Once a cleaner accepts, the job is theirs and the customer is notified. The cleaner records the start and finish. The customer receives a receipt, the cleaner sees their earnings, and I can see the booking, payment and proposed 15-40% platform commission in my dashboard.\n\nWhat to include in your quote\n• Customer app for iPhone and Android, plus a mobile-friendly booking website. Include account creation, saved addresses, booking history, status updates, cancellations and support.\n• Cleaner app for iPhone and Android. Include registration, approval, service areas, availability, job offers, job status and earnings.\n• Admin and support dashboard. I need to approve cleaners, manage suburbs and hourly rates, see unfilled bookings, reassign jobs, handle refunds and trace what happened. All four products must share the same booking records.\n• Australian payments and provider payouts. Show how you would prevent double bookings, deal with a failed payment or refund, and protect customer addresses and payment details. Use AUD and Brisbane time throughout.\n• Only cleaning is active. Show handyman, plumbing, electrical, gardening, painting, pest control and removals greyed out as “Coming later”. Block those services for customers, cleaners and admin staff.\n\nHow I’d like to work\nStart by reviewing the prototype and explaining what can be reused. Propose fixed-price milestones I can test, with a demo and payment at the end of each agreed month of work. Allow for pauses between milestones while I finalise business requirements. Use accounts I own for the code, hosting, payments and app stores. Include source code, design files, store submission support and a plain-English handover. Development and testing should use free services with spending limits. Identify every launch or running cost and obtain approval before enabling paid services.\n\nPlease include one or two live marketplace or booking products you personally delivered, your role, who will do the work, and your availability. Price the prototype review separately, then give an estimated price and timeline in AUD for the full cleaning launch. Identify exclusions, third-party fees and post-launch bug support. Tell me how you would demonstrate that if two cleaners accept the same job at once, only one gets it.",
-  "budget": 12500.0,
-  "budget_min": 1500.0,
-  "currency": "INR",
-  "posted_at": "2026-12-03T05:33:53+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "booking",
-   "mvp"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "booking",
-   "score": 3,
-   "summary_ru": "Заказчик из Брисбена хочет запустить маркетплейс клининга: клиенты бронируют трёхчасовую уборку, одобренные клинеры принимают заказы, а приложения для iOS, Android и веб используют общие записи о бронированиях, плюс админ-панель. Бюджет в 12 500 INR сильно не соответствует объёму работ.",
-   "reply": "You're building a Brisbane cleaning marketplace where customers book three-hour cleans and approved cleaners accept jobs, with iOS, Android and web apps sharing one set of booking records and an admin dashboard on top. I'd start with a separately priced prototype review to see what can be reused, then split the build into fixed-price monthly milestones you can test, with a demo at the end of each one. I'd use a modern stack with AI-assisted development to keep timelines short, and I'd handle double bookings with a single atomic accept on the server, so only one cleaner can win a job. The first milestone could start within a week of agreeing scope. The budget you listed is well below what this full scope needs, so I'd like to know whether it can flex. Portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вы создаёте маркетплейс клининга в Брисбене: клиенты бронируют трёхчасовую уборку, одобренные клинеры принимают заказы, а приложения для iOS, Android и веб используют общие записи о бронированиях и админ-панель. Я бы начал с отдельно оценённого обзора прототипа, чтобы понять, что можно переиспользовать, затем разбил бы разработку на помесячные милестоуны с фиксированной ценой, которые вы сможете протестировать, с демо в конце каждого. Я использую современный стек и разработку с ИИ-ассистентами, чтобы сократить сроки, а двойные бронирования обработаю через атомарное принятие заказа на сервере, так что его сможет получить только один клинер. Первый милестоун можно начать в течение недели после согласования объёма. Указанный бюджет заметно ниже реального объёма всей работы, поэтому хотелось бы понять, можно ли его пересмотреть. Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какой бюджет вы рассматриваете на полный запуск, а не только на обзор прототипа?",
-    "Какой срок запуска первого релиза (только клининг в выбранных районах) вы ожидаете?",
-    "Можете ли вы показать прототип по ссылке или в Figma, чтобы я оценил, что можно переиспользовать?"
-   ]
-  },
-  "found_at": "2026-12-03T06:02:57+00:00"
- },
- {
-  "id": "freelancer:40847968",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/customer-service/Door-Door-Consumer-Sales-Executive",
-  "title": "Field Sales Demo Executive for Rental Shop Software (Anywhere India)",
-  "description": "Humare paas ek ready rental management software hai – costume / wedding wear / product rental shops ke liye (sherwani, lehenga, party wear, equipment rent wagaira).\n\nHumein aisa person chahiye jo khud shops pe jaaye, software samjhaye, live demo de, aur shop ko free trial / paid customer banaye.\n\nImportant: Surat city mat target karo. Preferred cities: Ahmedabad, Delhi NCR, Lucknow, Jaipur, Indore, ya India ke dusre cities jahan costume rental shops ho (Surat ke alawa).\n\nAapka kaam:\n\nRoz costume / wedding wear / rental shops visit karna\n15–30 minute laptop/desktop pe live demo dena\nBooking, availability, deposit, delivery, return, billing samjhana\nShop details collect karke daily WhatsApp pe report bhejna\nFollow-up karke free trial / paid plan pe convert karna\nSale ke baad basic onboarding help (tech/setup hum handle karenge)\n\nHum kya denge:\n\nFull product training\nDemo account + demo video\nPitch script + pricing sheet\nLead support / shop list guidance\nMarketing materials\n\nRequirements:\n\nField visit karne wala hona chahiye (bike + DL preferred)\nHindi achhe se bolna aana chahiye (local language plus)\nShop owners se baat karne me comfortable hona\nDemo ke liye laptop/tablet preferred\nPehle field sales / POS / billing software / insurance / retail sales experience ho to better\nWhatsApp pe honest daily reporting\n\nWorking model:\n\nFreelance / contract\nCity-based field work\nFixed + incentive YA commission-based (bid me discuss karein)",
-  "budget": 12500.0,
-  "budget_min": 1500.0,
-  "currency": "INR",
-  "posted_at": "2026-12-03T05:29:37+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "booking"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "booking",
-   "score": 1,
-   "summary_ru": "Заказчик ищет полевого менеджера по продажам, который будет ездить по магазинам костюмов и аренды в разных городах Индии, проводить живые демо программы для аренды и приводить клиентов. Это работа по продажам, а не разработка, поэтому под услуги Yakov не подходит.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Есть ли в этой вакансии задачи по разработке, доработке или интеграции ПО, или это только полевые продажи?",
-    "Нужен ли заказчику фриланс-разработчик для кастомизации или интеграции их программы под конкретные магазины?"
-   ]
-  },
-  "found_at": "2026-12-03T06:02:57+00:00"
- },
- {
-  "id": "freelancer:40847963",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/openai/Python-OpenAI-Doc-Assistant",
-  "title": "Python OpenAI Doc Q&A Assistant",
-  "description": "I need a small Python application that lets a user upload a document, ask natural-language questions about it, and instantly receive a short, direct answer pulled from the content. The core will rely on the OpenAI API for embeddings or chat completion, whichever proves most efficient, and any lightweight framework you prefer (Streamlit, Flask, or FastAPI are all fine).\n\nKey workflow\n1. User uploads a document. It should handle at least PDFs, and if it’s easy to extend to Word or plain text that would be a welcome plus.\n2. The file is parsed, chunked, and embedded.\n3. When the user types a question, the system retrieves the most relevant chunks, feeds them to OpenAI, and returns a concise answer on screen—no extra commentary, just the direct response.\n\nDeliverables\n• Clean, well-commented Python code with a requirements.txt or Poetry file \n• Simple front end (browser or Streamlit) showing upload, question box, and answer field \n• Instructions for obtaining an OpenAI key and running everything locally\n\nAcceptance criteria\n• A question about any portion of the uploaded file returns an accurate, one-sentence answer in under five seconds on a typical laptop. \n• If the answer cannot be found, the assistant replies honestly that the information isn’t present.\n\nIf you’ve built similar retrieval-augmented generation tools and can turn this around quickly, I’d love to see a brief note on your approach and any relevant repo examples.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-12-03T05:17:10+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 7,
-   "summary_ru": "Заказчик хочет небольшое Python-приложение: пользователь загружает PDF (желательно также Word и TXT), задаёт вопросы по содержимому и получает краткий ответ через OpenAI API с RAG-подходом. Если ответа в документе нет, система должна честно сообщать об этом. Бюджет 750 USD.",
-   "reply": "You need a local Python tool where someone uploads a PDF (or Word/TXT), asks a question, and gets a one-sentence answer grounded in the file, with an honest 'not found' when it isn't there. I'd build it with FastAPI or Streamlit, parse and chunk the document, and store embeddings in a simple local index. For each question, I'd retrieve the top chunks and send only those to an OpenAI chat model with a strict prompt to answer from context or say the information isn't present. Keeping retrieval small and the model call short should keep answers well under five seconds on a laptop. I'd expect a working version with a README and setup steps in about 4–5 days, followed by a round of fixes after your feedback.\n\nTwo questions: roughly how large are the documents (pages or MB), and do you need scanned PDFs supported, or only text-based ones?\n\nYou can see live demos of my work at https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен локальный инструмент на Python: пользователь загружает PDF (или Word/TXT), задаёт вопрос и получает однопредложенный ответ, основанный на файле. Если ответа в документе нет, система честно сообщает об этом. Я бы сделал это на FastAPI или Streamlit: разбил бы документ на части, сохранил эмбеддинги в простом локальном индексе. На каждый вопрос система находит наиболее релевантные фрагменты и отправляет только их в модель OpenAI с строгой инструкцией отвечать по контексту или сообщать, что информации нет. Небольшой объём выборки и короткий запрос к модели помогут уложиться в пять секунд на ноутбуке. Рабочую версию с README и инструкцией по запуску я ожидаю примерно за 4–5 дней, затем — раунд доработок по вашим замечаниям.\n\nДва вопроса: примерно какой объём документов (страницы или МБ) и нужна ли поддержка отсканированных PDF или только текстовых?\n\nЖивые демо моих работ можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Примерно какой объём документов: сколько страниц или МБ?",
-    "Нужна ли поддержка отсканированных PDF или достаточно текстовых?"
-   ]
-  },
-  "found_at": "2026-12-03T06:02:57+00:00"
- },
- {
-  "id": "freelancer:40847956",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/finance-transformation/Procurement-Transformation-Analytics",
-  "title": "Procurement Transformation and Analytics Expert",
-  "description": "Project accomplished- Led, Managed and Delivered\n1. Direct Procurement & Strategic Sourcing Management- Managed direct procurement of raw materials across multiple geographical locations, ensuring sourcing competitiveness, supply continuity and cost optimization; Managed customer product market positioning, supplier risk assessment, strategic sourcing initiatives and contract management; Developed sourcing and risk mitigation strategies to support business continuity and procurement objectives.\n2. Low Dollar Spend (LDS) Management – Asia Pacific Region - Managed regional indirect procurement operations and category management across Asia Pacific, covering multiple business functions and operational requirements; Categories included Factory/Plant Floor Management, Business & Professional Services, Facility Management, Marketing, MRO Parts & Services, Research & Data, Engineering, Construction & Equipment, Information Technology, Information Technology & Human Resources Shared Services (ITHRSS), Logistics, Media & Packaging, and Temporary Displays; Focused on spend optimization, supplier consolidation, sourcing governance, contract compliance and procurement process efficiency.\n3. Mid Dollar Spend (MDS) Management – European Region - Managed mid-dollar indirect procurement categories across European countries, covering strategic sourcing, supplier management and commercial negotiations; Categories included Primary, Secondary and Tertiary Packaging, Temporary Displays, MRO Parts & Services, and Capital Expenditure (CAPEX); Drove sourcing optimization, supplier performance management, cost competitiveness and procurement governance across the region.\n4. Global Inventory Management & Working Capital Optimization – Multinational Industrial Solutions Company - Supported global inventory management initiatives across multiple business units and geographical locations, covering thermal management, building automation, HVAC, fire protection, security and energy efficiency businesses; Coordinated with Sales, Finance, Procurement and Plant Heads to assess inventory requirements, demand patterns, stock positions and operational requirements; Contributed to inventory analytics, optimization strategies and the development of mechanisms to maintain optimum inventory levels while minimizing excess and obsolete stock; Participated in establishing centralized inventory control mechanisms, monitoring frameworks and standardized inventory management practices across business units and geographies; Supported cross-functional decision-making to balance inventory availability, working capital efficiency and business continuity.\n5. Global Professional Services Category Management - Managed and supported global sourcing and category management initiatives for professional services and indirect procurement requirements; Categories covered Cargo Airfreight, Office Supplies, Car Rental, Hotel Accommodation, Small Parcel Services, Temporary Workforce and Meetings, Incentives, Conferences & Events (MICE); Supported strategic sourcing, supplier evaluation, commercial negotiations, cost optimization and contract management across multiple service categories.\n6. SAP ERP Data Extraction, Reporting Automation & Business Analytics – Manufacturing Operations - Led and delivered SAP ERP-based reporting and analytics initiatives to improve operational visibility, production monitoring and management decision-making; Designed, developed and extracted customized SAP reports covering Billing Reports, Cancellation Reports, Deferment Reports, Expeditor Reports, Delivered Not TECO Reports, Old Production Order Reports and Production Variance Reports; Developed structured reporting mechanisms to monitor production order status, delivery performance, pending activities, production variances and operational exceptions; Conducted data analysis and research to identify process gaps, operational bottlenecks, reporting discrepancies and opportunities for performance improvement.\n7. Pallet Management & Procurement Cost Optimization - Led and supported pallet management optimization initiatives across multiple business units, focusing on consolidating pallet requirements and improving utilization; Coordinated with procurement and relevant business stakeholders to assess pallet consumption, demand patterns and existing procurement practices across business units.\n8. Commodity Procurement, Trading & Market Analytics – Oil, FMCG & Energy Markets - Served as Engagement Manager, overseeing commodity procurement, market intelligence and analytical support across oil extraction, FMCG and energy businesses; Managed daily raw material position monitoring, procurement planning, market price mapping, demand estimation and commodity exposure analysis; Delivered research, forecasting and analytical support to energy trading desk operations covering electricity (power), crude oil and natural gas markets across the United States.\n9. Procurement Process Transformation & P2P Optimization - Reduction of procurement cycle time through process simplification, elimination of redundant activities and improved workflow management; Standardization and optimization of procurement workflows across business units and geographical locations; Implementation of procurement governance, approval matrices, delegation of authority and compliance control; \n10. Procurement Digitalization & Process Automation - Automated extraction, consolidation and transformation of procurement information from multiple-format documents, including PDF-based purchase requisitions; Digitalization of procurement workflows to improve data accuracy, process transparency, operational efficiency and reporting capabilities. Procurement process transformation through ERP implementation.\n11. Spend Analytics & Procurement Intelligence - Development of enterprise-wide spend visibility and analytical frameworks across direct and indirect procurement categories; Spend classification, supplier consolidation, category-level analysis and identification of sourcing opportunities; Data-driven identification of cost-saving opportunities, spend leakage, supplier concentration and procurement compliance gaps.\n12. Strategic Sourcing & Supplier Management Transformation - Transformation of sourcing processes through structured RFx management, supplier evaluation, commercial benchmarking and negotiation strategies; Implementation of supplier risk assessment, contract compliance and vendor governance mechanisms; Identification of supplier consolidation opportunities, competitive sourcing strategies and sustainable cost optimization.\n13. Digital Data Management & Reporting Automation - Transformation of unstructured procurement data into structured, standardized and actionable management information; Development of automated data extraction, cleansing, consolidation and reporting solutions using Excel and Power Query; Implementation of standardized procurement data structures and category classification frameworks.",
-  "budget": 1250.0,
-  "budget_min": 750.0,
-  "currency": "INR",
-  "posted_at": "2026-12-03T05:09:23+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "automation",
-   "score": 1,
-   "summary_ru": "Заказчик ищет эксперта по закупкам и аналитике: управление прямыми и косвенными закупками, оптимизация запасов и SAP-отчётность. Текст больше похож на описание опыта в резюме, чем на техническое задание, а бюджет составляет около 1250 INR.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли разработка программного решения, например автоматизация SAP-отчётов или аналитическая панель, или требуется консультант по закупкам?",
-    "Есть ли конкретное техническое задание с источниками данных и результатом?"
-   ]
-  },
-  "found_at": "2026-12-03T06:02:57+00:00"
- },
- {
-  "id": "telegram:FreelancehuntProjects/911140",
-  "source": "telegram",
-  "url": "https://t.me/FreelancehuntProjects/911140",
-  "title": "Доработка блока «Контакты»,  техническое SEO сайта",
-  "description": "Доработка блока «Контакты»,  техническое SEO сайта \nhttps://www.rokla.shop/\n💰\n 1000 UAH\n🛠\n#создание_сайта_под_ключ\n#сопровождение_сайтов\nДоработка блока «Контакты», интеграция Google Карт и техническое SEO сайта\nПроект: Рокла FORKMAN\nhttps://www.rokla.shop/\nhttps://www.rokla.shop/ru/\nЦель задачи: Переделать расположение элементов в блоке «Наші контакти» / «Наши контакты» для ПК и мобильных устройств, подключить интерактивную Google…",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "2026-12-03T05:42:02+00:00",
-  "lang": "ru",
-  "project_type": null,
-  "direct": true,
-  "topics": [
-   "api_integration",
-   "fixes"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "fixes",
-   "score": 4,
-   "summary_ru": "Доработать блок «Контакты» на сайте rokla.shop: переделать расположение элементов для ПК и мобильных, подключить интерактивную Google Карту и провести техническое SEO. Бюджет 1000 UAH.",
-   "reply": "Вижу задачу: на сайте rokla.shop нужно переделать блок «Контакты» под ПК и мобильные, подключить интерактивную Google Карту и провести техническое SEO. Сделаю адаптивную верстку блока, встрою карту с меткой вашей точки и проверю базовые SEO-моменты: мета-теги, заголовки, микроразметку, скорость и индексацию. По срокам ориентировочно 2–3 дня после получения доступа к сайту. Формат оплаты можем обсудить: USDT (TRC20 / TON) или другой удобный вариант.\n\nПодскажите, пожалуйста:\n1. На какой платформе сделан сайт и есть ли у меня доступ к админке или коду?\n2. Есть ли у вас API-ключ Google Maps или его нужно оформить и подключить с моей стороны?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вижу задачу: на сайте rokla.shop нужно переделать блок «Контакты» под ПК и мобильные, подключить интерактивную Google Карту и провести техническое SEO. Сделаю адаптивную верстку блока, встрою карту с меткой вашей точки и проверю базовые SEO-моменты: мета-теги, заголовки, микроразметку, скорость и индексацию. По срокам ориентировочно 2–3 дня после получения доступа к сайту. Формат оплаты можем обсудить: USDT (TRC20 / TON) или другой удобный вариант.\n\nПодскажите, пожалуйста:\n1. На какой платформе сделан сайт и есть ли у меня доступ к админке или коду?\n2. Есть ли у вас API-ключ Google Maps или его нужно оформить и подключить с моей стороны?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "На какой платформе сделан сайт rokla.shop и есть ли доступ к админке или коду?",
-    "Есть ли у вас API-ключ Google Maps или его нужно оформить и подключить с моей стороны?",
-    "Что именно входит в техническое SEO: только метатеги и разметка или также скорость загрузки и индексация?"
    ]
   },
   "found_at": "2026-12-03T06:02:57+00:00"
