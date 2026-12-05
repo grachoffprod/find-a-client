@@ -1,5 +1,66 @@
 [
  {
+  "id": "freelancer:40851097",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/postgresql/Document-Evaluation-Platform",
+  "title": "Document Evaluation Platform",
+  "description": "Scope of Work – Document Evaluation Platform\n\nOverview\nWe need a freelance full-stack developer to build a secure web application for a government tender evaluation team. Officers upload a tender document (NIT) and the bids received. The AI extracts the eligibility criteria from the NIT, checks every bid against every criterion, and shows each finding with the value found and a clickable page reference. Officers review and override findings, every action is logged, and the team downloads a committee report.\n\nThe application runs on the client's own Linux server. The AI model is called through AWS Bedrock (Mumbai region), so all data stays in India.\n\nStack: React (TypeScript), Python FastAPI, PostgreSQL with pgvector, Celery with Redis, Docker Compose, Nginx.\nLoad: about 50 tenders a year, up to 15 bids each, about 300 pages per bid, many scanned.\nAll code goes into our GitHub repository from day one. Development uses only sample or anonymised documents; real documents are shared only after an NDA.\n\nTask 1: Set-up and architecture\n- GitHub repo with clear structure (front end, backend, worker, deployment).\n- FastAPI backend with config from environment variables; React front end with routing and API client.\n- PostgreSQL + pgvector with Alembic migrations; Redis + Celery for background jobs.\n- Docker Compose to start all services with one command.\n- Core schema: users, roles, tenders, documents, pages, chunks, criteria, findings, overrides, reports, audit events.\n- Architecture note, CI (lint, type checks, tests), staging for demos.\n\nTask 2: Upload, text extraction and OCR\n- Upload NIT and bids (one folder per bidder, multiple PDFs); safe file-type and size checks.\n- Store originals on encrypted local storage with checksums.\n- Page-by-page text extraction (PyMuPDF/pdfplumber) keeping exact page numbers.\n- OCR only scanned pages (Tesseract/PaddleOCR) with a confidence score per page.\n- Extract tables (e.g. CA turnover certificates) keeping rows and columns readable.\n- Background jobs with progress shown in the UI; test on at least 5 sample PDFs.\n\nTask 3: Criteria extraction from the NIT\n- Find eligibility and technical qualification sections; send only those to the AI.\n- AI returns structured JSON per criterion: description, type, threshold, unit, period, source page.\n- Validate JSON against a schema; check quoted source text exists on the stated page.\n- Editable criteria table; start from saved templates (civil, electrical, consultancy).\n- Officer must confirm and lock the checklist before evaluation; logged in audit trail.\n- Prompts kept in versioned files; test on at least 3 sample NITs.\n\nTask 4: Evidence search in bids\n- Chunk bid text tagged with bidder, file and page; embeddings stored in pgvector.\n- Hybrid search: keyword + vector, so terms like \"turnover\" or \"work order\" are found reliably.\n- Never mix data across bidders or tenders; handle bids up to 500 pages; cache embeddings.\n- Embedding model must run in India (Bedrock Mumbai or local model).\n- Log retrieved pages per check; measure retrieval quality on sample bids.\n\nTask 5: AI compliance check\n- For each bidder and criterion, send retrieved pages to the model; it returns JSON with the value found, unit, page and exact quoted line.\n- \"Not found\" or \"Review needed\" instead of guessing.\n- One internal model interface (Bedrock now, vLLM/open-source later).\n- Parallel runs with retries; record tokens and cost per tender.\n- Overall recommendation per bidder (Qualified / Not qualified / Clarification needed) computed by rules in code, not the model.\n- Re-run per cell, bidder or tender; store every AI input and output.\n- A 10-bid tender evaluated within about 1 hour.\n\nTask 6: Verification and calculation layer (critical)\n- Check in code that every quoted line really appears on the stated page; otherwise \"Review needed\".\n- Unit conversion (rupees, lakhs, crores), averages and \"best 3 of last 5 years\" calculations in code.\n- Verdict set by comparing the calculated value with the threshold in code.\n- Date checks (certificate validity, completion dates, required period).\n- Flag group-company/JV figures and low OCR confidence pages.\n- Show the calculation for every value, e.g. \"(4.1 + 5.2 + 6.0) / 3 = 5.1 Cr\".\n- All rules in one well-tested module, with unit tests for tricky cases.\n\nTask 7: Compliance matrix and review screen\n- Criteria as rows, bidders as columns; each cell shows verdict, value and page link (colour plus text).\n- Page link opens the PDF at that page in a side panel, with the quote highlighted.\n- Officer override with mandatory reason; original AI finding stays visible.\n- Committee remarks and approval; status flow Draft → Criteria ready → Evaluating → Under review → Approved, locked after approval.\n- Fast with 15 bidders × 20 criteria; filters such as \"flags only\" or \"Not met only\".\n\nTask 8: Users, roles and login\n- Username/password with optional email OTP; bcrypt/Argon2; lockout after failed logins.\n- Roles: Admin, Evaluation officer, Committee member, Viewer/auditor, enforced on every API endpoint.\n- Users see only assigned tenders; admin user management; secure sessions with auto-logout.\n- Ready for SSO (Keycloak) later.\n\nTask 9: Audit trail\n- Log every key action (login, upload, AI run, edits, overrides, approvals, downloads, user changes) with who, what, when, and old/new values.\n- Append-only records with a tamper check (hash chain).\n- Audit screen with filters and export to Excel/PDF; model name and prompt version recorded per run.\n\nTask 10: Committee report\n- PDF and Excel report: tender details, confirmed criteria, full matrix with values, page references and quotes.\n- All overrides with reasons, AI recommendation, committee remarks, summary page and signature block.\n- Clear note that AI findings are recommendations and the committee decides.\n- A4 printable layout; pre-approval reports marked \"Draft\"; downloads logged.\n\nTask 11: Admin, templates and knowledge base\n- Versioned criteria templates per tender type.\n- Upload knowledge base documents (procurement manual, rules, past reports), kept separate from bids and cited when used.\n- Settings screen (model, file size, OTP, retention); usage screen (tenders, pages, AI cost per month).\n- Complete deletion of a tender's data on request, with a deletion record; admin guide.\n\nTask 12: Security\n- HTTPS via Nginx, encrypted files and backups, no secrets in code.\n- Server-side validation and OWASP Top 10 protection; malware scan of uploads (ClamAV); rate limits.\n- Outbound access limited to Bedrock Mumbai; no client data leaves India.\n- Support the CERT-In VAPT audit and fix all reported issues.\n\nTask 13: Deployment\n- Docker images with a single install command on the client's Ubuntu VM (about 16 vCPU, 64 GB RAM, 2 TB; no GPU).\n- One documented settings file; step-by-step install guide for the client's IT team.\n- Install remotely over VPN or on site in Chennai; configure SSL, firewall and Bedrock access.\n- Daily backups with a tested restore; monitoring with email alerts; update and rollback procedure.\n\nTask 14: Testing and accuracy\n- Unit, API and end-to-end tests for the full journey.\n- Accuracy test set with known correct answers; report accuracy per criterion type.\n- False \"Meets\" findings reported separately (most serious error).\n- Re-run accuracy after every prompt or model change; performance test with a 10-bid tender.\n- Fix all critical and high bugs before each milestone demo.\n\nTask 15: Documentation, handover and support\n- README, OpenAPI docs, schema and data-flow diagrams.\n- User manual for officers and committee; admin manual.\n- 3 months of bug-fix support included; then a monthly retainer of about 20 hours.\n- We must be able to build and deploy without you using only the repo and documents.\n\nMilestones (payment after a working demo on staging and our acceptance; weekly live demo mandatory; indicative timeline 6–8 weeks)\n- M1 Foundation (20%): Task 1, Task 2 upload/storage, Task 8, dashboard. Accepted when: login with all 4 roles, create a tender and upload files on staging.\n- M2 Criteria (20%): Task 2 extraction/OCR, Task 3. Accepted when: criteria extracted and editable on 3 sample NITs, with an accuracy note.\n- M3 Evaluation (25%): Tasks 4–7. Accepted when: compliance matrix with page links and verified values on 3 sample tenders.\n- M4 Review and reports (20%): Tasks 9, 10, 11, 14. Accepted when: overrides, audit trail, reports, admin screens and an accuracy report.\n- M5 Go-live (15%): Tasks 12, 13, 15. Accepted when: installed on the client's server, backups tested, VAPT issues closed, documents handed over.\n\nHow to quote\nPlease give a fixed price per milestone, estimated hours per task, your monthly support retainer rate, relevant past work (OCR, RAG or document AI projects), and anything you would do differently or think is missing.",
+  "budget": 75000.0,
+  "budget_min": 37500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-05T02:11:38+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration",
+   "saas"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "saas",
+   "score": 4,
+   "summary_ru": "Заказчик (государственная тендерная комиссия) просит разработать защищённое веб-приложение для оценки заявок: AI извлекает критерии квалификации из NIT, проверяет каждого участника по каждому критерию со ссылкой на страницу, а сотрудники подтверждают или переопределяют результаты и формируют отчёт. Стек: React+TS, FastAPI, PostgreSQL+pgvector, Celery/Redis, Docker Compose, AWS Bedrock (Mumbai). Бюджет 75 000 INR при очень большом объёме работ.",
+   "reply": "You need a self-hosted evaluation platform where officers upload an NIT and bidder folders, the AI pulls eligibility criteria with page references, checks each bid, and every finding is verified against its source page before the committee report is generated. Given the scope, I'd start with the foundation: repo structure, Docker Compose stack, core schema, and upload with page-accurate extraction and OCR for scanned pages. I'd deliver that as a staging demo, then move on to criteria extraction and the Bedrock-based checks. The stack you listed (FastAPI, React with TypeScript, PostgreSQL with pgvector, Celery/Redis, Docker Compose) is what I work with day to day. For the first phase I estimate about 3 weeks.\n\nIs the 75,000 INR budget for the full scope or only the first phase? Will I have access to an AWS account with Bedrock enabled in Mumbai for testing?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Нужна платформа для самостоятельного развёртывания, где сотрудники загружают NIT и папки с заявками участников, AI извлекает критерии квалификации со ссылками на страницы и проверяет каждую заявку, а каждый результат перед формированием отчёта комитета сверяется с исходной страницей. Учитывая объём, я бы начал с основы: структура репозитория, Docker Compose, основная схема БД, загрузка файлов и извлечение текста по страницам с OCR для сканов. Этот этап я бы показал на staging-демо, а затем перешёл к извлечению критериев и проверкам через Bedrock. Стек, который вы перечислили (FastAPI, React с TypeScript, PostgreSQL с pgvector, Celery/Redis, Docker Compose), — то, с чем я работаю каждый день. Для первого этапа оцениваю срок примерно в 3 недели.\n\nБюджет 75 000 INR рассчитан на весь объём работ или только на первый этап? Будет ли у меня доступ к AWS-аккаунту с Bedrock в регионе Mumbai для тестирования?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Бюджет 75 000 INR относится ко всему объёму работ или только к первому этапу?",
+    "Будет ли у меня доступ к AWS-аккаунту с Bedrock в регионе Mumbai для тестирования?"
+   ]
+  },
+  "found_at": "2026-12-05T02:23:35+00:00"
+ },
+ {
+  "id": "freelancer:40851070",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/web-development/Tennessee-Law-Firm-Website-SEO",
+  "title": "Tennessee Law Firm Website and SEO",
+  "description": "I need a new website for a Tennessee law office. I am 2 months behind on this project due to anlocal company putting this off.\n\nI have now used WIX to generate a website, it did okay. It needs some work. Also, the back end stuff needs attention; I don't know much about that stuff. I have not published that site.\n\nI have a website for my Missouri practice, it is moorelawoffice.com. After the TN site is up and running, I want to redo or duplicate what we do in TN in MO.\n\nI am missing out on business in MO, it is not generating the traffic it should, but the TN site is urgent. I have had an office in TN for 5 months. Basically no clients. I'm not sure how that is even possible. Anyway.....\n\nI've already been quoted high prices and long term contracts to get this done; I'm not interest in that.\n\nI am willing to move to Wordpress; based on looking at this App, a lot of you seem to like and work using their platform. Fine with me.\n\nI want to pay as I go and establish a long term relationship with these 2 offices/websites. I think regular maintenance is necessary for this project to be successful over the next 12 to 24 months.\n\nAt the end of the day, I need to generate 2 clients a week from each office, Chapter 7 bankruptcies. There is a lot of work out there, I need my phone to ring. \n\nI like the option for people to schedule a free 30 minute consultation using a calendar for times I set aside for those. Maybe I can turn on a live chat option when time allows.\n\nThank you.\n\nJohn David Moore",
+  "budget": 50.0,
+  "budget_min": 25.0,
+  "currency": "USD",
+  "posted_at": "2026-12-05T01:30:34+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "site_template",
+   "score": 3,
+   "summary_ru": "Сайт для юридической фирмы в Теннесси: перенос черновика с Wix на WordPress, базовое SEO, онлайн-запись на бесплатную 30-минутную консультацию через календарь. Позже планируется повторить структуру для офиса в Миссури. Бюджет 50 USD, при этом заказчик хочет долгосрочную поддержку на 12–24 месяца.",
+   "reply": "Hi John, you need a Tennessee law firm site that replaces the unpublished Wix draft, moves to WordPress, and lets clients book free 30-minute consultations through your calendar, with the same structure later reused for your Missouri practice. I would rebuild the site on WordPress with clear service pages for Chapter 7 bankruptcy, basic on-page SEO (titles, meta descriptions, local schema), and a booking integration tied to the availability you set. I use a modern stack and AI-assisted development, so I can have a first version ready for your review in about a week. Given the 50 USD budget, I would focus on the Tennessee site first and scope the Missouri duplication separately. Which pages do you need at launch, and do you already have hosting and a domain for the Tennessee office? You can see live demos here: https://grachoffprod.github.io/portfolio/\nYakov",
+   "reply_ru": "Здравствуйте, Джон. Вам нужен сайт юридической фирмы в Теннесси, который заменит неопубликованный черновик на Wix, перейдёт на WordPress и позволит клиентам записываться на бесплатную 30-минутную консультацию через календарь. Позже ту же структуру можно будет повторить для вашей практики в Миссури. Я бы сделал сайт на WordPress с понятными страницами услуг по банкротству по Главе 7, базовым SEO (заголовки, мета-описания, локальная разметка schema) и интеграцией записи с вашим расписанием. Я использую современный стек и разработку с ИИ-ассистентами, поэтому первую версию могу показать примерно через неделю. С бюджетом 50 USD я бы сначала сосредоточился на сайте для Теннесси, а дублирование для Миссури оценивал бы отдельно. Какие страницы нужны к запуску и есть ли у вас хостинг и домен для офиса в Теннесси? Живые демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\nYakov",
+   "questions": [
+    "Какие страницы нужны к запуску сайта для офиса в Теннесси?",
+    "Есть ли у вас уже хостинг и домен для офиса в Теннесси?"
+   ]
+  },
+  "found_at": "2026-12-05T02:23:35+00:00"
+ },
+ {
   "id": "freelancer:40851064",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/sales/FutureOS-Agents-Regional-Sales",
@@ -15121,67 +15182,6 @@
    "questions": [
     "Можете ли вы предоставить доступ к тестовой копии темы и админ-панели WebX?",
     "Какие именно товары должны входить в пакетную скидку и как выглядит её условие (например, покупка нескольких товаров вместе)?"
-   ]
-  },
-  "found_at": "2026-12-03T06:02:57+00:00"
- },
- {
-  "id": "freelancer:40848007",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/field-sales/Field-Sales-for-Rental-Software",
-  "title": "Field Sales for Rental Software",
-  "description": "We have a ready rental management software for costume / wedding wear / product rental shops (sherwani, lehenga, party wear, equipment rental, etc.).\n\nWe need a person who can visit shops in person, explain the software, give a live demo, and convert shops to free trial / paid customers.\n\nImportant: Do not target Surat. Preferred cities: Ahmedabad, Delhi NCR, Lucknow, Jaipur, Indore, or other Indian cities with costume rental shops (except Surat).\n\nWhat you will do:\n\nVisit costume / wedding wear / rental shops daily\nGive 15–30 minute laptop/desktop demo of the software\nExplain booking, availability, deposit, delivery, return, billing\nCollect shop details and send daily WhatsApp report\nFollow up leads and convert to free trial / paid plan\nHelp with basic onboarding support after sale (we handle tech/setup)\nWhat we provide:\n\nFull product training\nDemo account + demo video\nPitch script + pricing sheet\nLead support / shop list guidance\nMarketing materials\nRequirements:\n\nMust be able to do field visits (bike + DL preferred)\nGood Hindi communication (local language plus)\nComfortable talking to shop owners\nLaptop/tablet for demo preferred\nPrior experience in field sales / POS / billing software / insurance / retail sales is a plus\nHonest daily reporting on WhatsApp\nWorking model:\n\nFreelance / contract\nCity-based field work\nFixed + incentive OR commission-based (discuss in bid)\nIn your proposal, please share:\n\nYour city\nField sales experience (years + industry)\nCan you visit shops daily? Yes/No\nDo you have bike + laptop?\nExpected monthly fixed + incentive / commission\nHow many shop demos can you do per week?",
-  "budget": 37500.0,
-  "budget_min": 12500.0,
-  "currency": "INR",
-  "posted_at": "2026-12-03T05:49:46+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "booking"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "booking",
-   "score": 1,
-   "summary_ru": "Нужен полевой продавец в Индии, который будет посещать магазины проката костюмов, демонстрировать существующее ПО для аренды и подключать клиентов. Это работа в продажах, а не разработка, поэтому проект не подходит.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужно ли в этом проекте что-либо разрабатывать или дорабатывать в самом ПО, или требуется только продажа и демонстрация?"
-   ]
-  },
-  "found_at": "2026-12-03T06:02:57+00:00"
- },
- {
-  "id": "freelancer:40847989",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/web-design/Business-Showcase-WordPress-Site-40847989",
-  "title": "Business Showcase WordPress Site",
-  "description": "I need a brand-new WordPress site that will present my business and its range of services in a clear, polished way. The build must include:\n\n• A contact form tied to my business email plus an embedded map so visitors can find us easily. \n• An online appointment / booking request system—something lightweight like Calendly or Bookly is fine as long as it syncs with Google Calendar. \n• Individual service pages that feature brief copy and an attractive photo gallery for each offering.\n\nMost of the written copy, imagery, and any graphic elements still have to be created, so I’m counting on you for engaging headlines, persuasive service descriptions, royalty-free or custom photos, and basic on-page SEO.\n\nThe finished site should load quickly, look great on mobile, and be simple for me to update later through the WordPress dashboard. Once everything is live and tested, please hand over any stock licenses, source files, and a short video or PDF that shows how to edit text, swap images, and view form or booking submissions.\n\nIf this sounds like a project you can take from blank canvas to launch-ready, let’s get started.",
-  "budget": 12500.0,
-  "budget_min": 1500.0,
-  "currency": "INR",
-  "posted_at": "2026-12-03T05:35:41+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "booking",
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "booking",
-   "score": 5,
-   "summary_ru": "Нужен сайт-визитка на WordPress с отдельными страницами услуг и галереями, формой обратной связи с картой и простой системой записи, которая синхронизируется с Google Calendar. Также требуется написать тексты, подготовить или подобрать изображения, сделать базовое SEO и передать инструкцию по редактированию. Бюджет небольшой (12 500 INR) для такого объёма работ.",
-   "reply": "You need a WordPress showcase site with service pages and galleries, a contact form with a map, and a lightweight booking flow synced to Google Calendar, plus copy, imagery and basic SEO. I'd build it on WordPress with a booking plugin connected to Google Calendar, use a clean template for the service pages, and compress all images so the site loads quickly on mobile. Everything would be editable from the dashboard, and I'd finish with a short walkthrough video. Realistic timeline is about 2 weeks from brief to launch, depending on how many services you list. How many service pages do you need, and do you already have a domain and hosting? Would you prefer a Calendly-style embed or a booking form built into the site? You can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен сайт-визитка на WordPress с отдельными страницами услуг и галереями, форма обратной связи с картой и лёгкая система записи, синхронизированная с Google Calendar, а также тексты, изображения и базовое SEO. Я бы собрал сайт на WordPress с плагином записи, подключённым к Google Calendar, использовал чистый шаблон для страниц услуг и сжал все изображения, чтобы сайт быстро загружался на мобильных. Всё редактируется из панели управления, в конце я бы записал короткое видео-руководство. Примерный срок от брифа до запуска — около 2 недель, в зависимости от количества услуг. Сколько страниц услуг нужно и есть ли уже домен и хостинг? Что вам удобнее: встраивание в стиле Calendly или форма записи прямо на сайте? Живые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Сколько страниц услуг нужно сделать и есть ли уже готовый список услуг?",
-    "Есть ли у вас домен и хостинг или их нужно подключить с нуля?",
-    "Что вам удобнее для записи: встраиваемый виджет в стиле Calendly или форма записи прямо на сайте?"
    ]
   },
   "found_at": "2026-12-03T06:02:57+00:00"
