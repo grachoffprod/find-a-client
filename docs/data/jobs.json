@@ -1,5 +1,66 @@
 [
  {
+  "id": "freelancer:40852227",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/soldering/Assemble-Four-ESP-LED-Prototypes",
+  "title": "Assemble Four ESP32 LED Prototypes",
+  "description": "Build 4 ESP32 prototype units from a complete parts list, wiring guide and code (US-based builder only)\n\nI'm developing a wireless, battery-powered LED signaling light and need 4 working prototype units built and shipped to me. The design is done and documented. This is an assembly and test job, not a design job.\n\nWHAT EACH UNIT IS\n- An Adafruit ESP32 Feather V2 on a Perma-Proto board, with an RXB6 433 MHz receiver, a 1 m WS2812B (NeoPixel) LED strip in an aluminum diffuser channel, and a 2500 mAh LiPo\n- Everything sits in a small Hammond ABS enclosure\n- A 433 MHz EV1527 key fob triggers the LED strip to flash\n- Every part comes from Adafruit, DigiKey, eBay or Newegg, with links provided\n- Through-hole soldering only, no SMD\n\nWHAT I PROVIDE (AFTER AN NDA)\n- A full parts list with links\n- Step-by-step wiring instructions and a system diagram\n- A working Arduino sketch (rc-switch and Adafruit NeoPixel libraries)\n\nWHAT YOU DO\n1. Source the parts. Include the cost in your quote.\n2. Build 4 units following the guide.\n3. Flash the firmware and pair 2 key fobs to each unit.\n4. Test each unit: check range at about 60 ft, check that one unit's fobs don't trigger another unit, and check battery runtime (at least 8 hours).\n5. Ship all 4 units, the spare parts and the fobs to me in Massachusetts.\n6. Send me short notes on anything you changed or would improve.\n\nMILESTONES (FIXED PRICE)\n1. One complete unit built and tested. Send me a short video showing it flashing when a fob is pressed, and staying dark when another unit's fob is pressed.\n2. The remaining 3 units built, tested and shipped.\n\nREQUIREMENTS\n- US-based, so shipping is fast and simple\n- Proven experience with ESP32 and Arduino IDE, through-hole soldering, perfboard construction and addressable LEDs\n- Experience with 433 MHz RF modules is a plus\n- You'll sign an NDA before receiving the build documents\n\nTO APPLY, PLEASE INCLUDE\n- A fixed total price, including parts and shipping. Please don't quote hourly.\n- Your estimated timeline\n- A photo or link to a similar perfboard or ESP32 build you've done\n- Any questions or concerns after reading this summary",
+  "budget": 1500.0,
+  "budget_min": 750.0,
+  "currency": "USD",
+  "posted_at": "2026-12-05T21:18:12+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "mvp"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "mvp",
+   "score": 2,
+   "summary_ru": "Заказчик ищет исполнителя в США, который спаяет 4 прототипа устройства на ESP32 с 433 МГц приёмником и светодиодной лентой по готовой документации, протестирует их и отправит в Массачусетс. Это в основном ручная сборка и пересылка, а не разработка ПО.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли только сборка и тестирование по готовой документации, или заказчик ожидает доработок прошивки?",
+    "Готовы ли вы принимать заказ от исполнителя, который не находится в США?"
+   ]
+  },
+  "found_at": "2026-12-05T22:06:54+00:00"
+ },
+ {
+  "id": "freelancer:40852212",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/accessibiliy/Boobi-store",
+  "title": "Boobi store",
+  "description": "I want a single, fully-functional web page that lets parents browse and buy from my baby store online. The page must present three main product groups—clothing & accessories, feeding/diaper-care items, and toys, nursery furniture & baby gear—inside an organised, mobile-friendly catalog. When shoppers discover something they love, they need two clear actions: add the item to a cart, complete checkout and pay online, or drop it into a “favourites” list for purchase later. \n\nPlease craft the design so it feels warm and trustworthy, but keep performance and accessibility in mind. A lightweight framework such as React, Vue, or a well-structured Shopify / WooCommerce theme is fine; whichever you choose, make sure payment processing is secure and the wishlist feature works out of the box on all major browsers. \n\nDeliverables \n• Responsive e-commerce page with category filtering and search \n• Shopping-cart flow connected to a live payment gateway \n• Persistent favourites/wishlist function tied to the user session \n• Admin area or clear instructions for adding new products and updating stock \n\nI’ll supply product photos, descriptions, and branding assets once the build begins. Hand off the finished code, deployment instructions, and a brief walkthrough video so I can manage routine updates myself.",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "CAD",
+  "posted_at": "2026-12-05T21:12:24+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "shop",
+   "score": 4,
+   "summary_ru": "Нужна одностраничная адаптивная витрина детского магазина с тремя группами товаров, фильтрацией, поиском, корзиной с онлайн-оплатой, сохраняемым списком избранного и простым способом добавлять товары и менять остатки. Бюджет 250 CAD заметно ниже объёма работ.",
+   "reply": "You want a single responsive store page for your baby shop: three product groups, category filtering and search, a cart that leads to checkout, a wishlist that persists for each visitor, and an easy way for you to add products and update stock. I would build the front end in React with a clean product data structure, so routine updates stay simple for you. The wishlist would be saved in the browser and tested across major browsers. For a first version with the full scope, I estimate about 2 to 3 weeks, including deployment notes and a short walkthrough video. Could you tell me roughly how many products you plan to launch with? Also, does the 250 CAD budget cover the full scope, or would you prefer to start with the core features first?\n\nFor recent work with live demos, see https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужна одностраничная адаптивная витрина для магазина детских товаров: три группы товаров, фильтрация по категориям и поиск, корзина с переходом к оплате, список избранного, который сохраняется для каждого посетителя, и простой способ добавлять товары и менять остатки. Я бы сделал фронтенд на React с понятной структурой данных о товарах, чтобы текущие обновления были для вас простыми. Список избранного сохранялся бы в браузере и проверялся бы в основных браузерах. Для первой версии с полным объёмом работ я оцениваю срок примерно в 2–3 недели, включая инструкции по деплою и короткое видео с обзором. Подскажите, пожалуйста, примерно сколько товаров вы планируете запустить? И покрывает ли бюджет 250 CAD полный объём работ или вы предпочли бы начать с основных функций?\n\nПримеры недавних работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nЯков",
+   "questions": [
+    "Примерно сколько товаров планируется запустить на старте?",
+    "Покрывает ли бюджет 250 CAD полный объём работ или лучше начать с основных функций?"
+   ]
+  },
+  "found_at": "2026-12-05T22:06:54+00:00"
+ },
+ {
   "id": "freelancer:40852185",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/crm/Long-Term-Business-Expansion-Support",
@@ -15163,69 +15224,6 @@
    "questions": [
     "Какие функции обязательны для первого запуска, а какие можно отложить на следующие этапы?",
     "Есть ли у вас готовый дизайн или прототип, и к какому сроку хотите запустить приложение?"
-   ]
-  },
-  "found_at": "2026-12-03T17:22:52+00:00"
- },
- {
-  "id": "freelancer:40848989",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/javascript/Complete-Neela-Speak-Onboarding-Flow",
-  "title": "Complete Neela Speak Onboarding Flow",
-  "description": "Neela Speak 2.0 Final Milestone — Welcome, Speaking Check, and Guided Lesson\nProject description\nI’m looking for a developer to complete the final planned milestone for Neela Speak 2.0, an existing English-speaking practice web app. It helps adults who learned English as a second language and want to speak more confidently in everyday and professional situations. Many of our intended learners speak Indian English.\n\nThe app already has Free Conversation, Coach Me as I Speak, and How do I say…?, with audio replay and slower playback. This project adds a simple path for first-time learners so they can understand what Neela does, find a starting point, and complete their first practice lesson independently.\n1. First-time welcome\n- Add a short, friendly introduction that explains how to use Free Conversation and Coach Me as I Speak. Make the welcome readable before the learner starts a voice session.\n- Give learners two choices: Try a speaking check or Start practicing. Make the welcome easy to reopen through How to use Neela.\n- Keep the tone warm and practical. The goal is to help learners speak clearly and confidently in their own voice, with encouragement and one step at a time.\n2. Optional speaking check\n- Ask the learner to read one short sentence aloud, then answer one everyday question in their own words. For example, “Imagine it’s your first day with a new team. How would you introduce yourself?”\n- Give a short result based on what the learner actually said: one strength, one skill to work on, and a button to open the recommended practice. With one lesson in this milestone, tailor the practice focus within that lesson to the learner’s answer.\n- Let the learner retry if the audio is unclear or skip the check and go straight to practice. Present the result as a suggested starting point. Formal proficiency levels and detailed pronunciation scores can be quoted separately if requested later.\n3. One guided lesson — Introduce yourself in a meeting\n- Neela models a short introduction. Reuse Replay and Say Slowly where practical.\n- The learner introduces themselves in their own words. Neela gives one specific, encouraging tip when useful, says the improved wording aloud, and offers an optional second try.\n- End with a brief recap showing one thing the learner did well and one phrase they can use in a real meeting. Make the lesson available directly from Practice as well as from the speaking-check result.\n4. Testing and handoff\n- Deliver the work on the existing test site. Keep the live app available as it is until I review and approve the test build.\n- Demonstrate the complete first-time path and the skip path on a desktop and a mobile browser. Check microphone permissions, retry after unclear audio, replay, and the existing daily voice allowance and reset. Verify that learners can still open Free Conversation and Coach mode directly.\n- Provide the test link, the final source code in the project repository, brief deployment notes, and a short summary of the checks performed.\nWhat to include in your bid\nPlease provide your fixed price, estimated delivery time, and relevant experience with web voice apps or OpenAI Realtime. Briefly explain what you can reuse from the existing app. If you recommend any new paid service, list its setup and ongoing costs separately.\n\nSuggested skills\nReact, JavaScript, TypeScript, OpenAI API, WebRTC, and web application testing.",
-  "budget": 30.0,
-  "budget_min": 10.0,
-  "currency": "USD",
-  "posted_at": "2026-12-03T17:19:37+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration",
-   "saas"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "saas",
-   "score": 4,
-   "summary_ru": "Нужно доработать существующее веб-приложение Neela Speak: добавить приветственный экран для новых пользователей, необязательную проверку речи и один направляемый урок «Представьтесь на встрече» с использованием голосового ИИ (OpenAI Realtime) и тестированием на десктопе и мобильных устройствах. Бюджет 30 USD при таком объёме выглядит низким.",
-   "reply": "You want a first-time path added to Neela Speak: a welcome screen with two entry points, an optional speaking check that gives one strength and one focus area based on what the learner actually said, and one guided lesson on introducing yourself in a meeting, reachable from both Practice and the check result. I would build these as new screens on top of the existing Coach and Replay components, leave Free Conversation and Coach mode untouched, and deploy everything to the test site for your review. Most of the effort goes into connecting the voice session to the answer analysis and lesson logic, plus the desktop and mobile checks you listed. I can start with the welcome and check flow so you can review early. I'll estimate the timeline and confirm whether 30 USD covers the full scope once I've seen the repository. Portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вы хотите добавить в Neela Speak путь для новых пользователей: приветственный экран с двумя вариантами входа, необязательную проверку речи, которая даёт одну сильную сторону и один навык для работы на основе того, что ученик действительно сказал, и один направляемый урок «Представьтесь на встрече», доступный и из Practice, и из результата проверки. Я бы сделал эти экраны на базе существующих компонентов Coach и Replay, не трогая Free Conversation и режим Coach, и выкатил бы всё на тестовый сайт для вашей проверки. Основная работа — связать голосовую сессию с анализом ответов и логикой урока, а также проверки на десктопе и мобильных устройствах, которые вы перечислили. Я могу начать с приветствия и проверки, чтобы вы смогли посмотреть результат раньше. Сроки и то, покрывает ли 30 USD весь объём, я уточню после изучения репозитория. Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Можете ли вы предоставить доступ к репозиторию и тестовому сайту, чтобы я оценил текущую архитектуру голосовой сессии?",
-    "Где сейчас проверяется дневной лимит голосовых сессий: на сервере или на клиенте?"
-   ]
-  },
-  "found_at": "2026-12-03T17:22:52+00:00"
- },
- {
-  "id": "freelancer:40848981",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/shopify-development/Premium-Shopify-Store-for-Urban",
-  "title": "Premium Shopify Store for Urban Matter",
-  "description": "# Shopify Website Development for Premium Tech Accessories Brand – Urban Matter\n\n## Project Overview\n\nWe are looking for an experienced Shopify Website Developer to design and develop a premium e-commerce website for our brand, **Urban Matter**.\n\nOur brand focuses on premium iPhone cases and technology accessories. We want a clean, modern, minimalist website that delivers a premium shopping experience, inspired by brands like DailyObjects.\n\n## Project Requirements\n\n1. Shopify store setup and development.\n2. Customization of Shopify Dawn theme.\n3. Premium and minimalist homepage design.\n4. Professional product listing and product detail pages.\n5. Product variants for iPhone 15, 16, 17 and 18 series, including Pro and Pro Max models.\n6. Mobile-responsive design and smooth navigation.\n7. Shopping cart and checkout setup.\n8. Payment gateway and shipping integration.\n9. About Us, Contact Us, FAQ, Return Policy and Shipping Policy pages.\n10. Basic SEO and website speed optimization.\n\n## What We Expect\n\n- Strong experience in Shopify website development.\n- Experience creating premium D2C e-commerce websites.\n- Good understanding of UI/UX and conversion-focused design.\n- Ability to customize the Dawn theme professionally.\n- Clean, scalable and easy-to-manage website structure.\n\n## Please Share\n\n- Your previous Shopify projects and portfolio.\n- Estimated project cost.\n- Expected delivery timeline.\n- Confirmation that you will customize the Shopify Dawn theme.\n- Confirmation that complete Shopify store admin ownership and access will remain with us.\n\n## Long-Term Opportunity\n\nWe are looking for a reliable and experienced freelancer for this project, with potential for long-term collaboration as our brand grows.\n\n**Project Title:** Shopify Website Development for Premium Tech Accessories Brand – Urban Matter",
-  "budget": 37500.0,
-  "budget_min": 12500.0,
-  "currency": "INR",
-  "posted_at": "2026-12-03T17:15:06+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "shop",
-   "score": 5,
-   "summary_ru": "Нужно разработать премиальный минималистичный интернет-магазин на Shopify для бренда Urban Matter, продающего аксессуары для iPhone. Работы включают кастомизацию темы Dawn, варианты товаров для линеек iPhone 15–18, страницы политик, базовое SEO и оптимизацию скорости. Бюджет скромный (37 500 INR), а объём работы довольно большой.",
-   "reply": "You're looking for a clean, premium Shopify store for Urban Matter, with a customized Dawn theme, product variants for the iPhone 15–18 lineup (including Pro and Pro Max), policy pages, and basic SEO and speed work. I'd start from Dawn, restyle the homepage and product pages for a minimalist, conversion-focused look, and set up the variant structure so each model is easy to manage from the admin. The store would be built under your account, so you keep full admin ownership. Using a modern stack and AI-assisted development, I'd estimate about 2–3 weeks for a first full version, including a short handover for your team.\n\nHow many products and variants do you plan to launch with, and do you already have photos and copy for the product pages?\n\nYou can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен чистый премиальный магазин на Shopify для бренда Urban Matter: с кастомизированной темой Dawn, вариантами товаров для линейки iPhone 15–18 (включая Pro и Pro Max), страницами политик, базовым SEO и оптимизацией скорости. Я бы начал с темы Dawn, переработал главную и карточки товаров в минималистичном стиле, ориентированном на конверсию, и настроил структуру вариантов так, чтобы каждой моделью было легко управлять из админки. Магазин создается в вашем аккаунте, поэтому полный доступ к админке остается у вас. Используя современный стек и разработку с ИИ-ассистентами, я оцениваю первую полную версию примерно в 2–3 недели, включая короткую передачу проекта вашей команде.\n\nСколько товаров и вариантов вы планируете запустить и есть ли у вас уже фото и тексты для карточек товаров?\n\nЖивые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Сколько товаров и вариантов (модели iPhone, цвета, материалы) нужно загрузить на старте?",
-    "Есть ли у вас готовые фото, описания товаров и логотип, или их нужно подготовить?",
-    "Нужна ли интеграция с конкретным платёжным шлюзом или службой доставки, которую вы уже используете?"
    ]
   },
   "found_at": "2026-12-03T17:22:52+00:00"
