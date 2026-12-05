@@ -1,5 +1,273 @@
 [
  {
+  "id": "freelancer:40851463",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/nodejs/Razorpay-Gateway-same-business-name",
+  "title": "Razorpay Gateway same business name Integration -- 2",
+  "description": "I need a developer to embed Razorpay on a brand-new payment page so customers can complete purchases using UPI. The page must carry my existing business logo and styling, keeping the look consistent with the rest of the site.\n\nScope:\n• Build a standalone payment page and connect it to my live Razorpay account. \n• Enable only the UPI option for now; the code should remain flexible so I can activate cards or net-banking later without a full rebuild. \n• Show Razorpay’s secure checkout flow, then redirect customers back to a simple “payment successful” screen that also triggers Razorpay’s webhooks (I’ll supply the endpoint). \n• Hand over clean, documented code plus any keys or settings I need to move the page from test to production.\n\nAcceptance:\nThe page must load within my domain, display the correct logo, process a ₹1 test transaction in Razorpay’s sandbox, and pass Razorpay’s go-live checklist.\n\nTech stack preference is open—use PHP, Node, or React as long as the final files can be uploaded to my cPanel server without extra licensing costs.\n\nIf you’ve handled Razorpay UPI flows before, please tell me how quickly you can deliver the sandbox demo and the full production hand-off.",
+  "budget": 75000.0,
+  "budget_min": 37500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-05T07:55:41+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 8,
+   "summary_ru": "Нужна отдельная платёжная страница на домене клиента с подключением живого аккаунта Razorpay, только оплата через UPI с возможностью позже добавить карты и net banking, фирменным логотипом и стилем сайта, страницей «оплата успешна» и обработкой вебхуков. Бюджет 75000 INR.",
+   "reply": "You need a standalone Razorpay checkout page on your domain that accepts UPI now, carries your logo and site styling, and shows a success screen after payment while your webhooks fire. I'd build it in PHP (or Node if your cPanel supports it) so it runs on shared hosting without extra licensing. UPI would be enabled through a config setting, so cards or net banking can be switched on later without a rebuild. Order creation and signature checks would run server-side, and the webhook handler would verify Razorpay's signature before doing anything. I can have a sandbox demo with a ₹1 test payment ready in about 2–3 days, and the production hand-off with documentation and the go-live checklist within a week after that.\n\nCould you tell me which PHP version your cPanel runs, and whether the webhook endpoint URL is already set up?\n\nSee my live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужна отдельная платёжная страница Razorpay на вашем домене, которая сейчас принимает UPI, использует ваш логотип и стиль сайта и показывает экран «оплата успешна» после оплаты, а вебхуки тем временем срабатывают. Я бы сделал её на PHP (или на Node, если cPanel это поддерживает), чтобы она работала на обычном хостинге без дополнительных лицензий. UPI включается через настройку в конфиге, поэтому карты или net banking можно будет подключить позже без переделки. Создание заказа и проверку подписи я бы делал на сервере, а обработчик вебхуков проверял бы подпись Razorpay перед любыми действиями. Демо в песочнице с тестовым платежом на ₹1 можно подготовить примерно за 2–3 дня, а передачу для продакшена с документацией и чек-листом go-live — в течение недели после этого.\n\nПодскажите, пожалуйста, какая версия PHP стоит на вашем cPanel и настроен ли уже URL эндпоинта для вебхуков?\n\nМои живые демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какая версия PHP установлена на вашем cPanel-хостинге и есть ли поддержка Node.js?",
+    "Уже настроен ли URL эндпоинта для вебхуков Razorpay, или нужно будет создать его вместе с вами?"
+   ]
+  },
+  "found_at": "2026-12-05T08:00:07+00:00"
+ },
+ {
+  "id": "freelancer:40851441",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/web-development/WordPress-Local-Business-Directory",
+  "title": "WordPress Local Business Directory Website Development",
+  "description": "I'm building a WordPress-powered local business directory inspired by https://www.sulekha.com/. The very first action I want visitors to take is a straightforward search: they choose a business category, enter a city or area, and instantly receive results.\n\nEach result page must present the essentials at a glance—business name, full address, phone number, and an embedded map pinpointing the exact location. No extra clutter, just clear, fast information.\n\nKey points you’ll handle: \n• Set up WordPress with a clean, responsive theme optimised for directory use. \n• Implement a search flow that starts on the homepage, accepts “category + city/area,” and returns relevant listings. \n• Build the listing template to show name, address, phone, and map. \n• Configure an intuitive admin area so I can add, edit, or remove listings easily. \n• Optimise load times and basic SEO so local searches surface the site quickly.\n\nI’m open to whichever directory plugin or custom approach suits these requirements best—GeoDirectory, Business Directory Plugin, or a lightweight custom post type setup are all fine as long as the experience stays snappy on desktop and mobile. \n\nOnce complete, I’ll test the search, review a handful of sample listings, and verify the admin workflow. When those pass smoothly, the project’s done.",
+  "budget": 1500.0,
+  "budget_min": 600.0,
+  "currency": "INR",
+  "posted_at": "2026-12-05T07:40:29+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "site_template",
+   "score": 4,
+   "summary_ru": "Заказчик хочет создать WordPress-сайт местного каталога компаний по образцу Sulekha: поиск по категории и городу на главной, карточки с названием, адресом, телефоном и картой, удобная админка и базовая SEO-оптимизация. Бюджет очень низкий (1500 INR).",
+   "reply": "You want a lean WordPress directory where visitors pick a category and a city and land on results showing name, address, phone and a map, with no clutter. I'd build it on a lightweight custom post type with a fast responsive theme, a homepage search form that filters listings by category and location, and a listing template with an embedded map. The admin side would use simple custom fields so adding or editing businesses stays easy, and I'd cover basic SEO and caching for quick local discovery.\n\nA first working version can be ready in about 5 working days, followed by fixes after your testing.\n\nCould you tell me roughly how many listings you expect at launch, and whether you have a preferred map provider (Google Maps or OpenStreetMap)?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы хотите простой WordPress-каталог, где посетители выбирают категорию и город и сразу видят результаты с названием, адресом, телефоном и картой, без лишних элементов. Я бы сделал его на облегчённом пользовательском типе записей с быстрой адаптивной темой, поисковой формой на главной, которая фильтрует карточки по категории и локации, и шаблоном карточки со встроенной картой. Для админки я бы использовал простые произвольные поля, чтобы добавлять и редактировать компании было легко. Также займусь базовой SEO-оптимизацией и кешированием для быстрого поиска местных компаний.\n\nПервая рабочая версия может быть готова примерно за 5 рабочих дней, после чего внесу правки по результатам вашего тестирования.\n\nПодскажите, пожалуйста, примерно сколько карточек вы ожидаете к запуску и есть ли предпочтительный сервис карт (Google Maps или OpenStreetMap)?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Примерно сколько компаний (карточек) planned к запуску и через сколько их будет больше?",
+    "Есть ли предпочтение по сервису карт: Google Maps или OpenStreetMap?"
+   ]
+  },
+  "found_at": "2026-12-05T08:00:07+00:00"
+ },
+ {
+  "id": "freelancer:40851416",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/technical-writing/Freelance-Blog-Writer-Human-Written",
+  "title": "Freelance AI Blog Writer – 6 Human-Written Posts per Month (Ongoing)",
+  "description": "ToolTruth AI (tooltruthai.com) tracks what AI tools really cost, how they compare and how to cancel them. We are hiring one freelance writer for an ongoing monthly contract.\n\nWHAT YOU WILL WRITE – 6 posts per month, 1,000–1,500 words each\n- 2 pricing explainers (e.g. \"What does Midjourney really cost in India?\")\n- 2 tool vs tool comparisons (e.g. \"ChatGPT Plus vs Claude Pro\")\n- 1 cancel/refund guide with your own screenshots\n- 1 news or data piece on AI pricing changes\n\nTOPICS – YOU FIND THEM\nEach month you research and propose your own 6 topics. Every topic must be either linked to ToolTruth AI (AI tool prices, comparisons, cancel guides, the AI models behind apps) or a trending story from the AI industry. We approve topics before you start writing.\n\nHOW YOU WILL WORK\n- You register an account on tooltruthai.com and post your articles directly from it\n- You keep each draft in a Google Doc shared with us (for version history)\n- Delivery in pairs: posts 1–2 by day 10, 3–4 by day 20, 5–6 by day 28\n- One revision round per post within 3 working days\n- As a contracted writer you are NOT eligible for the ToolTruth AI writer's competition\n\nSTRICTLY HUMAN-WRITTEN\nYou may use AI for research or grammar checks only. Every sentence must be your own, with first-hand testing, screenshots and prices checked on official pages. CONDITION: any post written by AI, in whole or in part, will NOT be paid, even if already published. A second AI-written post ends the contract.\n\nYOU ARE A FIT IF YOU\n- Have published tech, SaaS or AI articles (share 2–3 links)\n- Personally use tools like ChatGPT, Claude, Gemini, Midjourney or Canva\n- Write clear, simple English and know basic on-page SEO\n- Meet deadlines reliably\n\nPAY\nRs 1,500–2,000 per accepted post (Rs 9,000–12,000 per month for 6 posts), based on experience. Paid monthly for all accepted posts. We start with one paid trial post, then a 1-month trial, then an ongoing contract.\n\nTO BID\nShare 2–3 writing samples, your per-post rate, and 3 headline ideas for ToolTruth AI. Start your bid with the word \"TOOLTRUTH\" so we know you read this. Bids without samples will not be reviewed.",
+  "budget": 37500.0,
+  "budget_min": 12500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-05T07:24:28+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "saas"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "saas",
+   "score": 1,
+   "summary_ru": "Нужен фрилансер-копирайтер для ежемесячного блога ToolTruth AI: 6 статей в месяц на 1000–1500 слов о ценах, сравнениях и отмене AI-инструментов. Оплата 1 500–2 000 INR за статью, работа только с живым написанием текста без ИИ. Это написание контента, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": []
+  },
+  "found_at": "2026-12-05T08:00:07+00:00"
+ },
+ {
+  "id": "freelancer:40851402",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/article-writing/Freelance-Blog-Writer-Human-Written",
+  "title": "Freelance AI Blog Writer – 6 Human-Written Posts per Month (Ongoing)",
+  "description": "ToolTruth AI (tooltruthai.com) tracks what AI tools really cost, how they compare and how to cancel them. We are hiring one freelance writer for an ongoing monthly contract.\n\nWHAT YOU WILL WRITE – 6 posts per month, 1,000–1,500 words each\n- 2 pricing explainers (e.g. \"What does Midjourney really cost in India?\")\n- 2 tool vs tool comparisons (e.g. \"ChatGPT Plus vs Claude Pro\")\n- 1 cancel/refund guide with your own screenshots\n- 1 news or data piece on AI pricing changes\n\nTOPICS – YOU FIND THEM\nEach month you research and propose your own 6 topics. Every topic must be either linked to ToolTruth AI (AI tool prices, comparisons, cancel guides, the AI models behind apps) or a trending story from the AI industry. We approve topics before you start writing.\n\nHOW YOU WILL WORK\n- You register an account on tooltruthai.com and post your articles directly from it\n- You keep each draft in a Google Doc shared with us (for version history)\n- Delivery in pairs: posts 1–2 by day 10, 3–4 by day 20, 5–6 by day 28\n- One revision round per post within 3 working days\n- As a contracted writer you are NOT eligible for the ToolTruth AI writer's competition\n\nSTRICTLY HUMAN-WRITTEN\nYou may use AI for research or grammar checks only. Every sentence must be your own, with first-hand testing, screenshots and prices checked on official pages. CONDITION: any post written by AI, in whole or in part, will NOT be paid, even if already published. A second AI-written post ends the contract.\n\nYOU ARE A FIT IF YOU\n- Have published tech, SaaS or AI articles (share 2–3 links)\n- Personally use tools like ChatGPT, Claude, Gemini, Midjourney or Canva\n- Write clear, simple English and know basic on-page SEO\n- Meet deadlines reliably\n\nPAY\nRs 1,500–2,000 per accepted post (Rs 9,000–12,000 per month for 6 posts), based on experience. Paid monthly for all accepted posts. We start with one paid trial post, then a 1-month trial, then an ongoing contract.\n\nTO BID\nShare 2–3 writing samples, your per-post rate, and 3 headline ideas for ToolTruth AI. Start your bid with the word \"TOOLTRUTH\" so we know you read this. Bids without samples will not be reviewed.",
+  "budget": 12000.0,
+  "budget_min": 9000.0,
+  "currency": "INR",
+  "posted_at": "2026-12-05T07:15:49+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "saas"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "saas",
+   "score": 1,
+   "summary_ru": "Ежемесячный контракт на написание 6 статей в месяц для блога ToolTruth AI о ценах и сравнении AI-инструментов. Это работа копирайтера, а не разработка, поэтому проект не подходит.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли здесь какая-либо разработка, или это только написание статей?"
+   ]
+  },
+  "found_at": "2026-12-05T08:00:07+00:00"
+ },
+ {
+  "id": "freelancer:40851390",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/executive-assistant/Executive-Assistant-for-Client-Relations",
+  "title": "Executive Assistant for Client Relations",
+  "description": "Executive Assistant, Client Relations - Sentient Legal Solutions  (Kazakhstan)\n\nAbout Sentient Legal Solutions \nSentient Legal Solutions is a global management consulting firm that partners with organizations to solve complex business challenges, drive transformation, and deliver measurable results. The firm combines strategic insight, analytical expertise, and practical execution to help clients achieve sustainable business outcomes.  \n\nThe Role \nYou'll partner with firm leadership as a trusted point of contact for clients, and as a visible representative of Sentient Legal Solutions in day-to-day client interactions in Kazakhstan.  \n\nResponsibilities \n- Manage day-to-day relationships for assigned client accounts, ensuring responsive, accurate service. \n- Support transaction and advisory engagements: prepare materials, coordinate with outside advisors and counterparties, and track deal timelines. \n- Attend client and internal meetings, capture notes, and drive follow-up on action items. \n- Represent the firm in client communications with professionalism and discretion. \n- Manage executive calendars, travel and correspondence. \n- Prepare client reports, presentations and documentation.  \n\nQualifications \n- Excellent written and verbal communication. \n- Sound judgment with confidential client and financial information. \n- Strong organization across competing priorities. \n- Proficiency in Microsoft Office; CRM experience is a plus.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-12-05T07:09:12+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "crm"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "crm",
+   "score": 1,
+   "summary_ru": "Вакансия на постоянную позицию исполнительного ассистента по работе с клиентами в консалтинговой фирме в Казахстане. Задачи включают ведение календаря, переписку, встречи и подготовку документов, а не разработку. Упоминание CRM — лишь желательное требование.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": []
+  },
+  "found_at": "2026-12-05T08:00:07+00:00"
+ },
+ {
+  "id": "freelancer:40851393",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/user-experience-research/Studying-Review-Management-solution",
+  "title": "Studying a Review Management solution and propose a similar alternative",
+  "description": "# Full-Stack Developer / Team for AI-Powered Reputation Management SaaS (Web + Android + iOS)\n\nI am looking for an experienced full-stack developer or development team to build a comprehensive AI-powered review and reputation management SaaS platform.\n\nI have already identified an existing SaaS solution that will serve as the primary functional and technical benchmark. \n\nThe objective is to reproduce its complete functional architecture, workflows, features, integrations and automation capabilities through an independently developed codebase, while improving the mobile user experience and introducing additional competitive advantages.\n\n**Main features and requirements:**\n\n- Multi-platform review monitoring and management.\n- AI-powered review response generation.\n- Automated and semi-automated review replies.\n- Review collection through QR codes, WhatsApp, SMS and email.\n- Review request campaigns and automation.\n- Multi-location and multi-business management.\n- Review attribution and employee performance tracking.\n- Reputation analytics and reporting.\n- Negative feedback management and actionable tasks.\n- Third-party integrations and APIs.\n- Notifications and automated workflows.\n- Multi-language and multi-market architecture.\n- Subscription management and billing.\n- Comprehensive administration dashboard.\n- AI configuration and management dashboard.\n- Native or cross-platform Android and iOS applications.\n- GDPR-oriented architecture for the European market.\n\n**Mobile-first approach**\n\nI have already created an interactive mobile prototype that will serve just as the UI/UX benchmark.\n\nInitially, the Android and iOS applications will act as companion apps to the main web-based SaaS, allowing business owners to perform their most frequent daily activities quickly and easily, particularly publishing AI-generated review replies in a maximum of two taps and sending review invitations.\n\nThe mobile applications will progressively incorporate the remaining relevant features of the benchmark platform without compromising simplicity and usability.\n\n**Initial research and Proof of Concept**\n\nBefore starting development, the selected candidate will be required to:\n\n- Thoroughly study the existing benchmark platform.\n- Map its complete feature set, workflows and integrations.\n- Assess API availability, limitations and technical feasibility.\n- Identify potential improvements and competitive advantages.\n- Develop a comprehensive interactive Proof of Concept.\n- Propose a realistic development roadmap.\n\n**Source code and ownership**\n\nThe entire codebase must be maintained in a private GitHub repository under my ownership, with continuous access throughout development.\n\nThe solution must be independently developed, fully documented, maintainable and free from mandatory vendor lock-in.\n\n**Required expertise**\n\n- Full-stack SaaS development.\n- Flutter or React Native.\n- AI and LLM integrations.\n- Google Business Profile APIs.\n- Third-party API integrations.\n- Multi-tenant SaaS architecture.\n- Automation and notification systems.\n- Security and GDPR-oriented development.\n\nI am looking for a reliable long-term technical partner, not simply someone who can build a basic MVP.\n\nPlease provide examples of relevant SaaS projects you have developed, particularly in reputation management, AI, automation or multi-platform integrations.\n\nMore details by chat.",
+  "budget": 1500.0,
+  "budget_min": 750.0,
+  "currency": "USD",
+  "posted_at": "2026-12-05T07:07:57+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "automation",
+   "api_integration",
+   "saas",
+   "mvp"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "saas",
+   "score": 4,
+   "summary_ru": "Клиент хочет изучить существующую SaaS-платформу для управления отзывами, построить независимую аналогичную систему с AI-ответами и мобильными приложениями для Android и iOS, а также подготовить PoC и roadmap. Бюджет 1500 USD явно не покрывает полный объём работ, поэтому нужна разбивка на этапы.",
+   "reply": "You want to map a review management platform's features, then build an independent version with a mobile companion app for publishing AI-generated replies in two taps. With a 1500 USD budget, I'd suggest splitting the work: first a paid research phase covering feature mapping, API feasibility (especially Google Business Profile limits), an interactive PoC, and a roadmap. Then a web MVP of the core reply workflow in Flutter or React Native. Using a modern stack with AI-assisted development, I can deliver the PoC in about 1–2 weeks and the MVP core in roughly 4–6 weeks, depending on scope. You can see live demos here: https://grachoffprod.github.io/portfolio/\n\nWould you be open to starting with the research phase within this budget? Which platforms must be in the first release?\n\nYakov",
+   "reply_ru": "Вы хотите изучить функциональность платформы для управления отзывами, затем создать независимую аналогичную систему с мобильным приложением для публикации AI-ответов в два нажатия. При бюджете 1500 USD я предлагаю разбить работу на этапы: сначала оплачиваемая фаза исследования, включающая картирование функций, оценку возможностей API (особенно ограничений Google Business Profile), интерактивный PoC и roadmap. Затем веб-MVP основного workflow с ответами на отзывы на Flutter или React Native. Используя современный стек и разработку с помощью ИИ-ассистентов, я могу сделать PoC примерно за 1–2 недели, а базовую версию MVP примерно за 4–6 недель, в зависимости от объёма. Живые демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nГотовы ли вы начать с фазы исследования в рамках этого бюджета? Какие платформы обязательны для первого релиза?\n\nYakov",
+   "questions": [
+    "Согласны ли вы начать с оплачиваемой фазы исследования и PoC в рамках 1500 USD, а разработку продолжить по отдельному плану?",
+    "Какие платформы и интеграции обязательны для первого релиза (Google Business Profile, другие отзовики, WhatsApp, email)?"
+   ]
+  },
+  "found_at": "2026-12-05T08:00:07+00:00"
+ },
+ {
+  "id": "kwork:3277392",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3277392",
+  "title": "Обзвон поставщиков, 25 компаний, сбор информации",
+  "description": "База собрана, у большинства есть товар. Обзвонить, собрать информацию по скрипту, запросить фото товара и анализов. Всё в Битрикс24.\nДаем: скрипт, телефонию, MAX (встроен в Битрикс) для получения фото, доступ к CRM.\nКворк - 25 компаний, срок 1-2 дня.\nВ отклике напишите ваш опыт обзвона и сколько контактов в день реально сможете обработать.",
+  "budget": 2500.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-12-05 10:47:21",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "crm",
+   "automation"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "crm",
+   "score": 2,
+   "summary_ru": "Заказчик ищет исполнителя, который обзвонит 25 поставщиков по скрипту, соберёт информацию и запросит фото товара и анализов, фиксируя всё в Битрикс24. Это ручная работа по обзвону, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли разработка или настройка чего-либо в Битрикс24, или требуется только ручной обзвон?",
+    "Кто будет отвечать на вопросы поставщиков, если возникнут нестандартные ситуации по скрипту?"
+   ]
+  },
+  "found_at": "2026-12-05T08:00:07+00:00"
+ },
+ {
+  "id": "freelance_ru:17244",
+  "source": "freelance_ru",
+  "url": "https://freelance.ru/task/view/17244",
+  "title": "Доработка Godot игры",
+  "description": "Ищем специалиста или небольшую команду для доводки первого уровня мобильной игры — симулятора управления больницей.Проект уже существует: Godot 4.7, GDScript, 3D, Android. Реализованы строительство кабинетов, расстановка мебели, найм персонала, очереди, диагностика и лечение, экономи...",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "05.12.2026 10:19",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "fixes"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "fixes",
+   "score": 3,
+   "summary_ru": "Нужно довести первый уровень мобильного симулятора управления больницей на Godot 4.7 (GDScript, 3D, Android). Основные механики уже реализованы, требуется доработка и исправление.",
+   "reply": "Вы описываете доводку первого уровня симулятора больницы на Godot 4.7: строительство, найм, очереди, диагностика и экономика уже есть, а нужно довести до играбельного состояния. Я бы начал с просмотра проекта и списка проблем: разобрал бы очереди пациентов и баланс экономики, составил список задач с оценкой и согласовал его с вами до начала работы. Честно скажу, Godot и GDScript не входят в мой основной стек, я в первую очередь занимаюсь веб-разработкой, Telegram-ботами и интеграциями, поэтому важно понимать, подходит ли мой опыт под ваш проект. Точные сроки назову после просмотра кода, обычно это 1–2 дня на диагностику. Мои работы с живыми демо: https://grachoffprod.github.io/portfolio/\n\nКакие проблемы сейчас самые критичные для первого уровня? Есть ли доступ к репозиторию и тестовой сборке Android?\n\nYakov",
+   "reply_ru": "Вы описываете доводку первого уровня симулятора больницы на Godot 4.7: строительство, найм, очереди, диагностика и экономика уже есть, а нужно довести до играбельного состояния. Я бы начал с просмотра проекта и списка проблем: разобрал бы очереди пациентов и баланс экономики, составил список задач с оценкой и согласовал его с вами до начала работы. Честно скажу, Godot и GDScript не входят в мой основной стек, я в первую очередь занимаюсь веб-разработкой, Telegram-ботами и интеграциями, поэтому важно понимать, подходит ли мой опыт под ваш проект. Точные сроки назову после просмотра кода, обычно это 1–2 дня на диагностику. Мои работы с живыми демо: https://grachoffprod.github.io/portfolio/\n\nКакие проблемы сейчас самые критичные для первого уровня? Есть ли доступ к репозиторию и тестовой сборке Android?\n\nYakov",
+   "questions": [
+    "Какие проблемы сейчас самые критичные для первого уровня: баги, баланс, производительность или незавершённые механики?",
+    "Есть ли доступ к репозиторию и тестовой сборке Android?",
+    "Нужна ли постоянная поддержка проекта после доводки или только конкретный объём работ?"
+   ]
+  },
+  "found_at": "2026-12-05T08:00:07+00:00"
+ },
+ {
+  "id": "telegram:FreelanceBay/16919",
+  "source": "telegram",
+  "url": "https://t.me/FreelanceBay/16919",
+  "title": "Специалист по парсингу баз, условия в лс",
+  "description": "💬\n Специалист по парсингу баз, условия в лс\nНужен человек на проектную удалённую работу по сбору и систематизации контактов участников Telegram-сообществ. Готов рассмотреть также выкуп готовой базы\nЗадача:\n— Собрать доступные контакты участников предоставленных сообществ, в том числе закрытых, при наличии разрешённого доступа.\n— Систематизировать информацию в таблицу.\n— Удалить дубликаты.\nМожешь работать вручную или использовать софт. Главное — качественный результат и соблюдение правил доступа к данным.\nУсловия:\n— Полностью удалённая работа.\n— Свободный график.\n— Оплата за выполненный объём\nДля отклика пиши \n@d_vycheslavovich\n слово «БАЗА». Укажи свой опыт (если есть, свой возраст и часовой пояс)\n➖\n➖\n➖\n➖\n➖\n➖\n➖\n➖\n➖\n➖\n📣\nРазместить вакансию\n / \nрекламу\n⚡️\n Получать больше вакансий быстрее: \n«Работодром PRO»",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "2026-12-05T07:10:35+00:00",
+  "lang": "ru",
+  "project_type": null,
+  "direct": true,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "automation",
+   "score": 1,
+   "summary_ru": "Проектная удалённая работа по ручному или программному сбору контактов участников Telegram-сообществ, включая закрытые, с последующей систематизацией в таблицу и удалением дубликатов. Также предлагается выкуп готовой базы контактов. Это сбор персональных данных, а не разработка, поэтому под услуги не подходит.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Какие конкретно данные собираются и есть ли у сообществ разрешение участников на их использование?",
+    "Нужна ли здесь разработка скрипта или речь только о ручном выполнении задачи?"
+   ]
+  },
+  "found_at": "2026-12-05T08:00:07+00:00"
+ },
+ {
   "id": "freelancer:40851364",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/ecommerce/Build-Digital-Book-Store",
@@ -14938,276 +15206,5 @@
    ]
   },
   "found_at": "2026-12-03T08:52:46+00:00"
- },
- {
-  "id": "freelancer:40848231",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/javascript/Finalize-React-Firebase-Multi-App",
-  "title": "Finalize React Firebase Multi-App Integration",
-  "description": "I already have three separate React codebases—Customer, Pilot and HQ admin—looking great on the front end. What I now need is a focused pass that hooks every screen, tab and flow to the live back end so the whole system moves from “demo” to “production ready”.\n\nScope you will cover \n• Plug each app into Firebase Realtime DB so data appears instantly everywhere. \n• Wire background GPS for continuous live-location tracking in the Customer and Pilot apps. \n• Activate WhatsApp/SMS OTP login, UPI AutoPay and all other payment checks. \n• Route unlimited departmental emails from the HQ panel. \n• Generate Capacitor Android builds fit for Play Store release and ensure the iPhone experience installs as a seamless PWA. \n• Host the HQ Web/PWA on the provided domain.\n\nMy first priority is the apps themselves; all three need full backend connections and final testing. Across them you will confirm login, OTP, payments, live location, trip status, real-time updates, admin controls, email routing, reports and notifications.\n\nDeliverables considered complete \n1. Updated, well-commented source in Git with every feature functional. \n2. Signed ₹100 e-Stamp NDA returned before code access. \n3. Play Store–ready APKs and a working iOS PWA link. \n4. Deployed HQ web panel. \n5. Thirty days of bug-free support once we go live.\n\nMilestones are fixed at 20 % on environment setup, 40 % on full-flow testing, and 40 % on final hand-over. No extra charges beyond that range. If this fits your skill set in React, Firebase, Capacitor and Android publishing, I’m ready to send the repo and credentials right away.",
-  "budget": 30000.0,
-  "budget_min": 18000.0,
-  "currency": "INR",
-  "posted_at": "2026-12-03T08:23:17+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 4,
-   "summary_ru": "Клиент хочет подключить три готовых React-приложения (Customer, Pilot, HQ admin) к Firebase Realtime Database: синхронизация данных, фоновая GPS-геолокация, OTP-логин, админ-функции, рассылка писем, сборка Capacitor для Play Store, PWA для iPhone и хостинг HQ-панели. Объём работ большой, а бюджет 30 000 INR ограничен.",
-   "reply": "You have three React apps (Customer, Pilot and HQ) that already look finished, and you need them wired to Firebase Realtime Database so data, live GPS, login, and admin actions work end to end. I'd start by auditing the three codebases and the current Firebase rules, then set up shared auth and data paths so all three apps read from the same state. After that I'd add background location tracking, then the Capacitor Android build and the PWA setup, and finish with a full-flow test of every screen. Given the budget, I'd suggest we lock the core flows first (login, live location, trip status, real-time updates) and treat email routing and iOS packaging as a second phase. A rough estimate for the core phase is 3–4 weeks, depending on how clean the existing code is.\n\nTwo questions: do you already have access to the Firebase project and the Google Play and Apple developer accounts, and which features must be working for the first release?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "У вас есть три React-приложения (Customer, Pilot и HQ), которые уже выглядят готовыми, и нужно подключить их к Firebase Realtime Database, чтобы данные, живая геолокация, вход и административные действия работали сквозным образом. Я бы начал с аудита всех трёх кодовых баз и текущих правил Firebase, затем настроил общую авторизацию и структуру данных, чтобы все три приложения читали одно и то же состояние. После этого добавил бы фоновое отслеживание геолокации, сборку Capacitor для Android и настройку PWA, а в конце провёл полное тестирование каждого экрана. С учётом бюджета предлагаю сначала закрыть базовые сценарии (вход, живая геолокация, статус поездки, обновления в реальном времени), а рассылку писем и подготовку для iOS вынести во второй этап. Ориентировочный срок базового этапа составляет 3–4 недели, в зависимости от того, насколько аккуратно написан существующий код.\n\nДва вопроса: есть ли у вас доступ к проекту Firebase и к аккаунтам разработчика Google Play и Apple, и какие функции обязательно должны работать в первом релизе?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Есть ли у вас доступ к проекту Firebase и к аккаунтам разработчика Google Play и Apple?",
-    "Какие функции обязательно должны работать в первом релизе?"
-   ]
-  },
-  "found_at": "2026-12-03T08:52:46+00:00"
- },
- {
-  "id": "freelancer:40848230",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/mobile-app-testing/playstore-testing",
-  "title": "playstore testing",
-  "description": "We are looking for an experienced Software Testing and QA Team to handle the complete testing, debugging, and Google Play Store launch process for our food delivery platform, Reditoe. The project includes three mobile applications (User App, Vendor App, and Delivery Partner App) along with one Admin Panel. The selected team will be responsible for conducting complete functional, integration, and performance testing, managing Google Play Store Internal Testing and Closed Testing, identifying and reporting bugs on a daily basis, and coordinating directly with our development team to ensure all issues are resolved. The team must perform daily testing, share regular bug reports with screenshots or screen recordings, verify all application features and end-to-end order flows, and manage the testing and production release process until all three mobile applications are successfully published and live on the Google Play Store. We are looking for a team that can take complete responsibility for testing, quality assurance, developer coordination, and launch support. Payment will be released only after all three applications are successfully published and live on the Google Play Store and the agreed work is completed. No advance payment will be provided. Interested teams should share their experience, previous Play Store launch projects, testing approach, estimated completion timeline, team details, and total project quotation.\n\npayment will be release after all apps get live",
-  "budget": 1500.0,
-  "budget_min": 600.0,
-  "currency": "INR",
-  "posted_at": "2026-12-03T08:21:51+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "crm",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "crm",
-   "score": 2,
-   "summary_ru": "Заказчик ищет команду для ручного тестирования трёх мобильных приложений и админ-панели сервиса доставки еды, ежедневных отчётов о багах и публикации в Google Play. Оплата только после публикации всех приложений, без аванса, бюджет 1500 INR.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Есть ли у вас уже готовые сборки всех трёх приложений и админ-панели, и кто отвечает за исправление найденных багов?",
-    "Какой объём работ вы ожидаете за 1500 INR и за какой срок?"
-   ]
-  },
-  "found_at": "2026-12-03T08:52:46+00:00"
- },
- {
-  "id": "freelancer:40848217",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/amazon/Amazon-India-Seller-Setup-Management",
-  "title": "Amazon India Seller Setup & Management",
-  "description": "Mujhe poora Amazon India seller account ground-up banana hai. Wholesale / resale model follow karunga, lekin abhi exact products aur suppliers final nahi hain, isliye onboarding documents, GST & invoice readiness, product research aur supplier coordination mein bhi madad chahiye. \n\nKaam ki basic dhara yeh hogi: \n\n• Account Creation & Verification – Amazon India Seller Central par registration, KYC, GST integration aur brand registry ki zaroorat na hone par bhi catalogue approval tak sab kuch handle karna. \n• Product Sourcing Support – viable wholesale items suggest karna, MOQ aur landed cost nikalna, compliance invoices arrange karna. \n• Listing Optimisation – high-quality images, keyword-rich titles, bullet points, A+ content aur backend search terms set karna. \n• Ads & Promotions – Sponsored Products / Brands campaigns plan karna, daily bid adjustments, coupon & lightning deals set-up. \n• Ongoing Management – inventory health, account health metrics, customer messages, return issues aur monthly performance report mere according. \n\nDaily coordination Hindi/English dono chalega. Clear SOPs, regular updates aur data-driven decisions expect karta hoon.",
-  "budget": 12500.0,
-  "budget_min": 1500.0,
-  "currency": "INR",
-  "posted_at": "2026-12-03T08:09:19+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "api_integration",
-   "score": 1,
-   "summary_ru": "Заказчик хочет полностью настроить и вести аккаунт продавца на Amazon India: регистрацию, GST, подбор товаров у поставщиков, оформление карточек, рекламу и ежедневное управление. Это операционная и маркетинговая работа, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли в проекте разработка, например интеграция с Amazon SP-API или автоматизация выгрузки отчетов, или заказчику нужен только операционный менеджмент аккаунта?"
-   ]
-  },
-  "found_at": "2026-12-03T08:52:46+00:00"
- },
- {
-  "id": "freelancer:40846436",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/coding/Python-Programming-Basics-Tutor",
-  "title": "Python Programming Basics Tutor",
-  "description": "I’m brand-new to coding and want to build a solid foundation in programming by learning Python first. My long-term goal is to secure a junior developer role, so I’m looking for a tutor who can guide me from absolute basics through the skills employers expect.\n\nHere’s what I have in mind: \n• Interactive, screen-shared lessons that explain fundamental concepts—variables, data types, control flow, functions, simple object-oriented patterns, and modules—using practical examples. \n• Short coding exercises after each topic, with feedback on style, logic, and best practices. \n• Two or three small portfolio projects (CLI tool, basic web scraper, or similar) that demonstrate real-world problem-solving and can live on my GitHub. \n• Introductions to essential tools such as VS Code, virtual environments, Git, and GitHub so I can collaborate and version my work confidently. \n• Light interview and career advice once fundamentals are in place—common Python interview questions, coding challenges, and tips for presenting projects to hiring managers.\n\nPlease outline your proposed lesson structure, estimated timeline, and how you usually deliver feedback. I’m keen to start right away and can adapt to your preferred meeting schedule.",
-  "budget": 1250.0,
-  "budget_min": 750.0,
-  "currency": "INR",
-  "posted_at": "2026-12-03T08:06:36+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "automation",
-   "score": 2,
-   "summary_ru": "Клиент ищет репетитора по Python для новичков: интерактивные уроки, упражнения, три небольших портфолио-проекта, знакомство с Git и GitHub и карьерные консультации. Это обучение, а не разработка проекта, поэтому оно не относится к услугам.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли клиенту разработка готового продукта или только обучение и менторство?",
-    "Есть ли у клиента конкретный проект, для которого потребуется разработка на Python?"
-   ]
-  },
-  "found_at": "2026-12-03T08:52:46+00:00"
- },
- {
-  "id": "freelancer:40848212",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/web-design/School-Sites-Redesign-SEO",
-  "title": "School Sites Redesign & SEO",
-  "description": "I have two existing school websites that need a complete refresh. My priority is to modernise the look and feel while lifting their visibility on Google. Both sites already hold good content, but the homepage layouts, colour palette, overall visual cohesion, admissions pages, enquiry forms and even basic mobile responsiveness are dated. Page-speed scores are also lagging. \n\nYour first task will be to review each site and tell me—honestly—whether we should improve the current builds or start afresh. I want the approach that delivers the best long-term results, not just a quick paint job. \n\nOnce we agree on the direction, the work will centre on: \n• Crafting a clean, engaging homepage and consistent design system (fonts, colours, imagery) that suits a K-12 audience \n• Re-engineering the admissions and enquiry funnel so parents can find information and submit forms effortlessly \n• Implementing on-page SEO best practices: schema, meta tags, headline hierarchy, internal linking and keyword mapping for core programs \n• Boosting technical SEO with faster load times, tight code, responsive layouts and Google PageSpeed scores in the green \n• Ensuring full mobile usability and ADA-friendly accessibility \n• Setting up basic tracking in Google Analytics and Search Console so results are measurable \n\nStack is flexible—WordPress, Webflow or a custom build in HTML5/CSS3 will work as long as it stays lightweight, maintainable and easy for school staff to update. Strong knowledge of SEO tools (Yoast/RankMath, Screaming Frog, PageSpeed Insights) and a good eye for colour theory are essential. \n\nI’ll supply current URLs, brand guidelines and any imagery we already own. In return, I’m looking for: \n1. A brief audit report comparing “revamp” vs “rebuild” for each site, with clear pros and cons \n2. Wireframes or mock-ups for the chosen approach \n3. A fully implemented, tested and live site (or upgraded site) for each school, plus a short hand-over guide \n\nIf you’ve redesigned school or education sites before and can point to measurable SEO gains, that will carry real weight in my decision. Let’s create two modern, search-friendly hubs that make parents feel confident about enrolling their children.",
-  "budget": 37500.0,
-  "budget_min": 12500.0,
-  "currency": "INR",
-  "posted_at": "2026-12-03T08:04:07+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "site_template",
-   "score": 4,
-   "summary_ru": "Редизайн и SEO-доработка двух существующих школьных сайтов: новый дизайн главной и системы стилей, упрощение страниц поступления и форм, технический и on-page SEO, адаптивность, доступность и настройка аналитики. Бюджет небольшой для такого объёма работ.",
-   "reply": "You want two existing school sites modernised: a new homepage and design system, a simpler admissions and enquiry flow, on-page and technical SEO, mobile and accessibility fixes, and GA/Search Console tracking. I'd start with a short audit of each site to give you an honest revamp-or-rebuild recommendation, then produce mock-ups for the chosen direction. For the build I'd use either a lightweight HTML/CSS setup or your current WordPress install, whichever keeps staff editing easy. Rough timeline: about a week for the audit and mock-ups, then 2–3 weeks for both sites, depending on content volume.\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nDo you run WordPress on both sites now, and are the admissions forms built with a plugin? Knowing the current stack would help me scope the audit properly.\n\nYakov",
-   "reply_ru": "Вам нужно модернизировать два существующих школьных сайта: новая главная страница и система дизайна, более простой путь к поступлению и формам заявок, on-page и технический SEO, исправление адаптивности и доступности, а также подключение GA и Search Console. Я бы начал с короткого аудита каждого сайта, чтобы честно рекомендовать, что выгоднее: доработка или пересборка. Затем подготовил бы макеты выбранного варианта. Для реализации подойдёт либо лёгкая сборка на HTML/CSS, либо ваш текущий WordPress, в зависимости от того, что проще для сотрудников школы. Ориентировочные сроки: около недели на аудит и макеты, затем 2–3 недели на оба сайта, в зависимости от объёма контента.\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nСтоит ли на обоих сайтах WordPress и есть ли плагин для форм поступления? Это поможет точнее оценить аудит.\n\nYakov",
-   "questions": [
-    "На каком движке сейчас работают оба сайта (WordPress, Webflow или что-то ещё)?",
-    "Формы поступления построены на плагине или на внешнем сервисе, и куда сейчас отправляются заявки?"
-   ]
-  },
-  "found_at": "2026-12-03T08:52:46+00:00"
- },
- {
-  "id": "freelancer:40848205",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/android-app-development/Quick-Commerce-Android-App-Development",
-  "title": "Quick Commerce Android App Development",
-  "description": "I’m building a full-stack Android application that serves three user groups at once: customers placing orders, delivery riders handling those orders on the road, and store staff receiving and preparing them in-house. Within a single code-base I need separate login flows and dashboards for each role, all tied to the same real-time backend so status updates appear instantly right across the system.\n\nCustomers must be able to browse and buy groceries and daily essentials, restaurant food and drinks, plus pharmacy and health items. A unified catalogue, search, and category filter is essential, and I want cart, promos, and address management to feel as smooth as any top-tier quick-commerce app. At checkout the user may pay online—card or digital wallet—or choose cash on delivery; whichever method they pick should feed automatically into rider and store screens so no information is lost.\n\nRiders require a map-centred interface with turn-by-turn navigation, push notifications for new assignments, and one-tap status updates (accepted, picked up, delivered). Store staff need their own order queue that shows prep timers, item lists, and rider ETAs so they can coordinate hand-offs without phone calls.\n\nProposed tech: native Android (Kotlin/Java) with Android Studio, Google Maps SDK, Firebase or a comparable real-time database, REST/GraphQL API layer for future iOS or web extensions, and a solid payment gateway that can handle both online charges and COD reconciliation.\n\nDeliverables\n• Source code and compiled APK ready for Google Play internal testing \n• Three fully functional role-based modules (customer, rider, store) sharing one backend \n• Real-time order tracking and status sync \n• Dual payment flow (online + COD) integrated and tested end-to-end \n• Brief developer documentation and API schema \n\nI’ll provide brand assets and UX wireframes; you bring the clean architecture, modular code, and deployment expertise to turn this into a production-ready quick commerce solution.",
-  "budget": 12500.0,
-  "budget_min": 1500.0,
-  "currency": "INR",
-  "posted_at": "2026-12-03T08:01:26+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 2,
-   "summary_ru": "Клиент хочет native Android-приложение для быстрой доставки с тремя ролями (покупатель, курьер, сотрудник магазина) на одном real-time бэкенде, с каталогом, картой, навигацией и оплатой онлайн и при получении. Бюджет 12 500 INR очень мал для такого объёма.",
-   "reply": "You're describing a three-role quick-commerce app on one real-time backend: customers ordering groceries, food and pharmacy items, riders navigating with one-tap status updates, and store staff running a prep queue with ETAs. I'd split it into phases. First, a shared order model with real-time status sync across the three role screens and a REST/GraphQL API layer, so iOS or web can connect later. Then the catalogue, cart, and map-based rider view. Each phase would go to an internal test build before the next one starts. The full scope is much larger than 12,500 INR covers, so I'd suggest a clearly limited first phase. Estimated timeline for that phase: about 3-4 weeks.\n\nWhich should come first, the customer ordering flow or the rider app? Does the store need a tablet layout or a phone layout?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вы описываете приложение быстрой доставки с тремя ролями на одном real-time бэкенде: покупатели заказывают продукты, еду и товары из аптеки, курьеры ведут заказ по карте и меняют статус одним нажатием, а сотрудники магазина работают с очередью приготовления и ETA. Я бы разбил проект на этапы. Сначала общая модель заказа с синхронизацией статусов в real-time между тремя экранами и API-слой (REST/GraphQL), чтобы позже можно было подключить iOS или веб. Затем каталог, корзина и карта курьера. После каждого этапа будет тестовая сборка для внутреннего тестирования. Полный объём заметно больше бюджета в 12 500 INR, поэтому я бы предложил чётко ограниченный первый этап. Ориентировочный срок этого этапа: 3-4 недели.\n\nЧто делать первым: поток заказа для покупателя или приложение курьера? Нужна ли магазину разметка для планшета или для телефона?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Что важнее сделать в первую очередь: поток заказа для покупателя или приложение курьера?",
-    "Нужна ли сотрудникам магазина версия для планшета или достаточно телефона?"
-   ]
-  },
-  "found_at": "2026-12-03T08:52:46+00:00"
- },
- {
-  "id": "freelance_ru:17088",
-  "source": "freelance_ru",
-  "url": "https://freelance.ru/task/view/17088",
-  "title": "🗓️ Помощник по записи клиентов (без опыта)",
-  "description": "Оплата: от 2 000 до 4 000 рублей в суткиИщем помощника для ведения онлайн-записей и работы с расписанием. Опыт не требуется — всему обучим!Обязанности:- Вносить новые записи в расписание.- Проверять свободные даты и время.- Обновлять информацию...",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "03.12.2026 11:30",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "booking"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "booking",
-   "score": 1,
-   "summary_ru": "Ищут помощника без опыта для ведения онлайн-записей и работы с расписанием: внесение записей, проверка свободного времени, обновление информации. Это ручная административная работа, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли разработка системы онлайн-записи или только ручная работа с расписанием?"
-   ]
-  },
-  "found_at": "2026-12-03T08:52:46+00:00"
- },
- {
-  "id": "freelancer:40848188",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/project-management/Early-Adopter-User-Research-Coordinator-40848188",
-  "title": "Early Adopter & User Research Coordinator – AI Travel Platform -- 2",
-  "description": "About Book With AI : \n\nBook With AI is an AI-powered travel assistant designed to simplify flight discovery and help travellers make better travel decisions.\n\nWe are preparing for our next stage of development and looking to onboard our first 500 early adopters, primarily targeting travellers in the United States.\n\nWe are looking for a proactive and excellent communicator who can coordinate with early adopters, understand their real-world experiences, collect structured feedback, and help us improve the platform.\n\nRole Overview:\n\nYou will act as the communication bridge between Book With AI and its early adopters.\n\nYour primary responsibility will be to recruit, onboard, engage, and coordinate with beta users who will test our platform using their actual travel requirements.\n\nThis is not a conventional customer support role. We need someone who can understand user behaviour, identify problems, ask the right questions, and translate user feedback into actionable insights for our development team.\n\nKey Responsibilities\n\n1. Early Adopter Recruitment\n\nHelp recruit and onboard the first 500 early adopters.\n\nIdentify potential users who regularly travel or search for flights.\n\nFocus primarily on users based in the United States.\n\nMaintain a database of participants and their testing progress.\n\n2. User Communication & Engagement\n\nCommunicate with beta users through email, chat, and other appropriate channels.\n\nGuide users through the platform's features.\n\nEncourage users to test the platform using real-world travel requirements.\n\nMaintain regular follow-ups and engagement.\n\n3. Product Testing Coordination\n\nEncourage users to test different flight searches and travel scenarios.\n\nObserve how users interact with the AI assistant.\n\nIdentify difficulties in navigation, search, recommendations, and booking links.\n\nDocument bugs, incorrect information, missing features, and usability issues.\n\n4. Feedback Collection & Analysis\n\nCollect structured feedback from users.\n\nCategorize feedback into:\n\nAI response quality\n\nIncorrect or misleading information\n\nFlight search issues\n\nBooking link problems\n\nMissing information or features\n\nUser experience and navigation\n\nPerformance and response speed\n\nOther suggestions\n\nIdentify recurring problems and common user expectations.\n\n5. Reporting & Coordination\n\nPrepare weekly reports highlighting user feedback and recurring issues.\n\nShare actionable findings with the founder and development team.\n\nFollow up on reported issues and coordinate retesting after fixes.\n\nHelp identify improvements that could increase user satisfaction and retention.\n\nRequired Skills & Qualifications\n\nExcellent written and verbal English communication.\n\nStrong interpersonal and relationship-building skills.\n\nExperience in customer success, user research, community management, product testing, or customer engagement.\n\nAbility to communicate with US-based users.\n\nStrong organizational and reporting skills.\n\nComfortable using spreadsheets, Google Forms, project management tools, and AI platforms.\n\nAbility to understand software products and explain features to non-technical users.\n\nProactive approach to identifying problems and suggesting improvements.\n\nPreferred Experience\n\nExperience working with SaaS products or technology startups.\n\nFamiliarity with AI-powered applications and conversational AI.\n\nExperience conducting beta testing or user feedback programmes.\n\nFamiliarity with the travel industry, flight booking, or online travel platforms.\n\nInitial Engagement & Deliverables\n\nWe intend to begin with a 30-day engagement.\n\nExpected deliverables:\n\nRecruitment and onboarding of the initial 500 early adopters (subject to recruitment feasibility).\n\nA structured database of beta users.\n\nRegular communication and engagement with participants.\n\nDocumentation of user feedback and identified issues.\n\nWeekly reports summarizing findings and recommendations.\n\nA final beta-testing assessment with recommendations for product improvement.\n\nWorking Arrangement\n\nPart-time / Freelance.\n\nInitial engagement: 30 days.\n\nPotential for a longer-term collaboration based on performance.\n\nRemote working.\n\nHow to Apply:-\n\nPlease include the following in your proposal:\n\nBriefly describe your experience in customer success, user research, or community management.\n\nHave you previously coordinated beta testing for a software or SaaS product?\n\nHow would you recruit and onboard 500 early adopters, particularly US-based travellers?\n\nHow would you collect and organize feedback to make it useful for a development team?\n\nWhat tools would you use to manage user communication and reporting?\n\nWhat is your expected monthly fee?\n\nWe are looking for someone who takes ownership, communicates effectively, and genuinely understands the importance of listening to customers when building a technology product.",
-  "budget": 37500.0,
-  "budget_min": 12500.0,
-  "currency": "INR",
-  "posted_at": "2026-12-03T07:49:46+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "booking",
-   "saas"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "saas",
-   "score": 1,
-   "summary_ru": "Клиент ищет координатора по набору и обратной связи для 500 ранних пользователей AI-сервиса поиска авиабилетов в США: общение, сбор отчётов и тестирование. Это не разработка, а роль по user research и community management.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли здесь какая-либо разработка (например, дашборд для сбора обратной связи), или речь только о координации пользователей и отчётности?"
-   ]
-  },
-  "found_at": "2026-12-03T07:56:03+00:00"
- },
- {
-  "id": "freelancer:40848186",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/stripe/WooCommerce-Rewardful-Stripe-Integration",
-  "title": "WooCommerce Rewardful Stripe Integration Expert",
-  "description": "WooCommerce Developer for End-to-End Rewardful + Stripe Integration\n\nWe’re looking to hire a developer to build and test a complete Rewardful affiliate integration for our WooCommerce eSIM store, which uses Stripe for payments. You’ll own the project end to end, from reviewing our existing checkout through implementation, launch preparation, and handoff.\n\nWhat you’ll build\n\nAffiliate link and creator coupon attribution. Credit the correct affiliate on a customer’s first qualifying purchase. A creator code must work without a prior affiliate click, even when an existing sale price is better and the code gives no additional discount.\n\nFirst-purchase eligibility across checkout paths. Support registered customers, guests, and enabled express checkout methods. Handle changed or removed coupons and conflicts between affiliate links and codes. Prevent duplicate commissions on repeat purchases, retries, and simultaneous orders.\n\nRefund and dispute handling. Reconcile full and partial refunds initiated in Stripe with WooCommerce and Rewardful. Handle cancellations, disputes, and fulfillment exceptions without issuing a second refund or provisioning another eSIM.\n\nCommission reconciliation. Give operators a way to trace orders, payments, commissions, holds, and post-payout adjustments, with clear instructions for resolving discrepancies.\n\nTesting and release handoff. Deliver version-controlled code, end-to-end test evidence from an isolated environment, and release and rollback instructions. Verify the English and Vietnamese checkout flows and make sure checkout and fulfillment keep working if affiliate tracking is unavailable.\n\nAs part of the build, you’ll verify how our existing checkout, Stripe gateway, and fulfillment flow work together. You’ll also confirm that Rewardful supports the required coupon-only attribution and refund behavior before building around it. If you find a platform limitation, document what you tested and bring us options rather than silently changing the requirements.\n\nWe’ll supply the program rules. Affiliate recruitment, writing program terms, running the pilot, and issuing live payouts are out of scope. Production deployment requires separate approval.\n\nWhat we’re looking for\n\nStrong PHP, WordPress, and WooCommerce experience, especially with custom checkout and coupon logic.\n\nExperience with Stripe webhooks, refunds, and safely handling duplicate or out-of-order events.\nExperience with Rewardful or a comparable affiliate platform. Direct experience with coupon-only attribution is a plus.\n\nHow to apply\n\nShare one or two relevant projects and explain what you personally built. Briefly describe how you’d approach the WooCommerce, Stripe, and Rewardful integration. What would you verify first, and what risks or limitations would you look for?",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-12-03T07:47:56+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop",
-   "api_integration",
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 5,
-   "summary_ru": "Заказчик ищет разработчика, который сделает полную интеграцию Rewardful с WooCommerce-магазином eSIM на Stripe: атрибуция по партнёрским ссылкам и промокодам, правила первой покупки, сверка возвратов и комиссий, тестирование английского и вьетнамского чекаута. Бюджет 750 USD, требуется опыт WooCommerce и Rewardful.",
-   "reply": "You need a full Rewardful affiliate layer on your WooCommerce eSIM store: creator-code attribution without a prior click, first-purchase rules across guest, registered and express checkout, and refund and dispute reconciliation with Stripe. I'd start with a short audit of how your checkout, Stripe webhooks and eSIM fulfillment interact, and confirm in a test environment whether Rewardful supports coupon-only attribution and partial refunds as required. If it doesn't, I'd document the gap and bring you options before building. The core would be idempotent webhook handling with one commission record per order, tested end to end in staging for both the English and Vietnamese flows. Rough estimate: 3–4 days for the audit, then 2–3 weeks for the build, depending on what the audit finds. Could you share staging access, and is the Vietnamese checkout the same WooCommerce flow with translations?\n\nSee the portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен полноценный слой партнёрских программ Rewardful для вашего WooCommerce-магазина eSIM: атрибуция по промокодам создателей без предварительного клика, правила первой покупки для гостей, зарегистрированных пользователей и экспресс-чекаута, а также сверка возвратов и диспутов со Stripe. Я бы начал с короткого аудита: как работают ваш чекаут, вебхуки Stripe и выдача eSIM. Затем в тестовом окружении проверил бы, поддерживает ли Rewardful атрибуцию только по купону и частичные возвраты в нужном виде. Если нет, задокументировал бы ограничение и предложил варианты до начала разработки. Основа — идемпотентная обработка вебхуков и одна запись комиссии на заказ, с полным тестированием на staging для английского и вьетнамского потоков. Ориентировочно: 3–4 дня на аудит, затем 2–3 недели на разработку, в зависимости от результатов аудита. Можете предоставить доступ к staging? И вьетнамский чекаут — это тот же поток WooCommerce с переводом или отдельный шаблон?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Можете предоставить доступ к staging-окружению и тестовому аккаунту Stripe?",
-    "Вьетнамский чекаут — это тот же поток WooCommerce с переводом или отдельный шаблон?"
-   ]
-  },
-  "found_at": "2026-12-03T07:56:03+00:00"
  }
 ]
