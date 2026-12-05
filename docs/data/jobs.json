@@ -1,5 +1,283 @@
 [
  {
+  "id": "freelancer:40851283",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/web-development/Vehicle-Marketplace-MVP-Development",
+  "title": "UK Vehicle Marketplace MVP Development",
+  "description": "Hello,\n\nI am building a UK vehicle marketplace (similar to Auto Trader) (in an Auto Trader style) that I will fully own. Please send a detailed quotation based on the scope below. I want MVP (Phase 1) and Phase 2 quoted separately.\n\nMY FIRST REQUEST: Please send live links to 2-3 completed websites you built yourself (not templates), ideally vehicle, classifieds or multi-vendor marketplaces. Tell me your role on each and which of these they include: separate seller/dealer portals, postcode distance search, registration lookup, subscriptions or paid listings, dealer stock import. If you have not built a vehicle site, send your closest marketplace work. I want to test them.\n\nPHASE 1 (MVP) looking for a complete website. \n- Categories: cars, vans, motorcycles, trucks first. Admin can add more later (bicycles, e-scooters, buses, caravans, farm/plant, boats, aircraft, trains) without a rebuild.\n- Accounts: buyers, private sellers, dealers, admin. Sign in with email, Google, Apple or Facebook.\n- Separate private seller and dealer portals: dashboard, listings, invoices, views/enquiry stats.\n- Verification: private sellers upload photo ID/driving licence; companies give company number or self-assessment details. Admin approves them as verified dealer or verified private seller. Documents stored securely (UK GDPR). Private details hidden from the public and visible to admin only. Verified badge.\n- Listings: 5 to 20 photos (limits configurable per account type), auto-resized to WebP, optional video link.\n- UK number plate lookup to pre-fill specs (DVLA, MOT history). Please advise if a paid provider is needed for full specs; keep the provider replaceable.\n- Postcode search: distance in miles shown on every listing, radius choice (5/10/20/50 miles/nationwide).\n- Filters: vehicle type, make, model, price, year, mileage, gearbox, body style, colour, doors, seats, fuel, battery range, charging type, engine size and power, acceleration, fuel consumption, CO2, tax per year, insurance group, drive type, boot space, seller type. Keyword search (e.g. sunroof, heated seats).\n- Tick boxes: exclude previously written-off, manufacturer-approved, Northern Ireland advertise only. Insurance write-off category (Cat S, N, R and others) on each listing with a filter; categories editable by admin. And selling scrap vehicles \n- Save search and favourites.\n- Contact: on-site enquiry form and a \"Make an offer\" button (seller can accept, decline or counter).\n- Dealer stock import from XML/CSV feed and manual CSV upload, with an import log.\n- Admin panel: approve/reject ads, manage users and categories, set prices, photo limits and free period, report listing button, audit log, downloadable reports, ad slots.\n- Free period: a single admin switch turns charging on or off. Stripe (cards, Apple/Google Pay) and PayPal integrated in test mode. Paid featured/highlighted listings and dealer subscriptions ready to activate later.\n- Need to add an extension for a finance calculator/insurance quotation / nearest EV charging point with charges by postcode/ scrap cars quote/parts finder and more plugin features. \n- Clean, mobile-first design: one big search box, category buttons, featured listings. Server-rendered SEO pages for make/model/town, sitemap, structured data.\n- UK GDPR, cookie consent, terms and privacy pages, HTTPS, backups, spam protection, anti-scraping, email delivery service.\n- API-first build so a mobile app can be added later.\n\nPHASE 2 (quote separately)\nAutomatic fraud checks, dealer analytics, finance/insurance/vehicle-history partner blocks, number plates section with affiliate links, articles and car reviews with ad slots, price drop alerts, comparison, fair price badge, seller ratings, test drive booking, EV section, running cost calculator, classic vehicles, 360 photos, phone number masking, multi-language.\n\nDELIVERY\nStaging site, fully commented source code, database schema, deployment and maintenance documentation, handover session. Hosting, domain and all accounts in my name. 100% IP and source code transferred on final payment.\n\nPLEASE INCLUDE IN YOUR REPLY\n1. Fixed price per milestone for Phase 1 and for Phase 2, and the timeline.\n2. What is included and excluded in each price.\n3. Tech stack and why you chose it.\n4. Free bug-fix period after launch, monthly maintenance fee and exactly what it covers.\n5. Any other fees (hosting, plate API, email/SMS, payment fees).\n6. Who will work on the project, and your availability in UK hours.\n\nMy initial budget for Phase 1 is $1500 to $2,000. If the full scope needs more, please tell me honestly what you can deliver within that budget and what you would move to Phase 2. I will pay by milestones through Freelancer.com. And looking for your ideas and support \n\nThank you.",
+  "budget": 1800.0,
+  "budget_min": 1500.0,
+  "currency": "USD",
+  "posted_at": "2026-12-05T06:00:17+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "crm",
+   "booking",
+   "automation",
+   "api_integration",
+   "calculator",
+   "mvp"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "mvp",
+   "score": 4,
+   "summary_ru": "Клиент хочет построить MVP маркетплейса автомобилей в стиле Auto Trader с ролями покупателя, частного продавца, дилера и админа, верификацией, поиском по почтовому индексу, фильтрами, импортом складов дилеров и панелью администратора. Бюджет 1800 USD, Phase 2 нужно оценить отдельно.",
+   "reply": "You want an Auto Trader-style UK vehicle marketplace that you fully own, with an MVP covering buyer, seller, dealer and admin roles, verification, postcode distance search, deep filters and dealer stock import. I would start with the core: accounts with social sign-in, listing creation with WebP photo processing, search and filters, and the admin panel. After that I would add the seller and dealer portals, the DVLA/MOT lookup behind a swappable provider interface, and the free-period billing switch. With a modern stack and AI-assisted development, I estimate a working staging site for Phase 1 in roughly 5–7 weeks. My portfolio with live demos is here: https://grachoffprod.github.io/portfolio/ . Two questions: given the $1,800 budget, which Phase 1 features are must-have for launch? And do you already have a vehicle-data provider in mind for full specs?\n\nYakov",
+   "reply_ru": "Вы хотите создать маркетплейс автомобилей в стиле Auto Trader, полностью принадлежащий вам, с MVP, который включает роли покупателя, частного продавца, дилера и администратора, верификацию, поиск по почтовому индексу с расстоянием, расширенные фильтры и импорт складов дилеров. Я бы начал с основы: аккаунты с входом через соцсети, создание объявлений с обработкой фото в WebP, поиск и фильтры, панель администратора. Затем добавил бы порталы продавца и дилера, поиск по номерному знаку DVLA/MOT за заменяемым интерфейсом провайдера и переключатель бесплатного периода. С современным стеком и разработкой с помощью ИИ-ассистентов ориентировочный срок рабочего staging-сайта для Phase 1 составляет около 5–7 недель. Мое портфолио с живыми демо: https://grachoffprod.github.io/portfolio/ . Два вопроса: учитывая бюджет в 1800 USD, какие функции Phase 1 обязательны для запуска? И есть ли у вас уже выбранный провайдер данных об автомобилях для полных характеристик?\n\nYakov",
+   "questions": [
+    "С учётом бюджета в 1800 USD, какие функции Phase 1 обязательны для запуска, а какие можно перенести на позже?",
+    "Есть ли у вас уже выбранный провайдер данных об автомобилях (платный или DVLA/MOT) для полных характеристик?"
+   ]
+  },
+  "found_at": "2026-12-05T06:07:06+00:00"
+ },
+ {
+  "id": "freelancer:40851276",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/web-development/Healthcare-Ops-Management-Platform",
+  "title": "Healthcare Ops Management Platform",
+  "description": "I need a web application that pulls together customer data, order flow, stock figures, payments, and reporting for my healthcare-product supply business so everything finally lives in one place. Right now the biggest pain is managing customer orders from the first phone or WhatsApp inquiry all the way to confirmed delivery, so the initial release must smooth out that journey before anything else.\n\nHere is how I picture the engagement:\n\nDiscovery \n• Walk through our current workflow—orders arrive by phone or messaging app, are copied into spreadsheets, and we manually chase status updates. \n• Recommend the technical stack, database design, and hosting that will keep data secure (HIPAA-friendly thinking is appreciated) and leave room for new modules later. \n• Deliver a written scope, realistic timeline, and milestone-based cost estimate.\n\nBuild \n• Customer module: searchable directory with clinics, hospitals, contacts, and purchase history. \n• Order module: create quotes, convert to orders, track fulfillment stages, print or email documents, trigger stock deductions. \n• Inventory sync: real-time levels, minimum-stock alerts, batch/expiry tracking for regulated items. \n• Payment & reporting: record receipts, run sales and margin reports, export to Excel or PDF. \n• Role-based access, audit logs, and encrypted data at rest and in transit.\n\nHandover & Support \n• User acceptance testing against live scenarios. \n• Clear documentation and staff training session. \n• Post-launch support window for tweaks and bug fixes.\n\nPlease include links or screenshots of business management, inventory, or order-tracking systems you have created, outline the tech stack you suggest (e.g., Laravel + Vue, Django + React, or another), a high-level timeline, and anything you would need from me to get started.",
+  "budget": 12500.0,
+  "budget_min": 1500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-05T05:55:26+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "saas",
+   "fixes"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "saas",
+   "score": 3,
+   "summary_ru": "Клиент хочет веб-приложение для поставщика медицинской продукции: клиенты, заказы от первого обращения по телефону или в мессенджере до подтверждённой доставки, склад с партиями и сроками годности, платежи и отчётность. Первый релиз должен закрыть путь заказа, при бюджете 12 500 INR полный объём выглядит нереалистичным.",
+   "reply": "Hi, from your description, the main problem is that orders arrive by phone or WhatsApp and then get copied into spreadsheets and chased by hand. I'd focus the first release on that path: a searchable customer directory, a quote-to-order pipeline with fulfillment stages and delivery confirmation, and automatic stock deduction. Inventory batch and expiry tracking, reporting, and roles could follow as separate phases. I'd build it on a modern stack with AI-assisted development, which keeps the first release fast. For that first milestone I'd estimate about 3 weeks, with the rest scoped and priced after a short discovery call. Two questions: do you need a direct WhatsApp or Telegram integration in v1, or is manual entry of inquiries enough to start? And how many staff users need access at launch?\n\nSee the portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Здравствуйте, по вашему описанию главная проблема в том, что заказы приходят по телефону или в WhatsApp, а потом их вручную переносят в таблицы и отслеживают статус. Я бы сосредоточился на первом релизе вокруг этого пути: поиск по базе клиентов, воронка от КП до заказа с этапами выполнения и подтверждением доставки и автоматическое списание со склада. Учёт партий и сроков годности, отчётность и роли можно вынести в отдельные этапы. Разработка идёт на современном стеке с использованием ИИ-ассистентов, что позволяет быстро выпустить первую версию. Для первого этапа я оцениваю срок примерно в 3 недели, остальной объём смогу расписать и оценить после короткого созвона. Два вопроса: нужна ли прямая интеграция с WhatsApp или Telegram уже в первой версии или на старте достаточно ручного ввода обращений? И сколько сотрудников должны получить доступ к системе при запуске?\n\nПримеры моих работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Нужна ли прямая интеграция с WhatsApp или Telegram уже в первой версии или на старте достаточно ручного ввода обращений?",
+    "Сколько сотрудников должны получить доступ к системе при запуске?"
+   ]
+  },
+  "found_at": "2026-12-05T06:07:06+00:00"
+ },
+ {
+  "id": "freelancer:40851268",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/social-media-marketing/Social-Media-Web-Copy",
+  "title": "Social Media & Web Copy",
+  "description": "I’m ready to level-up my brand voice across two key areas—our social channels and the core pages that describe what we offer. \n\nHere’s the scope:\n\n• Social media posts: Craft engaging, on-brand copy that sparks conversation and encourages follows and shares. I’ll supply brand guidelines, tone references, and any timely promotions; you’ll turn them into scroll-stopping captions and concise hooks.\n\n• Service or product pages: Rewrite or create clear, benefits-driven copy that helps visitors instantly understand each service or product. I need tight headlines, persuasive body text, and calls-to-action that feel natural rather than salesy.\n\n• Landing pages for sales or sign-ups: Produce focused, friction-free copy aimed at guiding visitors smoothly toward the next step—whether that’s booking a demo, downloading a resource, or making a purchase. Clarity is the top priority.\n\nAcceptance criteria: copy must reflect our brand tone, highlight key value propositions, and be ready to drop into our CMS with minimal edits. I’ll review for voice, accuracy, and conversion focus before sign-off.\n\nIf you’re adept at pairing concise storytelling with conversion-minded structure—and comfortable optimizing copy for social platforms and web—let’s collaborate. Please share two or three recent examples that show you can explain services or products clearly.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-12-05T05:51:20+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "landing",
+   "booking"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "landing",
+   "score": 2,
+   "summary_ru": "Клиент ищет копирайтера для написания постов в соцсетях, текстов для страниц услуг и лендингов с упором на бренд-голос и конверсию. Это работа с текстами, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли также техническая реализация страниц или только тексты для CMS?",
+    "Есть ли у вас готовый сайт, на котором нужно поменять тексты?"
+   ]
+  },
+  "found_at": "2026-12-05T06:07:06+00:00"
+ },
+ {
+  "id": "freelancer:40851256",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/social-media-marketing/Scale-Sterling-Silver-Jewellery-Vinted",
+  "title": "Scale Sterling Silver Jewellery on Vinted Marketing & Sales Partner – 25% Profit Share",
+  "description": "Looking for a reliable freelancer with e-commerce experience to help market and scale an established 925 sterling silver jewellery line on Vinted UK\n\n​I supply all the product inventory, handle all customer shipping/fulfilment, and bring an established track record of 5-star buyer feedback. \n\nI am offering a 25% profit share (guaranteed minimum £25/week based on a £100/week sales target for roughly 1 hour of listing work per week) to a driven partner who can boost visibility, optimise listings, and generate consistent sales\n\n​Payouts are made weekly upon confirmed delivery of sold jewellery to customers. You can either manage and grow my existing 5-star account or run a dedicated partner storefront\n\n​Key Responsibilities:\n​Writing compelling product descriptions and optimising keywords/hashtags for Vinted's search algorithm.\n​Driving external traffic and managing in-app promotional strategies (e.g., item bumps, bundle discounts, and social media promotion).\n\n​Collaborating on pricing strategies and inventory turnover\n\n​Requirements:\n​Strong Freelancer.com track record with proven experience in online product sales, marketplace management, or digital marketing\n\n​Clear, professional English communication skills.\n​Must hold valid UK identification (Passport or Driving Licence) and a UK bank account for Vinted account verification/partnership compliance\n\n​Genuine interest in a long-term, mutually beneficial profit-sharing partnership\n\n​How to Apply:\n\nPlease send a message outlining your relevant e-commerce or marketing experience, along with your answers to the screening questions below, so we can discuss getting started\n\n​Thank you for your time and business. Have a great week!\n\n​Screening Questions\n\n​1. Do you have prior experience advertising or selling 925 sterling silver jewellery online?\n\n​2. Are you currently registered on Vinted UK, or do you meet the requirements (valid UK Passport/Driving Licence and a UK bank account) to partner on an account?\n\n​3. Would you prefer to manage and scale my existing 5-star rated Vinted account on a weekly basis, or operate a dedicated partner storefront for the 25% profit share?",
+  "budget": 250.0,
+  "budget_min": 20.0,
+  "currency": "GBP",
+  "posted_at": "2026-12-05T05:41:11+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "shop",
+   "score": 1,
+   "summary_ru": "Заказчик ищет партнёра по маркетингу и продажам украшений из серебра 925 на Vinted UK за 25% от прибыли. Задача связана с ведением аккаунта, описаниями товаров и продвижением, а не с разработкой.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли в проекте какая-либо разработка, например, собственный магазин или инструменты автоматизации для учёта товаров?",
+    "Есть ли фиксированная оплата за работу, или доход только от процента с продаж?"
+   ]
+  },
+  "found_at": "2026-12-05T06:07:06+00:00"
+ },
+ {
+  "id": "freelancer:40851246",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/project-management/chuy-cho-nghi-quy",
+  "title": "Đội ngũ chuyển đổi số cho nhà máy công nghiệp quy mô lớn",
+  "description": "[TUYỂN FREELANCER] Đội ngũ chuyển đổi số cho nhà máy công nghiệp quy mô lớn\n\nChúng tôi triển khai chương trình chuyển đổi số toàn diện cho một nhà máy hóa chất/phân bón quy mô lớn tại Việt Nam (khoảng 1.000 lao động, dây chuyền chạy liên tục 24/7). Phạm vi công việc trải dài từ khối văn phòng đến sàn sản xuất và logistics sản phẩm, gồm 9 mảng:\n\n1. ERP lõi: nhân sự, tài chính kế toán, mua hàng, bán hàng, văn phòng điện tử.\n2. Hạ tầng IT/OT: mạng riêng cho dây chuyền sản xuất, vùng đệm DMZ, an ninh mạng công nghiệp, máy chủ và lưu trữ.\n3. Bảo trì: CMMS (quản lý bảo trì thiết bị), hỗ trợ người dùng cuối, AI giám sát và dự báo hỏng hóc.\n4. Sản xuất thông minh: hàng trăm điểm cảm biến thu dữ liệu, giám sát và dự báo tình trạng máy.\n5. Chất lượng: LIMS (quản lý phòng thí nghiệm, kiểm nghiệm).\n6. Kho và truy xuất nguồn gốc: WMS, quản lý hàng hóa theo lô.\n7. Năng lượng: giám sát tiêu thụ, tối ưu năng lượng toàn nhà máy.\n8. MES: điều hành sản xuất tại xưởng, số hóa hoạt động sản xuất.\n9. Chuỗi cung ứng (SCM) và báo cáo quản trị (BI).\n\nVị trí cần tuyển (làm theo dự án, remote hoặc tại hiện trường):\n- Quản lý dự án chuyển đổi số công nghiệp\n- Kỹ sư tự động hóa: SCADA/DCS/PLC\n- Tư vấn triển khai ERP (SAP hoặc Oracle)\n- Kỹ sư MES / historian (dữ liệu thời gian thực)\n- Kỹ sư dữ liệu / BI / AI cho bảo trì dự đoán\n- Chuyên viên WMS/TMS, truy xuất nguồn gốc, tích hợp GPS/IoT\n- Chuyên viên an ninh mạng OT (IEC 62443, phân vùng mạng)\n- Chuyên viên LIMS, quản lý năng lượng, CMMS\n\nYêu cầu:\n- Kinh nghiệm thực tế tại nhà máy công nghiệp quy mô tương đương (hóa chất, phân bón, năng lượng, dầu khí): đã trực tiếp triển khai hoặc vận hành ít nhất một trong các hệ thống trên.\n- Quen môi trường sản xuất liên tục 24/7, hiểu quy trình nhà máy, an toàn công nghiệp.\n- Kỹ năng chuyên môn theo vị trí: Honeywell/ABB/Siemens/Rockwell, Modbus, OPC UA; SAP/Oracle (FI/CO, MM, PM, SD); Python, SQL, Power BI; WMS/TMS, REST API, IoT/GPS; IEC 62443.\n- Ưu tiên có chứng chỉ hoặc dự án chứng minh được.\n\nCách ứng tuyển: gửi hồ sơ qua nền tảng này, nêu rõ (1) vị trí ứng tuyển và số năm kinh nghiệm, (2) hai dự án tương tự đã làm (mô tả hệ thống và quy mô nhà máy, không cần tên khách hàng), (3) thời gian có thể bắt đầu và hình thức làm việc (remote/hiện trường).\n\nĐịa điểm làm việc: miền Bắc Việt Nam. Mở cho cả ứng viên Việt Nam và nước ngoài, không giới hạn quốc tịch.\n\nCâu hỏi dành cho ứng viên: Vui lòng mô tả kinh nghiệm liên quan của bạn.",
+  "budget": 1000.0,
+  "budget_min": 999.0,
+  "currency": "USD",
+  "posted_at": "2026-12-05T05:30:00+00:00",
+  "lang": "vi",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "api_integration",
+   "score": 2,
+   "summary_ru": "Компания набирает фрилансеров-специалистов для комплексной цифровизации крупного химического завода в Северном Вьетнаме: ERP, OT-сети, SCADA/PLC, MES, WMS, LIMS, CMMS и BI. Требуется практический опыт на промышленных предприятиях, знание SAP/Oracle, IEC 62443 и работа на объекте или удалённо.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Есть ли в этом объявлении отдельная разработка ПО или интеграция по API, или речь только о найме специалистов в команду?",
+    "Нужен ли конкретный программный продукт или интеграция с определённым системами, или требуется только участие в проекте на месте?"
+   ]
+  },
+  "found_at": "2026-12-05T06:07:06+00:00"
+ },
+ {
+  "id": "freelancer:40851239",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/go-high-level/GoHighLevel-Funnel-Setup-ASAP",
+  "title": "GoHighLevel Funnel Setup ASAP",
+  "description": "I need my brand-new GoHighLevel demo account fully configured within the next three hours. The scope is tight and clear:\n\n• Build a simple two-step sales funnel in GHL: a landing page followed by a thank-you page. \n• The landing page’s single purpose is to collect leads. It must feature a clean opt-in form that captures Name, Email, and Phone Number only. \n• Connect that form to a pipeline stage in the CRM so every new submission is tagged and ready for follow-up. \n\nThe design can use any of GHL’s standard templates—as long as it looks professional on both desktop and mobile, loads fast, and the form routes data correctly. Once done, provide the share link to the funnel plus a quick Loom (or similar) walkthrough showing the setup so I can verify it all works.\n\nIf you’re confident you can deliver this inside the three-hour window, let’s move immediately.",
+  "budget": 1250.0,
+  "budget_min": 750.0,
+  "currency": "INR",
+  "posted_at": "2026-12-05T05:25:03+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "landing",
+   "crm"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "landing",
+   "score": 4,
+   "summary_ru": "Нужно настроить в GoHighLevel двухшаговую воронку за три часа: лендинг с формой (имя, email, телефон), которая отправляет лиды в CRM с тегом и этапом воронки, и страницу благодарности. Бюджет низкий, срок очень жёсткий.",
+   "reply": "Hi, you need a two-step GHL funnel: a landing page with a Name, Email, and Phone opt-in that pushes each lead into a pipeline stage with a tag, followed by a thank-you page. I would start from a standard template, adjust it for clean desktop and mobile layouts, connect the form to the pipeline, and test a submission end to end before recording the Loom walkthrough. I can have everything ready within your three-hour window if I get access to the account promptly. You can see live demos of my work here: https://grachoffprod.github.io/portfolio/\n\nCould you share access to the account, and the pipeline stage and tag names you want used? Do you also have brand colors or a logo to apply?\n\nYakov",
+   "reply_ru": "Здравствуйте, вам нужна двухшаговая воронка в GHL: лендинг с формой (имя, email, телефон), которая отправляет каждый лид в этап воронки с тегом, и следом страница благодарности. Я бы начал со стандартного шаблона, адаптировал его под чистую верстку на десктопе и мобильных, связал форму с воронкой и протестировал отправку от начала до конца, прежде чем записывать Loom-обзор. Могу уложиться в ваше трёхчасовое окно, если быстро получу доступ к аккаунту. Живые демо моих работ здесь: https://grachoffprod.github.io/portfolio/\n\nМожете поделиться доступом к аккаунту и названиями этапа воронки и тегов, которые нужно использовать? Есть ли у вас фирменные цвета или логотип для оформления?\n\nYakov",
+   "questions": [
+    "Можете предоставить доступ к аккаунту GoHighLevel (или инвайт в сабаккаунт)?",
+    "Какие названия этапа воронки и тега нужно использовать для новых лидов?",
+    "Есть ли фирменные цвета, логотип или тексты, которые нужно применить на лендинге?"
+   ]
+  },
+  "found_at": "2026-12-05T06:07:06+00:00"
+ },
+ {
+  "id": "freelancer:40851238",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/seo/SEO-Specialist-Needed-for-Organic-40851238",
+  "title": "SEO Specialist Needed for Organic Growth -- 2",
+  "description": "My website's organic search rankings need a serious boost. I'm looking for an SEO expert who can conduct thorough keyword research, implement effective on-page and off-page SEO activities, and ultimately improve my site's visibility on search engines. \n\nIdeal Skills and Experience:\n- Proficient in SEMrush for keyword research\n- Strong knowledge of on-page and off-page SEO techniques\n- Experience with monitoring and analyzing website performance\n- Familiar with developing and implementing link-building strategies\n- Up-to-date with the latest SEO trends and best practices \n- Good collaboration skills with content creators and web developers\n- Capable of performing technical SEO audits\n\nYour responsibilities will include:\n- Conducting keyword research to guide content teams and optimize existing content.\n- Performing on-page and off-page SEO activities.\n- Monitoring and analyzing website performance using various tools.\n- Developing and implementing link-building strategies.\n- Keeping abreast of the latest SEO trends and algorithm updates.\n- Collaborating with content creators and web developers.\n- Conducting technical SEO audits and recommending fixes.\n- Tracking, reporting, and analyzing website analytics and PPC initiatives.\n- Optimizing website content, landing pages, and paid search copy.\n- Conducting competitor analysis to identify new opportunities. \n\nPlease note, the ultimate goal here is improving organic search rankings.",
+  "budget": 500000.0,
+  "budget_min": 250000.0,
+  "currency": "INR",
+  "posted_at": "2026-12-05T05:24:35+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "landing"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "landing",
+   "score": 1,
+   "summary_ru": "Заказчику нужен SEO-специалист для улучшения органической выдачи сайта: исследование ключевых слов в SEMrush, on-page и off-page оптимизация, техаудит, линкбилдинг, аналитика и конкурентный анализ. Это SEO-услуга, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": []
+  },
+  "found_at": "2026-12-05T06:07:06+00:00"
+ },
+ {
+  "id": "flru:5531501",
+  "source": "flru",
+  "url": "https://www.fl.ru/projects/5531501/tehnicheskoe-zadanie-na-dorabotku-sayta-.html",
+  "title": "Техническое задание на доработку сайта",
+  "description": "Цель: модернизация действующего сайта без разработки с нуля и изменения существующей архитектуры.\n\n1. Административные панели - приоритет\n\nВосстановить и доработать четыре...",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "Sat, 05 Dec 2026 06:02:49 GMT",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "fixes"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "fixes",
+   "score": 6,
+   "summary_ru": "Заказчик хочет модернизировать действующий сайт без разработки с нуля и смены архитектуры. Приоритет — восстановить и доработать четыре административные панели. Описание в источнике обрезано, поэтому полный объём пока неясен.",
+   "reply": "Вы описываете модернизацию существующего сайта без переписывания с нуля, с приоритетом на административные панели: нужно восстановить и доработать четыре из них, сохранив текущую архитектуру. Я бы начал с аудита: проверил бы, что именно не работает в каждой панели, какие зависимости устарели и где есть ошибки. Затем закрывал бы задачи по приоритетам с промежуточными демо, чтобы вы видели результат по ходу работы. Ориентировочно первая панель займёт 3–5 рабочих дней, остальные по 2–4 дня каждая. Точнее сроки назову после просмотра полного ТЗ. Современный стек и ИИ-ассистенты в разработке позволяют двигаться быстро и при этом аккуратно вносить изменения.\n\nКакой стек используется сейчас и будет ли доступ к репозиторию и тестовой среде? Какие панели для вас важнее всего?\n\nПримеры работ с живыми демо смотрите в портфолио: https://grachoffprod.github.io/portfolio/\n\nЯков",
+   "reply_ru": "Вы описываете модернизацию существующего сайта без переписывания с нуля, с приоритетом на административные панели: нужно восстановить и доработать четыре из них, сохранив текущую архитектуру. Я бы начал с аудита: проверил бы, что именно не работает в каждой панели, какие зависимости устарели и где есть ошибки. Затем закрывал бы задачи по приоритетам с промежуточными демо, чтобы вы видели результат по ходу работы. Ориентировочно первая панель займёт 3–5 рабочих дней, остальные по 2–4 дня каждая. Точнее сроки назову после просмотра полного ТЗ. Современный стек и ИИ-ассистенты в разработке позволяют двигаться быстро и при этом аккуратно вносить изменения.\n\nКакой стек используется сейчас и будет ли доступ к репозиторию и тестовой среде? Какие панели для вас важнее всего?\n\nПримеры работ с живыми демо смотрите в портфолио: https://grachoffprod.github.io/portfolio/\n\nЯков",
+   "questions": [
+    "Какой полный список из четырёх административных панелей и что в каждой нужно восстановить или доработать?",
+    "Какой стек используется в проекте и будет ли доступ к репозиторию и тестовой среде?",
+    "Есть ли желаемые сроки запуска и кто будет принимать результат со стороны заказчика?"
+   ]
+  },
+  "found_at": "2026-12-05T06:07:06+00:00"
+ },
+ {
+  "id": "telegram:FreelanceBay/16917",
+  "source": "telegram",
+  "url": "https://t.me/FreelanceBay/16917",
+  "title": "Веб дизайнер",
+  "description": "💬\n Веб дизайнер\nИщем веб-дизайнера / разработчика лендингов!\nБлаготворительному фонду «Трамплин» нужен специалист для создания одностраничного сайта благотворительной акции.\nЧто необходимо:\n— разработать современный, привлекательный дизайн;\n— создать лендинг на Тильде по готовому техническому заданию;\n— адаптировать сайт под мобильные устройства;\n— подключить форму пожертвований, она уже есть, важно соединить настроить чтобы работала.\nБудем рады сотрудничеству, в том числе в формате профессионального волонтёрства.\n➖\n➖\n➖\n➖\n➖\n➖\n➖\n➖\n➖\n➖\n📣\nРазместить вакансию\n / \nрекламу\n⚡️\n Получать больше вакансий быстрее: \n«Работодром PRO»",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "2026-12-05T05:12:15+00:00",
+  "lang": "ru",
+  "project_type": null,
+  "direct": true,
+  "topics": [
+   "landing"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "landing",
+   "score": 4,
+   "summary_ru": "Благотворительный фонд «Трамплин» ищет специалиста, который сделает адаптивный одностраничный сайт акции на Тильде по готовому ТЗ и подключит уже существующую форму пожертвований. Бюджет не указан, а в описании упоминается волонтёрский формат.",
+   "reply": "Здравствуйте! Вам нужен одностраничный сайт для благотворительной акции фонда «Трамплин»: современный адаптивный дизайн, сборка на Тильде по готовому ТЗ и настройка формы пожертвований, чтобы она реально работала. Я бы сначала сверил ТЗ с дизайном, затем собрал страницу, проверил мобильную версию на реальных устройствах и подключил форму к нужному сервису приёма платежей или таблице. Для лендинга такого объёма обычно хватает 3–5 рабочих дней. Оплату можно обсудить в USDT (TRC20 / TON) или другом удобном формате. Какая форма пожертвований используется сейчас и есть ли к ней доступ? Когда нужно запустить акцию? Примеры живых работ: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Здравствуйте! Вам нужен одностраничный сайт для благотворительной акции фонда «Трамплин»: современный адаптивный дизайн, сборка на Тильде по готовому ТЗ и настройка формы пожертвований, чтобы она реально работала. Я бы сначала сверил ТЗ с дизайном, затем собрал страницу, проверил мобильную версию на реальных устройствах и подключил форму к нужному сервису приёма платежей или таблице. Для лендинга такого объёма обычно хватает 3–5 рабочих дней. Оплату можно обсудить в USDT (TRC20 / TON) или другом удобном формате. Какая форма пожертвований используется сейчас и есть ли к ней доступ? Когда нужно запустить акцию? Примеры живых работ: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какая форма пожертвований используется сейчас и какой сервис принимает платежи? Есть ли доступ к настройкам?",
+    "Когда нужно запустить акцию и есть ли уже готовое ТЗ и макет дизайна?",
+    "Какой формат сотрудничества вы рассматриваете: оплата или волонтёрская помощь, и есть ли ориентировочный бюджет?"
+   ]
+  },
+  "found_at": "2026-12-05T06:07:06+00:00"
+ },
+ {
   "id": "freelancer:40851213",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/full-stack-development/Indian-Youth-Entrepreneurship-Hub",
@@ -14924,261 +15202,5 @@
    ]
   },
   "found_at": "2026-12-03T07:56:03+00:00"
- },
- {
-  "id": "freelance_ru:17087",
-  "source": "freelance_ru",
-  "url": "https://freelance.ru/task/view/17087",
-  "title": "Инженер АСУ ТП (гибрид СПБ)",
-  "description": "АСУ ТП программист уровня SCADA-систем (распределенные, с большими базами данных с разными сложными техническими объектами — заводы с разными цехами, работающими в единой системе).Задачи на проектеЗаниматься с командой проектом по интеграции промышленного оборудования, в том...",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "03.12.2026 10:52",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "api_integration",
-   "score": 1,
-   "summary_ru": "Вакансия штатного инженера АСУ ТП / программиста SCADA-систем в гибридном формате (Санкт-Петербург) для интеграции промышленного оборудования на заводах. Это трудоустройство, а не фриланс-проект.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Это штатная позиция или разовый проект с оплатой по результату?",
-    "Какой объём работ и сроки указаны в полном описании вакансии?"
-   ]
-  },
-  "found_at": "2026-12-03T07:56:03+00:00"
- },
- {
-  "id": "telegram:theyseeku/41025",
-  "source": "telegram",
-  "url": "https://t.me/theyseeku/41025",
-  "title": "Ищу 10 человек, которых научу собирать чат-ботов по шаблону, как пазлы.",
-  "description": "Ищу 10 человек, которых научу собирать чат-ботов по шаблону, как пазлы.\nМои ученики берут за одну задачу 5–9 тыс. ₽\nУ меня на такую задачу уходит 3–4 часа.\nОпыт для старта обучения: не нужен.\nКак устроено обучение:\n1. \nПроходишь быстрое обучение на практике\n;\n2. Ищешь проект по моей методике;\n3. Собираешь бота по проверенному шаблону;\n4. Наставник проверяет работу;\n5. Сдаешь проект клиенту.\nДаниил из Балашихи был военнослужащим. С июля 2024 года он собирает чат-ботов для бизнеса и уже заработал 4 млн ₽. Говорит, что теперь у него больше времени на семью, друзей и отдых.\n406 моих учеников уже нашли клиентов по этой методике\n. А Wordstat показывает 10 786 запросов в месяц от бизнеса на эту услугу.\nСпрос есть. Нужны руки и голова.\nЧтобы быстро разобраться во всех нюансах – \nзапускай бота\n.\nТам пошаговый план старта и гайд по поиску клиентов.\n8 мест еще свободно",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "2026-12-03T07:03:14+00:00",
-  "lang": "ru",
-  "project_type": null,
-  "direct": true,
-  "topics": [
-   "tg_bot"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "tg_bot",
-   "score": 1,
-   "summary_ru": "Это не заказ на разработку, а набор учеников на платный курс по сборке чат-ботов с обещаниями быстрого заработка и поиском клиентов. Конкретной задачи для исполнителя здесь нет.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Есть ли у вас конкретный проект, например бот для бизнеса, который нужно разработать под ключ?"
-   ]
-  },
-  "found_at": "2026-12-03T07:56:03+00:00"
- },
- {
-  "id": "freelancer:40848105",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/rendering/Luxury-Duplex-Cottage-Design-Coorg",
-  "title": "Luxury Duplex Cottage Design Coorg",
-  "description": "Architectural Design Required – Luxury Duplex Cottage with Rooftop Viewing Deck\n\nProject Location: Madikeri, Coorg, Karnataka, India\nProject Type: Luxury Nature-View Duplex Cottage\nPurpose: Homestay / Hospitality Accommodation\n\n1. Project Overview\n\nI am looking for an experienced architect or architectural designer to develop a complete architectural design for a luxury duplex cottage.\n\nI have created a reference video showing my envisioned cottage concept. The video will be attached for reference.\n\nThe cottage should have a modern, premium and nature-oriented design, with large glass openings, warm interiors, comfortable accommodation and beautiful views of the surrounding greenery.\n\nThe unique requirement is that the cottage should be usable in two different configurations:\n\n- Option A – Two Independent Units: Ground floor and first floor can be rented separately to two different guests.\n- Option B – Complete Duplex: Both floors can be connected and rented together to a family or group of 4–6 guests.\n\n2. Ground Floor Layout\n\nThe ground floor should include:\n\n- One comfortable bedroom.\n- A living hall with a sofa bed to accommodate additional guests.\n- An attached bathroom.\n- Suitable windows and openings for natural light and ventilation.\n- An independent entrance from outside.\n- An internal staircase connecting to the first floor.\n\nImportant: The internal staircase must have a proper lockable separation/door arrangement. When both floors are rented to separate guests, the internal staircase access should remain locked to ensure privacy and independent usage.\n\n3. First Floor Layout\n\nThe first floor should include:\n\n- One spacious bedroom.\n- An attached bathroom.\n- A premium bathtub positioned beside a large glass wall.\n- The bathtub area should offer a beautiful view of the surrounding greenery while maintaining guest privacy.\n- Large glass windows to maximise natural light and nature views.\n- An independent external entrance through an outside staircase.\n- An internal staircase connecting to the ground floor.\n\nThe bathtub and glass-wall arrangement is one of the key highlights of this cottage.\n\n4. Outdoor Balcony and Relaxation Net\n\nThe first floor should have an outdoor balcony with:\n\n- A suspended relaxation net / hammock-style net.\n- Space for guests to lie down and relax.\n- A view of the surrounding greenery.\n- Safe and structurally engineered support for the net.\n- Suitable weather-resistant materials and railing arrangements.\n\nThis space should create a unique relaxation experience for guests.\n\n5. Rooftop Viewing Deck\n\nI would also like to have a rooftop viewing deck above the cottage.\n\nRequirements:\n\n- Comfortable space for approximately 2–4 people.\n- Beautiful open views of the surrounding landscape.\n- Seating arrangement for relaxing and having coffee.\n- Suitable space for couples to spend private, romantic time.\n- Premium railing and safety arrangements.\n- Weather-resistant flooring and materials.\n- Provision for suitable ambient lighting.\n\nThe rooftop deck should be designed as a special guest-experience feature.\n\n6. Architectural Design and Appearance\n\nThe overall design should focus on:\n\n- Contemporary luxury architecture.\n- Modern glass façade.\n- Warm wooden finishes and natural textures.\n- Large glass openings with scenic views.\n- Elegant exterior lighting.\n- Efficient space utilisation.\n- A premium boutique-resort appearance.\n- Practical design suitable for the climate and rainfall conditions of Coorg.\n\nI want the final cottage to look premium while remaining practical and economical to construct and maintain.\n\n7. Required Deliverables\n\nThe selected architect should provide:\n\n1. Detailed ground-floor architectural plan.\n2. Detailed first-floor architectural plan.\n3. Rooftop viewing deck plan.\n4. External staircase and internal staircase layout.\n5. Furniture and interior space-planning layout.\n6. All four-side elevation drawings.\n7. Building sections showing floor heights and staircase arrangements.\n8. Detailed 3D exterior renders.\n9. 3D interior renders of both floors.\n10. Detailed bathtub and glass-wall design.\n11. Balcony and suspended relaxation-net design.\n12. Rooftop deck design.\n13. Door and window schedules.\n14. Electrical and plumbing layouts.\n15. Structural design coordination and construction drawings.\n16. Material and finish recommendations.\n17. Preliminary Bill of Quantities (BOQ) and estimated construction cost.\n\n8. Important Functional Requirements\n\nThe architect must specifically consider:\n\n- Independent access to both floors.\n- Lockable internal staircase for separate guest bookings.\n- Complete privacy between the two accommodation units.\n- Proper bathroom ventilation and waterproofing.\n- Structural safety of the suspended relaxation net.\n- Waterproofing and drainage for the rooftop deck.\n- Safety glass and appropriate balcony/terrace railings.\n- Rainwater management considering Coorg's heavy rainfall.\n- Proper natural lighting and ventilation.\n\n9. What I Expect from the Architect\n\nI am looking for someone who can convert my reference concept into a practical, construction-ready architectural design.\n\nThe design should not be limited to 3D visualisation. It must include proper dimensions, technical drawings, structural coordination and all necessary details required for actual construction.\n\nPlease share your relevant experience in designing luxury cottages, villas, homestays, resorts or hospitality properties.\n\nReference: A video showing my envisioned cottage concept will be attached to this project. Please study it before submitting your proposal.\n\nNote: Exact site dimensions, site levels, orientation and other construction details will be shared with the selected architect.",
-  "budget": 1500.0,
-  "budget_min": 600.0,
-  "currency": "INR",
-  "posted_at": "2026-12-03T06:56:48+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "booking"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "booking",
-   "score": 1,
-   "summary_ru": "Заказчик ищет архитектора для полного архитектурного проекта роскошного дуплекс-коттеджа в Кургге (Индия) с планировками, фасадами, разрезами и смотровой крышей. Это архитектурное проектирование, а не разработка ПО, поэтому оно не относится к услугам Якова.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": []
-  },
-  "found_at": "2026-12-03T06:59:33+00:00"
- },
- {
-  "id": "freelancer:40848093",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/automation/Automated-Word-Proofread-PDF-Conversion",
-  "title": "Automated Word Proofread and PDF Conversion",
-  "description": "I need a small utility that lets a user upload a Word file—most of the time it will be a letter or other simple text document—automatically runs a full spelling and grammar check, applies the fixes, and then hands back two files: the corrected .docx and a perfectly matched PDF. \n\nThe workflow has to be completely hands-off for the end user: one click in a desktop app, command-line tool, or lightweight web page is fine as long as the result is reliable. Under the hood you are free to use Microsoft Word automation, Office JS, Python-docx + python-com, LibreOffice headless, or a cloud service such as Microsoft Editor, LanguageTool, or Grammarly (license permitting). What matters is that:\n\n• every detected spelling or grammar issue is resolved automatically or with a sensible default \n• original formatting—margins, headers, footers, tables—stays intact \n• the generated PDF looks identical to the cleaned Word file \n\nDeliverables \n1. Fully commented source code and any scripts or batch files needed to run it \n2. A concise README covering setup, dependencies, and one-click or single-command usage \n3. Sample input and output files proving a document with intentional errors comes back as a corrected .docx and a matching PDF \n4. Brief note on how to swap in a different proofreading engine later if needed \n\nAcceptance test: using my set of sample letters (containing misspellings and basic grammar faults), the tool must return a typo-free Word document and an indistinguishable PDF, with no leftover red or blue squiggles when reopened in Word.",
-  "budget": 1250.0,
-  "budget_min": 750.0,
-  "currency": "INR",
-  "posted_at": "2026-12-03T06:52:14+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": null,
-  "found_at": "2026-12-03T06:59:33+00:00"
- },
- {
-  "id": "freelancer:40848094",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/google-ads/Google-Ads-Setup-for-Travel",
-  "title": "Google Ads Setup for Travel",
-  "description": "I have a brand-new Google Ads account for my travel company and I want it structured correctly from day one so it starts generating genuine travel-booking enquiries. The first focus is holiday packages aimed at international destinations; everything else can follow once this cornerstone campaign is performing.\n\nHere’s what I need: the account built out with well-researched keywords, tightly themed ad groups, compelling copy that speaks to travellers looking for packaged holidays abroad, and the proper extensions to capture leads. Conversion tracking should be implemented through Google Ads and, if helpful, Google Tag Manager so we can see exactly which ads turn into enquiries. I will provide landing-page access; you handle the rest—from initial campaign architecture to launch, plus a short hand-over document explaining how to monitor and optimise.\n\nPlease outline the steps you’ll take, the data you’ll need from me, and an estimated timeline for going live.",
-  "budget": 12500.0,
-  "budget_min": 1500.0,
-  "currency": "INR",
-  "posted_at": "2026-12-03T06:51:01+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "landing",
-   "booking"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "landing",
-   "score": 2,
-   "summary_ru": "Заказчик турагентства просит настроить с нуля рекламный аккаунт Google Ads: подобрать ключевые слова, сгруппировать объявления, написать тексты, добавить расширения и настроить отслеживание конверсий через Google Tag Manager. Это маркетинговая работа с рекламой, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли вам только настройка рекламных кампаний, или также разработка или доработка посадочных страниц?",
-    "Какой у вас бюджет на рекламу в месяц и какие направления туров должны быть в приоритете?"
-   ]
-  },
-  "found_at": "2026-12-03T06:59:33+00:00"
- },
- {
-  "id": "freelancer:40848081",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/web-development/Web-Based-Commerce-Platform-Flash",
-  "title": "Web-Based E-Commerce Platform – Flash Market",
-  "description": "I want to develop a modern, responsive, and user-friendly web-based e-commerce platform called \"Flash Market\".\n\nThe project focuses on providing customers with an easy online shopping experience where they can explore products, view product details, and purchase items through a simple and attractive interface.\n\nKey features include:\n\n1. User registration and login.\n2. Product browsing and category management.\n3. Product search and filtering.\n4. Shopping cart functionality.\n5. Order management.\n6. Customer profile management.\n7. Admin dashboard for managing products and orders.\n8. Responsive design for mobile, tablet, and desktop.\n\nThe website should have a clean user interface, fast loading speed, secure database management, and maintainable code.\n\nThe goal is to create a complete web-based marketplace that makes online shopping simple and convenient.",
-  "budget": 1250.0,
-  "budget_min": 750.0,
-  "currency": "INR",
-  "posted_at": "2026-12-03T06:40:05+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "shop",
-   "score": 3,
-   "summary_ru": "Клиент хочет адаптивную интернет-магазин-платформу «Flash Market» с регистрацией, каталогом, поиском и фильтрами, корзиной, управлением заказами, профилями и админ-панелью. Бюджет очень низкий (1250 INR) для такого объёма.",
-   "reply": "You're looking for a responsive online store with user accounts, a product catalog with categories, search and filters, a shopping cart, order handling, and an admin dashboard. I'd build it on a modern stack with AI-assisted development, which keeps the timeline short. Since the budget is limited, I'd suggest starting with a core MVP: catalog, search and filtering, cart, orders, and the admin panel. Customer profiles and extra features could follow in a second phase. A first working version could be ready in about 2–3 weeks, depending on the scope we agree on. How many products and categories do you expect at launch, and do you already have a design, or should I work from a clean template? Portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен адаптивный интернет-магазин с аккаунтами пользователей, каталогом товаров по категориям, поиском и фильтрами, корзиной, управлением заказами и админ-панелью. Я бы реализовал его на современном стеке с использованием ИИ-ассистентов в разработке, что позволяет держать сроки короткими. Так как бюджет ограничен, предлагаю начать с базовой версии (MVP): каталог, поиск и фильтрацию, корзину, заказы и админ-панель. Профили клиентов и дополнительные функции можно добавить во втором этапе. Первая рабочая версия могла бы быть готова примерно за 2–3 недели, в зависимости от согласованного объёма. Сколько товаров и категорий планируется на старте и есть ли у вас готовый дизайн, или лучше использовать чистый шаблон? Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Сколько товаров и категорий планируется на старте?",
-    "Есть ли готовый дизайн, или нужно подобрать интерфейс/шаблон?"
-   ]
-  },
-  "found_at": "2026-12-03T06:59:33+00:00"
- },
- {
-  "id": "freelancer:40848057",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/3d-modelling/Find-Master-Artisan-for-Scale",
-  "title": "Find a Master Artisan for a 1:12 Scale Ball-Jointed Heirloom Doll (Proof Required)",
-  "description": "We are a luxury heirloom dollhouse brand looking for a skilled studio or individual artisan to make a small ball-jointed doll family. We are starting with one prototype, a girl about 11 to 12 cm tall.\n\nWhat we need:\n- True ball jointing at the neck, shoulders, elbows, hips and knees, so she can stand, sit and hold a pose.\n- A soft, Waldorf-inspired look with a matte, skin-like finish.\n- Small glass bead eyes, or finely hand-painted eyes.\n- Brown mohair hair, firmly secured.\n- A hand-tailored wardrobe at this scale.\n- Later: an adult of 14 to 15 cm, a baby of 7 to 8 cm and a small dog, then 10 to 20 family sets a year.\n\nTo be considered, your bid must include:\n- Your own unedited photos of jointed dolls you have made at 15 cm or smaller, with a ruler in the shot.\n- The studio or artist's name, and their location.\n- A rough price and timeline for one prototype.\n\nBids without real photos of your own small jointed doll work will not be considered. No plush toys or printed vinyl fashion dolls. Full designs are shared only after an NDA is signed. Payment is in milestones, released only after photo approval at each stage. The finished dolls must be able to pass US toy safety testing.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-12-03T06:22:40+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "mvp"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "mvp",
-   "score": 1,
-   "summary_ru": "Клиент ищет мастера-кукольника для изготовления шарнирной куклы-прототипа масштаба 1:12 из мохера с подвижными суставами, а также гардероба. Это ручное изготовление физических изделий, а не разработка ПО.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли клиенту какая-либо цифровая часть проекта, например сайт или онлайн-каталог для будущих наборов?",
-    "Готов ли клиент рассматривать разработку программного обеспечения, если изготовление кукол не входит в предложение?"
-   ]
-  },
-  "found_at": "2026-12-03T06:59:33+00:00"
- },
- {
-  "id": "freelancer:40848056",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/web-design/Modernize-Website-for-Speed-Clarity",
-  "title": "Modernize Website for Speed and Clarity",
-  "description": "Our current website needs updating and either looking to making changes to the current website so it is less cluttered and faster to upload or if better to produce a new site, the only add on the current site has is the ability for someone to make an appointment.",
-  "budget": 12000.0,
-  "budget_min": 6000.0,
-  "currency": "HKD",
-  "posted_at": "2026-12-03T06:22:26+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "booking"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "booking",
-   "score": 6,
-   "summary_ru": "Клиент хочет упростить и ускорить свой текущий сайт или сделать новый, сохранив только функцию онлайн-записи. Бюджет 12 000 HKD, описание довольно general.",
-   "reply": "You want your current site lighter and faster to load, or rebuilt if that makes more sense, with the appointment booking kept as the one feature. I'd start with a quick audit of the existing site: load speed, what's adding clutter, and how the booking flow works today. From there I'd either trim and optimize the current build or propose a clean rebuild on a modern stack with a simpler structure, optimized images, and a clearer booking form. Estimated timeline: about 1–2 weeks for the audit and plan, then 2–3 weeks for the build, depending on page count. See the portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вы хотите, чтобы текущий сайт стал легче и быстрее загружался, либо был пересобран заново, если это разумнее, при этом онлайн-запись осталась единственной дополнительной функцией. Я бы начал с быстрого аудита существующего сайта: скорость загрузки, что перегружает страницы и как сейчас работает запись. Дальше либо упростил и оптимизировал текущую сборку, либо предложил чистую пересборку на современном стеке с более простой структурой, оптимизированными изображениями и понятной формой записи. Ориентировочные сроки: около 1–2 недель на аудит и план, затем 2–3 недели на разработку, в зависимости от количества страниц. Посмотреть портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nЯков",
-   "questions": [
-    "Какой у вас сейчас сайт и сколько в нём страниц?",
-    "Запись сейчас привязана к какому-то календарю или CRM, которыми вы уже пользуетесь?"
-   ]
-  },
-  "found_at": "2026-12-03T06:59:33+00:00"
- },
- {
-  "id": "freelancer:40848052",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/business-development/GST-Registration-Referral-Partners",
-  "title": "GST Registration Referral Partners – Commission-Based Opportunity",
-  "description": "We are looking for reliable individuals to join our GST Registration Referral Partner Network.\n\nThe objective is to identify and coordinate with potential clients from two target segments:\n\n1. New small businesses, entrepreneurs and startups.\n2. Online sellers, e-commerce businesses and freelancers who require GST registration.\n\nResponsibilities:\n\n- Identify potential GST registration clients.\n- Contact and coordinate with interested prospects.\n- Assist in collecting required information and supporting documents.\n- Prepare and forward complete document packages to our team.\n- Coordinate with our team regarding application progress.\n\nOur team will provide training, updated document checklists, GST Portal process guidance and referral tracking support.\n\nCommission Structure:\n\nPartners will receive an agreed commission for every eligible referral successfully processed and filed by our team.\n\nCommission terms will be mutually agreed upon before starting the partnership.\n\nIdeal Candidates:\nInsurance agents, loan consultants, financial advisors, business brokers, real estate agents, marketing professionals, freelancers and independent business networkers.\n\nThis is an independent referral partnership, not a salaried employment opportunity.",
-  "budget": 12500.0,
-  "budget_min": 1500.0,
-  "currency": "INR",
-  "posted_at": "2026-12-03T06:19:38+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 1,
-   "summary_ru": "Заказчик ищет партнёров по реферальной программе для привлечения клиентов на регистрацию GST за комиссию. Это агентская продажа и сбор документов, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Есть ли в этой вакансии какая-либо задача по разработке сайта, бота или сервиса, или речь только о реферальных продажах?",
-    "Планируете ли вы выделить технические задачи, например, систему трекинга рефералов, и если да, то каков её бюджет?"
-   ]
-  },
-  "found_at": "2026-12-03T06:59:33+00:00"
  }
 ]
