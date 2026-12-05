@@ -1,5 +1,410 @@
 [
  {
+  "id": "freelancer:40851587",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/3d-animation/Build-Futuristic-JARVIS-Assistant",
+  "title": "Build Futuristic JARVIS AI Assistant",
+  "description": "# JARVIS AI – Advanced Personal AI Assistant\n\nJARVIS AI is an advanced, futuristic personal AI assistant inspired by Iron Man's JARVIS, designed to make human-computer interaction smarter, faster, and more intuitive. This project combines Artificial Intelligence, voice interaction, modern UI/UX, and 3D visualization to create an intelligent assistant that can understand user commands and provide useful information through natural conversations. It features a futuristic 3D animated AI Orb built using Three.js, dynamic particle rings, holographic HUD elements, audio-reactive animations, and a modern interactive interface. The system is designed with the vision of becoming an intelligent digital companion capable of answering questions, assisting with daily tasks, processing voice commands, and supporting productivity through AI-powered functionality. The project focuses on delivering a premium user experience with futuristic visuals, smooth animations, and intelligent interaction. JARVIS AI represents the combination of modern web technologies and AI integration to create a next-generation personal assistant.\n\n**Technologies:** HTML, CSS, JavaScript, Three.js, Voice Recognition, and Modern UI/UX Design.\n\n**Project Type:** AI Assistant | Personal AI | 3D Web Interface | AI Integration",
+  "budget": 37500.0,
+  "budget_min": 12500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-05T09:47:10+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 4,
+   "summary_ru": "Заказчик хочет веб-приложение в стиле JARVIS: 3D-анимированный AI-шар на Three.js, голосовое управление, HUD-элементы и ответы через AI-модель. Бюджет небольшой (37 500 INR) при широком объёме и расплывчатом описании.",
+   "reply": "You want a JARVIS-style web assistant: a Three.js AI orb with particle rings and HUD elements, voice commands, and answers from an AI model. I'd build it as a single-page app with voice input through the Web Speech API, an LLM API call for responses, and animations that react to the mic and speech output levels. I'd start with a core version (voice in, AI answer out, orb reacting to state), then add the HUD and extra productivity features. A solid first version with the core features could be ready in about 2–3 weeks, depending on how many extras you want. Which AI provider do you plan to use, and does the assistant need to support languages other than English? Portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы хотите веб-ассистента в стиле JARVIS: 3D-шар на Three.js с кольцами из частиц и HUD-элементами, голосовые команды и ответы от AI-модели. Я бы сделал одностраничное приложение: ввод голоса через Web Speech API, запрос к LLM API для ответов и анимации, которые реагируют на уровень звука с микрофона и синтеза речи. Сначала сделал бы базовую версию (голос на входе, ответ AI на выходе, шар реагирует на состояние), затем добавил бы HUD и дополнительные функции для продуктивности. Solid первая версия с основными функциями может быть готова примерно за 2–3 недели, в зависимости от количества дополнительных функций. Какую AI-модель вы планируете использовать и нужна ли поддержка языков, кроме английского? Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nЯков",
+   "questions": [
+    "Какую AI-модель или провайдера вы планируете использовать (OpenAI, Gemini, Claude или другой)?",
+    "Нужна ли поддержка языков, кроме английского, для голосовых команд и ответов?",
+    "Какие конкретные функции должны быть в первой версии, а что можно отложить на потом?"
+   ]
+  },
+  "found_at": "2026-12-05T09:53:19+00:00"
+ },
+ {
+  "id": "freelancer:40851566",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/ai-agents/Build-Claude-Powered-Office-Automation",
+  "title": "Build Claude-Powered Office Automation Platform",
+  "description": "# AI Office Automation Using Claude AI, WhatsApp, NAS, Excel & Google Sheets\n\n## 1. Project Overview\n\nOm International Technical Services (OITS) executes railway, BharatNet, telecom, OFC, HDD and city gas distribution projects in India.\n\nWe seek a developer or agency to build, deploy and maintain a Claude-powered AI office assistant for MB filling, expense records, tenders, procurement, document filing and progress analysis.\n\nThe system must run continuously without management PCs being switched on, subject to NAS/server/network availability.\n\n## 2. Company Knowledge Base\n\n- Study work orders, historical records, templates and SOPs; build a searchable company NAS knowledge base.\n- Develop reusable Claude Skills for client-specific formats and workflows.\n- Retrieve credentials and contractual records; separate legal entities and incorporate authorised feedback.\n\n## 3. WhatsApp Integration (Critical Requirement)\n\n- Establish a dedicated company-owned WhatsApp Business number for the AI assistant.\n- Enable it to join and automatically analyse communications in existing company project, accounts, procurement and management groups wherever officially supported.\n- Process text, photographs, screenshots, PDFs, Excel files, documents and voice notes in English, Hindi and Hinglish.\n- Classify progress and expenses by project, employee, date and department; flag duplicates, conflicts and omissions.\n- Retain source references, import historical chat exports and file attachments on NAS.\n- Send authorised reminders and reports; accept management instructions via text and voice notes.\n\nDemonstrate compliant existing-group integration during the pilot; disclose limitations and propose alternatives if direct access is unavailable. No unauthorised scraping.\n\n## 4. Measurement Book (MB) Automation\n\n### A. T&D MBs – External Website\n\nOur existing external website contains Trenching and Ducting (T&D) execution data. The AI shall:\n\n- Connect securely using APIs, report downloads or authorised browser automation, depending on website capabilities.\n- Retrieve project/block/ring/route, chainage, date, location, length and required measurements.\n- Fill approved T&D MB Excel templates; synchronise new and corrected records.\n- Detect duplicate measurements, overlapping chainages, missing details and discrepancies.\n- Reconcile quantities against previous MBs and contractual BOQs; identify executed quantities not yet recorded.\n- Link entries to website records and save MBs on NAS.\n- Use read-only website access and report extraction failures.\n\n### B. OFC Blowing MBs – Google Sheets\n\n- Claude shall create editable Google Sheets matching existing OFC MB inputs, by project/block/ring/route as required.\n- Share sheets with authorised site supervisors for entering actual OFC Blowing measurements.\n- Configure appropriate fields, dropdowns, validation, editing permissions and protected formulas.\n- Retrieve new/corrected entries; flag incomplete, duplicate or inconsistent measurements and seek clarification.\n- Fill existing OFC MB Excel templates using validated Google Sheet data.\n- Maintain cumulative quantities, source references and corrections; save MBs on NAS.\n- Google accounts and sheets must remain under company ownership.\n\n### Common MB Requirements\n\nPreserve existing Excel templates, formatting, formulas and sheet structures. Support scheduled and on-demand filling, version control, exception reporting and human verification. Never fabricate missing measurements or double-count records.\n\nEXCLUDED: RA bills, final bills, invoices, billing amounts, contractual deductions and payment calculations. The AI shall only fill, update, validate and maintain MBs. Billing and certification remain with company personnel.\n\n## 5. Accounts Data Filing and Excel Expense Management\n\n- Collect expenses from WhatsApp, email, invoices, receipts, payment screenshots and bank statements.\n- Maintain a central Excel expense register on NAS, separated by project, site and legal entity.\n- Record dates, amounts, beneficiaries, descriptions, expense categories, payment modes and transaction references wherever available.\n- Categorise diesel, labour, repairs, transport, accommodation, materials, subcontractor and admin expenses; track reported advances separately.\n- Rename, classify and file supporting documents on NAS; link entries to sources.\n- Identify duplicate transactions, missing documents and conflicting amounts; flag unverified expenses for review.\n- Generate daily/weekly/monthly expense summaries by project and category; flag unusual spending.\n- Maintain approved Excel formats, version history and audit trails.\n\nEXCLUDED: Tally or any accounting software integration, vouchers, ledger posting, invoice generation, GST/TDS calculations, statutory filings and financial transactions. Formal accounting remains with our accounts department.\n\n## 6. Tender Search and Preparation\n\n- Search government/private portals including IREPS, GeM, CPPP, BSNL, RVNL, GAIL, IOCL and BPCL.\n- Download NITs, BOQs, technical specifications and corrigenda; monitor deadlines and amendments.\n- Assess technical and financial eligibility against company credentials, with source references.\n- Prepare compliance matrices, checklists, declarations, undertakings and annexures; flag omissions and risks.\n- Fill BOQs using management-approved rates and assist with online tender forms wherever permitted.\n- Maintain a tender tracker, reminders and tender-specific NAS folders.\n- Final pricing, payments, digital signatures and bid submissions require authorised human control.\n\n## 7. Procurement and Vendor Management\n\n- Analyse BOQs and identify applicable technical specifications.\n- Search RDSO-approved manufacturers, OEMs and eligible vendors; verify credentials against official sources and maintain contact records.\n- Generate and send authorised RFQs; analyse email and WhatsApp quotations.\n- Prepare technical and commercial comparisons and draft purchase orders.\n- Track deliveries, authorised follow-ups and file procurement documents on NAS.\n\n## 8. Project Progress and Material Movement\n\n- Consolidate physical execution data from WhatsApp, external websites, Google Sheets and Excel without double-counting.\n- Maintain daily/weekly/monthly/cumulative project, site, block and ring-wise progress for HDD, T&D, OFC Blowing and other work.\n- Compare reported quantities with approved targets and MBs; calculate completed/balance quantities and completion percentages.\n- Identify shortfalls, discrepancies and missing progress reports; send reminders.\n- Maintain reported material inward/outward records only.\n- Analyse execution expenses, cost per metre and indicative profitability using management-provided revenue and expense records.\n\nEXCLUDED: Manpower management, labour/machinery deployment, downtime monitoring, material consumption tracking, reconciliation and consumption reports. These remain the responsibility of site supervisors.\n\n## 9. Email and Office Administration\n\n- Analyse authorised company email, identify pending actions, draft letters/replies, track approvals, file attachments on NAS and maintain routine office reports.\n\n## 10. NAS and Document Management\n\n- Securely connect to our NAS as primary storage; retrieve, create and update files using approved folders and naming conventions.\n- File MBs, expenses, progress, tenders, quotations, correspondence and permitted website/Google Sheet snapshots.\n- Enable natural-language file search and retrieval.\n- Implement access controls, versions, backups, recovery, audit logs and safe concurrent Excel updates. Prevent unauthorised deletion/overwriting and public NAS exposure.\n\n## 11. Management Dashboard and AI Assistant\n\nProvide a desktop/mobile dashboard and WhatsApp interface for progress, expenses, pending MB quantities, missing reports, tenders and procurement. Accept instructions to update T&D MBs, create OFC Sheets, fill OFC MBs, retrieve NAS documents and generate reports using traceable records.\n\n## 12. Technology, Security and Deliverables\n\nPreferred stack: Claude API, Cowork, Claude Code, custom Skills, MCP, Python, n8n, official WhatsApp Business API, Google Sheets/Drive APIs, REST APIs, webhooks, Excel automation, authorised browser automation, PostgreSQL where required, and secure local/approved cloud hosting. Alternatives may be proposed with justification.\n\nImplement role-based access, secure credentials, encryption, approval controls, audit logs, duplicate prevention, error recovery and backups. External messages/documents must not override company instructions or security controls.\n\nDeliver tested integrations, workflows, WhatsApp assistant, knowledge base, dashboard, source code/configurations, manuals, training, deployment, warranty and maintenance.\n\nOITS owns commissioned code, workflows and project IP. Data, NAS, hosting, API, WhatsApp and Google accounts remain company-controlled. NDA mandatory; obtain approval for external processing/storage.\n\n## 13. Proposal and Pilot Requirements\n\nSubmit portfolio, architecture, WhatsApp group/T&D website/Google Sheets/NAS integration methods, module-wise fixed price, milestones, timeline, recurring costs, security, code handover, warranty and AMC charges.\n\nPaid pilot: WhatsApp progress/expense extraction, Excel expense entries, NAS filing, T&D website retrieval, editable OFC Sheet creation/sharing, both MB formats, duplicate prevention and tender eligibility analysis.\n\nLong-term technical partner required, not a chatbot developer. Delhi NCR onsite support preferred. Generic proposals without an implementation approach will be rejected.",
+  "budget": 250000.0,
+  "budget_min": 150000.0,
+  "currency": "INR",
+  "posted_at": "2026-12-05T09:33:59+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "tg_bot",
+   "automation",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "automation",
+   "score": 5,
+   "summary_ru": "Заказчик (OITS, Индия) хочет получить AI-ассистента на базе Claude для работы с measurement book (MB) по сетям связи и газу: заполнение Excel-шаблонов по данным внешнего сайта и Google Sheets, учёт расходов из WhatsApp и файлов, база знаний на NAS. Бюджет 250 000 INR, объём большой, а интеграция с WhatsApp требует уточнения.",
+   "reply": "You need an AI assistant that fills your T&D and OFC measurement books from website data and Google Sheets, tracks expenses from WhatsApp and files, and runs on your NAS without office PCs. I'd split it into phases: first the NAS knowledge base and the OFC Google Sheets workflow with validation, then the T&D data sync and Excel template filling, then WhatsApp intake with classification and duplicate checks. Claude would handle document parsing and classification, with a review queue for conflicts so nothing is filled without human verification. For WhatsApp, the official Business API doesn't let a bot freely join existing groups, so I'd confirm what's permitted and propose an alternative if needed. A realistic first milestone is about 3–4 weeks, with the full scope depending on the pilot. Portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nTwo questions: Can you share read-only API access or report exports for the T&D website? Are the WhatsApp groups on a Business account or regular accounts?\n\nYakov",
+   "reply_ru": "Вам нужен AI-ассистент, который заполняет ваши measurement book для T&D и OFC по данным сайта и Google Sheets, ведёт учёт расходов из WhatsApp и файлов и работает на вашем NAS без включённых офисных ПК. Я бы разбил проект на этапы: сначала база знаний на NAS и рабочий процесс OFC в Google Sheets с валидацией, затем синхронизация T&D-данных и заполнение Excel-шаблонов, затем приём из WhatsApp с классификацией и проверкой дублей. Claude будет разбирать документы и классифицировать записи, а конфликты пойдут в очередь на проверку человеком, чтобы ничего не заполнялось без подтверждения. По WhatsApp официальный Business API не позволяет боту свободно входить в существующие группы, поэтому я бы сначала уточнил, что разрешено, и при необходимости предложил альтернативу. Ориентировочный срок первого этапа — 3–4 недели, полный объём зависит от пилота. Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nДва вопроса: можете ли вы дать доступ только для чтения к API сайта T&D или выгрузки отчётов? Группы WhatsApp работают с бизнес-аккаунтом или с обычными аккаунтами?\n\nYakov",
+   "questions": [
+    "Можете ли вы предоставить доступ только для чтения к API сайта T&D или выгрузки отчётов?",
+    "Группы WhatsApp работают с бизнес-аккаунтом или с обычными аккаунтами сотрудников?",
+    "Есть ли у вас образцы утверждённых Excel-шаблонов MB и примеры записей из Google Sheets для OFC?"
+   ]
+  },
+  "found_at": "2026-12-05T09:53:19+00:00"
+ },
+ {
+  "id": "freelancer:40851569",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/user-experience-design/Platform-Revamp-Apps",
+  "title": "AI Platform UX Revamp & Apps",
+  "description": "I already have an AI-powered services website online, but the user journey still feels clunky and I don’t yet offer a companion mobile experience. I want to tackle both issues in one project:\n\n• Re-work the existing web interface so visitors can reach our AI tools and place service orders with the fewest possible clicks. \n• Build matching Android and iOS apps (publish-ready for Google Play and the Apple Store) that mirror the same streamlined flow.\n\nCore actions I must enable for every platform\n• استخدام أدوات الذكاء الاصطناعي وطلب الخدمات \n• تبسيط خطوات استخدام أدوات الذكاء الاصطناعي وطلب الخدمة \n\nWhat I expect from you\n– Audit the current journey, map friction points, and propose a cleaner navigation structure. \n– Design new, intuitive screens (Figma, Sketch, or comparable) for web, Android, and iOS. \n– Develop and integrate the mobile apps, ensuring feature parity with the refreshed site. \n– Connect all front ends to my existing backend and payment logic. \n– Hand over source code, design files, and store-ready builds, plus brief documentation for future maintenance.\n\nIf you have solid experience in UX/UI for SaaS or AI tools and can deliver production-grade Flutter, React Native, or native code, let’s talk. I’m ready to move quickly once we agree on milestones and timelines.",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "USD",
+  "posted_at": "2026-12-05T09:32:40+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "saas"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "saas",
+   "score": 3,
+   "summary_ru": "Клиент хочет переработать UX существующего сайта с AI-сервисами (меньше кликов до инструмента и заказа) и сделать Android и iOS приложения с тем же потоком, подключённые к текущему бэкенду и оплате. Бюджет 250 USD явно не покрывает весь объём: аудит, дизайн для трёх платформ и две store-ready сборки.",
+   "reply": "From your brief, you want visitors on the AI services site to reach a tool or place an order in fewer clicks, plus Android and iOS apps that follow the same flow and connect to your existing backend and payments. The full scope (audit, designs for three platforms, two store-ready apps) is larger than $250, so I'd suggest a first milestone: a short audit with a simplified navigation map and a redesigned web ordering flow. I work with a modern stack and AI-assisted development, so that milestone can move quickly, roughly 1–2 weeks. The mobile apps would be scoped as a second phase once the web flow is agreed. Which mobile approach do you prefer, Flutter or React Native, and is there API documentation for the backend? You can see live demos here: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Из описания я понял, что вы хотите, чтобы посетители сайта с AI-сервисами могли перейти к инструменту или оформить заказ за меньшее количество кликов, а также получить Android и iOS приложения с тем же сценарием, подключённые к вашему текущему бэкенду и оплате. Полный объём (аудит, дизайн для трёх платформ, две store-ready сборки) больше 250 USD, поэтому предлагаю первый этап: короткий аудит с упрощённой картой навигации и переработанный веб-сценарий заказа. Я работаю с современным стеком и использую ИИ-ассистенты в разработке, так что этот этап можно сделать быстро, примерно за 1–2 недели. Мобильные приложения можно спланировать вторым этапом после согласования веб-сценария. Какой мобильный подход вы предпочитаете, Flutter или React Native, и есть ли у бэкенда API-документация? Живые демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какой мобильный подход вы предпочитаете: Flutter, React Native или нативная разработка?",
+    "Есть ли у вашего бэкенда API-документация и доступ к тестовому окружению?",
+    "Готовы ли вы разбить проект на этапы с отдельным бюджетом, начав с веб-части?"
+   ]
+  },
+  "found_at": "2026-12-05T09:53:19+00:00"
+ },
+ {
+  "id": "freelancer:40851567",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/web-design/Lead-Generating-Business-Website-40851567",
+  "title": "Lead-Generating Business Website",
+  "description": "I’m looking to launch a clean, professional business website whose primary job is to convert visitors into enquiries. The site should clearly showcase our services and make it effortless for prospects to reach out.\n\nHere’s what I need:\n• A modern, responsive design that looks great on desktop and mobile. \n• Clear service pages and an engaging home page that highlights our value proposition. \n• An easy-to-use enquiry form (ideally with basic spam protection) routed to our company email. \n• Simple content management—WordPress or a comparable CMS is fine—as long as I can edit text and images myself later. \n• Basic SEO best practices baked in: fast loading, logical headings, and meta descriptions ready for search engines. \n\nI’ll provide the core copy and brand assets; you handle layout, theme customization, and any lightweight graphics needed to keep the look consistent.\n\nPlease outline your proposed approach, estimated timeline, and any similar lead-generation sites you’ve built.",
+  "budget": 25.0,
+  "budget_min": 15.0,
+  "currency": "USD",
+  "posted_at": "2026-12-05T09:31:51+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "site_template",
+   "score": 3,
+   "summary_ru": "Заказчик хочет запустить современный адаптивный сайт-визитку на WordPress с страницами услуг, формой заявки с защитой от спама, отправкой на корпоративную почту и базовой SEO-оптимизацией. Бюджет очень низкий (25 USD) для такого объёма работ.",
+   "reply": "You want a clean, mobile-friendly business site that turns visitors into enquiries: a strong home page, clear service pages, a spam-protected form sent to your company inbox, and a CMS you can edit yourself. SEO basics like fast loading, logical headings and meta descriptions would be built in from the start. I'd use WordPress with a lightweight theme customized to your copy and brand assets, so the site stays fast and easy to update. For a 5–6 page site, I'd estimate about 5–7 days once I have your text, logo and images. How many pages do you need, and do you already have hosting and a domain? You can see live demos of my work here: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен аккуратный адаптивный сайт для бизнеса, который превращает посетителей в заявки: сильная главная страница, понятные страницы услуг, форма с защитой от спама, которая отправляется на корпоративную почту, и CMS, в которой вы сможете редактировать контент сами. Базовая SEO-оптимизация (быстрая загрузка, логичная структура заголовков, мета-описания) будет заложена с самого начала. Я бы использовал WordPress с облегчённой темой, настроенной под ваши тексты и брендовые материалы, чтобы сайт оставался быстрым и простым в обновлении. Для сайта из 5–6 страниц оценочный срок — около 5–7 дней после получения текстов, логотипа и изображений. Сколько страниц вам нужно и есть ли у вас уже хостинг и домен? Живые демо моих работ можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Сколько страниц нужно сделать и какие именно услуги должны быть на отдельных страницах?",
+    "Есть ли у вас уже хостинг и домен или их нужно подключить с нуля?"
+   ]
+  },
+  "found_at": "2026-12-05T09:53:19+00:00"
+ },
+ {
+  "id": "freelancer:40851558",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/javascript/Hourly-developer-manual-billing-test",
+  "title": "Hourly developer manual billing test",
+  "description": "Ongoing hourly maintenance and bug fixing. Manual invoice payment method test. PHP, JS, support.",
+  "budget": 40.0,
+  "budget_min": 20.0,
+  "currency": "USD",
+  "posted_at": "2026-12-05T09:26:25+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "fixes"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "fixes",
+   "score": 3,
+   "summary_ru": "Заказчик ищет почасовую поддержку и исправление багов в проекте на PHP и JS на постоянной основе. Описание расплывчатое, а в названии упоминается тест ручной оплаты счетом, поэтому задача выглядит неясной и бюджет небольшим.",
+   "reply": "From your brief, you need ongoing hourly help with bug fixing and support on a PHP and JS project. I'd start by reviewing the codebase and reproducing the open issues, then fix them in small, tested commits so you can see progress every day. I use modern tooling and AI-assisted development, so routine fixes move quickly, and a first batch of issues can usually be closed within a few days. To scope this properly, could you tell me what the project does and how many issues are currently open? Also, what response time do you expect for urgent bugs?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Судя по описанию, вам нужна постоянная почасовая помощь с исправлением багов и поддержкой проекта на PHP и JS. Я начну с анализа кодовой базы и воспроизведения открытых проблем, затем исправлю их небольшими протестированными коммитами, чтобы каждый день было видно прогресс. Я использую современные инструменты и ИИ-ассистенты в разработке, поэтому рутинные правки делаются быстро, и первую партию задач обычно можно закрыть за несколько дней. Чтобы правильно оценить объём работы, подскажите, что делает проект и сколько задач сейчас открыто. Также интересно, какое время реакции вы ожидаете на срочные баги?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Что именно делает проект и на какой платформе он работает?",
+    "Сколько задач или багов открыто сейчас и какие из них срочные?",
+    "Какое время реакции на срочные баги вам нужно?"
+   ]
+  },
+  "found_at": "2026-12-05T09:53:19+00:00"
+ },
+ {
+  "id": "freelancer:40851556",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/sales/Evden-acak-Sat-Temsilcisi",
+  "title": "Evden Çalışacak Satış Temsilcisi",
+  "description": "Bahis sitemizin büyüyen ekibine, tamamen home office çalışacak yeni bir Call Center temsilcisi katmak istiyorum. Ana hedefimiz, elimizdeki potansiyel müşteri listelerini arayarak siteye yeni üye kazandırmak. Bu nedenle telefonda satış konusunda deneyimli, ikna kabiliyeti yüksek ve hedef odaklı bir çalışma stiline sahip olman senin için büyük avantaj olacak.\n\nGünlük iş akışı\n• Sana sağladığım sıcak lead listelerini arayacak, net ve güven veren bir dille platformumuzu tanıtacaksın. \n• Görüşme sırasında üyelik adımlarını tarif edecek, varsa soruları yanıtlayacak ve kaydın tamamlanmasını sağlayacaksın. \n• Her aramanın sonucunu CRM’e kısa notlarla işleyecek, kapatılan satışları raporlayacaksın.\n\nÇalışma düzeni ve kazanımlar\n• Evden çalışacağın için ihtiyacın olan tek şey kesintisiz internet ve arka planı sakin bir çalışma ortamı. \n• Sabit maaşa ek olarak performans bazlı prim sistemi ile yüksek gelir potansiyeli sunuyorum. \n• Performansın istikrarlı olduğunda uzun vadeli iş garantisi veriyorum.\n\nAradığım temel nitelikler\n– Telefonda satış konusunda kanıtlanmış deneyim. \n– Akıcı diksiyon ve güçlü iletişim becerileri. \n– Hedef baskısı altında disiplinli, sonuç odaklı çalışma alışkanlığı. \n– Bilgisayar ve kulaklıklı mikrofon setine sahip olman. \n\nBu tanıma uygunsan ve evden çalışarak düzenli gelir + prim sistemiyle büyümek istiyorsan, hemen başvur: https://shorturl.ly/z0JrC\n\nBaşvurunu inceledikten sonra kısa bir online mülakat için seni arayacağım.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "EUR",
+  "posted_at": "2026-12-05T09:25:02+00:00",
+  "lang": "tr",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "crm"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "crm",
+   "score": 1,
+   "summary_ru": "Вакансия удалённого оператора call-центра для букмекерского сайта: обзвон лидов, привлечение новых участников и ведение заметок в CRM за фиксированную зарплату и премии. Это найм на работу, а не проект разработки, и задача связана с продажами по телефону и азартными играми.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": []
+  },
+  "found_at": "2026-12-05T09:53:19+00:00"
+ },
+ {
+  "id": "freelancer:40851552",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/ai-agents/Custom-Meta-Agent-Setup",
+  "title": "Custom Meta AI Agent Setup",
+  "description": "Answer customer messages on Facebook and Instagram. \nCreate and schedule posts or ads campaigns. \nHelp manage leads and customer follow-ups\nVoice Call to close leads and customer follow-ups\n\n This whole process can involve AI tools, automations scripts, python automation, custom software, open source solution, AI Agents (ChatGPT Dots, Hermes Agent, Claude Duet, Meta Muse, and OpenClaw), research tools (like: n8n, Google Notebook or...)\nWork flow: Create and schedule posts &/or ads campaign >> Find Leads >> follow-ups leads >> Close Leads",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "CAD",
+  "posted_at": "2026-12-05T09:19:56+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "automation",
+   "score": 5,
+   "summary_ru": "Клиент хочет AI-агента, который отвечает на сообщения в Facebook и Instagram, ведёт лидов и follow-up, а также помогает с планированием постов и рекламы, с голосовыми звонками для закрытия сделок. Бюджет 250 CAD, объём работ размытый.",
+   "reply": "You want an AI agent that answers Facebook and Instagram messages, keeps leads moving through follow-ups, and helps with post scheduling, with voice calls as a later step. I'd start with the messaging core: connect the Messenger and Instagram APIs to an automation layer (n8n or a small Python service), with an LLM handling replies, a lead log in a sheet or CRM, and follow-up sequences that hand hot leads off to you. Post scheduling can come after that through the Graph API. Given the breadth and the budget, I'd propose a first milestone of messaging plus lead tracking in about 1–2 weeks, with the rest scoped separately. Two questions: do you already have a Meta Business account and app with messaging permissions, and which CRM or sheet should the leads go to?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен AI-агент, который отвечает на сообщения в Facebook и Instagram, ведёт лидов через follow-up и помогает с планированием постов, а голосовые звонки можно добавить позже. Я бы начал с ядра для сообщений: подключил бы API Messenger и Instagram к слою автоматизации (n8n или небольшой сервис на Python), где LLM отвечает на сообщения, лиды записываются в таблицу или CRM, а follow-up последовательности передают горячих лидов вам. Планирование постов можно сделать следующим этапом через Graph API. С учётом объёма работ и бюджета я предлагаю первый этап из сообщений и учёта лидов примерно на 1–2 недели, а остальное оценить отдельно. Два вопроса: есть ли у вас бизнес-аккаунт Meta и приложение с правами на сообщения, и в какую CRM или таблицу должны попадать лиды?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Есть ли у вас бизнес-аккаунт Meta и приложение с разрешениями на работу с сообщениями Messenger и Instagram?",
+    "В какую CRM или таблицу должны попадать лиды и сообщения клиентов?",
+    "Какие задачи для вас приоритетнее на первом этапе: ответы на сообщения, follow-up или планирование постов?"
+   ]
+  },
+  "found_at": "2026-12-05T09:53:19+00:00"
+ },
+ {
+  "id": "freelancer:40851540",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/technical-writing/Electronics-Product-Description-40851540",
+  "title": "Electronics Product Description Copywriter",
+  "description": "I need a skilled English writer to craft engaging product descriptions for a range of technology and electronics items in my online store. Each text should translate technical specs into clear, benefit-driven language that shows shoppers how the gadget improves everyday life—faster charging on the commute, lag-free gaming after work, smarter home routines, and so on. \n\nWhat I’ll hand over:\n• A spreadsheet listing every product, its core specs, and any manufacturer notes. \n• Brand voice guidelines so the tone stays consistent across the store.\n\nWhat I expect back:\n• One polished description per product, delivered in the same sheet or a shared doc—whichever keeps formatting intact. \n• Roughly 120–180 words each (enough room to highlight key benefits without overwhelming readers). \n• Natural use of search-friendly keywords where they fit organically; no keyword stuffing.\n\nQuality check:\n• Benefits and everyday use cases lead the copy. \n• Important specs appear only where they support those benefits. \n• Spelling, grammar, and punctuation are flawless; UK or US English is fine as long as it’s consistent.\n\nIf you can turn technical jargon into vivid, customer-oriented stories and meet quick turnarounds, I’m ready to start right away. Please share a short sample or two that show similar work with tech or electronics products.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-12-05T09:12:24+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "shop",
+   "score": 1,
+   "summary_ru": "Клиент ищет копирайтера для написания описаний 120–180 слов к товарам электроники в интернет-магазине, с упором на пользу и SEO-ключи. Это копирайтинг, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли здесь какая-либо техническая часть, например интеграция таблицы товаров с сайтом магазина?"
+   ]
+  },
+  "found_at": "2026-12-05T09:53:19+00:00"
+ },
+ {
+  "id": "freelancer:40851531",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/website-design/Comprehensive-Train-Food-Delivery-App",
+  "title": "Comprehensive Train Food Delivery App Development -- 2",
+  "description": "Freelancer Needed to Complete Train Food Delivery App (Admin, Vendor and Customer Modules with IRCTC Integration and Database Migration)\n\n**Project Overview**\nWe are developing a Train Food Delivery App, authorized for IRCTC e-catering services. The project is currently incomplete and requires a skilled freelancer or small team to redesign, develop, and complete all modules with direct integration into IRCTC systems.\n\nThe platform will consist of:\n\n* Customer App – for browsing menus, placing PNR-linked orders, and making payments.\n* Vendor Panel – for restaurant partners to manage menus, orders, and delivery updates.\n* Admin Panel – for central monitoring, vendor onboarding, and order management.\n\nThe system must also support migration of the database from MySQL to PostgreSQL to ensure scalability and long-term performance.\n\n**Scope of Work**\n\n1. Review the existing codebase and restructure where needed.\n2. Redesign the UI/UX with clean, user-friendly design for all three panels.\n3. Complete development tasks:\n\n * Customer: PNR-linked order placement, live tracking, payments.\n * Vendor: Menu management, order acceptance and delivery updates.\n * Admin: Vendor onboarding, reporting, analytics and dispute management.\n4. Integrate with IRCTC systems:\n\n * API integration with IRCTC e-catering/PNR system.\n * Ensure compliance with IRCTC data and security guidelines.\n * Real-time order synchronization with the IRCTC platform.\n5. Database migration from MySQL to PostgreSQL without data loss.\n6. Performance optimization for security, speed and scalability.\n7. Deployment on Android, iOS, and web panels.\n8. Provide complete technical documentation and handover.\n\n**Required Skills and Experience**\n\n* Mobile App Development (React Native or Flutter preferred).\n* Strong backend development skills (Node.js, Django or Laravel).\n* Experience in building multi-panel systems (Admin, Vendor, Customer).\n* Proven experience with IRCTC API integration or similar large-scale API integrations.\n* Proficiency in database migration from MySQL to PostgreSQL.\n* Knowledge of payment gateway integration, push notifications and real-time updates.\n* Familiarity with secure development standards and government compliance requirements.\n\n**Nice to Have**\n\n* Previous experience with food delivery or logistics applications.\n* Understanding of railway domain workflows.\n* UI/UX design experience.\n\n**Deliverables**\n\n* Fully functional Train Food Delivery App with Admin, Vendor and Customer modules.\n* Seamless IRCTC integration with PNR and order syncing.\n* Successful migration to PostgreSQL.\n* Deployment-ready applications with documentation.\n* Post-delivery support for short-term bug fixes.\n\n**Timeline and Budget**\nTo be finalized based on proposals. Preference will be given to freelancers or teams who can commit to realistic but fast-paced delivery.\n\n**How to Apply**\nPlease share:\n\n* Your portfolio of relevant projects.\n* Experience with API integrations, preferably IRCTC or other large-scale systems.\n* Proposed development plan and approach.\n* Estimated timeline and cost breakdown.",
+  "budget": 37500.0,
+  "budget_min": 12500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-05T09:05:59+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "crm",
+   "api_integration",
+   "fixes"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 3,
+   "summary_ru": "Клиент ищет фрилансера или небольшую команду, чтобы доделать приложение доставки еды в поезда: клиентское приложение, панели вендора и админа, интеграцию с IRCTC и миграцию БД с MySQL на PostgreSQL. Объём работ очень большой, а бюджет (37 500 INR) небольшой, поэтому оценка низкая.",
+   "reply": "From your brief, you need three connected parts: a customer app for PNR-based ordering and payments, a vendor panel for menus and delivery updates, and an admin panel for onboarding, reporting and disputes. On top of that come real-time order sync with IRCTC and a MySQL-to-PostgreSQL migration without data loss. I'd split it into phases: first the vendor and admin panels with the new PostgreSQL schema, then the customer app and the IRCTC sync layer once API access is confirmed. I work with a modern stack and AI-assisted development, so the web panels and backend can move quickly. The mobile apps would need a separate scope discussion. A realistic first phase is about 3–4 weeks, but the full scope will likely need more budget than 37,500 INR. You can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Судя по описанию, нужны три связанных части: клиентское приложение для заказов по PNR и оплаты, панель вендора для меню и обновлений доставки и админ-панель для подключения партнёров, отчётов и споров. Сверху добавляются синхронизация заказов с IRCTC в реальном времени и миграция с MySQL на PostgreSQL без потери данных. Я бы разбил работу на этапы: сначала панели вендора и админа с новой схемой PostgreSQL, затем клиентское приложение и слой синхронизации с IRCTC после подтверждения доступа к API. Я работаю на современном стеке с ИИ-ассистентами в разработке, поэтому веб-панели и бэкенд могут двигаться быстро. Мобильные приложения потребуют отдельного обсуждения объёма. Реалистичный первый этап занимает около 3–4 недель, но полный объём, скорее всего, потребует большего бюджета, чем 37 500 INR. Живые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Есть ли у вас уже доступ к IRCTC API (учётные данные и документация), и кто будет отвечать за получение доступа?",
+    "Какой модуль нужен в первую очередь и какой бюджет и срок вы реально рассматриваете для полного объёма работ?"
+   ]
+  },
+  "found_at": "2026-12-05T09:53:19+00:00"
+ },
+ {
+  "id": "freelancer:40851525",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/react-native/React-Native-React-Audit-App",
+  "title": "React Native + React Audit App with Geo-Fencing (Android, iOS, Web) – Software Houses Only – Working App by 12 December 2026, Fixed Price",
+  "description": "ABOUT THE PROJECT\nWe are looking for an established software house (not individual freelancers) to build version 1 of an audit and inspection product with four parts:\n• A public landing page (React)\n• A web portal for admins, supervisors, site managers and management (React)\n• A mobile app for auditors on Android and iOS (React Native)\n• A shared back end (e.g., Node.js and PostgreSQL)\n\nThis is a production product for the App Store and Google Play, not a demo.\n\nTimeline: 1 week of development (6–12 Dec 2026), then 1 week of testing and fixes (13–19 Dec 2026). A working app must be delivered by Saturday, 12 December 2026. Apply ONLY if your team can start by 6 December and meet this date. The full scope is shared after signing our NDA.\n\nKEY REQUIREMENTS\n• Software houses only: at least 1 developer and 1 QA or project manager\n• Working app by 12 Dec; testing and fixes until 19 Dec\n• No AI-generated code. All code must be written by your developers, for security reasons.\n• You guide us on hosting (server choice, deployment, configuration)\n• You help us publish the apps on the App Store and Google Play\n• 4 months of free bug-fix maintenance after acceptance\n\nUSER ROLES\n• Admin (web): manages users, sites, geo-fences and checklists\n• Supervisor (web): schedules and assigns audits, reviews and approves them\n• Site Manager (web + email): receives reports, closes corrective actions\n• Management Viewer (web): views dashboards, read-only\n• Auditor (mobile): carries out audits on site\nEach user sees only their own sites and functions.\n\nPART 1 – LANDING PAGE (React)\n• Public page, separate from the web portal\n• Product overview, features, and Login / Get Started buttons\n• Responsive on desktop and mobile\n\nPART 2 – WEB PORTAL (React)\n1. Login: email and password; menus and data limited by role and sites\n2. Users (Admin): create, edit and deactivate users; assign roles and sites\n3. Sites (Admin): map pin and geo-fence radius (e.g., 150 m)\n4. Checklist Builder (Admin)\n • Sections and questions with a scoring weight\n • Answer types: Pass/Fail/N-A, Yes/No, 1–5 rating, number, text, dropdown\n • Photo rules: required, several allowed, or required only on fail\n • Setting to block gallery uploads (camera only)\n5. Scheduling (Supervisor): assign audits to auditors with site, checklist and due date\n6. Review (Supervisor): view answers, severity, photos, signatures, map location and score; approve or send back with a comment; download the PDF\n7. Corrective Actions: turn a failed item into a task with owner, due date, priority and status (Open, In Progress, Closed); Site Managers close their actions\n8. Dashboard: average score by site, audits completed, open vs. closed actions, geo-fence exceptions\n\nPART 3 – MOBILE APP (React Native, Android and iOS)\n1. Login: email and password, auditor role\n2. My Audits: assigned audits with site and due date; option to start a new audit\n3. Running an Audit\n • Answer questions, add notes, set severity (Low, Medium, High)\n • In-app camera; photos stamped with date, time and GPS\n • Gallery blocked when the admin setting is on; photo rules enforced\n • Auditor signature, plus optional site-manager signature\n4. Geo-Fencing\n • Audits can only be started and submitted inside the site's radius\n • GPS, time and distance recorded at start and submission\n • Attempts from outside are blocked and flagged on the dashboard\n5. Offline Mode\n • Audits, photos and signatures saved on the device without internet\n • Geo-fence check works offline using device GPS\n • Automatic sync when the connection returns\n6. Push Notifications: audit assigned; audit approved or sent back; corrective action assigned\n\nPART 4 – BACK END\n• API and database our team can maintain\n• Secure storage for photos and signatures\n• Server-side geo-fence check on submission; sync endpoint for offline audits\n• Scoring: percentage per section and overall, using weights\n• Branded PDF with answers, severity, scores, photos, signatures and location\n• Push via Firebase Cloud Messaging (or similar)\n• Emails: PDF report to Site Manager and Supervisor on submission; instant alert for High-severity findings; email when an audit or action is assigned\n\nNOT IN THIS PHASE\nPolygon geo-fences, check-in/out, reminder emails, scheduled summary reports, configurable email templates, Excel export, audit trail, SSO, barcode/NFC, multi-tenant, integrations/API, Arabic.\n\nWHAT YOU DELIVER\n• Landing page and web portal live on our domain and server\n• Android and iOS apps submitted under our developer accounts, with support until approved\n• Code for all parts pushed to our Git repository daily\n• Hosting guidance and setup notes to run, deploy and build each part\n• Sample data: 3 sites, 2 checklists, 1 user per role, 10 completed audits\n• 4 months of free bug-fix maintenance\n\nDELIVERY PLAN\nBy 6 Dec: NDA, short call, contract started, screens and flows agreed\n\nWeek 1 – Development\n• Sun 6 Dec: Setup, hosting plan, back end, login and roles, web users and sites\n• Mon 7 Dec: Web checklist builder and scheduling; landing page\n• Tue 8 Dec: Mobile audit flow (photos, severity, signatures) and geo-fence. LIVE REVIEW.\n• Wed 9 Dec: Mobile offline and sync; scoring; web review and approval\n• Thu 10 Dec: PDF report; web corrective actions and dashboard\n• Fri 11 Dec: Email and push notifications, sample data, internal QA\n• Sat 12 Dec: WORKING APP DELIVERED – landing page and web portal live, Android and iOS test builds on our phones, code in our repository\n\nWeek 2 – Testing (13–19 Dec)\n• We test against the acceptance checklist; you fix bugs\n• Release builds submitted to the stores\n• Setup notes and final code handover by 19 Dec\n\nStore approval may take longer due to Apple/Google review. We provide the developer accounts; you support until approval.\n\nBUDGET AND MILESTONES\n$1,500 fixed price, via Upwork milestones:\n1. 8 Dec live review passed (back end, roles, web setup screens, landing page, mobile audit flow with geo-fence): 30% – $450\n2. 12 Dec working app delivered on web, Android and iOS: 40% – $600\n3. Testing done by 19 Dec, stores approved, acceptance passed, code handed over: 30% – $450\n\nACCEPTANCE CRITERIA\nWeb\n• Roles work and users see only their sites\n• An admin builds a checklist with photo rules without developer help\n• A supervisor assigns, reviews, approves or sends back an audit, and downloads its PDF\n• A failed item becomes a corrective action and is closed by the Site Manager\n• The dashboard shows the sample data correctly\nMobile\n• The auditor gets a push for each new audit\n• An audit is completed with stamped photos, severity, notes and signatures\n• Gallery is blocked when set; audits are blocked outside the radius\n• An offline audit syncs correctly once back online\n• Apps are approved on both stores and run the full flow\nBack end\n• Scores match our test checklist\n• The PDF is emailed to the Site Manager and Supervisor on submission\n• High-severity findings trigger an instant alert\n• No critical bugs in a 30-minute walkthrough on web, Android and iOS\n\nTERMS\n• NDA before receiving the full scope\n• We own all code, designs and IP once paid\n• Original design only, no copying of competitor screens or assets\n\nTO APPLY, PLEASE INCLUDE\n1. Software house name, website and team size\n2. Links to a checklist, form-builder or inspection app you built, or a live demo\n3. Confirmation you can start by 6 Dec, deliver by 12 Dec and finish testing by 19 Dec\n4. Your fixed price, and whether it fits $1,500\n5. Team names and roles (web dev, React Native dev, QA/PM)\n6. How you would handle the geo-fence check in React Native, including offline\n7. How you would handle offline storage and sync\n8. Your push notification service\n9. Your hosting recommendation\n10. Confirmation of 4 months of free bug-fix maintenance\n\nApplications that skip these points will not be considered.",
+  "budget": 1500.0,
+  "budget_min": 750.0,
+  "currency": "USD",
+  "posted_at": "2026-12-05T08:57:43+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "landing",
+   "api_integration",
+   "fixes"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 2,
+   "summary_ru": "Заказчик ищет software house для создания production-продукта для аудитов: лендинг на React, веб-портал с ролями и геозонами, мобильное приложение на React Native (Android и iOS) с офлайн-режимом и бэкенд на Node.js и PostgreSQL. Работающее приложение нужно сдать за неделю, к 12 декабря 2026, с публикацией в App Store и Google Play; по бюджету 1500 USD и жёстким срокам это крайне рискованно.",
+   "reply": "You need a four-part audit product: a React landing page, a React admin portal with roles and geo-fences, a React Native app for auditors with offline sync, and a shared Node.js and PostgreSQL back end, all delivered to the stores by 12 December. I would split it into a working MVP first: authentication and roles, sites with geo-fence radius, the checklist builder, the auditor audit flow with a server-side geo check, then offline sync and store publishing. The 6-day window for the core build is very tight, so I would aim for the MVP by 12 December and use the testing week for the remaining features and fixes. Before I estimate further, could you tell me which features are strictly required for the 12 December delivery, and whether you need help with the App Store and Google Play submissions or only guidance for your team?\n\nhttps://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен продукт для аудитов из четырёх частей: лендинг на React, административный портал на React с ролями и геозонами, мобильное приложение на React Native для аудиторов с офлайн-режимом и общий бэкенд на Node.js и PostgreSQL, всё это к 12 декабря в сторах. Я бы сначала разбил проект на рабочий MVP: авторизация и роли, объекты с радиусом геозоны, конструктор чек-листов, процесс аудита с серверной проверкой геозоны, затем офлайн-синхронизация и публикация в сторах. Окно в 6 дней для базовой сборки очень короткое, поэтому я бы нацелился на MVP к 12 декабря, а неделю тестирования использовал бы для остальных функций и исправлений. Прежде чем уточнять оценку, подскажите, какие функции обязательны к сдаче 12 декабря, и нужна ли вам помощь с отправкой в App Store и Google Play или только консультации для вашей команды.\n\nhttps://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какие функции обязательны к сдаче 12 декабря, а что можно перенести на этап тестирования и доработок?",
+    "Нужна ли вам помощь с публикацией в App Store и Google Play, или достаточно консультаций для вашей команды?",
+    "Как вы смотрите на требование «без AI-генерированного кода» и готовы ли принять проект от фрилансера, а не от software house?"
+   ]
+  },
+  "found_at": "2026-12-05T09:53:19+00:00"
+ },
+ {
+  "id": "freelancer:40851524",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/woocommerce/Premium-WooCommerce-Fashion-Store",
+  "title": "Premium WooCommerce Fashion Store Development",
+  "description": "WordPress E-commerce Website Development for a Clothing Brand\nProject Description\n\nWe are looking for an experienced WordPress / WooCommerce Developer to design and develop a modern, premium, and fully functional e-commerce website for our clothing brand.\n\nThe website should have an elegant fashion-focused design, attractive product displays, smooth navigation, and a seamless shopping experience. The overall look should be stylish, professional, mobile-responsive, and user-friendly.\n\nKey Requirements\n\n1. Website Design & UI/UX\n\nModern, premium, and visually appealing design.\nElegant layout with a clean and attractive colour palette.\nFully responsive design for mobile, tablet, and desktop.\nEasy navigation and user-friendly interface.\n\n2. E-commerce Functionality\n\nProduct listing with categories and subcategories.\nProduct details with multiple images.\nSize and colour selection options.\nProduct variations and stock management.\nAdd to Cart and Wishlist functionality.\nSecure checkout process.\nCoupon codes and discount management.\nProduct reviews and ratings.\n\n3. Customer Features\n\nCustomer registration and login.\nUser account dashboard.\nOrder history and tracking.\nWishlist management.\nEmail notifications for orders and updates.\n\n4. Payment & Shipping Integration\n\nPayment gateway integration (Razorpay / UPI / Cards).\nCash on Delivery option.\nShipping and delivery charges configuration.\nOrder management system.\n\n5. Website Pages\n\nHome\nShop / All Products\nMen / Women / Collections (as applicable)\nProduct Details\nAbout Us\nContact Us\nCart & Checkout\nMy Account\nPrivacy Policy\nTerms & Conditions\nReturn & Refund Policy\nShipping Policy\n\n6. Technical Requirements\n\nWordPress with WooCommerce.\nSEO-friendly website structure.\nFast loading speed and performance optimization.\nBasic on-page SEO setup.\nSSL and website security configuration.\nSocial media integration.\nEasy-to-manage admin dashboard.\n\nDeveloper Requirements\n\nProven experience in WordPress and WooCommerce development.\nPrevious experience developing fashion or clothing e-commerce websites.\nStrong understanding of UI/UX and responsive design.\nAbility to deliver a high-quality, bug-free website.\n\nProject Deliverables\n\nFully functional e-commerce website.\nComplete source code and admin access.\nPayment and shipping integration.\nTesting across mobile and desktop devices.\nBasic training for website management.\n\nPlease share your portfolio, relevant e-commerce website examples, estimated cost, and delivery timeline when submitting your proposal.\n\nWe are looking for quality work with the possibility of long-term collaboration.",
+  "budget": 37500.0,
+  "budget_min": 12500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-05T08:57:02+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop",
+   "api_integration",
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "shop",
+   "score": 4,
+   "summary_ru": "Нужно разработать премиальный интернет-магазин одежды на WordPress и WooCommerce с вариациями по размеру и цвету, wishlist, отзывами, купонами, личным кабинетом и страницами политик. Бюджет 37 500 INR (около $420) низкий для такого объёма, поэтому проект стоит брать только при понятном ТЗ.",
+   "reply": "You need a premium WooCommerce store for a clothing brand, with size and colour variations, stock management, wishlist, reviews, coupons, customer accounts and all the policy pages, fully mobile-friendly. I would build on WordPress with a clean child theme, set up the product structure with variable products and categories, then add the account, wishlist and review features with proven plugins where they fit, keeping custom code to a minimum for speed and easier maintenance. The core build, plus testing on mobile and desktop and a short admin walkthrough, would take roughly 2–3 weeks, depending on how much custom design work is involved. Two questions: do you already have the brand's design files or a visual direction, and how many products will be live at launch?\n\nYou can see live demos of my work here: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен премиальный интернет-магазин одежды на WooCommerce с вариациями по размеру и цвету, управлением остатками, wishlist, отзывами, купонами, личными кабинетами и всеми страницами политик, полностью адаптированный под мобильные устройства. Я бы сделал его на WordPress с чистой дочерней темой, настроил структуру товаров через вариативные товары и категории, а личный кабинет, wishlist и отзывы добавил бы с проверенными плагинами там, где это уместно, сводя собственный код к минимуму ради скорости и простоты поддержки. Основная сборка вместе с тестированием на мобильных и десктопных устройствах и коротким обзором админки займёт примерно 2–3 недели, в зависимости от объёма индивидуального дизайна. Два вопроса: есть ли у бренда готовые дизайн-макеты или визуальное направление и сколько товаров будет на старте?\n\nВ портфолио с живыми демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Есть ли у бренда готовые дизайн-макеты или визуальное направление?",
+    "Сколько товаров планируется загрузить к запуску?",
+    "Какие функции обязательны в первой версии, а какие можно добавить позже?"
+   ]
+  },
+  "found_at": "2026-12-05T09:53:19+00:00"
+ },
+ {
+  "id": "freelance_ru:17254",
+  "source": "freelance_ru",
+  "url": "https://freelance.ru/task/view/17254",
+  "title": "Партнёр по привлечению клиентов в IT — 15% от каждого заказа",
+  "description": "Ищем партнёров для долгосрочного сотрудничества в сфере IT-разработки.Наши направления:* Разработка сайтов и интернет-магазинов.* Создание Telegram-ботов.* Разработка веб-приложений.* CRM-системы.* Автоматизация бизнеса.* Индиви...",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "05.12.2026 12:41",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "shop",
+   "crm",
+   "automation",
+   "saas"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "automation",
+   "score": 2,
+   "summary_ru": "Компания ищет партнёров для долгосрочного сотрудничества: нужно приводить клиентов на IT-разработку (сайты, Telegram-боты, веб-приложения, CRM, автоматизацию) и получать 15% от каждого заказа. Это партнёрская схема привлечения клиентов, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Какой срок действия партнёрской программы и как фиксируется привлечённый клиент?",
+    "Нужно ли мне самому выполнять разработку или только приводить клиентов?"
+   ]
+  },
+  "found_at": "2026-12-05T09:53:19+00:00"
+ },
+ {
+  "id": "freelance_ru:17253",
+  "source": "freelance_ru",
+  "url": "https://freelance.ru/task/view/17253",
+  "title": "доделать сайт написаный ии и вывести его в работу",
+  "description": "написал сайт с помощью ИИ на Vercel, доделать и вывести его в работу",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "05.12.2026 12:34",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "fixes"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "fixes",
+   "score": 5,
+   "summary_ru": "Заказчик написал сайт с помощью ИИ на Vercel и хочет доделать его и запустить в работу. Бюджет не указан, а описание краткое, поэтому объём работ пока неясен.",
+   "reply": "Вы написали сайт с помощью ИИ на Vercel и хотите довести его до рабочего состояния и запустить. Обычно в таких проектах нужно разобраться, что уже работает, а что сломано или не доделано: вёрстка на мобильных, формы, подключение домена, переменные окружения, деплой и базовая проверка перед запуском. Я сначала проведу аудит кода и сайта, составлю список правок и согласую его с вами, затем внесу изменения и проверю всё на тестовом деплое. Ориентировочно аудит займёт 1 день, доработка и запуск 2–4 дня в зависимости от объёма. Какой функционал должен быть на сайте и есть ли уже ссылка на репозиторий или Vercel-проект? Примеры моих работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы написали сайт с помощью ИИ на Vercel и хотите довести его до рабочего состояния и запустить. Обычно в таких проектах нужно разобраться, что уже работает, а что сломано или не доделано: вёрстка на мобильных, формы, подключение домена, переменные окружения, деплой и базовая проверка перед запуском. Я сначала проведу аудит кода и сайта, составлю список правок и согласую его с вами, затем внесу изменения и проверю всё на тестовом деплое. Ориентировочно аудит займёт 1 день, доработка и запуск 2–4 дня в зависимости от объёма. Какой функционал должен быть на сайте и есть ли уже ссылка на репозиторий или Vercel-проект? Примеры моих работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какой функционал должен быть на сайте и что сейчас в нём не работает или не доделано?",
+    "Есть ли ссылка на репозиторий или проект на Vercel, и какой стек использовался (например, Next.js или чистый HTML)?",
+    "Нужно ли подключать свой домен, форму обратной связи, оплату или интеграции с внешними сервисами?"
+   ]
+  },
+  "found_at": "2026-12-05T09:53:19+00:00"
+ },
+ {
   "id": "freelancer:40851521",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/data-entry/Admin-Respon-Chat-Online-Shop",
@@ -14811,394 +15216,5 @@
    ]
   },
   "found_at": "2026-12-03T10:45:41+00:00"
- },
- {
-  "id": "freelancer:40848426",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/virtual-assistant/Rideshare-Virtual-Admin-Assistant-Needed",
-  "title": "Rideshare Virtual Admin Assistant Needed",
-  "description": "RYDORA RIDESHARE is seeking an affordable, dependable, and experienced virtual administrative assistant to help manage the daily operations of our private transportation and rideshare business.\n\nWe are looking for someone who takes initiative, completes assignments independently, and requires minimal supervision.\n\nResponsibilities:\n\n* Create and send professional invoices through Stripe.\n* Prepare and send transportation agreements and electronic signature requests.\n* Follow up on outstanding payments and unsigned agreements.\n* Respond to customer emails and transportation inquiries.\n* Manage ride reservations, scheduling, and confirmations.\n* Manage Grasshopper business phone services, voicemail, and missed calls.\n* Configure and manage FareBookings.\n* Assist with website updates and booking system integrations.\n* Maintain accurate customer and reservation records.\n* Assist with social media and promotions.\n* Provide regular reports on completed assignments.\n\nRequirements:\n\n* Previous virtual assistant experience.\n* Excellent written and spoken English.\n* Strong customer service and administrative skills.\n* Experience with Stripe and online booking systems preferred.\n* Ability to troubleshoot technical issues independently.\n* Professional, trustworthy, organized, and dependable.\n* Strict confidentiality regarding customer and business information.\n\nCompensation:\n\n* $3–$5 USD per hour, depending on experience.\n* Part-time, flexible schedule.\n* Long-term opportunity with potential for increased hours.\n\nPlease provide your experience, hourly rate, availability, and familiarity with transportation booking systems.\n\nSelected candidates will complete a short paid trial assignment before being considered for an ongoing position.\n\nCompany: RYDORA RIDESHARE\nWebsite: https://rydorarideshare.cc",
-  "budget": 8.0,
-  "budget_min": 2.0,
-  "currency": "USD",
-  "posted_at": "2026-12-03T10:31:39+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "booking",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "booking",
-   "score": 1,
-   "summary_ru": "Компания RYDORA RIDESHARE ищет виртуального administrative assistant на неполный рабочий день за $3–5 в час для ведения счетов, переписки с клиентами, бронирований и телефонии. Это работа ассистента, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": []
-  },
-  "found_at": "2026-12-03T10:45:41+00:00"
- },
- {
-  "id": "freelancer:38522043",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/website-design/commerce-Website-Design-Expert-Needed-38522043",
-  "title": "E-commerce Website Design Expert Needed",
-  "description": "I am in need of a highly skilled professional with expertise in HTML5, CSS3, and Bootstrap for designing a comprehensive E-commerce website.\n\nKey Features of the Project:\n- The website will cater to the sale of both physical and digital products.\n- It will include essential E-commerce functionalities such as product filtering and sorting, user reviews and ratings, and wishlist functionality.\n\nIdeal Skills and Experience:\n- Proficient in HTML5, CSS3, and Bootstrap.\n- Prior experience in designing E-commerce websites.\n- Familiarity with implementing features like user reviews, product filtering, and the wishlist.",
-  "budget": 12500.0,
-  "budget_min": 1500.0,
-  "currency": "INR",
-  "posted_at": "2026-12-03T10:26:21+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "shop",
-   "score": 6,
-   "summary_ru": "Нужен адаптивный интернет-магазин для физических и цифровых товаров на HTML5, CSS3 и Bootstrap, с фильтрацией и сортировкой, отзывами с рейтингом и списком желаемого. Бюджет небольшой (12500 INR), но задача хорошо описана и попадает в профиль.",
-   "reply": "You need a responsive online store for both physical and digital products, built with HTML5, CSS3 and Bootstrap, with product filtering and sorting, reviews with ratings, and a wishlist. I would structure it as reusable page templates (catalog, product page, cart, wishlist), with filtering and sorting in plain JavaScript and a review block that shows ratings and a simple submission form. Using modern tooling and AI-assisted development, I can deliver a working first version in about 2–3 weeks, followed by a round of revisions after your review.\n\nTwo questions: should reviews and the wishlist be tied to user accounts with login, or is a guest version enough for now? Do you already have brand colors or a design reference I should follow?\n\nYou can check my portfolio with live demos here: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен адаптивный интернет-магазин для физических и цифровых товаров на HTML5, CSS3 и Bootstrap, с фильтрацией и сортировкой товаров, отзывами с рейтингом и списком желаемого. Я бы построил его из переиспользуемых шаблонов страниц (каталог, карточка товара, корзина, список желаемого), сделал фильтрацию и сортировку на чистом JavaScript, а блок отзывов сделал с отображением рейтинга и простой формой добавления. Используя современные инструменты и разработку с ИИ-ассистентами, я могу подготовить рабочую первую версию примерно за 2–3 недели, затем внести правки после вашей проверки.\n\nДва вопроса: должны ли отзывы и список желаемого быть привязаны к аккаунтам пользователей с логином или на первом этапе достаточно гостевой версии? Есть ли у вас фирменные цвета или образец дизайна, которого нужно придерживаться?\n\nМое портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Отзывы и список желаемого должны быть привязаны к аккаунтам пользователей с логином или на первом этапе достаточно гостевой версии?",
-    "Есть ли у вас фирменные цвета или образец дизайна, которого нужно придерживаться?"
-   ]
-  },
-  "found_at": "2026-12-03T10:45:41+00:00"
- },
- {
-  "id": "freelancer:40848390",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/seo/Amazon-SmartBiz-Store-Setup-for",
-  "title": "Amazon SmartBiz Store Setup for YORIK",
-  "description": "# Hiring: Amazon SmartBiz Website Designer & Product Listing Expert for YORIK\n\n**Project Budget:** ₹5,000 – ₹10,000 \n**Product Count:** 50–100 Products \n**Platform:** Amazon SmartBiz \n**Brand:** YORIK – Home Furnishing Brand \n**Project Type:** Fixed Price\n\n### About Our Brand\nYORIK is a home furnishing brand specializing in bedsheets, curtains, doormats and pooja mats. We are looking for an experienced freelancer to design our Amazon SmartBiz website and upload 50–100 products professionally.\n\n### Scope of Work\n\n**1. Complete Website Designing**\n- Design a professional and attractive YORIK brand website on Amazon SmartBiz.\n- Create an attractive homepage and category sections.\n- Create product collection/category pages.\n- Ensure mobile-friendly and responsive design.\n- Maintain consistent brand identity and professional appearance.\n\n**2. Product Listing (50–100 Products)**\n- Upload 50–100 products.\n- Create SEO-friendly product titles and descriptions.\n- Add product specifications, features and highlights.\n- Upload product images and infographics.\n- Organize products into relevant categories.\n- Check product details and listing accuracy.\n\n**3. Website Optimization**\n- Basic SEO-friendly website content.\n- Proper navigation and category structure.\n- Professional product presentation.\n- Test website on desktop and mobile.\n\n### Required Skills\n- Previous experience with Amazon SmartBiz.\n- E-commerce website designing.\n- Product catalog and listing management.\n- SEO-friendly product content writing.\n- Image editing and product presentation.\n\n### Budget & Timeline\n- Fixed budget: ₹5,000–₹10,000.\n- Expected completion: 7–12 days.\n- Payment will be released in milestones after work approval.\n\n### Important\nPlease share:\n1. Your previous Amazon SmartBiz website portfolio.\n2. Examples of websites you have designed.\n3. Experience in uploading bulk products.\n4. Total project cost.\n5. Estimated delivery time.\n\n**Only apply if you have relevant e-commerce website designing and product listing experience.**\n\nWe are looking for a reliable freelancer for potential long-term collaboration with YORIK.",
-  "budget": 12500.0,
-  "budget_min": 1500.0,
-  "currency": "INR",
-  "posted_at": "2026-12-03T10:24:03+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 2,
-   "summary_ru": "Заказчик ищет фрилансера, который настроит магазин для бренда YORIK на Amazon SmartBiz: сделает дизайн страниц, загрузит 50–100 товаров и напишет SEO-описания. Работа в основном состоит из ручного наполнения каталога, копирайтинга и редактирования изображений, а не разработки, и требуется опыт именно с Amazon SmartBiz.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли кастомная разработка или достаточно стандартных шаблонов платформы Amazon SmartBiz?",
-    "Какой объём работы предполагается по загрузке товаров: вы будете предоставлять готовые данные и изображения или их нужно будет собирать с нуля?"
-   ]
-  },
-  "found_at": "2026-12-03T10:45:41+00:00"
- },
- {
-  "id": "kwork:3277049",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3277049",
-  "title": "Настройка 2 кампаний в РСЯ в Яндекс.Директ, фитнес-клуб",
-  "description": "Добрый день! Настройка для районного фитнес-клуба в Москве (один клуб, не сеть, без бассейна). Срок: сегодня 03.12.26 до 20:00 МСК.\nНужно собрать две отдельные кампании с показами только в РСЯ (тип — ЕПК, не Простой старт и не Мастер кампаний. Без креативов. \n1. На квиз Marquiz. Основная цель: отправка контактов (`marquiz-finish`). Рассматриваем `marquiz-form` (дошёл до формы). Предложите, какие цели (в т.ч. возможно не марквизные) использовать в стратегии, какие оставить для анализа и нужны ли другие.\n2. На сайт с акцией. Цели: отправка формы Tilda и первичный целевой звонок Calltouch.\nДля каждой кампании подберите географию и аудитории, соберите группы и объявления, настройте условия показа. Подберите ключевые фразы, минус-фразы и стартовые исключения по площадкам. Подготовьте стратегию и недельный бюджет, кратко обоснуйте выбор.\nСамостоятельно подготовьте заголовки, тексты и призывы к действию с использованием предоставленной информации по акции, а также с учетом эффективных методов продвижения. Дайте рекомендации по изображениям и видео с референсами. Материалы изготовим сами.\nПредоставим: доступ в отдельный (новый, пустой) кабинет Директа Про, ссылки, адрес клуба и условия предложений . Кампании соберите и оставьте без запуска. Метрику и цели подключим сами. По итогам список важных шагов перед запуском.\nВ отклике просьба указать стоимость выполнения задачи, подтвердить срок, кратко расскажите об опыте с фитнес-клубами или локальным бизнесом, если он есть. Спасибо.",
-  "budget": 8000.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-12-03 13:43:20",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "landing",
-   "calculator"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "landing",
-   "score": 1,
-   "summary_ru": "Заказчик просит настроить две кампании в РСЯ (Яндекс.Директ, ЕПК) для районного фитнес-клуба в Москве: квиз на Marquiz и акционный сайт на Tilda с Calltouch. Нужны ключевые фразы, стратегия, бюджет и тексты объявлений, а кампании остаются без запуска. Это рекламная настройка и маркетинг, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли вам также доработка самого сайта или интеграция форм Tilda и Calltouch с CRM, или задача ограничивается настройкой рекламы?"
-   ]
-  },
-  "found_at": "2026-12-03T10:45:41+00:00"
- },
- {
-  "id": "kwork:3277047",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3277047",
-  "title": "Ищу технического специалиста по Tilda",
-  "description": "Нужно оптимизировать сайт и добиться ускорения его работы https://gokon.fastlife.su/. В частности на главной странице. Хотелось бы увеличить оценку гугла по скорости загрузки в мобильном до 70 -80 баллов. \nВ отклике оцените пожалуйста, сможем ли прийти к такому результату?\nВ частности, интересно:\n- какие проблемы вы видите\n- что может замедлять загрузку\n- что можно оптимизировать именно на стороне Tilda\n- стоимость работы/услуг",
-  "budget": 1000.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-12-03 13:36:41",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "landing"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "landing",
-   "score": 4,
-   "summary_ru": "Нужно ускорить главную страницу сайта на Tilda (gokon.fastlife.su) и поднять мобильную оценку Google PageSpeed до 70–80 баллов. Бюджет низкий (1000 ₽), задача описана в общих словах.",
-   "reply": "Вы хотите поднять мобильную оценку Google PageSpeed главной страницы gokon.fastlife.su до 70–80 баллов. Обычно в Tilda просадку дают тяжёлые изображения и фоновое видео на первом экране, большое количество скриптов и сторонние виджеты (чаты, пиксели, карты, шрифты). Сначала сделаю аудит главной по PageSpeed и выясню, что именно тормозит, а затем оптимизирую средствами самой Tilda: сжатие и правильные размеры картинок, ленивую загрузку, удаление лишних блоков и скриптов, перенос тяжёлых виджетов. Аудит займёт около дня, правки ещё 1–2 дня. Заранее 80 баллов не обещаю, но 70 на мобильном обычно достижимо, окончательно скажу после аудита.\n\nНа первом экране главной есть видео или слайдер? Какие сторонние скрипты подключены (аналитика, чаты, карты)?\n\nПосмотреть примеры работ с живыми демо можно здесь: https://grachoffprod.github.io/portfolio/\n\nЯков",
-   "reply_ru": "Вы хотите поднять мобильную оценку Google PageSpeed главной страницы gokon.fastlife.su до 70–80 баллов. Обычно в Tilda просадку дают тяжёлые изображения и фоновое видео на первом экране, большое количество скриптов и сторонние виджеты (чаты, пиксели, карты, шрифты). Сначала сделаю аудит главной по PageSpeed и выясню, что именно тормозит, а затем оптимизирую средствами самой Tilda: сжатие и правильные размеры картинок, ленивую загрузку, удаление лишних блоков и скриптов, перенос тяжёлых виджетов. Аудит займёт около дня, правки ещё 1–2 дня. Заранее 80 баллов не обещаю, но 70 на мобильном обычно достижимо, окончательно скажу после аудита.\n\nНа первом экране главной есть видео или слайдер? Какие сторонние скрипты подключены (аналитика, чаты, карты)?\n\nПосмотреть примеры работ с живыми демо можно здесь: https://grachoffprod.github.io/portfolio/\n\nЯков",
-   "questions": [
-    "На первом экране главной есть видео, слайдер или большие фоновые изображения?",
-    "Какие сторонние скрипты и виджеты подключены к сайту (аналитика, чаты, карты, пиксели)?"
-   ]
-  },
-  "found_at": "2026-12-03T10:45:41+00:00"
- },
- {
-  "id": "freelance_ru:17097",
-  "source": "freelance_ru",
-  "url": "https://freelance.ru/task/view/17097",
-  "title": "AI Sports Bot для поиска ценной информации для спортивного беттинга",
-  "description": "## Разработка AI-бота для поиска и анализа спортивных новостейНеобходимо разработать автоматизированную систему поиска, фильтрации и анализа спортивных новостей с использованием искусственного интеллекта.**Основная задача:** находить нестандартные информационные событ...",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "03.12.2026 13:38",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "tg_bot"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "tg_bot",
-   "score": 5,
-   "summary_ru": "Нужно разработать AI-систему, которая собирает спортивные новости, отфильтровывает шум и выделяет нестандартные события для спортивного беттинга. Описание обрезано, поэтому не ясно, будет ли основной интерфейс Telegram-ботом и каков бюджет.",
-   "reply": "Судя по описанию, нужна система, которая собирает спортивные новости из разных источников, отсеивает шум и выделяет нестандартные события, например травмы, смену состава или инсайды перед матчем, а затем присылает подборку с краткой AI-выжимкой. Я бы делал это так: парсеры или подключение к RSS и API источников, фильтрация по ключевым словам и классификация через LLM, суммаризация, и Telegram-бот с подписками на лиги и команды. MVP с одним-двумя источниками и базовой фильтрацией можно сделать примерно за 1–2 недели, полный объём оценю после уточнения.\n\nПодскажите, пожалуйста, какие источники новостей планируется использовать и нужна ли веб-админка для настройки фильтров или достаточно управления через бота?\n\nПримеры моих работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Судя по описанию, нужна система, которая собирает спортивные новости из разных источников, отсеивает шум и выделяет нестандартные события, например травмы, смену состава или инсайды перед матчем, а затем присылает подборку с краткой AI-выжимкой. Я бы делал это так: парсеры или подключение к RSS и API источников, фильтрация по ключевым словам и классификация через LLM, суммаризация, и Telegram-бот с подписками на лиги и команды. MVP с одним-двумя источниками и базовой фильтрацией можно сделать примерно за 1–2 недели, полный объём оценю после уточнения.\n\nПодскажите, пожалуйста, какие источники новостей планируется использовать и нужна ли веб-админка для настройки фильтров или достаточно управления через бота?\n\nПримеры моих работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какие источники новостей планируется использовать: сайты, RSS, Telegram-каналы или API?",
-    "Нужна ли веб-админка для настройки фильтров или достаточно управления через бота?",
-    "Какой примерный бюджет и сроки проекта?"
-   ]
-  },
-  "found_at": "2026-12-03T10:45:41+00:00"
- },
- {
-  "id": "freelance_ru:17096",
-  "source": "freelance_ru",
-  "url": "https://freelance.ru/task/view/17096",
-  "title": "яндекс диск, обмен файлами, через программу,   отредактировать,  через скрипты 2 компа идет обмен",
-  "description": "Яндекс диск подключить \"дав\" , обмен файлами, через программу,   отредактировать ( там уже есть скрипты),  через скрипты два компьютера меняются файлами ...",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "03.12.2026 13:34",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "automation",
-   "score": 6,
-   "summary_ru": "Нужно подключить Яндекс Диск к существующей программе и доработать готовые скрипты, чтобы два компьютера обменивались файлами через облако. Бюджет не указан, а описание короткое, поэтому объём работ пока неясен.",
-   "reply": "Здравствуйте! Правильно понимаю задачу: нужно подключить Яндекс Диск (через WebDAV или API) к вашей программе и доработать существующие скрипты, чтобы два компьютера обменивались файлами через диск. Сначала я бы посмотрел на текущий код, нашёл, что нужно поправить, затем настроил синхронизацию и протестировал обмен между машинами. По срокам для такого объёма ориентировочно 1–3 дня, точнее скажу после просмотра скриптов. Какой язык и ОС используются на компьютерах? Что сейчас не работает или чего не хватает? Примеры моих работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Здравствуйте! Правильно понимаю задачу: нужно подключить Яндекс Диск (через WebDAV или API) к вашей программе и доработать существующие скрипты, чтобы два компьютера обменивались файлами через диск. Сначала я бы посмотрел на текущий код, нашёл, что нужно поправить, затем настроил синхронизацию и протестировал обмен между машинами. По срокам для такого объёма ориентировочно 1–3 дня, точнее скажу после просмотра скриптов. Какой язык и ОС используются на компьютерах? Что сейчас не работает или чего не хватает? Примеры моих работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "На каком языке написаны существующие скрипты и какие ОС стоят на обоих компьютерах?",
-    "Что сейчас не работает или какой результат нужен от обмена файлами?",
-    "Есть ли доступ к коду и к аккаунту Яндекс Диска для тестирования?"
-   ]
-  },
-  "found_at": "2026-12-03T10:45:41+00:00"
- },
- {
-  "id": "telegram:FreelancehuntProjects/911150",
-  "source": "telegram",
-  "url": "https://t.me/FreelancehuntProjects/911150",
-  "title": "Редизайн и техническая интеграция нового дизайна на действующий сайт Wordpress",
-  "description": "Редизайн и техническая интеграция нового дизайна на действующий сайт Wordpress\n🛠\n#дизайн_сайтов\n#сопровождение_сайтов\nИмеется действующий сайт, дизайн которого необходимо обновить.\nИщу специалиста для редизайна существующего сайта и технической интеграции нового дизайна с сохранением текущего функционала, структуры и контента, СЕО\nНеобходимо рассчитать стоимость двух вариантов работы:\n1. Разработка и внедрение…",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "2026-12-03T10:28:07+00:00",
-  "lang": "ru",
-  "project_type": null,
-  "direct": true,
-  "topics": [
-   "api_integration",
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "site_template",
-   "score": 6,
-   "summary_ru": "Нужно обновить дизайн действующего сайта на WordPress и технически внедрить его, сохранив функционал, структуру, контент и SEO. Заказчик просит оценить два варианта работы, но описание обрывается на первом пункте, поэтому объём пока не ясен.",
-   "reply": "Вижу задачу так: на WordPress-сайте нужно обновить визуал и аккуратно внедрить новый дизайн, не трогая функционал, структуру страниц, контент и SEO-метаданные. Подойду к этому через дочернюю тему и копию сайта на тестовом домене: сначала верстаю новый дизайн, проверяю формы, шаблоны, URL и разметку, и только потом переношу изменения на боевой сайт. Ориентировочные сроки зависят от количества страниц и готовности макетов, обычно это 1–3 недели. Оплату можно обсудить, например, в USDT (TRC20 / TON) или другим удобным способом.\n\nЧтобы точнее оценить стоимость, уточните, пожалуйста: какие именно два варианта работы вы имеете в виду, и есть ли готовые макеты или дизайн нужно будет разрабатывать с нуля? Также какие плагины и функции сейчас задействованы на сайте (например, WooCommerce, формы, конструктор страниц)?\n\nПримеры моих работ с живыми демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вижу задачу так: на WordPress-сайте нужно обновить визуал и аккуратно внедрить новый дизайн, не трогая функционал, структуру страниц, контент и SEO-метаданные. Подойду к этому через дочернюю тему и копию сайта на тестовом домене: сначала верстаю новый дизайн, проверяю формы, шаблоны, URL и разметку, и только потом переношу изменения на боевой сайт. Ориентировочные сроки зависят от количества страниц и готовности макетов, обычно это 1–3 недели. Оплату можно обсудить, например, в USDT (TRC20 / TON) или другим удобным способом.\n\nЧтобы точнее оценить стоимость, уточните, пожалуйста: какие именно два варианта работы вы имеете в виду, и есть ли готовые макеты или дизайн нужно будет разрабатывать с нуля? Также какие плагины и функции сейчас задействованы на сайте (например, WooCommerce, формы, конструктор страниц)?\n\nПримеры моих работ с живыми демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какие именно два варианта работы нужно оценить? Описание обрывается на пункте «Разработка и внедрение…».",
-    "Есть ли готовые макеты нового дизайна или его нужно разработать с нуля?",
-    "Какие плагины и функции задействованы на сайте (например, WooCommerce, формы, конструктор страниц)?"
-   ]
-  },
-  "found_at": "2026-12-03T10:45:41+00:00"
- },
- {
-  "id": "freelancer:40848336",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/digital-marketing/Real-Estate-Sales-Executive-Needed",
-  "title": "Real Estate Sales Executive Needed",
-  "description": "I need a driven real-estate sales executive to own the entire online sales funnel for my current property portfolio. The focus is squarely on social media and leading online listing platforms—think Facebook, Instagram, LinkedIn and similar portals—where you will create, publish, and actively manage listings, respond to inquiries in real time, and nurture prospects until they convert.\n\nSuccess is measured by the number of qualified leads generated, appointments booked, and ultimately closed deals that can be directly traced to your online activity. Experience in real-estate digital marketing, confident negotiation skills, and a knack for clear, friendly communication are essential. If you already have proven results with social media–driven property sales, let’s talk—this could turn into a long-term collaboration.",
-  "budget": 37500.0,
-  "budget_min": 12500.0,
-  "currency": "INR",
-  "posted_at": "2026-12-03T09:38:23+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "booking"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "booking",
-   "score": 1,
-   "summary_ru": "Клиент ищет агента по продажам недвижимости, который будет вести онлайн-воронку продаж через соцсети и порталы объявлений: публиковать объявления, отвечать на обращения и назначать показы. Это работа по продажам, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли клиенту какая-либо разработка, например сайт или CRM для учёта лидов и показов, или требуется только сотрудник по продажам?"
-   ]
-  },
-  "found_at": "2026-12-03T09:49:12+00:00"
- },
- {
-  "id": "freelancer:40848327",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/web-development/White-Label-Test-Booking-SaaS",
-  "title": "White-Label Test Booking SaaS",
-  "description": "We are looking for an experienced Senior Full-Stack Developer or Development Team to design, develop, test and deliver a complete, production-ready, white-label SaaS platform for driving test availability monitoring, automated booking and multi-customer management.\nThis is a complex automation project. We are not looking for a basic monitoring script or a simple website.\nThe platform will monitor DVSA driving test availability, identify cancellations and newly released appointments, match available dates against individual customer requirements, and initiate the authorised booking process.\nThe system must support three operating modes:\nManual\nTimed-Manual\nAuto-Book\nIt must support both finding a new driving test and moving an existing test to an earlier date (test swap), subject to the applicable booking permissions.\nThe final platform must include:\nMain Monitoring & Booking Engine.\nAdmin Dashboard.\nStaff / Worker Dashboard.\nAccountant Dashboard.\nCustomer Dashboard.\nCustomer-facing website and web application.\nAndroid application.\niOS application.\nUnlimited White-Label brands and domains.\nEmail, SMS and WhatsApp notifications.\nInvoicing and financial management.\nBackup and disaster recovery.\nFinal planned capacity: 100 concurrent customers.\nWe require a reliable, secure, scalable system designed for continuous operation and future expansion.",
-  "budget": 1500.0,
-  "budget_min": 750.0,
-  "currency": "USD",
-  "posted_at": "2026-12-03T09:29:29+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "booking",
-   "automation",
-   "saas"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "booking",
-   "score": 1,
-   "summary_ru": "Заказчик хочет SaaS-платформу, которая отслеживает свободные даты экзаменов DVSA на вождение и автоматически бронирует их (включая перенос существующих экзаменов), с white-label брендами, мобильными приложениями и биллингом. Бюджет 1500 USD не соответствует объёму, а автоматическое бронирование на государственном портале вызывает серьёзные вопросы к законности и условиям использования DVSA.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": []
-  },
-  "found_at": "2026-12-03T09:49:12+00:00"
- },
- {
-  "id": "freelancer:40848316",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/b2b-marketing/Propuesta-colaboraci-comercial-meses",
-  "title": "Propuesta de colaboración comercial B2B (6 meses a comisión + paso a fijo y variable)",
-  "description": "Buscamos perfiles comerciales con experiencia en venta IT para ampliar la cartera de clientes de nuestra fábrica de software a medida. El foco está en empresas de cualquier tamaño —desde pymes hasta medianas y grandes cuentas, nacionales e internacionales, sin restricción de sector—, priorizando proyectos escalables y con recurrencia.\n\nQué ponemos a tu disposición\n\nSoporte técnico en preventa: participación directa de ingeniería en reuniones cuando el alcance o la arquitectura requieran profundidad técnica.\n\nMaterial comercial listo para usar: argumentarios, demos en vivo, documentación y casos de éxito.\n\nOperativa y seguimiento: acceso a CRM, materiales de marketing y agilidad técnica en la elaboración de presupuestos.\n\nQué esperamos de ti\n\nProspección y cualificación de cuentas B2B con necesidad real de desarrollo a medida.\n\nPresentación de nuestras propuestas: sistemas internos de gestión, aplicaciones web o móviles para clientes e integraciones/automatizaciones con software existente.\n\nRegistro y actualización constante en el CRM para medir pipeline, conversión y previsión de ventas.\n\nModelo de retribución y evolución\n\nPrimeros 6 meses (fase de validación): esquema 100 % a comisión con tramos progresivos sobre el importe neto facturado y cobrado, más bonus por recurrencia anual.\n\nA partir del 7.º mes: incorporación de sueldo fijo + comisiones una vez superados los hitos de los primeros 6 meses.\n\nDetallamos los porcentajes y condiciones económicas exactas tras validar tu experiencia.\n\nHitos de continuidad y paso a fijo\n\nMes 1: mínimo 30 empresas cualificadas registradas en el CRM.\n\nMes 2: al menos 1 propuesta formal presentada con apoyo de nuestro equipo técnico.\n\nMeses 3 a 6: cierre de mínimo 1 proyecto por trimestre para mantener la colaboración activa y acceder al esquema de fijo + variable al cumplir el sexto mes.\n\nSi tienes trayectoria vendiendo soluciones de software o servicios IT a pymes o grandes cuentas y te encaja demostrar resultados antes de pasar a fijo, envíame un breve resumen de tu experiencia y tu disponibilidad para empezar.",
-  "budget": 5000.0,
-  "budget_min": 3000.0,
-  "currency": "EUR",
-  "posted_at": "2026-12-03T09:24:14+00:00",
-  "lang": "es",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "crm"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "crm",
-   "score": 2,
-   "summary_ru": "Компания-разработчик ищет фрилансера-продавца для поиска B2B-клиентов на разработку ПО: 6 месяцев на комиссии, затем переход на фикс + бонус. Это вакансия коммерческого агента, а не проект по разработке.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужен ли здесь исполнитель именно для разработки конкретного проекта, или речь только о поиске и продаже клиентов?"
-   ]
-  },
-  "found_at": "2026-12-03T09:49:12+00:00"
- },
- {
-  "id": "freelancer:40848309",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/odoo/Urgent-Odoo-Salon-Booking-Setup",
-  "title": "Urgent Odoo Salon Booking Setup",
-  "description": "URGENT: Experienced Odoo Freelancer Needed\n\nI’m looking for an experienced Odoo freelancer to set up an online booking system for my hair salon, All Class Beauty, in Vancouver, Canada.\n\nI already have an Odoo account and need the following:\n\n* Online booking for six hairstylists.\n* Salon services, prices and appointment durations.\n* Individual availability for each stylist.\n* Customers must be able to select their service, stylist, date and time.\n* One public booking link for all customers.\n* Automatic appointment confirmations.\n* A professional, mobile-friendly and easy-to-manage booking system.\n\nFixed budget: $30 CAD (non-negotiable).\n\nDeadline: Friday, December 4, 2026.\n\nYou must be available to start immediately and complete the setup within two days.\n\nPlease do not message me if you cannot accept my budget or meet the deadline. I will not be increasing the budget.\n\nExperienced Odoo freelancers only. Thank you!",
-  "budget": 30.0,
-  "budget_min": 10.0,
-  "currency": "CAD",
-  "posted_at": "2026-12-03T09:19:24+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "booking"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "booking",
-   "score": 2,
-   "summary_ru": "Клиент из Ванкувера хочет онлайн-запись для салона на шесть мастеров в Odoo: выбор услуги, мастера, даты и времени, персональная доступность, одна публичная ссылка и автоподтверждения. Бюджет фиксированный, $30 CAD, срок до 4 декабря 2026, нужен специалист именно по Odoo.",
-   "reply": "You need a public booking page where clients pick a service, stylist, date and time, with separate availability for each of your six stylists, one shared link, and automatic confirmations. I can build this as a fast, mobile-friendly web booking app, which fits a two-day timeline. I should be upfront that I don't work in Odoo, so I would build it as a standalone page linked from your site rather than inside your Odoo account. Would that work for you? Also, how do you want confirmations sent: email, SMS or Telegram? Portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужна публичная страница записи, где клиенты выбирают услугу, мастера, дату и время, с отдельной доступностью для каждого из шести мастеров, одной общей ссылкой и автоматическими подтверждениями. Я могу сделать это как быструю мобильную веб-приложение для записи, что подходит под двухдневный срок. Сразу скажу честно: я не работаю с Odoo, поэтому сделал бы отдельную страницу, подключённую к вашему сайту, а не внутри аккаунта Odoo. Вас это устроит? Также подскажите, как отправлять подтверждения: email, SMS или Telegram? Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Устроит ли отдельная страница записи, подключённая к сайту, вместо решения внутри Odoo?",
-    "Как отправлять автоматические подтверждения клиентам: по email, SMS или в мессенджер?"
-   ]
-  },
-  "found_at": "2026-12-03T09:49:12+00:00"
- },
- {
-  "id": "freelancer:40848292",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/market-research/Verified-Australia-Construction-Leads",
-  "title": "Verified UK/Australia Construction Leads",
-  "description": "I need a fresh, accurate spreadsheet of construction contractors in the United Kingdom and Australia that are already working with external recruitment agencies. The list must cover three contractor categories: building & general, specialist trades such as electrical, plumbing and roofing, and civil engineering / infrastructure firms. \n\nFor every company you include, please attach clear proof that they currently engage an agency. Acceptable evidence is any of the following: \n• a recent job advert posted through a recruitment agency \n• the agency named on the contractor’s own website as a hiring partner \n• a public post or announcement that states the agency is handling their recruitment \n\nEach verified contractor entry must contain: \n• company name and location \n• direct phone number for the HR or hiring contact \n• name and job title of that contact \n• name, phone number and email for a director or similar senior decision-maker \n• the link or screenshot that shows the recruitment-agency proof \n\nDeliver the information in an Excel or Google Sheets file, one row per contractor, with separate columns for every field above. Accuracy is essential—no recruitment agencies in the list, only contractors that meet the proof criteria. I will sample-check before final acceptance, so please ensure phone numbers connect and names match the published information.",
-  "budget": 250.0,
-  "budget_min": 30.0,
-  "currency": "AUD",
-  "posted_at": "2026-12-03T09:09:59+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "automation",
-   "score": 2,
-   "summary_ru": "Клиент просит составить вручную таблицу подрядчиков в Великобритании и Австралии, которые работают с рекрутинговыми агентствами, с контактами HR и директоров и подтверждающими ссылками. Это исследование и сбор лидов, а не разработка, поэтому проект не подходит под услуги.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Клиент хочет собрать контакты сотрудников и директоров вручную или есть ли у него готовый источник данных, из которого можно было бы что-то автоматизировать?",
-    "Соответствует ли запрос законам о персональных данных (GDPR, Австралийский Privacy Act) и есть ли у клиента legitimate basis для сбора личных телефонов и email?"
-   ]
-  },
-  "found_at": "2026-12-03T09:49:12+00:00"
  }
 ]
