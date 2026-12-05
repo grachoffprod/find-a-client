@@ -1,5 +1,98 @@
 [
  {
+  "id": "freelancer:40852277",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/unity/Daily-Task-Cash-Reward-Game",
+  "title": "Daily Task Cash-Reward Game Development",
+  "description": "I am looking to have a mobile game built where users complete simple, fun daily tasks to earn an in-game balance that they can later redeem as real money. The core mechanic is straightforward: players finish missions, collect points, and those points automatically convert into a withdrawable balance.\n\nKey features I need implemented\n• A task-driven gameplay loop (quests, mini-challenges, streak bonuses) that refreshes every day \n• Point system tied to each task, with real-time balance tracking \n• Secure withdrawal flow that sends the balance to popular Indonesian e-wallets such as DANA and OVO \n• Basic anti-cheat measures so users cannot spoof tasks or balances \n• An admin panel where I can add / edit tasks, change point values, review withdrawal requests, and see analytics on active users\n\nI’m open to your preferred tech stack—Unity, Flutter, native Android, or another engine—as long as you outline why it fits best and how you will connect to the e-wallet APIs. Please include a rough milestone plan (prototype, core mechanics, wallet integration, polish & testing) and the deliverables you can commit to for each stage.\n\nIf you have built any reward-based or fintech-connected games before, send along examples; seeing a live demo or APK will speed up selection. I am ready to move quickly once I find the right developer.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-12-05T22:58:35+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "crm",
+   "api_integration",
+   "mvp"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 3,
+   "summary_ru": "Заказчик хочет создать мобильную игру, где ежедневные задания конвертируются в баллы и выводятся на e-wallet DANA и OVO. Нужны античит, админ-панель для заданий и выплат, а также аналитика.",
+   "reply": "You want a daily task game where points convert into a balance that users can withdraw to DANA and OVO, with anti-cheat and an admin panel for tasks, point values, and payout requests. The riskiest parts are the server-side point ledger, the withdrawal queue, and the wallet API integration, so I would build those first. I can deliver the task engine, streaks, and admin panel as a Telegram Mini App or a web app, which keeps the first milestone fast. A realistic prototype with the ledger and admin panel is about 2–3 weeks, with wallet integration after provider access is confirmed. Do you prefer a native mobile app or a web/Mini App version, and do you already have DANA/OVO disbursement API access?\n\nFor live demos, see the portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы хотите создать игру с ежедневными заданиями, где баллы превращаются в баланс, который пользователи могут вывести на DANA и OVO, с античитом и админ-панелью для заданий, стоимости баллов и заявок на выплату. Самые рискованные части — серверный учёт баллов, очередь выводов и интеграция с платёжными API, поэтому я бы начал с них. Игровой цикл, серии заданий и админ-панель я могу сделать как Telegram Mini App или веб-приложение, что ускорит первый этап. Прототип с учётом баллов и админ-панелью займёт примерно 2–3 недели, интеграция кошельков — после подтверждения доступа к API провайдера. Вы предпочитаете нативное мобильное приложение или веб/Mini App, и есть ли у вас доступ к API выплат DANA/OVO?\n\nЖивые демо можно посмотреть в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Вы предпочитаете нативное мобильное приложение или веб-версию/Telegram Mini App?",
+    "Есть ли у вас уже доступ к API выплат DANA/OVO или партнёрский договор с провайдером?",
+    "Проверяли ли вы требования к выплатам и лицензированию в Индонезии для схемы «задания за деньги»?"
+   ]
+  },
+  "found_at": "2026-12-05T23:02:35+00:00"
+ },
+ {
+  "id": "freelancer:40852270",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/android-app-development/Android-Quiz-Game-with-Rewards",
+  "title": "Android Quiz Game with Rewards",
+  "description": "Saya ingin mengembangkan sebuah game kuis/tebak-tebakan di Android di mana pemain mengumpulkan poin dan menukarkannya menjadi saldo digital (mis. GoPay, OVO, DANA). Konsep intinya sederhana: jawab pertanyaan, dapatkan poin, tarik saldo.\n\nFungsi utama yang saya perlukan meliputi:\n• Sistem pertanyaan dinamis dengan level kesulitan bervariasi dan timer. \n• Mekanisme akumulasi poin yang langsung tercatat di akun pemain. \n• Fitur penukaran poin ke saldo digital yang aman—API pembayaran sudah ada, tinggal di-integrasikan. \n• Leaderboard harian & mingguan agar persaingan terasa. \n• Admin panel berbasis web untuk menambah soal, memantau transaksi, mem-ban akun curang, dan melihat laporan statistik. \n• Perlindungan dasar anti-cheat (mis. deteksi multiple account, emulasi, rooting). \n\nDeliverable yang saya harapkan:\n1. APK siap unggah ke Google Play + source code lengkap (prefer Kotlin/Flutter, tapi fleksibel selama performa bagus). \n2. Dokumen setup server & database, termasuk skema, endpoint, dan cara deploy. \n3. Panduan singkat cara menambah soal dan mengelola penukaran poin. \n4. Sesi hand-over 1–2 jam untuk walkthrough kode dan back-end.\n\nSilakan sertakan portofolio game Android serupa atau demo kuis apa pun yang pernah Anda kerjakan. Saya menargetkan rilis MVP dalam 6–8 minggu, jadi jelaskan juga perkiraan timeline Anda.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-12-05T22:50:26+00:00",
+  "lang": "id",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "crm",
+   "api_integration",
+   "calculator",
+   "mvp"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "mvp",
+   "score": 5,
+   "summary_ru": "Заказчик хочет Android-игру-викторину с накоплением очков, обменом их на цифровой баланс (GoPay, OVO, DANA), лидербордами, веб-админкой для вопросов, транзакций и статистики, а также базовой защитой от читерства. Нужен MVP за 6–8 недель с исходниками, документацией и передачей знаний. Бюджет 750 USD для такого объёма низкий.",
+   "reply": "Halo, saya sudah membaca brief Anda: aplikasi kuis Android dengan poin yang bisa ditukar menjadi saldo digital, leaderboard harian dan mingguan, serta admin panel web untuk soal, transaksi, pemblokiran akun, dan statistik. Saya akan membangun MVP dengan Flutter untuk aplikasi, backend dengan API dan database terstruktur, serta admin panel web terpisah. Integrasi API pembayaran dan dasar anti-cheat (deteksi multi-akun, emulator, dan root) masuk di tahap awal. Perkiraan waktu MVP sekitar 6–7 minggu, termasuk dokumentasi dan sesi serah terima. Dua pertanyaan: apakah API pembayaran sudah memiliki dokumentasi dan sandbox, dan siapa yang akan mengelola akun Google Play Console?\n\nDemo portofolio dapat dilihat di https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Здравствуйте, я изучил ваш бриф: Android-викторина с очками, которые можно обменять на цифровой баланс, лидерборды за день и неделю, а также веб-админка для вопросов, транзакций, блокировки аккаунтов и статистики. Я буду делать MVP: приложение на Flutter, backend с API и структурированной базой данных и отдельную веб-админку. Интеграция платёжного API и базовая защита от читерства (определение нескольких аккаунтов, эмуляторов и root) войдут в первый этап. Ориентировочный срок MVP — 6–7 недель, включая документацию и сессию передачи. Два вопроса: есть ли у платёжного API документация и sandbox и кто будет управлять аккаунтом Google Play Console?\n\nДемо-проекты можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Есть ли у платёжного API документация и sandbox-окружение для тестирования обмена очков?",
+    "Кто будет управлять аккаунтом Google Play Console и публикацией приложения?"
+   ]
+  },
+  "found_at": "2026-12-05T23:02:35+00:00"
+ },
+ {
+  "id": "freelancer:40852257",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/cargo/Container-Tilt-Tray-Transport",
+  "title": "20ft Container Tilt-Tray Transport",
+  "description": "A 20-foot shipping container holding about 400 kg of goods needs to travel from Limeburners Creek NSW to Jilliby NSW. The container is already sitting on firm, level ground with clear vehicle access, and the delivery site offers the same conditions. Because of this, a tilt-tray truck is the right choice: it can load the box at the pickup site, secure it for the run down the coast, and place it straight on the ground once it reaches Jilliby. (will have mowed and cleared all grass)\n\nI will provide exact street addresses and a preferred collection window as soon as the booking is confirmed. The load is light for its size, but the container itself still requires secure tie-downs and standard transport insurance. A quick photo of the container before departure and after placement in Jilliby will serve as proof of condition and delivery.\n\nDeliverables \n• Safe loading, transport, and ground placement of the 20 ft container by tilt-tray \n• GPS-timestamped photos confirming pickup and delivery locations \n• Brief delivery note (digital is fine) confirming the container arrived intact and on schedule",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "AUD",
+  "posted_at": "2026-12-05T22:25:19+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "booking"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "booking",
+   "score": 1,
+   "summary_ru": "Заказчик ищет перевозчика с тилт-траком для доставки 20-футового контейнера с грузом около 400 кг из Limeburners Creek в Jilliby (NSW). Это физическая логистическая услуга, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": []
+  },
+  "found_at": "2026-12-05T23:02:35+00:00"
+ },
+ {
   "id": "freelancer:40852227",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/soldering/Assemble-Four-ESP-LED-Prototypes",
@@ -15139,93 +15232,5 @@
    ]
   },
   "found_at": "2026-12-03T18:20:15+00:00"
- },
- {
-  "id": "kwork:3277142",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3277142",
-  "title": "Сайт для размещения курсов обучения",
-  "description": "Нужен сайт для размещения и мониторинга видеокурсов обучения, это видео, аудио, пдф, поерпойнт, тесты в формате scorm чтобы можно было загружать сторонние, надо чтобы видео уроки были защищены от скачивания, был мониторинг просмотра и тд, тесты загрузка скорм, создание на сайте (простые можно) мониторинг, запись на курсы оплата полная админка, добавление редактирование и тд. Обсудим.",
-  "budget": 10000.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-12-03 21:09:28",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "crm"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "crm",
-   "score": 3,
-   "summary_ru": "Нужна платформа для курсов: загрузка видео, аудио, PDF, презентаций и SCORM-пакетов, защита видео от скачивания, мониторинг просмотров, простые тесты, запись на курсы и полноценная админка. Объём большой, бюджет 10 000 ₽ мал, а описание пока общее.",
-   "reply": "Вижу задачу: платформа, где администратор загружает видео, аудио, PDF, презентации и SCORM-пакеты, видео защищены от скачивания, а вы отслеживаете просмотры, создаёте простые тесты, записываете учеников на курсы и управляете всем через админку. При заявленном бюджете разумно разбить работу на этапы: сначала MVP с загрузкой материалов, защищённым плеером, записью на курсы и базовой админкой, затем мониторинг прогресса, тесты и импорт SCORM. Первый этап на современном стеке с ИИ-ассистентами займёт ориентировочно 2–3 недели. Примеры моих работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nКакие модули важнее всего запустить в первую очередь? И сколько учеников будут заниматься одновременно?\n\nYakov",
-   "reply_ru": "Вижу задачу: платформа, где администратор загружает видео, аудио, PDF, презентации и SCORM-пакеты, видео защищены от скачивания, а вы отслеживаете просмотры, создаёте простые тесты, записываете учеников на курсы и управляете всем через админку. При заявленном бюджете разумно разбить работу на этапы: сначала MVP с загрузкой материалов, защищённым плеером, записью на курсы и базовой админкой, затем мониторинг прогресса, тесты и импорт SCORM. Первый этап на современном стеке с ИИ-ассистентами займёт ориентировочно 2–3 недели. Примеры моих работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nКакие модули важнее всего запустить в первую очередь? И сколько учеников будут заниматься одновременно?\n\nYakov",
-   "questions": [
-    "Какие модули важнее всего запустить в первую очередь: загрузку материалов, запись на курсы или мониторинг просмотров?",
-    "Сколько учеников будут заниматься одновременно и сколько курсов планируется на старте?",
-    "Какой уровень защиты видео нужен: достаточно запрета скачивания в плеере или требуется более строгая защита?"
-   ]
-  },
-  "found_at": "2026-12-03T18:20:15+00:00"
- },
- {
-  "id": "telegram:theyseeku/41053",
-  "source": "telegram",
-  "url": "https://t.me/theyseeku/41053",
-  "title": "Бизнес-Ассистент отдела IT",
-  "description": "Бизнес-Ассистент отдела IT\nот 80 000 до 93 600 ₽\nПремиум Кеа Груп\nПривет! Мы — DEMIAND. Создаём инновационную бытовую технику и формируем новый стандарт удобства дома. Развиваем международный бизнес, закупки и логистику, а также e-commerce, чтобы наши продукты были доступны каждому. Мы строим команду профессионалов...\nОткликнуться: \nhttps://finder.work/vacancies/38542486",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "2026-12-03T18:00:00+00:00",
-  "lang": "ru",
-  "project_type": null,
-  "direct": true,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 1,
-   "summary_ru": "Вакансия штатного сотрудника «Бизнес-Ассистент отдела IT» в компании DEMIAND (бытовая техника, e-commerce) с зарплатой 80–93,6 тыс. ₽. Это трудоустройство, а не разработка проекта.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": []
-  },
-  "found_at": "2026-12-03T18:20:15+00:00"
- },
- {
-  "id": "freelancer:40848992",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/flutter/Sproutshare-Mobile-App",
-  "title": "Sproutshare Mobile App",
-  "description": "I am building Sproutshare, an easy-to-use mobile platform where gardeners can sell/ buy plants, seeds items right from their phones. The project is mobile-first, so every screen, workflow, and backend decision should be optimized for iOS and Android from day one.\n\nCore experience \nUsers create a profile, photograph their plants or seeds, post a listing, and instantly see who nearby is offering or requesting similar items on an interactive map. They can start an in-app chat, agree on a price, choose a pickup window through a simple calendar selector, pay securely in app, and then confirm once the hand-off is complete. The entire transaction loop must feel seamless and familiar to anyone who has used modern marketplace apps.\n\nKey deliverables \n• Native or cross-platform mobile app (iOS & Android) \n• Secure user authentication and profile management \n• Plant listing creation with photos, descriptions, and status tags \n• Real-time map of nearby offers/requests (GPS-based)\n• Filtering/ search tool for finding the specific available item for sale in the app\n• One-to-one messaging with push notifications \n• Calendar picker for scheduling pickup windows \n• Integrated payment gateway (Stripe preferred, open to others) to the app bank account\n• Order lifecycle: place order → accept/decline → payment hold → confirmation for both parties \n• Upon confirmation of the satisfactory closed deal, payment to the seller after app commission deduction\n• Simple admin console for moderating users and listings \n• Deployment to App Store and Google Play, with guidance on approvals\n\nTech stack is flexible—Flutter, React Native, or swift/kotlin paired with a lightweight Node, Django, or Firebase backend are all acceptable as long as performance, security, and maintainability are addressed. Clean, modular code, thorough documentation, and a short video walkthrough will be part of the hand-off.\n\nIn your proposal, include a brief outline of your recommended architecture, a timeline with milestones, and links to any marketplace or peer-to-peer apps you have shipped. I’m ready to move quickly once the right partner is found and look forward to growing Sproutshare together.",
-  "budget": 1500.0,
-  "budget_min": 750.0,
-  "currency": "CAD",
-  "posted_at": "2026-12-03T17:21:58+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 3,
-   "summary_ru": "Заказчик хочет создать мобильное маркетплейс-приложение для iOS и Android, где садоводы продают и покупают растения и семена: с картой, чатом, пуш-уведомлениями, календарём самовывоза, сценарием заказа и админ-панелью. Бюджет 1500 CAD явно не покрывает весь объём, поэтому проект подойдёт только при разбивке на этапы.",
-   "reply": "Sproutshare is a mobile marketplace where gardeners list and find plants and seeds nearby, with a map view, chat, pickup scheduling and a full order flow. I would build it with React Native (Expo) so one codebase covers iOS and Android, and use Firebase for auth, data, photo storage, push notifications and location queries, plus a small admin web panel. The full scope is larger than 1500 CAD, so I would suggest a first phase: auth, listings with photos, map search, chat and push notifications, in about 4 to 5 weeks. Order handling and store release would follow as separate milestones. Which features are must-have for the first launch, and do you already have designs or a target date?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Sproutshare — мобильный маркетплейс, где садоводы выставляют и находят растения и семена рядом с собой: с картой, чатом, выбором времени самовывоза и полным сценарием заказа. Я бы сделал его на React Native (Expo), чтобы один код работал на iOS и Android, а для авторизации, данных, хранения фото, пуш-уведомлений и геопоиска использовал Firebase, плюс небольшую веб-панель администратора. Полный объём больше 1500 CAD, поэтому предлагаю первый этап: авторизация, объявления с фото, поиск на карте, чат и пуш-уведомления, примерно за 4–5 недель. Обработка заказов и публикация в сторах пойдут отдельными этапами. Какие функции обязательны для первого запуска и есть ли у вас готовый дизайн или целевая дата?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какие функции обязательны для первого запуска, а какие можно отложить на следующие этапы?",
-    "Есть ли у вас готовый дизайн или прототип, и к какому сроку хотите запустить приложение?"
-   ]
-  },
-  "found_at": "2026-12-03T17:22:52+00:00"
  }
 ]
