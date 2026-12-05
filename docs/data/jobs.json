@@ -1,5 +1,97 @@
 [
  {
+  "id": "freelancer:40851137",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/web-development/Deploy-Secure-Contact-App-IONOS",
+  "title": "Deploy Secure Contact App on IONOS",
+  "description": "Before You Hand Off Access (Safety Checklist)\nCreate a dedicated SFTP/SSH user or access scope: In your IONOS account under Menu > Hosting > SFTP & SSH, set up SFTP credentials (hostname, username, password, port 22) so the developer can upload files cleanly rather than editing live files blindly. (Verification: You can view the SFTP host, port, and username in the IONOS SFTP & SSH details screen.)\n\nBack up existing files first: Before any file upload or WordPress/site edit, have the coder download or archive the target directory so existing site pages remain intact. (Verification: A backup copy of the target folder exists outside the live web directory.)\n\nDeveloper Handoff Steps: Deploying & Finishing on IONOS\n1\nConfirm Target URL & Hosting Architecture\nPrerequisite\nDetermine whether the contact card app (v16) should live as a standalone HTML page (for example, [https://yourdomain.com/contacts.html](https://yourdomain.com/contacts.html) or in a subfolder) or be embedded inside an existing WordPress site without theme CSS/JS collisions.\nVerification: The exact target URL path and WordPress vs. standalone hosting setup are confirmed in writing.\n\n2\nConnect to IONOS Webspace via SFTP\n10 min\nUse the IONOS SFTP host, port 22, username, and password in an SFTP client (such as FileZilla) to locate the document root or target folder mapped to the domain/subdomain.\nVerification: The SFTP client connects successfully and displays the target directory files on the server.\n\n3\nDeploy the v16 HTML Application\n10 min\nUpload the complete v16 HTML file to the target path. If embedding into WordPress, wrap or isolate styles/scripts (such as a dedicated page template or isolated container/iframe) so WordPress theme styles do not break .app-shell, .two-col-grid, or #10 Envelope @media print rules.\nVerification: Opening the live URL in a browser renders the top bar, Commercial/People switcher, search list, and card editor without console or layout errors.\n\n4\nVerify Current v16 Features & Persistence Behavior\n20 min\nTest all current client-side features in the live browser environment:\n\nCard Type dropdown (Customer, Vendor, Employee, Personal, Lead) in both Commercial and People modes, including audit-note logging on save.\n\nCommercial & People cross-referencing, Notes & Recurring Reminders, Lists, #10 Envelope printing, and Export JSON / Import JSON / Export CSV.\nVerification: Creating, editing, saving, exporting, and re-importing records works with no JavaScript errors in browser DevTools.\n\n5\nConfigure Optional Server-Side Storage & Access Protection\n30–60 min\nBecause the current preview stores data in browser memory/state and JSON/CSV exports, ask the coder to implement persistent database/API storage (if multi-device or multi-user saving without manual JSON exports is desired) and password/auth protection if the contact database contains private customer or employee records.\nVerification: Data persists across page reloads/devices as specified, and unauthorized visitors cannot access sensitive contact records.\n\nQuick Scope Questions to Give Your Coder\nTo keep quotes and build time predictable, tell your developer whether you want:\n\nQuick deployment only: Just put the working v16 page live on IONOS and protect it with a login/password.\n\nDatabase persistence: Connect it to a database (like MySQL/PHP on IONOS or Supabase) so changes save automatically to the server instead of relying on JSON export/import files.\n\nAlso show me how to do updates when necessary.",
+  "budget": 30.0,
+  "budget_min": 10.0,
+  "currency": "USD",
+  "posted_at": "2026-12-05T03:07:58+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration",
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 4,
+   "summary_ru": "Заказчик хочет развернуть готовое HTML-приложение для контактов (v16) на хостинге IONOS через SFTP, защитить его паролем и, при желании, подключить серверное хранение в БД, чтобы данные сохранялись между устройствами. Бюджет низкий, а объём работ включает деплой, тестирование, защиту доступа, возможную интеграцию с БД и инструкцию по обновлению.",
+   "reply": "You need the v16 contact card app (HTML, Commercial/People switcher, notes, reminders, print, JSON/CSV export) deployed on your IONOS webspace, protected with a login, and optionally connected to a database so data saves across devices. I'd start by confirming the target path and whether it runs standalone or inside WordPress, then back up the target folder before uploading anything. Next I'd connect via SFTP, deploy the file, test every feature in the live browser, and add password protection. Basic deployment with protection can be done within a day. Database persistence (MySQL/PHP on IONOS or Supabase) would add a day or two, and I'll include short steps for future updates. Should access be one shared password or individual user accounts? Which storage option do you prefer? You can see live demos here: https://grachoffprod.github.io/portfolio/\nYakov",
+   "reply_ru": "Нужно развернуть приложение для контактов v16 (HTML, переключатель Commercial/People, заметки, напоминания, печать, экспорт JSON/CSV) на вашем веб-пространстве IONOS, защитить его логином и, при желании, подключить базу данных, чтобы данные сохранялись между устройствами. Сначала я уточню целевой путь и то, работает ли страница отдельно или внутри WordPress, а перед загрузкой сделаю резервную копию целевой папки. Затем подключусь по SFTP, загружу файл, протестирую все функции в живом браузере и добавлю защиту паролем. Базовый деплой с защитой можно сделать за день. Подключение базы данных (MySQL/PHP на IONOS или Supabase) добавит день-два, и я также напишу короткую инструкцию по будущим обновлениям. Нужен один общий пароль или отдельные учётные записи пользователей? Какой вариант хранения вы предпочитаете? Живые демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\nYakov",
+   "questions": [
+    "Нужен один общий пароль или отдельные учётные записи пользователей?",
+    "Какой вариант хранения данных вы предпочитаете: только защита доступа или сохранение в базе данных (MySQL/PHP на IONOS или Supabase)?"
+   ]
+  },
+  "found_at": "2026-12-05T03:19:30+00:00"
+ },
+ {
+  "id": "freelancer:40851131",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/api/Ayuda-aprobaci-API-WhatsApp",
+  "title": "Ayuda aprobación API WhatsApp",
+  "description": "Necesito acompañamiento experto para conseguir que Meta apruebe mi uso de la API de WhatsApp Business. \n\nMi prioridad es completar todo el proceso de “Solicitud de permisos y aprobación de Meta” sin retrasos ni rechazos. No requiero que configures la cuenta de desarrollador ni que integres la API a mi sitio; solo quiero asegurar la aprobación formal y saber exactamente qué pasos seguir.\n\nLo que espero recibir:\n• Guía paso a paso sobre los formularios, requisitos de verificación y documentos que Meta exige para WhatsApp Business API. \n• Revisión de la información que envíe para evitar errores comunes que generan rechazos. \n• Acompañamiento hasta obtener la confirmación oficial de Meta, incluyendo respuestas a eventuales solicitudes de información adicional. \n• Consejos sobre buenas prácticas y tiempos estimados del proceso.\n\nExperiencia previa gestionando aprobaciones de Meta para WhatsApp Business será muy valorada. Quiero empezar de inmediato y finalizar lo antes posible.",
+  "budget": 30.0,
+  "budget_min": 10.0,
+  "currency": "USD",
+  "posted_at": "2026-12-05T03:02:45+00:00",
+  "lang": "es",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "api_integration",
+   "score": 2,
+   "summary_ru": "Заказчик ищет консультанта, который поможет пройти процесс одобрения Meta для использования WhatsApp Business API: разобрать формы, требования верификации и документы, проверить заявку и сопровождать переписку с Meta. Разработка, настройка аккаунта разработчика и интеграция не нужны.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Есть ли у вас уже бизнес-верификация в Meta Business Manager и активный номер для WhatsApp Business API?",
+    "Какой у вас тип бизнеса и для каких сценариев планируется использовать API (рассылки, поддержка, уведомления)?"
+   ]
+  },
+  "found_at": "2026-12-05T03:19:30+00:00"
+ },
+ {
+  "id": "freelancer:40851118",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/woocommerce/Buat-Toko-Online-Baju-Celana",
+  "title": "Buat Toko Online Baju Celana",
+  "description": "Saya membutuhkan sebuah toko online sederhana yang langsung bisa saya pakai untuk menjual koleksi baju dan celana. Fokusnya ada pada tampilan yang bersih, navigasi mudah, serta proses checkout yang simpel. Pembayaran akan saya terima melalui transfer bank maupun e-wallet, jadi tolong pastikan metode tersebut sudah terpasang dan teruji.\n\nPlatform apa pun yang ringan—misalnya WooCommerce, Shopify, atau solusi serupa—silakan disarankan selama biaya bulanannya masuk akal dan saya tetap bisa mengelola stok sendiri setelah project selesai. Produk awal sekitar 30–40 item, lengkap dengan foto, harga, dan variasi ukuran; sisanya akan saya tambahkan mandiri, jadi admin panel harus intuitif.\n\nDeliverables yang saya harapkan:\n• Toko online aktif dengan domain dan hosting siap pakai \n• Fitur katalog untuk baju dan celana, termasuk filter ukuran/warna \n• Opsi checkout yang langsung mengonfirmasi pesanan via transfer bank atau e-wallet \n• Panduan singkat (video atau PDF) agar saya bisa menambah produk, mengganti harga, dan memproses pesanan\n\nJika ada tema responsif yang menurut Anda cocok, sertakan rekomendasinya beserta lisensi yang dibutuhkan. Saya ingin situs ini bisa diluncurkan secepat mungkin tanpa mengorbankan kemudahan pakai atau keamanan.",
+  "budget": 25.0,
+  "budget_min": 15.0,
+  "currency": "USD",
+  "posted_at": "2026-12-05T02:49:34+00:00",
+  "lang": "id",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "shop",
+   "crm"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "shop",
+   "score": 3,
+   "summary_ru": "Клиент хочет простой интернет-магазин одежды и брюк на 30–40 товаров с фильтрами по размеру и цвету, удобной админкой, готовыми доменом и хостингом и короткой инструкцией. Бюджет всего 25 USD, поэтому проект подойдёт только при очень лёгком решении.",
+   "reply": "Anda butuh toko online ringan untuk 30–40 produk baju dan celana, dengan tampilan bersih, filter ukuran dan warna, serta checkout sederhana yang nanti bisa Anda kelola sendiri lewat admin panel. Saya akan menyiapkan toko di platform ringan dengan biaya bulanan yang masuk akal, atau solusi sederhana jika itu lebih hemat. Katalog akan diatur dengan variasi ukuran dan warna, lalu domain dan hosting disiapkan, dan Anda mendapat panduan singkat (PDF) untuk menambah produk, mengubah harga, dan memproses pesanan. Perkiraan pengerjaan sekitar 3–5 hari kerja setelah brief dan materi produk diterima.\n\nApakah domain sudah Anda miliki, atau perlu saya bantu mendaftarkannya? Apakah ada tema tertentu yang Anda sukai?\n\nLihat contoh demo live di portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен лёгкий интернет-магазин на 30–40 товаров одежды и брюк с чистым дизайном, фильтрами по размеру и цвету и простым оформлением заказа, которым вы потом сможете управлять сами через админку. Я настрою магазин на лёгкой платформе с разумной ежемесячной стоимостью или на простом собственном решении, если так выйдет дешевле. Каталог будет с вариантами размеров и цветов, затем подключим домен и хостинг и передам короткую инструкцию (PDF) по добавлению товаров, изменению цен и обработке заказов. Ориентировочный срок работы: 3–5 рабочих дней после получения брифа и материалов по товарам.\n\nДомен у вас уже есть или помочь его зарегистрировать? И есть ли тема оформления, которая вам нравится?\n\nПосмотреть живые демо можно в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Домен у вас уже есть или нужно помочь его зарегистрировать?",
+    "Есть ли тема оформления или примеры сайтов, которые вам нравятся?"
+   ]
+  },
+  "found_at": "2026-12-05T03:19:30+00:00"
+ },
+ {
   "id": "freelancer:40851097",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/postgresql/Document-Evaluation-Platform",
@@ -15091,99 +15183,5 @@
    ]
   },
   "found_at": "2026-12-03T06:59:33+00:00"
- },
- {
-  "id": "telegram:FreelancehuntProjects/911141",
-  "source": "telegram",
-  "url": "https://t.me/FreelancehuntProjects/911141",
-  "title": "Создать B2B-платформу  для склада, который предлагает товар по системе дропшипинг, опт.",
-  "description": "Создать B2B-платформу  для склада, который предлагает товар по системе дропшипинг, опт.\n💰\n 15 000 UAH\n🛠\n#html_и_css_верстка\n#веб_программирование\nНужно создать СРМ\n- Актуальное наличие товара должно браться с складской программы \"Торг Софт\", которая находится на сервере и выгружаться на сайт.\n- У продавцов должен быть личный кабинет, в котором он подключает свою \"новую почту\", \"чек бокс\" по АПИ, что бы далее на выбранные товары создавать ТТН…",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "2026-12-03T06:10:52+00:00",
-  "lang": "ru",
-  "project_type": null,
-  "direct": true,
-  "topics": [
-   "crm",
-   "saas",
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "crm",
-   "score": 5,
-   "summary_ru": "Нужно создать B2B-платформу CRM для склада с дропшипингом и оптом. Остатки должны синхронизироваться из складской программы «Торг Софт» на сервере, а у продавцов будет личный кабинет с подключением API «Новой почты» и Checkbox для создания ТТН. Бюджет 15 000 UAH.",
-   "reply": "Вы хотите сделать B2B-платформу для склада с дропшипингом: продавцы работают в личных кабинетах, остатки подтягиваются из «Торг Софт» на сервере и выгружаются на сайт, а для выбранных товаров создаются ТТН через API «Новой почты» и Checkbox. Я бы строил это как CRM с регулярной синхронизацией: коннектор к «Торг Софт», кабинет продавца с подключением ключей API, каталог с актуальным наличием и модуль создания накладных. С современным стеком и ИИ-ассистентами рассчитываю на MVP примерно за 2–3 недели с поэтапной сдачей. Оплату можно обсудить: USDT (TRC20/TON) или другой удобный вариант.\n\nУточните, пожалуйста: в каком формате доступен «Торг Софт» (БД, файлы выгрузки или API)? И нужна ли продавцам оплата или только создание ТТН?\n\nПримеры моих работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вы хотите сделать B2B-платформу для склада с дропшипингом: продавцы работают в личных кабинетах, остатки подтягиваются из «Торг Софт» на сервере и выгружаются на сайт, а для выбранных товаров создаются ТТН через API «Новой почты» и Checkbox. Я бы строил это как CRM с регулярной синхронизацией: коннектор к «Торг Софт», кабинет продавца с подключением ключей API, каталог с актуальным наличием и модуль создания накладных. С современным стеком и ИИ-ассистентами рассчитываю на MVP примерно за 2–3 недели с поэтапной сдачей. Оплату можно обсудить: USDT (TRC20/TON) или другой удобный вариант.\n\nУточните, пожалуйста: в каком формате доступен «Торг Софт» (БД, файлы выгрузки или API)? И нужна ли продавцам оплата или только создание ТТН?\n\nПримеры моих работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "В каком формате доступна складская программа «Торг Софт» на сервере: прямой доступ к БД, файлы выгрузки или API?",
-    "Нужна ли продавцам оплата внутри платформы или только создание ТТН через «Новую почту» и Checkbox?"
-   ]
-  },
-  "found_at": "2026-12-03T06:59:33+00:00"
- },
- {
-  "id": "freelancer:40848010",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/j-ee/Build-Airline-Reservation-Microservices",
-  "title": "Build Airline Reservation Microservices Platform",
-  "description": "Airline Reservation System- Spring Boot, Spring Cloud, Spring AI, React + Redux, Kafka, JWT, PostgreSQL, JasperReports\n• Architected a full-stack airline reservation platform using Spring Boot microservices, REST APIs, Spring Cloud\nGateway, Eureka Service Discovery, Config Server, and OpenFeign, with a React + TypeScript + Redux\nfrontend and modular services for users, locations, airlines, flights, seats, checkIn, fare, loyalty, bookings, and payments.\n• Implemented Spring Security + JWT authentication with role-based access control (RBAC), and integrated\nResilience4j for fault tolerance, including circuit breakers and retry mechanisms, alongside centralized configuration and\nservice discovery for resilient inter-service communication.\n• Integrated Spring AI for AI-powered airline assistance and Apache Kafka for asynchronous booking, payment,\ncancellation, and refund workflows; developed a dedicated NotificationService for email delivery and integrated\nJasperReports across microservices to generate PDF reports.",
-  "budget": 37500.0,
-  "budget_min": 12500.0,
-  "currency": "INR",
-  "posted_at": "2026-12-03T06:01:09+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "booking",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "booking",
-   "score": 4,
-   "summary_ru": "Заказчик ищет разработку микросервисной платформы бронирования авиабилетов на Spring Boot и React: рейсы, места, тарифы, регистрация, лояльность, оплата, JWT/RBAC, Kafka-события, уведомления и PDF-отчеты. Бюджет 37 500 INR невелик для такого объема, поэтому стоит предложить поэтапный запуск.",
-   "reply": "You need a reservation platform split into microservices: flights, seats, fares, bookings, check-in, loyalty and payments, with JWT and role-based access, Kafka-driven booking and refund flows, and PDF reports. I would start with the core path (flight search, seat selection, booking, payment confirmation) and build it end to end with the React frontend and an API gateway. Kafka events, notifications, AI assistant and reports would follow in later phases. Using a modern stack and AI-assisted development, I estimate about 3–4 weeks for the core flow, with the remaining modules delivered in stages. Which modules must be in the first release? Do you already have a preferred Java and Spring setup or hosting environment?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужна платформа бронирования, разбитая на микросервисы: рейсы, места, тарифы, бронирования, регистрация, лояльность и платежи, с JWT и ролевым доступом, потоками бронирования и возвратов через Kafka и PDF-отчетами. Я бы начал с основного пути (поиск рейсов, выбор места, бронирование, подтверждение оплаты) и сделал его сквозным, с React-фронтендом и API-шлюзом. События Kafka, уведомления, ИИ-ассистент и отчеты пойдут следующими этапами. Используя современный стек и разработку с ИИ-ассистентами, оцениваю основной функционал примерно в 3–4 недели, остальные модули будут поставляться поэтапно. Какие модули обязательны для первого релиза? Есть ли у вас предпочтительная среда Java и Spring или хостинг?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какие модули обязательны для первого релиза, а какие можно сделать на следующих этапах?",
-    "Есть ли у вас предпочтительный стек Java/Spring Boot или хостинг, или рассматриваете и другие технологии?"
-   ]
-  },
-  "found_at": "2026-12-03T06:02:57+00:00"
- },
- {
-  "id": "freelancer:40848018",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/php/WebX-commerce-Theme-Developer-Needed",
-  "title": "WebX E-commerce Theme Developer Needed",
-  "description": "### WebX E-commerce Theme Developer Needed\n\nI am using **WebX E-commerce** for my online store and need a freelancer to make a few changes to my current theme.\n\n### Required Changes:\n\n**1. Show Two Prices**\n- Keep the current price and rename it to **COD Price**.\n- Add a second price showing **5% less** than the COD price.\n- Display this second price at the bottom with the label **Bank Transfer Price**.\n- The bank transfer discount is already working in my current theme, so I need the pricing display adjusted accordingly.\n\n**2. Bundle Discount + Automatic Coupon**\n- Create a **discount bundle** feature for selected products.\n- Create an **automatic coupon/discount** for the bundle.\n- The coupon/discount creator is already available in the WebX admin panel.\n- At checkout, the bundle discount should be **automatically applied** without the customer having to enter a coupon code.\n\n### Requirements:\n- Must have experience with **WebX E-commerce themes/customization**.\n- Should be able to work with the existing theme without affecting current features.\n- Clean and mobile-friendly implementation.\n- Please provide examples of similar WebX work if available.\n\nI am looking for someone who can understand the existing system and make these changes properly.",
-  "budget": 30.0,
-  "budget_min": 10.0,
-  "currency": "USD",
-  "posted_at": "2026-12-03T05:55:03+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop",
-   "crm"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "shop",
-   "score": 4,
-   "summary_ru": "Клиенту на платформе WebX нужны доработки темы интернет-магазина: переименовать текущую цену в «COD Price», добавить вторую цену на 5% ниже с подписью «Bank Transfer Price», а также создать пакетную скидку, которая автоматически применяется при оформлении заказа через существующий механизм купонов. Бюджет низкий (30 USD), и в описании требуется опыт работы именно с WebX.",
-   "reply": "You need two changes to your WebX store: rename the current price to COD Price and add a Bank Transfer Price 5% lower beneath it, plus a bundle of selected products where the discount applies automatically at checkout through your existing admin coupon rules. I would start by reviewing the current theme templates and how the coupon rules are configured, so the new display and bundle logic stay isolated from your working features. I would keep the markup responsive and test checkout end to end on both mobile and desktop. For a change set this size, I estimate about 2–3 days. I build with modern tooling and AI-assisted development, so I can move quickly once the scope is clear. Could you share access to a staging copy of the theme, and which products should be included in the bundle?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужны два изменения в магазине на WebX: переименовать текущую цену в «COD Price» и добавить под ней «Bank Transfer Price» на 5% ниже, а также пакетная скидка на выбранные товары, которая применяется автоматически при оформлении заказа через существующие правила купонов в админке. Я бы начал с изучения шаблонов темы и настроек купонов, чтобы новая логика отображения и пакетной скидки не затрагивала работающие функции. Вёрстку сделаю адаптивной и протестирую оформление заказа от начала до конца на мобильных и десктопных устройствах. Для объёма работ такого размера оцениваю срок в 2–3 дня. Я работаю с современными инструментами и использую ИИ-ассистенты в разработке, поэтому могу быстро двигаться, как только будет понятен объём. Не могли бы вы предоставить доступ к тестовой копии темы и сообщить, какие товары должны входить в пакет?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Можете ли вы предоставить доступ к тестовой копии темы и админ-панели WebX?",
-    "Какие именно товары должны входить в пакетную скидку и как выглядит её условие (например, покупка нескольких товаров вместе)?"
-   ]
-  },
-  "found_at": "2026-12-03T06:02:57+00:00"
  }
 ]
