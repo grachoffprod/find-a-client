@@ -1,5 +1,254 @@
 [
  {
+  "id": "freelancer:40852095",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/php/Triage-Clinic-Automation",
+  "title": "AI Triage & Clinic Automation",
+  "description": "I’m developing a medical-grade AI system that guides patients through an initial symptom interview, recommends the appropriate level of care, and then hands staff everything they need to act quickly. The core of the build is an intuitive triage conversation: the bot must ask relevant follow-up questions, identify red-flag symptoms, and clearly state whether the patient should book an in-person visit, telehealth slot, or seek emergency help. \n\nAround that engine I also want seamless workflow support—automatic appointment scheduling or rescheduling, and generation of the basic intake paperwork—so doctors, patients, and clinic staff all interact with a single interface instead of juggling multiple tools. Secure handling of health data and an audit trail for every decision are non-negotiable.\n\nDeliverables \n• A working triage dialogue module that can be accessed from web and mobile \n• APIs or webhooks that push confirmed appointments and completed forms straight into our existing scheduling system \n• Admin dashboard for clinicians to review transcripts, override recommendations, and adjust question templates \n• Deployment guide and source code so we can host it in our own environment\n\nAcceptance criteria will be met once a test patient can complete a symptom interview, receive an accurate care-level recommendation, and book a slot without staff intervention, while the clinician side correctly receives the transcript and auto-filled forms.\n\nMedical Schemes must be tied into the Automatic submission of claims through the Clinician Portal, across all Medical Aids. Altron or Healthbridge mustt be utilised as the API to connect to the South African Medical Aid Schemes\n\nDoctors must be able to upload Scripts and SOAP Notes. ICD 10 Codes must be integrated into the application\n\nThe full loop covers 5 areas, each a project in itself: registration and triage, doctor review and uploads, invoicing with medical aid claims, PayGate and cash payments, and a booking portal that finds doctors by location.\n\nIt's also sensitive. Patient health data is special personal information under POPIA, and a breach can mean fines of up to R10 million and lost patient trust. Doctors will act on the triage results, and a wrong ICD-10 code means a rejected claim. Encryption, access controls, audit logs and clinical testing is a non negotiable",
+  "budget": 3000.0,
+  "budget_min": 1500.0,
+  "currency": "USD",
+  "posted_at": "2026-12-05T18:19:25+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "booking",
+   "automation",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 3,
+   "summary_ru": "Клиент хочет создать медицинскую систему ИИ-триажа: диалог с пациентом, рекомендация уровня помощи, автоматическая запись на приём и передача данных врачам. В объёме также интеграции с медицинскими страховками ЮАР (Altron/Healthbridge), ICD-10, PayGate, портал врача и поиск врачей, при бюджете 3000 USD и требованиях POPIA и клинического тестирования.",
+   "reply": "You're building a triage assistant that takes patients from a symptom interview to the right level of care, then pushes confirmed bookings and intake forms into your scheduling system. I'd start with the core: a triage dialogue module that works on web and mobile, a red-flag rule set your clinicians can edit, webhooks for appointments and completed forms, and a basic clinician dashboard with transcripts and overrides. Medical aid claims, PayGate, ICD-10 workflows and the doctor portal are each substantial, and $3,000 covers only the first phase, so I'd scope them as later milestones. Given the clinical risk, I'd also have your medical team review the triage rules before launch. Using a modern stack and AI-assisted development, I estimate about 3–4 weeks for phase one.\n\nTwo questions: which scheduling system do you use, and does it expose an API? And who will sign off the red-flag rules clinically?\n\nSee live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы создаёте ассистента триажа, который проводит пациента от опроса о симптомах до нужного уровня помощи, а затем передаёт подтверждённые записи и заполненные формы в вашу систему записи. Я бы начал с ядра: модуль диалога триажа, работающий в вебе и мобильных устройствах, набор правил для красных флагов, который ваши клиницисты смогут редактировать, вебхуки для записей и заполненных форм и базовая панель врача с транскриптами и возможностью переопределять рекомендации. Расчёты с медицинскими страховками, PayGate, рабочие процессы ICD-10 и портал врача — каждый из этих блоков объёмный, а 3000 USD покрывают только первую фазу, поэтому я бы вынес их в последующие этапы. Учитывая клинические риски, я бы также хотел, чтобы ваша медицинская команда проверила правила триажа перед запуском. На современном стеке с ИИ-ассистентами оцениваю первую фазу примерно в 3–4 недели.\n\nДва вопроса: какую систему записи вы используете и есть ли у неё API? И кто будет клинически утверждать правила для красных флагов?\n\nЖивые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какую систему записи вы используете и есть ли у неё API или вебхуки?",
+    "Кто будет клинически утверждать правила триажа и красных флагов?",
+    "Нужно ли запускать первую фазу без интеграций с медицинскими страховками и ICD-10, или они обязательны для первого релиза?"
+   ]
+  },
+  "found_at": "2026-12-05T18:21:56+00:00"
+ },
+ {
+  "id": "freelancer:40852076",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/css/Website-commerce-Store-Design",
+  "title": "Website & E-commerce Store Design",
+  "description": "خلّي منتجات شركتك معروضة أونلاين والطلب في خطوات بسيطة\nصمّم موقع باسم شركتك يعرض منتجاتك بالصور والأسعار والمواصفات. العميل يتصفّح من الموبايل أو الكمبيوتر، ويطلب مباشرة من الموقع أو يفتح واتساب برسالة جاهزة بتفاصيل الطلب.\n\nمواصفات الموقع\n- لوحة تحكم خاصة لإضافة المنتجات وتعديل الأسعار والمواصفات والصور.\n- أقسام رئيسية وفرعية تنظّم المنتجات حسب نشاطك.\n- صفحة لكل منتج فيها الصور والسعر والمواصفات والاختيارات، زي الوزن أو المقاس حسب نوع المنتج.\n- سلة شراء وطلب مباشر عبر واتساب، والرسالة تشمل اسم المنتج وكوده ومواصفاته والكمية والإجمالي.\n- صورة واجهة وشريط متحرك يعرض لحد ١٠ صور تختارها من لوحة التحكم.\n- تصميم مناسب للموبايل والكمبيوتر مع ضغط الصور لتقليل حجمها.\nالصورة الإعلان بتعرض تصور توضيحي. تقدر تشوف الموقع الشغّال وتجرّب التصفح بنفسك.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-12-05T18:16:21+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "shop",
+   "score": 7,
+   "summary_ru": "Нужен сайт-витрина интернет-магазина с админ-панелью для товаров, категориями и подкатегориями, страницами товаров с вариантами (вес, размер), корзиной и оформлением заказа через WhatsApp с готовым текстом. Также нужны слайдер на 10 изображений, сжатие фото и адаптивный дизайн.",
+   "reply": "Hi, I read your brief: you want a branded store where products show photos, prices and specs, with an admin panel for adding and editing items, a category and subcategory structure, and product pages with options like weight or size. Customers would order through a cart or a pre-filled WhatsApp message with the product name, code, specs, quantity and total. I would build it with a modern stack and AI-assisted development, so it can move quickly. My plan is to start with the catalog and admin panel, then add product pages with variants, the cart and the WhatsApp flow, and finish with the image slider, image compression and mobile and desktop polish. I estimate about 2 to 3 weeks, depending on the number of products and variant types. How many products and variant types do you have, and do you already have photos and a logo? You can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Здравствуйте, я изучил ваше описание: вам нужен фирменный магазин, где товары показаны с фото, ценами и характеристиками, админ-панель для добавления и редактирования товаров, структура из категорий и подкатегорий, а также страницы товаров с опциями вроде веса или размера. Клиенты будут оформлять заказ через корзину или через готовое сообщение в WhatsApp с названием товара, кодом, характеристиками, количеством и итоговой суммой. Я бы сделал проект на современном стеке с использованием ИИ-ассистентов в разработке, поэтому работа пойдёт быстро. План такой: сначала каталог и админ-панель, затем страницы товаров с вариантами, корзина и отправка заказа в WhatsApp, и в конце слайдер изображений, сжатие фото и доводка адаптива под мобильные и десктоп. Оцениваю срок примерно в 2–3 недели, в зависимости от количества товаров и типов вариантов. Сколько у вас товаров и типов вариантов, и есть ли уже фото и логотип? Живые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nЯков",
+   "questions": [
+    "Сколько товаров и какие типы вариантов (вес, размер, цвет) нужно поддерживать?",
+    "Есть ли у вас уже фото товаров, логотип и описания?"
+   ]
+  },
+  "found_at": "2026-12-05T18:21:56+00:00"
+ },
+ {
+  "id": "freelancer:40852065",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/ai-chatbot/AURA-Meditech-Triage-Clinic-Automation",
+  "title": "AURA Meditech AI Triage & Clinic Automation",
+  "description": "I’m developing a medical-grade AI system that guides patients through an initial symptom interview, recommends the appropriate level of care, and then hands staff everything they need to act quickly. The core of the build is an intuitive triage conversation: the bot must ask relevant follow-up questions, identify red-flag symptoms, and clearly state whether the patient should book an in-person visit, telehealth slot, or seek emergency help. \n\nAround that engine I also want seamless workflow support—automatic appointment scheduling or rescheduling, and generation of the basic intake paperwork—so doctors, patients, and clinic staff all interact with a single interface instead of juggling multiple tools. Secure handling of health data and an audit trail for every decision are non-negotiable.\n\nDeliverables \n• A working triage dialogue module that can be accessed from web and mobile \n• APIs or webhooks that push confirmed appointments and completed forms straight into our existing scheduling system \n• Admin dashboard for clinicians to review transcripts, override recommendations, and adjust question templates \n• Deployment guide and source code so we can host it in our own environment\n\nAcceptance criteria will be met once a test patient can complete a symptom interview, receive an accurate care-level recommendation, and book a slot without staff intervention, while the clinician side correctly receives the transcript and auto-filled forms.",
+  "budget": 3000.0,
+  "budget_min": 1500.0,
+  "currency": "USD",
+  "posted_at": "2026-12-05T17:54:04+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "booking",
+   "automation",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "booking",
+   "score": 4,
+   "summary_ru": "Заказчик разрабатывает медицинскую AI-систему триажа: бот проводит опрос о симптомах, выявляет тревожные признаки, рекомендует уровень помощи и через API/webhooks передаёт подтверждённые записи и заполненные формы в существующую систему расписания. Также нужны админ-панель для врачей и развёртывание в собственной инфраструктуре. Бюджет 3000 USD при таком объёме и медицинских требованиях к данным выглядит заниженным.",
+   "reply": "You're building a triage flow that asks follow-up questions, flags red-flag symptoms, and routes patients to in-person, telehealth, or emergency care, then pushes confirmed bookings and intake forms into your existing scheduling system. I'd split it into three parts: a conversational triage module for web and mobile, with a rules layer for red flags so the escalation logic stays deterministic and easy to audit; a booking layer with webhooks that writes confirmed slots and forms into your scheduler; and a clinician dashboard for transcripts, overrides, and editable question templates. Every decision and message would be logged with timestamps, and the project would be delivered as source code with a deployment guide for your own servers. For a first working version I'd estimate 5–7 weeks, with the triage content reviewed by your clinicians before go-live. Which scheduling system do you use, and does it expose an API or webhooks?\n\nSee live demos here: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы создаёте сценарий триажа, который задаёт уточняющие вопросы, выявляет тревожные симптомы и направляет пациента на очный приём, телемедицину или экстренную помощь, а затем передаёт подтверждённые записи и заполненные формы в вашу существующую систему расписания. Я бы разделил работу на три части: модуль диалога для веба и мобильных устройств с правилами для тревожных признаков, чтобы логика эскалации была детерминированной и её легко было проверить; слой записи с webhooks, который передаёт подтверждённые слоты и формы в ваш планировщик; и панель врача для просмотра транскриптов, переопределения рекомендаций и редактирования шаблонов вопросов. Каждое решение и сообщение будут логироваться с временными метками, а проект будет передан с исходным кодом и инструкцией по развёртыванию на ваших серверах. Для первой рабочей версии я оцениваю 5–7 недель, при этом клинический контент должен быть проверен вашими врачами до запуска. Какой системой расписания вы пользуетесь и есть ли у неё API или webhooks?\n\nЖивые демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какой системой расписания вы пользуетесь и предоставляет ли она API или webhooks?",
+    "Какие требования к хранению медицинских данных применяются (например, HIPAA или GDPR) и где будет развёрнут проект?"
+   ]
+  },
+  "found_at": "2026-12-05T18:21:56+00:00"
+ },
+ {
+  "id": "freelancer:40852040",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/business-development/Startup-Accelerator-Leads-Research",
+  "title": "Startup Accelerator Leads Research",
+  "description": "I need a well-qualified list of startup accelerators and incubator programs that actively invest in early-stage businesses and could benefit from the service I provide. Your task is to research, verify, and organise fresh contacts so I can reach the right decision-makers quickly.\n\nPlease focus solely on investors who run or back accelerator / incubator programs rather than individual angels or traditional venture capital firms. Program directors, partnership managers, or anyone responsible for sourcing new startups are the ideal contacts.\n\nDeliverables \n• Spreadsheet (Excel or Google Sheets) with: \n – Program name and website \n – Contact person’s name, title, and verified email \n – Phone number (when available) \n – City / country and focus sector (if stated) \n• A brief note on how each lead fits the early-stage investor profile \n• Sources or links for every entry so I can cross-check\n\nI value accuracy over volume; bounced emails or generic “info@” addresses won’t count toward completion. Let me know if you need clarification on regions, minimum program size, or any additional fields before you begin.",
+  "budget": 30.0,
+  "budget_min": 10.0,
+  "currency": "USD",
+  "posted_at": "2026-12-05T17:40:48+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "automation",
+   "score": 2,
+   "summary_ru": "Заказчик ищет исследователя, который составит список акселераторов и инкубаторов с верифицированными контактами руководителей программ: это ручной лидогенерейшн, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужно ли собирать контакты именно вручную, или заказчик ожидает скрапинг или автоматизированный сбор данных из открытых источников?",
+    "Есть ли ограничения по регионам или размеру программ, которые нужно учитывать?"
+   ]
+  },
+  "found_at": "2026-12-05T18:21:56+00:00"
+ },
+ {
+  "id": "freelancer:40852053",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/web-development/Powered-Logo-Web-Design",
+  "title": "AI-Powered Logo & Web Design",
+  "description": "I want to launch a small online service where visitors answer a few quick questions and, in seconds, receive tailored logo and website design recommendations generated by artificial intelligence. \n\nHere is the flow I have in mind:\n\n• The user lands on a clean, modern landing page. \n• A short form captures their brand name, industry, colour preferences and style hints. \n• An AI engine analyses those inputs and instantly suggests the most fitting logo concepts and layout directions, with visuals the client can preview or download. \n• Clear calls-to-action guide the user to purchase the final assets or request further customisation.\n\nI will supply sample questions and brand guidelines; you will build everything else—front-end interface, back-end logic, and the AI recommendation module. Feel free to use React, Vue, or plain JavaScript for the UI and Python (TensorFlow, PyTorch or OpenAI API) or another proven framework for the AI layer, as long as the result is fast and easy to maintain.\n\nDeliverables\n1. Responsive website (desktop & mobile) ready to deploy on my hosting. \n2. AI model or API integration that returns design suggestions based on user input. \n3. Admin panel or simple dashboard where I can update questions, add design templates and download user requests. \n4. Setup instructions and brief documentation so I can keep the system running and extend it later.\n\nAcceptance criteria\n• Suggestions appear in under 5 seconds for a typical user. \n• At least three distinct logo ideas and one recommended colour palette are returned each time. \n• Code is clean, commented and handed over in a private Git repository.\n\nIf you have already built AI-assisted design tools or similar recommendation engines, show me a short demo or repo link when you apply—I’m eager to get this shipped quickly.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-12-05T17:39:09+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "landing",
+   "crm",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 5,
+   "summary_ru": "Клиент хочет запустить веб-сервис, где посетители отвечают на несколько вопросов и за секунды получают AI-рекомендации по логотипу, палитре и макету сайта. Нужны лендинг, бэкенд с AI-модулем, админ-панель и документация. Бюджет 750 USD на такой объём работ невысокий.",
+   "reply": "You want a small web service where visitors answer a few quick questions and get AI-generated logo concepts, a colour palette and layout directions within seconds, plus an admin panel to manage questions, templates and requests. I would build a responsive React front end, a Python back end that calls the AI model through an API with a structured prompt, so every response includes at least three logo ideas and one palette, and caching to keep response times under 5 seconds. Working with a modern stack and AI-assisted development, I can deliver a working MVP in about 3–4 weeks, including deployment notes and a private Git repo.\n\nTwo questions: Do you need actual image files for the logos, or vector-style concepts you will refine by hand? And do you already have the sample questions and brand guidelines, or should I propose them?\n\nSee live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы хотите запустить небольшой веб-сервис, где посетители отвечают на несколько быстрых вопросов и за секунды получают AI-рекомендации по логотипу, цветовой палитре и макету сайта, а также админ-панель для управления вопросами, шаблонами и заявками. Я бы сделал адаптивный фронтенд на React и бэкенд на Python, который обращается к AI-модели через API со структурированным промптом, чтобы каждый ответ содержал минимум три варианта логотипа и одну палитру. Кэширование поможет уложиться в 5 секунд. Работая на современном стеке с ИИ-ассистентами в разработке, я могу выпустить рабочий MVP примерно за 3–4 недели, включая инструкции по развёртыванию и приватный Git-репозиторий.\n\nДва вопроса: нужны ли вам готовые файлы изображений логотипов или векторные концепты, которые вы будете дорабатывать вручную? И есть ли у вас уже примеры вопросов и брендбук, или их нужно предложить мне?\n\nЖивые демо смотрите в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Нужны ли клиенту готовые файлы изображений логотипов или векторные концепты, которые он будет дорабатывать вручную?",
+    "Есть ли у клиента готовые примеры вопросов и брендбук, или их нужно предложить в ходе работы?"
+   ]
+  },
+  "found_at": "2026-12-05T18:21:56+00:00"
+ },
+ {
+  "id": "freelancer:40852046",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/payment-gateway-integration/BARTER-GATEWAY",
+  "title": "BARTER GATEWAY",
+  "description": "I need a focused payment and receipt module that lets customers settle their service fees directly on my site. The system must support two payment routes—standard credit or debit cards and mobile wallet / bank-transfer options—and instantly issue a digital receipt once a transaction clears. Staff dashboards are not required; everything happens on the customer side.\n\nSecurity and reliability are critical, so PCI-compliant card handling, encrypted data transfer, and clear audit trails have to be built in. I also want customers to receive their receipts by email and have the option to download a PDF copy from their account area.\n\nDeliverables I will review for acceptance: \n• Responsive checkout interface styled to match my existing site \n• Gateway integrations for card networks plus the leading mobile-wallet / bank-transfer API in my region \n• Server-side logic, database schema, and webhook handling for successful, failed, and pending payments \n• Automatic PDF and emailed receipts containing unique transaction IDs \n• Deployment guide and short technical hand-off documentation \n\nShare a concise timeline, the gateways you are comfortable with, and one or two live links to similar payment work you’ve completed so I can move quickly on this build.",
+  "budget": 1250.0,
+  "budget_min": 750.0,
+  "currency": "INR",
+  "posted_at": "2026-12-05T17:35:15+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 4,
+   "summary_ru": "Нужен модуль оплаты на сайте клиента: приём карт и мобильных кошельков/банковских переводов, вебхуки для успешных, неуспешных и ожидающих платежей, автоматические чеки в PDF и по email. Бюджет небольшой (1250 INR) при широком объёме работ.",
+   "reply": "You need a customer-side checkout that accepts card payments and mobile-wallet/bank-transfer options, with webhooks for successful, failed, and pending transactions, plus an automatic receipt by email and as a downloadable PDF with a unique transaction ID. I'd keep card data inside the gateway's hosted fields so your server never handles raw card numbers, store transactions and an audit log in a simple schema, and style the checkout to match your site. Each confirmed webhook would trigger one PDF and one email receipt. Realistic timeline: about 2 weeks for the core flow and a few days for the deployment guide and hand-off docs. Which gateway and regional wallet provider are you planning to use, and do you have sandbox credentials ready? Portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен клиентский чекаут, который принимает оплату картами и через мобильные кошельки/банковские переводы, с вебхуками для успешных, неуспешных и ожидающих транзакций, а также автоматическим чеком по email и в виде PDF с уникальным ID транзакции. Данные карт я бы оставил в hosted-полях платёжного шлюза, чтобы ваш сервер никогда не работал с номерами карт напрямую. Транзакции и журнал аудита я бы хранил в простой схеме, а оформление чекаута подогнал бы под ваш сайт. Каждый подтверждённый вебхук запускал бы создание одного PDF и одного письма с чеком. Реалистичные сроки: около 2 недель на основную функциональность и несколько дней на руководство по развёртыванию и документацию для передачи. Какой шлюз и какого регионального провайдера кошельков вы планируете использовать и есть ли у вас тестовые (sandbox) данные доступа? Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какой платёжный шлюз и какого регионального провайдера мобильных кошельков/банковских переводов вы планируете использовать?",
+    "Есть ли у вас тестовые (sandbox) доступы к платёжному сервису и какой стек используется на вашем сайте?"
+   ]
+  },
+  "found_at": "2026-12-05T18:21:56+00:00"
+ },
+ {
+  "id": "freelancer:40852041",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/microsoft-graph/Urgent-Teams-App-Copilot-Integration",
+  "title": "Urgent Teams App & Copilot Integration",
+  "description": "**Urgent: Microsoft Teams App + Copilot Studio Developer (2-Day Project)**\n\nI'm building a custom Microsoft Teams solution and need an experienced developer to work alongside me and help finish it in **2 days**.\n\n**What we're building:**\n\n- A native Microsoft Teams app connected to 100+ existing APIs\n- A chat bot in Teams that lets users ask questions about our data\n- **Notifications sent to the Teams activity feed**: real-time alerts triggered by events from our APIs and sent to specific users, teams or channels through Microsoft Graph. When a user clicks a notification, it should open the relevant content in the app.\n- A custom Copilot Studio integration so users can chat with the same data from Copilot\n\n**What you need to have:**\n\n- Hands-on experience with the Teams Toolkit / Microsoft 365 Agents Toolkit, Bot Framework and Adaptive Cards\n- Experience with Copilot Studio: custom connectors, actions, plugins or API integration\n- Microsoft Graph experience, including activity feed notifications\n- Experience sending activity feed notifications and proactive bot messages in Teams\n- Azure app registration, Entra ID (SSO/OAuth) and Teams app manifest deployment\n- Experience connecting large numbers of REST APIs (OpenAPI specs)\n\n**How we'll work:**\n\nI'm building this myself, so I need someone to pair with me, unblock problems quickly and help with the hard integration parts. You must be available to start right away and work in real time over the next 48 hours. (I'm on Pakistan time, UTC+5.)\n\n**To apply, please include:**\n\n1. Teams apps or Copilot Studio projects you've shipped\n2. Your availability over the next 2 days\n3. Your hourly or fixed rate\n\nPlease only apply if you can start today.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-12-05T17:30:43+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 4,
+   "summary_ru": "Нужен разработчик для срочной (2 дня) работы над Microsoft Teams-приложением, которое подключается к 100+ REST API: чат-бот, уведомления в Teams Activity Feed через Microsoft Graph и интеграция с Copilot Studio. Требуется опыт с Teams Toolkit, Bot Framework, Graph и Copilot Studio, а старт нужен немедленно.",
+   "reply": "You're building a Teams app on top of 100+ REST APIs, with a chat bot, Graph activity feed alerts that deep-link into the app, and a Copilot Studio connector over the same data. I'd focus on the API layer: turning the OpenAPI specs into a clean service layer, mapping the most-used endpoints to bot actions and Adaptive Cards, and building the event-to-notification pipeline so alerts reach the right users with working deep links. I'm strongest on the API and backend side, so for the Teams manifest, Entra ID/SSO and Graph permissions I'd work with you in real time and focus on the parts that block you most. With a tight scope for the first release, I'd estimate the API layer and notification flow in about 2 days. Which endpoints must be covered in the first release, and which events should trigger notifications? Is the Azure app registration already set up?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы делаете Teams-приложение поверх 100+ REST API: чат-бот, уведомления в Graph Activity Feed с deep link в приложение и коннектор Copilot Studio к тем же данным. Я бы сосредоточился на слое API: превратил бы OpenAPI-спецификации в понятный сервисный слой, связал самые используемые эндпоинты с действиями бота и Adaptive Cards и выстроил пайплайн «событие → уведомление», чтобы алерты доходили до нужных пользователей с рабочими ссылками. Сильнее всего я в API и бэкенде, поэтому по манифесту Teams, Entra ID/SSO и правам Graph буду работать с вами в реальном времени и помогать там, где вы застреваете. При жёстком скоупе первого релиза слой API и поток уведомлений я оцениваю примерно в 2 дня. Какие эндпоинты обязательно войдут в первый релиз и какие события должны запускать уведомления? Azure app registration уже настроена?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какие эндпоинты обязательно должны войти в первый релиз и какие события должны запускать уведомления?",
+    "Azure app registration и тенант Teams уже настроены или это тоже нужно сделать в рамках работ?"
+   ]
+  },
+  "found_at": "2026-12-05T18:21:56+00:00"
+ },
+ {
+  "id": "freelancer:40852035",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/crm/Custom-Air-Ticketing-CRM-Build",
+  "title": "Custom Air-Ticketing CRM Build",
+  "description": "I’m looking for a developer who can build a focused air-ticketing CRM that lets my team manage customer bookings and ticket sales from first contact through final payment. At its heart, the system must create a lead for our organisation, walk that lead through quotation, reservation, ticket issuance, and finally archive the booking with full payment records. \n\nKey data that has to live in the database: every booking’s history, its payments, and the actual ticket details. Agents need an intuitive screen where they open a new lead, fill or update traveller information, assign fares, and mark payments received. From there the CRM should generate e-tickets, email confirmations, and give us at-a-glance reporting on revenue and outstanding balances. \n\nWhile manual entry will be our starting point, please design the architecture so we can later plug in airline or GDS imports without rewriting the core. Clean RESTful APIs, a solid relational database (MySQL or PostgreSQL), and a modern backend stack such as Laravel, Node, or Django will keep it future-proof. A responsive, lightweight front-end in React or Vue is preferred so staff can work just as easily from laptop or tablet. \n\nDeliverables \n• A working web-based CRM deployed on our server \n• Source code with clear documentation and database schema \n• Role-based access (admin, agent, accountant) with secure login \n• Dashboard showing live sales, payments due, and ticket status \n• Export/backup tools and API endpoints for future integrations \n\nI’ll test and accept the project once I can create a lead, convert it to a booking, issue a ticket, record payments, and pull a consolidated sales report without errors. Let me know your preferred tech stack and timeline—if you have air-travel or GDS integration experience, that will be a big plus.",
+  "budget": 37500.0,
+  "budget_min": 12500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-05T17:28:18+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "crm",
+   "booking",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "crm",
+   "score": 5,
+   "summary_ru": "Заказчик ищет разработку CRM для авиабилетов: от лида через котировку, бронирование и выписку билетов до архивации с учётом платежей. Нужны роли admin/agent/accountant, дашборд, отчёты, экспорт и REST API для будущих интеграций с GDS. Бюджет 37 500 INR невелик для такого объёма.",
+   "reply": "You need a CRM that takes an air-ticketing lead through quotation, reservation, ticket issuance and archiving, with payments tracked per booking and an API ready for future GDS imports. I'd build it as a React front-end on a Node.js backend with PostgreSQL, with role-based access for admin, agent and accountant. I'd start with the core flow (lead, booking, ticket, payment) and the consolidated sales report, since that's your acceptance test, then add e-ticket PDFs, email confirmations and the dashboard. The core could be ready in about 2–3 weeks, with the rest in a second milestone. Do you already have a server environment in mind, and are there ticket or confirmation templates I should follow?\n\nSee live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужна CRM, которая проводит лид для авиабилетов через котировку, бронирование, выписку билета и архивацию, с учётом платежей по каждой брони и API, готовым к будущим импортам из GDS. Я бы сделал фронтенд на React и бэкенд на Node.js с PostgreSQL и ролями admin, agent и accountant. Начал бы с основного сценария (лид, бронь, билет, платёж) и сводного отчёта по продажам, так как это ваш критерий приёмки, а затем добавил бы PDF-электронные билеты, письма с подтверждением и дашборд. Ядро можно сдать примерно за 2–3 недели, остальное вторым этапом. Есть ли у вас уже выбранная серверная среда и шаблоны билетов или подтверждений, которых нужно придерживаться?\n\nLive-демо смотрите в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Есть ли уже выбранная серверная среда и требования к хостингу?",
+    "Есть ли шаблоны электронных билетов или писем с подтверждением, которых нужно придерживаться?"
+   ]
+  },
+  "found_at": "2026-12-05T18:21:56+00:00"
+ },
+ {
   "id": "freelancer:40851999",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/payment-gateway-integration/Complete-Shopify-Store-Setup-Payments",
@@ -14975,244 +15224,6 @@
     "Для какой аудитории в первую очередь предназначен продукт?",
     "Какие сторонние сервисы или API нужно интегрировать (оплата, CRM, почта и т.д.)?",
     "Что для вас важнее на первом этапе: быстрый запуск минимальной версии или полный функционал?"
-   ]
-  },
-  "found_at": "2026-12-03T16:26:19+00:00"
- },
- {
-  "id": "freelancer:40848878",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/zoho-crm/Zoho-CRM-Excel-Specialist-Needed",
-  "title": "Zoho CRM & Excel Specialist Needed",
-  "description": "I want to bring an individual—not an agency—into our small team who can dive straight into Zoho CRM and keep my sales data spotless and insightful. Day-to-day you will be cleaning and updating customer records, building accurate reports that track sales performance, and configuring the automations, workflows, and reminders that keep our pipeline moving without manual nudges.\n\nExcel will be your side-arm: you’ll pull data from Zoho, shape it into clear dashboards, and push updated lists back in when bulk edits are the fastest route. Because our decisions rely on these numbers, I need someone who catches their own errors, double-checks formulas, and only then hits “Send.”\n\nClear spoken English is essential. We meet on Microsoft Teams several times a week and I expect crisp audio on every call with no background noise. If you are proactive, meticulous, and confident working across Zoho CRM, Reports, and Excel’s data tools, let’s talk.",
-  "budget": 15.0,
-  "budget_min": 10.0,
-  "currency": "GBP",
-  "posted_at": "2026-12-03T15:59:38+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "crm",
-   "automation"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "crm",
-   "score": 2,
-   "summary_ru": "Клиент ищет исполнителя-физлицо для постоянной работы в команде: ведение и очистка данных в Zoho CRM, отчёты и дашборды в Excel, настройка напоминаний и воркфлоу. По сути это ежедневная операционная работа с данными, а не разовый проект разработки, и бюджет всего 15 GBP.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Это разовая настройка Zoho CRM и автоматизаций или постоянная поддержка данных и отчётности с ежедневной работой?",
-    "Бюджет 15 GBP указан за весь объём работ или за час/неделю?"
-   ]
-  },
-  "found_at": "2026-12-03T16:26:19+00:00"
- },
- {
-  "id": "freelancer:40848876",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/saas/Linux-Monitoring-Setup-Usability-Test",
-  "title": "Linux Monitoring Setup Usability Test",
-  "description": "I’ve built a new SaaS platform that monitors Linux servers, and I want a fresh set of eyes on the onboarding flow. You will register on the site, follow any onboarding instructions and enroll two Linux servers of your own. This servers needs to be cloud servers in the provider or your chosing. The Linux distro can also be anyone you chose. \n\nThe steps: \n- register \n- enroll at least 2 servers of yor own\n- customize the dashboard to see the data coming in on your servers\n\nYour main mission is to report whether the setup steps are genuinely clear and easy to follow and how the overall experience was. While I do care that data reaches the dashboard, the priority here is the user-experience of the instructions themselves.\n\nPlease capture everything as you work—terminal output, prompts, any confusing wording, even typos—so I can tighten up the documentation before launch.\n\nDeliverables \n- report with what was the server setup you used : Provider, Location/Region and Linux Distro\n- A step-by-step rundown highlighting what was crystal-clear versus what felt vague or out of order \n- Full-screen screenshots for every major step (registration, agent install, service start, first data point visible) \n- A concise list of errors, warnings, or missing instructions you encountered, with the exact wording or log snippet when possible \n\nI’ll provide the signup link once we start. A single enrolled server that successfully appears in the dashboard is all that’s required; the deeper your notes, the better the next release will be.",
-  "budget": 30.0,
-  "budget_min": 10.0,
-  "currency": "USD",
-  "posted_at": "2026-12-03T15:58:08+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "saas"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "saas",
-   "score": 2,
-   "summary_ru": "Заказчику нужен тестировщик юзабилити: зарегистрироваться на SaaS-платформе мониторинга Linux-серверов, подключить два своих облачных сервера и написать отчёт о понятности инструкций с точными текстами ошибок и скриншотами. Это пользовательское тестирование, а не разработка, бюджет 30 USD.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужен ли отчёт в формате документа или достаточно текстового описания в чате?",
-    "Есть ли у заказчика тестовое окружение или я могу подключить серверы в своём облаке с собственным биллингом?"
-   ]
-  },
-  "found_at": "2026-12-03T16:26:19+00:00"
- },
- {
-  "id": "freelancer:40848875",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/virtual-assistant/Proactive-Virtual-Personal-Assistant",
-  "title": "Proactive Virtual & Personal Assistant – Email, Research, Scheduling & Follow-Ups ($5/Week)",
-  "description": "I am looking for a highly organized, responsible and proactive Virtual Assistant for long-term collaboration.\n\n**Budget: $5 per week**\n\nI need someone who can help me manage information, prioritize important matters, organize appointments and prevent important opportunities or deadlines from being overlooked.\n\n**Responsibilities:**\n\n**Information Management**\n- Review assigned emails, Reddit posts, LinkedIn messages and business inquiries.\n- Summarize lengthy messages and documents.\n- Organize information into clear and actionable lists.\n- Categorize information by importance and urgency.\n- Identify business opportunities, deadlines and required actions.\n- Provide recommendations regarding which matters should receive priority.\n- Highlight inquiries that require my personal attention.\n\n**Appointment & Calendar Management**\n- Organize meetings and appointments.\n- Maintain an accurate calendar.\n- Send reminders one day before and on the day of important appointments.\n- Follow up if I have not acknowledged an important reminder.\n- Identify potential scheduling conflicts.\n- Keep track of upcoming deadlines.\n\n**Proactive Assistance**\n- Monitor assigned pending tasks.\n- Remind me about forgotten or incomplete responsibilities.\n- Suggest appropriate solutions when problems arise.\n- Take reasonable action within your authorized responsibilities.\n- Escalate urgent matters promptly.\n- Follow up until important matters are acknowledged or resolved.\n\n**Reporting**\n- Important and urgent matters.\n- Upcoming appointments.\n- Pending inquiries.\n- Recommended actions.\n- Completed and incomplete tasks.\n\n**Requirements:**\n- Strong English reading and comprehension skills.\n- Excellent organizational and time-management skills.\n- Familiarity with Gmail, Google Calendar, Google Drive, LinkedIn and Reddit.\n- Ability to summarize information clearly.\n- Strong attention to detail.\n- Proactive communication and independent thinking.\n- Strict confidentiality.\n\n**Important expectations:**\n\nI am looking for an assistant who takes initiative rather than someone who waits for instructions for every individual task.\n\nSending a reminder once does not necessarily mean the responsibility is completed. Important matters must be followed up appropriately.\n\nHowever, you must not send unauthorized messages, make financial commitments, cancel appointments or make important decisions on my behalf without permission.\n\nRepeated failure to communicate important inquiries, appointments, deadlines or pending matters may result in termination of the collaboration.\n\n**When applying, please provide:**\n1. Your previous virtual assistant experience.\n2. Tools and software you are familiar with.\n3. Your approach to prioritizing information.\n4. How you would handle an important appointment if I did not respond to your reminder.\n5. Your weekly availability.\n6. Confirmation that you accept the weekly budget.",
-  "budget": 30.0,
-  "budget_min": 10.0,
-  "currency": "USD",
-  "posted_at": "2026-12-03T15:57:57+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "booking"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "booking",
-   "score": 1,
-   "summary_ru": "Заказчик ищет виртуального ассистента на постоянной основе за $5 в неделю: разбор почты, Reddit и LinkedIn, ведение календаря, напоминания и отчёты. Это работа ассистента, а не разработка, и бюджет очень низкий.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": []
-  },
-  "found_at": "2026-12-03T16:26:19+00:00"
- },
- {
-  "id": "freelancer:40848873",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/b2b-marketing/Commission-Only-Referral-Partner-for",
-  "title": "Commission-Only B2B Referral Partner for Nexorize | Earn 5% or 10% on Client Payments",
-  "description": "Please read before bidding. This is a commission-only referral partnership. If you introduce a new client who hires Nexorize Consulting, you earn 5% or 10% of each payment we receive for the referred project. We’ll agree on your rate in writing before you make the introduction. There is no fixed project fee, hourly rate, retainer or payment for lead lists or meetings.\n\nFor example, if your referred client pays ₹10 lakh for a project, your total commission is ₹50,000 at 5% or ₹1 lakh at 10%. If the client pays in instalments, your commission applies to each instalment as we receive it.\n\nWho we’re looking for\n\nWe’d like to work with independent consultants, B2B sales professionals and referral partners who have relationships with decision-makers at large enterprises or multinational companies. A good referral starts with a specific business need. For example, you might know a CFO planning an ERP upgrade, a CISO preparing for a security audit, or a technology leader who needs specialist staff for an upcoming rollout.\n\nServices you can refer\n- ERP implementation and support — Implementation, migration, upgrades, integration and ongoing support for SAP, Microsoft Dynamics 365, Oracle, Odoo, Zoho and Infor.\n- Cybersecurity, privacy and compliance — ISO 27001 and SOC 2 readiness, DPDP and GDPR assessments, security testing and third-party risk management.\n- Data, analytics and AI — Management dashboards, business intelligence, data engineering and AI-enabled process automation.\n- Cloud and application development — Cloud migration and support, custom business applications and integration between systems.\n- Staff augmentation and managed services — Specialist ERP, cloud, cybersecurity and data professionals for project delivery or ongoing support.\nExplore our services at nexorize.in.\n\nHow we’ll work together\n1. Tell us which industry, market and service area you know best. We’ll confirm the referral terms and commission rate with you.\n2. Identify a company with a relevant requirement. Share a short summary of what they need and introduce us to the person responsible for the decision.\n3. Our consulting team will lead the discovery discussion, prepare the proposal and handle project delivery. We’ll keep you updated on the opportunity.\n4. Once the client engages Nexorize and makes a payment, you earn the agreed commission on that payment.\nTo apply, please confirm that you’re comfortable with a commission-only arrangement. Tell us which service you would focus on first, which industries or regions you cover, and which decision-makers you typically work with. A brief, anonymised example of a B2B introduction you’ve made would help us understand the fit.",
-  "budget": 2500.0,
-  "budget_min": 2500.0,
-  "currency": "INR",
-  "posted_at": "2026-12-03T15:57:44+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "automation",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "automation",
-   "score": 1,
-   "summary_ru": "Предложение стать комиссионным реферальным партнёром консалтинговой компании Nexorize: приводить корпоративных клиентов за 5–10% от платежей по ERP, кибербезопасности, аналитике и аутсорсингу специалистов. Это не разработка проекта, а агентская B2B-продажа.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": []
-  },
-  "found_at": "2026-12-03T16:26:19+00:00"
- },
- {
-  "id": "freelancer:40848869",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/data-analysis/Excel-Item-Grouping-Automation",
-  "title": "Excel Item Grouping Automation",
-  "description": "I need assistance with an Excel project to group and separate items based on names or keywords. \n\nRequirements:\n- Group items by name or keyword found anywhere in each row.\n- If the same name or keyword appears in multiple columns, create separate groups for each column.\n\nIdeal Skills:\n- Proficiency in Excel, especially with advanced functions and automation.\n- Experience with data manipulation and organization.\n- Attention to detail to ensure accurate grouping.",
-  "budget": 1000.0,
-  "budget_min": 500.0,
-  "currency": "USD",
-  "posted_at": "2026-12-03T15:56:15+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "automation",
-   "score": 6,
-   "summary_ru": "Нужен инструмент для Excel, который ищет названия или ключевые слова в строках и распределяет элементы по группам. Если одно и то же слово встречается в нескольких столбцах, для каждого столбца создаётся отдельная группа.",
-   "reply": "You need a tool that scans each row of your spreadsheet, finds items by name or keyword wherever they appear, and sorts them into groups. When the same keyword shows up in several columns, each column gets its own group, so the results stay separate and easy to trace.\n\nMy plan is to build it either as an Excel macro (VBA) that runs inside your workbook, or as a small Python script if the files are large. I'd start by agreeing on the keyword list and the grouping rules, then test on a sample of your data so the output matches what you expect. A first working version can be ready in about 2–3 days, with a round of fixes after your review.\n\nCould you share a small sample file, with the expected output if you have one? And do you need the solution to run inside Excel, or is a standalone script fine?\n\nSee live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен инструмент для Excel, который будет проходить по каждой строке таблицы, находить элементы по названию или ключевому слову в любом месте строки и раскладывать их по группам. Если одно и то же слово встречается в нескольких столбцах, для каждого столбца создаётся отдельная группа, чтобы результаты оставались раздельными и их было легко проверить.\n\nЯ планирую сделать это либо как макрос Excel (VBA), который работает внутри вашей книги, либо как небольшой скрипт на Python, если файлы большие. Сначала согласуем список ключевых слов и правила группировки, затем протестирую решение на образце ваших данных, чтобы результат совпадал с ожидаемым. Первая рабочая версия может быть готова примерно за 2–3 дня, после вашей проверки внесу правки.\n\nМожете прислать небольшой образец файла, и если есть, то с ожидаемым результатом? И нужно ли, чтобы решение работало внутри Excel, или подойдёт отдельный скрипт?\n\nПосмотреть живые демо можно в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Можете прислать небольшой образец файла с ожидаемым результатом группировки?",
-    "Решение должно работать внутри Excel (макрос VBA) или подойдёт отдельный скрипт на Python?"
-   ]
-  },
-  "found_at": "2026-12-03T16:26:19+00:00"
- },
- {
-  "id": "freelancer:40848858",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/crm/Sales-Call-CRM-App",
-  "title": "Sales Call CRM App",
-  "description": "I want a lightweight CRM-style calling application focused squarely on making and tracking sales calls. The core flow should let a telecaller open a lead, tap to dial, add quick notes during or right after the conversation, and have every call automatically logged and recorded in the background. Follow-up reminders and clear call-outcome tracking are equally important so nothing slips through the cracks.\n\nThree user tiers need to coexist in the same system:\n\n• Telecallers work only with the leads assigned to them and see their personal call history.\n\n• Managers have a real-time view of everyone on their team—calls placed, recordings, notes, and upcoming follow-ups.\n\n• Admins control user creation, lead assignment and full reporting, plus the ability to export data whenever required.\n\nI’m open to your preferred tech stack as long as the final build delivers a smooth mobile experience (Android first; iOS is a plus) and a simple web dashboard for managers and admins. Source code, basic documentation, and a brief knowledge-transfer session will be part of the hand-off.",
-  "budget": 37500.0,
-  "budget_min": 12500.0,
-  "currency": "INR",
-  "posted_at": "2026-12-03T15:50:23+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "crm"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "crm",
-   "score": 5,
-   "summary_ru": "Лёгкое CRM-приложение для звонков продажам: телемаркетологи работают с назначенными лидами, звонят в один тап, ведут заметки и напоминания о follow-up. Нужны Android-приложение, веб-панель для менеджеров и админов и три уровня доступа. Бюджет небольшой для такого объёма.",
-   "reply": "You want a lightweight calling tool where telecallers open a lead, dial in one tap, jot notes, and have every call logged, with follow-up reminders and three role levels on top. My plan is a cross-platform mobile app (Android first) for telecallers, plus a web dashboard for managers and admins, both on a shared backend with role-based access and CSV/Excel export. Background call recording is heavily restricted on modern Android, so I'd first confirm what's achievable and build call logging and outcome tracking around the native call log. A focused first version covering all three roles could be ready in about 4–6 weeks, with iOS as a later phase. You can see live demos of my work here: https://grachoffprod.github.io/portfolio/\n\nWhich Android versions and devices do your telecallers use? And will calls go through the app's own dialer, or through the regular phone dialer with logging afterward?\n\nYakov",
-   "reply_ru": "Вам нужен лёгкий инструмент для звонков, где телемаркетолог открывает лид, звонит в один тап, делает заметки, а каждый звонок логируется автоматически, плюс напоминания о follow-up и три уровня доступа. Мой план: мобильное приложение (сначала Android) для телемаркетологов и веб-панель для менеджеров и админов, оба на общем бэкенде с ролевым доступом и экспортом в CSV/Excel. Фоновая запись звонков на современном Android сильно ограничена, поэтому сначала я бы уточнил, что реально сделать, и построил логирование звонков и учёт результатов на основе нативного журнала вызовов. Первая версия, охватывающая все три роли, может быть готова примерно за 4–6 недель, iOS — следующим этапом. Живые демо моих работ здесь: https://grachoffprod.github.io/portfolio/\n\nКакие версии Android и устройства используют ваши телемаркетологи? И будут ли звонки идти через собственный набор приложения или через обычный телефонный набор с логированием после звонка?\n\nYakov",
-   "questions": [
-    "Какие версии Android и устройства используют ваши телемаркетологи?",
-    "Звонки будут идти через набор внутри приложения или через обычный телефон с логированием после звонка?",
-    "Есть ли юридические требования к записи звонков в вашей стране или отрасли?"
-   ]
-  },
-  "found_at": "2026-12-03T16:26:19+00:00"
- },
- {
-  "id": "freelancer:40848856",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/ui-design/Improve-Crypto-Trading-Bot",
-  "title": "Improve Crypto Trading Bot UI/UX",
-  "description": "Improve the UI/UX of the existing Python-based cryptocurrency trading bot, making it modern, intuitive, professional, and easy to use while preserving all existing functionality.\n\n## 2. Core Requirements\n- Redesign the interface with a modern, responsive dashboard.\n- Improve navigation, layout, and overall usability.\n- Add dark/light mode support.\n- Display real-time market data, portfolio balance, and P&L.\n- Improve trading history, active orders, and performance charts.\n- Enhance bot controls (Start, Pause, Stop).\n- Add notifications, alerts, and error monitoring.\n\n## 3. Technical Requirements\n- Preserve the existing Python backend and trading algorithms.\n- Maintain all current exchange API integrations.\n- Avoid breaking or removing existing features.\n- Improve performance, security, and maintainability.\n- Add useful features without disrupting existing workflows.\n\n## 4. Development Steps\n1. Analyze the existing codebase and functionality.\n2. Review and redesign the UI/UX.\n3. Implement the new interface and improvements.\n4. Integrate existing backend functionality.\n5. Test all features and fix potential issues.\n\n## 5. Final Deliverables\n- Modernized trading dashboard.\n- Improved user experience and navigation.\n- All existing functionality preserved.\n- Additional useful features.\n- Tested source code and setup documentation.\n\nMain Priority: Improve the application’s appearance and usability without compromising existing trading logic, integrations, or performance.",
-  "budget": 250.0,
-  "budget_min": 30.0,
-  "currency": "USD",
-  "posted_at": "2026-12-03T15:48:03+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 4,
-   "summary_ru": "Нужно переработать интерфейс существующего Python-бота для криптотрейдинга: адаптивный дашборд с тёмной и светлой темой, данные рынка и P&L в реальном времени, улучшенная история сделок и управление ботом (Start/Pause/Stop), при сохранении текущей торговой логики и интеграций с биржами. Бюджет 250 USD при широком объёме работ.",
-   "reply": "You want the existing Python trading bot to get a modern, responsive dashboard with dark/light mode, live prices and P&L, clearer trade history and order views, and reliable Start/Pause/Stop controls, while the trading logic and exchange integrations stay untouched. I'd start by reviewing the codebase to see which parts can be wrapped as they are, then add a thin API layer (FastAPI or Flask with WebSocket updates) and build a clean frontend on top. Since the scope is broad for this budget, I'd suggest delivering the dashboard and bot controls first, then notifications, alerts and error monitoring, with testing against all current features at each stage. A first milestone should take about 1–2 weeks, depending on code size. Two questions: which UI stack does the bot use now (Tkinter, Flask, Streamlit, or none), and which exchanges and data feeds do you use for real-time prices?\n\nSee live demos here: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен современный адаптивный дашборд для существующего Python-бота: тёмная и светлая тема, цены и P&L в реальном времени, понятная история сделок и ордеров, а также надёжное управление Start/Pause/Stop. При этом торговая логика и интеграции с биржами остаются без изменений. Сначала я бы просмотрел кодовую базу, чтобы понять, какие части можно оставить как есть, затем добавил бы тонкий API-слой (FastAPI или Flask с WebSocket-обновлениями) и построил на нём чистый фронтенд. Так как объём работ большой для этого бюджета, предлагаю сначала сделать дашборд и управление ботом, а затем уведомления, алерты и мониторинг ошибок, тестируя все текущие функции на каждом этапе. Первый этап займёт примерно 1–2 недели в зависимости от размера кода. Два вопроса: какой UI-стек используется сейчас (Tkinter, Flask, Streamlit или ничего) и какие биржи и источники данных вы используете для цен в реальном времени?\n\nЖивые демо здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какой UI-стек используется в боте сейчас (Tkinter, Flask, Streamlit или интерфейса нет)?",
-    "С какими биржами работает бот и какие источники данных используются для цен в реальном времени?"
-   ]
-  },
-  "found_at": "2026-12-03T16:26:19+00:00"
- },
- {
-  "id": "freelancer:40848851",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/web-design/Experienced-Circle-Website-Designer",
-  "title": "Experienced Circle.so Website Designer | Premium Membership Landing Page & Community Setup",
-  "description": "I'm launching a professional leadership membership community and looking for an experienced Circle.so designer who can create a sophisticated, visually compelling landing page that converts visitors into paying members.\n\nI already have branding, logos, draft content, an existing Circle community and comprehensive onboarding materials.\n\nI am looking for someone who brings strong creative direction, not simply someone who can configure community spaces.\n\nDesign expectations\n- Premium, modern and sophisticated visual design.\n- Strong typography, intentional imagery and cohesive branding.\n- Compelling messaging that communicates membership benefits.\n- Professionally designed mobile and desktop layouts.\n- Clear calls to action for a $19/month founding membership.\n- Creative copy refinement.\n\nTechnical deliverables\n- Complete the landing page within Circle.\n- Configure recurring membership checkout.\n- Set up three designated community spaces.\n- Configure paid member access and onboarding.\n- Establish weekly advisory events and RSVP functionality.\n- Test the complete member experience from checkout through first login and participation.\n- Provide a recorded walkthrough for independent management.\n\nThe website must remain private until I approve its launch.\n\nAll work must be completed using my existing Circle subscription, subject to its supported features, without additional paid tools or upgrades. Please do not use my Circle AI credits.\n\nMandatory application requirements\n\nApplicants must provide direct links to live Circle landing pages they personally designed. General web design portfolios or experience exclusively with WordPress, Kajabi, Skool or other platforms will not be sufficient.\n\nFinalists may be asked to provide a brief visual concept demonstrating their creative direction.\n\nI am looking for someone who understands both professional website design and the technical functionality of paid Circle communities.\n\nQUESTIONS\n1. Provide direct links to two Circle landing pages you personally designed. Explain your specific contributions.\n2. How would you create a premium professional leadership membership website within Circle's native design capabilities?\n3. Can you complete the entire scope for $150, and what is your turnaround time?",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-12-03T15:45:32+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "landing",
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "landing",
-   "score": 2,
-   "summary_ru": "Заказчик ищет дизайнера, который создаст премиальный лендинг внутри платформы Circle.so с платной подпиской $19/мес, настроит три пространства сообщества, оплату, онбординг и еженедельные события. Работа в основном связана с дизайном внутри no-code платформы и требует подтверждённого опыта именно в Circle, которого в портфолио нет.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Бюджет в описании указан как $750, а в вопросах — $150. Какой бюджет актуален для всего объёма работ?",
-    "Нужен ли кастомный дизайн, который выходит за рамки стандартных возможностей Circle, или достаточно настройки встроенных шаблонов и блоков?"
    ]
   },
   "found_at": "2026-12-03T16:26:19+00:00"
