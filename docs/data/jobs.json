@@ -1,5 +1,401 @@
 [
  {
+  "id": "freelancer:40853074",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/ai-voice-agents/Desarrolla-agentes-voz-con",
+  "title": "Desarrolla agentes de voz con IA",
+  "description": "Llevaré las ventas y necesito que te encargues de la parte técnica y del acompañamiento al cliente durante la puesta en marcha.\n\nEl trabajo se centrará principalmente en desarrollar agentes de voz para llamadas que atiendan consultas y resuelvan dudas. Los agentes deberán utilizar documentos, la web o la base de conocimientos de cada empresa para ofrecer respuestas útiles y alineadas con su información.\n\nTambién crearás chatbots y workflows que definiremos y planificaremos juntos, instalarás cada solución y explicarás al cliente cómo funciona.\n\nNecesito experiencia con Vapi, Retell o herramientas similares, además de n8n o Make. Es importante que manejes APIs, webhooks e integraciones con CRM.\n\nValoro una comunicación clara, capacidad para liderar y formar a un equipo, y ganas de crecer a largo plazo. Trabajaremos por proyecto, con continuidad si encajamos y posibilidad de liderar el equipo a medida que crezcamos.",
+  "budget": 3000.0,
+  "budget_min": 1500.0,
+  "currency": "EUR",
+  "posted_at": "2026-12-06T14:03:01+00:00",
+  "lang": "es",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "tg_bot",
+   "crm",
+   "automation",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 6,
+   "summary_ru": "Клиент ищет разработчика для создания голосовых ИИ-агентов, которые отвечают на звонки по базе знаний компании. Нужна интеграция с n8n или Make, API, webhooks и CRM, а также обучение клиента. Бюджет 3000 EUR, проект длительный, возможно лидерство в команде.",
+   "reply": "Entiendo que necesitas agentes de voz que atiendan llamadas y respondan con la información de cada empresa (documentos, web o base de conocimientos), conectados a n8n o Make y al CRM del cliente. Lo enfocaría por fases: primero definir los flujos y las fuentes de conocimiento, después montar un agente de voz de prueba en Vapi o Retell con webhooks hacia n8n, y finalmente integrar el CRM, hacer pruebas con llamadas reales y preparar la explicación para el cliente. Para un primer agente en producción calculo unas 2–3 semanas, usando asistentes de IA para acelerar el desarrollo. ¿Qué CRM utilizan y cuántas llamadas esperan al mes? Puedes ver mis demos en vivo aquí: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Я понимаю, что вам нужны голосовые агенты, которые отвечают на звонки, используя информацию компании (документы, сайт или базу знаний), и подключены к n8n или Make и CRM клиента. Я бы разбил работу на этапы: сначала согласовать сценарии и источники знаний, затем собрать тестового голосового агента в Vapi или Retell с webhooks в n8n, после этого интегрировать CRM, протестировать на реальных звонках и подготовить объяснение для клиента. Для первого агента в продакшене я оцениваю срок примерно в 2–3 недели, при этом я использую ИИ-ассистенты для ускорения разработки. Какой CRM вы используете и сколько звонков ожидаете в месяц? Мои живые демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какой CRM вы используете и есть ли у него API или webhooks?",
+    "Сколько звонков в месяц ожидается и какие документы или базы знаний агент должен использовать?"
+   ]
+  },
+  "found_at": "2026-12-06T14:17:28+00:00"
+ },
+ {
+  "id": "freelancer:40853075",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/mqtt/Real-Time-DVB-Analysis-MVP",
+  "title": "Real-Time DVB TV Analysis MVP",
+  "description": "Lead Software Engineer – Real-time TV signal analysis (Linux, audio/video, MQTT)\n\nI am building a service that analyses live free-to-air TV channels in\nItaly and sends short real-time events to small connected devices.\nI need a senior engineer to build the MVP and own the software\narchitecture.\n\nPhase 1 – MVP (~1–2 weeks)\n- Linux capture of DVB-T and DVB-T2 multiplexes (MPEG-2/H.264/HEVC)\n from USB tuners, 3–5 channels\n- Per-channel features: audio fingerprints, channel logo presence,\n black frames and silence\n- Segment detection with measured precision and latency\n- Matching service: a device sends a ~1 KB audio fingerprint over LTE-M,\n the server returns the channel; fingerprints are deleted right after\n matching (privacy by design, no audio stored)\n- Events to devices via MQTT; simple monitoring dashboard\n- Define the device–server protocol with our embedded engineer and\n provide the on-device fingerprint algorithm\n\nAccess: remote SSH to a capture PC in Italy, plus recorded samples.\n\nRequirements\n- Python and/or C++, FFmpeg or GStreamer, OpenCV\n- DVB on Linux (dvbv5, TVHeadend or similar)\n- Audio fingerprinting (Chromaprint or similar)\n- Nice to have: ML for audio/video classification, embedded C\n\nLater: coordinate external software vendors and lead 1–2 developers.\nNDA and IP agreement required. I own all source code.\nBudget Phase 1: USD 150 fixed\nIn your bid: a real-time audio/video project you built.",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "EUR",
+  "posted_at": "2026-12-06T14:02:58+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "mvp"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "mvp",
+   "score": 3,
+   "summary_ru": "Заказчик хочет MVP для Linux-пайплайна: захват 3–5 каналов DVB-T/T2 с USB-тюнеров, аудиоотпечатки и события (логотип, чёрные кадры, тишина), сервис сопоставления отпечатков и доставка событий через MQTT с простым дашбордом. Бюджет указан противоречиво (250 EUR и USD 150), а объём работ рассчитан на 1–2 недели, что сильно не соответствует бюджету.",
+   "reply": "You want a Linux pipeline that captures 3–5 DVB-T/T2 channels, extracts audio fingerprints plus logo, black-frame and silence events, and runs a matching service that identifies a channel from a ~1 KB fingerprint, delivering results over MQTT with a simple dashboard. My plan: tuner capture through dvbv5/TVHeadend into FFmpeg, per-channel feature workers in Python with OpenCV and Chromaprint-style fingerprints, a stateless matching API that discards fingerprints after lookup, and an MQTT publisher. I'd agree the device protocol with your embedded engineer first so the server matches it. Realistic timeline for the MVP is about two weeks, with capture and features running on your recordings by the end of week one. Portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nCould you confirm the budget (the listing shows both EUR 250 and USD 150)? And will SSH access to the Italy capture PC be available for the full two weeks?\n\nYakov",
+   "reply_ru": "Вам нужен Linux-пайплайн, который захватывает 3–5 каналов DVB-T/T2, извлекает аудиоотпечатки и события (логотип, чёрные кадры, тишина), и сервис сопоставления, который определяет канал по отпечатку примерно в 1 КБ, а результаты передаёт через MQTT с простым дашбордом. Мой план: захват с тюнера через dvbv5/TVHeadend в FFmpeg, обработчики признаков по каналам на Python с OpenCV и отпечатками в стиле Chromaprint, stateless API сопоставления, который удаляет отпечатки после поиска, и MQTT-публикатор. Сначала я бы согласовал протокол устройство–сервер с вашим embedded-инженером, чтобы серверная часть ему соответствовала. Реалистичный срок MVP — около двух недель; захват и признаки на ваших записях должны работать к концу первой недели. Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nМожете подтвердить бюджет (в объявлении указаны и EUR 250, и USD 150)? И будет ли доступ по SSH к захватывающему ПК в Италии на весь срок в две недели?\n\nYakov",
+   "questions": [
+    "Можете подтвердить бюджет: в объявлении указаны и 250 EUR, и 150 USD?",
+    "Будет ли доступ по SSH к захватывающему ПК в Италии на весь срок работ?"
+   ]
+  },
+  "found_at": "2026-12-06T14:17:28+00:00"
+ },
+ {
+  "id": "freelancer:40853072",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/embedded-systems/Build-nRF-Cellular-IoT-Device",
+  "title": "Build nRF9151 Cellular IoT TV Device",
+  "description": "Embedded Hardware & Firmware Engineer – Cellular IoT device (nRF9151), prototype to production in China\n\nI am building a small consumer device that sits next to a TV. I need an\nengineer to build a working prototype on a dev kit, then take it to a\ncustom PCB with a manufacturer in Shenzhen.\n\nPhase 1 – Prototype (~1-2 weeks + manufacturing)\n- nRF9151 DK, Zephyr / nRF Connect SDK\n- LTE-M connection, MQTT messaging with our server\n- IR receiver (decode common TV remote protocols, learn unknown remotes)\n and IR transmitter; wide-band IR photodiode for carrier measurement\n- MEMS microphone with hardware-enforced privacy: normally powered only by\n a one-shot timer triggered by the IR receiver; a physical 3-position\n switch (Off / Normal / Continuous local listening); indicator LED wired\n to the mic power, not controllable by software\n- Small OLED display (1.3\") and one push button for setup\n- On-device audio fingerprint, in cooperation with our software lead\n\nPhase 2 – Custom board and manufacturing (quoted after Phase 1)\n- Schematic and PCB, adding a Linux module with HDMI-CEC output\n- BOM, DFM review, CE-ready design\n- Be our technical contact with the EMS/ODM in China: compare quotes,\n check samples, 10–20 prototypes, then 500–5,000 units\n\nRequirements\n- Shipped products with nRF91 or other LTE-M/NB-IoT modules\n- Zephyr RTOS, KiCad or Altium\n- Experience working with Shenzhen manufacturers\n- Good written English\n\nNDA and IP agreement required. I own all source code and design files.\nBudget Phase 1: USD 150 fixed, paid by milestones. Encouraged the use of flux.ai to speed up (free trial).\nParts reimbursed separately.\nIn your bid: similar projects and your hour estimate for Phase 1.",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "EUR",
+  "posted_at": "2026-12-06T14:00:14+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "mvp"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "mvp",
+   "score": 2,
+   "summary_ru": "Нужен прототип IoT-устройства для ТВ на dev kit nRF9151 (LTE-M, MQTT, ИК-приёмник и передатчик, микрофон с аппаратной защитой приватности, OLED), а затем разработка печатной платы и организация производства в Шэньчжэне. Бюджет первой фазы невысокий, а требования включают опыт выпуска устройств и работы с PCB и китайскими производителями, которых нет в моём профиле.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужен ли вам только программный прототип на dev kit (firmware и связь с сервером), или разработка платы и координация с производителем тоже входят в объём первой фазы?",
+    "Готовы ли вы рассмотреть бюджет первой фазы с учётом того, что аппаратная часть и компоненты оплачиваются отдельно?"
+   ]
+  },
+  "found_at": "2026-12-06T14:17:28+00:00"
+ },
+ {
+  "id": "freelancer:40853044",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/microsoft-word/Entri-Data-Dokumen-Administrasi",
+  "title": "Entri Data Dokumen Administrasi",
+  "description": "Saya membutuhkan dukungan cepat dan teliti untuk mengetik sekaligus memasukkan data dari berbagai formulir serta dokumen administrasi ke dalam format digital yang rapi. Fokus Anda hanya pada pengetikan dan entry data; tidak ada penerjemahan atau penulisan konten kreatif.\n\nRuang lingkup kerja\n• Menyalin data dari formulir kertas, PDF, atau scan ke Word atau spreadsheet sesuai template yang sudah saya sediakan. \n• Memastikan setiap kolom terisi lengkap, ejaan akurat, dan pemformatan konsisten. \n• Melabeli berkas dengan nama file yang terstruktur agar mudah saya telusuri kemudian. \n\nKriteria keberhasilan\n• Akurasi 100 % pada angka, tanggal, dan nama. \n• Tata letak tabel mengikuti contoh yang diberikan. \n• Serahkan file akhir dan backup di Google Drive dalam folder yang saya tunjuk. \n\nKualifikasi yang saya hargai\n• Kecepatan mengetik tinggi disertai ketelitian. \n• Pengalaman menggunakan Microsoft Excel dan Word atau Google Sheets dan Docs. \n• Komunikasi responsif; sanggup memberikan pembaruan harian singkat mengenai progres. \n\nJika Anda siap bekerja detail dan dapat mulai segera, kirimkan contoh singkat hasil pengetikan Anda atau tangkapan layar kecepatan mengetik sebagai referensi. Saya menantikan kolaborasi lancar dan hasil yang rapi.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-12-06T13:32:07+00:00",
+  "lang": "id",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "automation",
+   "score": 1,
+   "summary_ru": "Заказчик ищет исполнителя для ручного набора данных из бумажных форм, PDF и сканов в Word и таблицы по его шаблонам, с проверкой точности и загрузкой файлов в Google Drive. Это ручная работа по вводу данных, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Есть ли в проекте задачи по автоматизации, например извлечение данных из PDF или сканов скриптом?",
+    "Какой объём документов и сколько форм нужно обработать?"
+   ]
+  },
+  "found_at": "2026-12-06T14:17:28+00:00"
+ },
+ {
+  "id": "freelancer:40853035",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/web-development/Payload-CMS-Digital-Store-Build",
+  "title": "Payload CMS Digital Store Build",
+  "description": "I need a Payload CMS website built as an online store for selling digital downloads or access-based products.\n\nThe store should include a product catalog with a shopping cart, plus a secure online payments and checkout flow. The final website should make it easy for customers to browse products, add items to their cart, complete payment, and receive access to their purchased digital products.\n\ne.g.\nhttps://vedickidszone.com",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "USD",
+  "posted_at": "2026-12-06T13:22:35+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "shop",
+   "score": 4,
+   "summary_ru": "Нужен интернет-магазин на Payload CMS для продажи цифровых товаров и доступов: каталог, корзина, оформление заказа и выдача купленных материалов после оплаты. Бюджет 250 USD заметно ниже объёма задачи.",
+   "reply": "You need a Payload CMS storefront where customers browse digital products, add them to a cart, check out, and get access to what they bought right after payment. I would model products, orders, and downloads as Payload collections, build the catalog and cart on the frontend, and issue protected file links or access once an order is marked as paid. For a 250 USD budget, I suggest a focused first version: catalog, cart, checkout flow, access delivery, and admin management for products and orders. Using a modern stack and AI-assisted development, I could deliver a working version in about 2–3 weeks. Do you need product variants or subscriptions in the first version, or only one-time purchases? Is the Payload instance already hosted, or should I set that up as well? Portfolio with live demos: https://grachoffprod.github.io/portfolio/ Yakov",
+   "reply_ru": "Вам нужна витрина на Payload CMS, где клиенты смотрят цифровые товары, добавляют их в корзину, оформляют заказ и сразу после оплаты получают доступ к купленному. Я бы описал товары, заказы и загрузки как коллекции Payload, сделал каталог и корзину на фронтенде и выдавал защищённые ссылки на файлы или доступ, когда заказ отмечен как оплаченный. Для бюджета 250 USD предлагаю сфокусированную первую версию: каталог, корзину, сценарий оформления, выдачу доступа и админку для управления товарами и заказами. При современном стеке и разработке с помощью ИИ-ассистентов могу сдать рабочую версию примерно за 2–3 недели. Нужны ли в первой версии варианты товаров или подписки, или только разовые покупки? Payload уже развёрнут на хостинге или его тоже нужно настроить? Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/ Yakov",
+   "questions": [
+    "Нужны ли в первой версии варианты товаров или подписки, или только разовые покупки?",
+    "Payload CMS уже развёрнут на хостинге или его нужно настроить с нуля?"
+   ]
+  },
+  "found_at": "2026-12-06T14:17:28+00:00"
+ },
+ {
+  "id": "flru:5531632",
+  "source": "flru",
+  "url": "https://www.fl.ru/projects/5531632/ii-avtomatizatsiya-kliniki-kosmetologii.html",
+  "title": "ИИ-автоматизация клиники косметологии",
+  "description": "Всех приветсвую, нужно создать ИИ сотрудника для нашей косметологии.\n\nЧто должен делать:\n\n• Отвечает за 3–7 секунд и консультирует пациентов 24/7 — по телефону и в...",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "Sun, 06 Dec 2026 11:40:56 GMT",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "automation",
+   "score": 6,
+   "summary_ru": "Клиника косметологии ищет ИИ-ассистента, который круглосуточно консультирует пациентов по телефону и в мессенджерах и отвечает в течение 3–7 секунд. Описание обрезано, поэтому полный список задач и бюджет неизвестны.",
+   "reply": "Вы хотите, чтобы ИИ-ассистент круглосуточно отвечал пациентам по телефону и в мессенджерах, консультировал по процедурам и помогал с записью. Я бы собрал его на языковой модели с базой знаний клиники: услуги, цены, врачи, расписание. Запись подключил бы к вашему календарю или CRM, а сложные случаи передавал администратору вместе с историей диалога. Голосовой канал можно сделать через сервис телефонии с распознаванием речи. Ориентировочно первая рабочая версия для текстовых каналов займёт 2–3 недели, телефония будет отдельным этапом. Какими мессенджерами и телефонией вы пользуетесь и есть ли у вас CRM или система онлайн-записи?\n\nПримеры живых демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы хотите, чтобы ИИ-ассистент круглосуточно отвечал пациентам по телефону и в мессенджерах, консультировал по процедурам и помогал с записью. Я бы собрал его на языковой модели с базой знаний клиники: услуги, цены, врачи, расписание. Запись подключил бы к вашему календарю или CRM, а сложные случаи передавал администратору вместе с историей диалога. Голосовой канал можно сделать через сервис телефонии с распознаванием речи. Ориентировочно первая рабочая версия для текстовых каналов займёт 2–3 недели, телефония будет отдельным этапом. Какими мессенджерами и телефонией вы пользуетесь и есть ли у вас CRM или система онлайн-записи?\n\nПримеры живых демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какие мессенджеры и телефонию вы планируете подключить?",
+    "Есть ли у клиники CRM или система онлайн-записи, с которой нужна интеграция?"
+   ]
+  },
+  "found_at": "2026-12-06T14:17:28+00:00"
+ },
+ {
+  "id": "flru:5531626",
+  "source": "flru",
+  "url": "https://www.fl.ru/projects/5531626/seo-prodvijenie-sayta-po-arende-spetstehniki-v-moskve.html",
+  "title": "SEO-продвижение сайта по аренде спецтехники в Москве",
+  "description": "Сдаём экскаваторы-погрузчики и мини-экскаваторы с оператором в Москве и ближнем Подмосковье. На сайте WordPress каталог из 18 машин с ценами. Сейчас нас находят в основном по...",
+  "budget": 30000.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "Sun, 06 Dec 2026 10:28:22 GMT",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "site_template",
+   "score": 2,
+   "summary_ru": "Заказчик сдаёт спецтехнику (экскаваторы-погрузчики, мини-экскаваторы) с оператором в Москве и Подмосковье и ищет SEO-продвижение своего сайта на WordPress с каталогом из 18 машин. Задача относится к маркетингу, а не к разработке.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": []
+  },
+  "found_at": "2026-12-06T14:17:28+00:00"
+ },
+ {
+  "id": "flru:5531622",
+  "source": "flru",
+  "url": "https://www.fl.ru/projects/5531622/avtomatizatsiya-rutinyi-ekselya.html",
+  "title": "автоматизация рутины экселя",
+  "description": "Есть сотни файлов экселя где мы с командой часами копируем ячейки и вставляем в веб интерфейс. думаем это простая автоматизация",
+  "budget": 3000.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "Sun, 06 Dec 2026 09:39:33 GMT",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "automation",
+   "score": 4,
+   "summary_ru": "Клиент и его команда вручную копируют ячейки из сотен Excel-файлов и вставляют их в веб-интерфейс. Нужна автоматизация этой рутины. Бюджет низкий, а объём работы пока неясен.",
+   "reply": "Вы описываете ситуацию: сотни Excel-файлов, из которых команда вручную переносит ячейки в веб-интерфейс. Задачу решит скрипт, который сам читает файлы, собирает нужные значения и заполняет форму или отправляет данные через API. Сначала посмотрю структуру нескольких файлов и сам интерфейс, затем покажу рабочий прототип на части данных. Ориентировочно на первую рабочую версию уйдёт 2–4 дня, если формат файлов стабильный. Уточните, пожалуйста: есть ли у веб-интерфейса API или работать придётся через браузер, и одинакова ли структура всех файлов?\n\nПримеры моих работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы описываете ситуацию: сотни Excel-файлов, из которых команда вручную переносит ячейки в веб-интерфейс. Задачу решит скрипт, который сам читает файлы, собирает нужные значения и заполняет форму или отправляет данные через API. Сначала посмотрю структуру нескольких файлов и сам интерфейс, затем покажу рабочий прототип на части данных. Ориентировочно на первую рабочую версию уйдёт 2–4 дня, если формат файлов стабильный. Уточните, пожалуйста: есть ли у веб-интерфейса API или работать придётся через браузер, и одинакова ли структура всех файлов?\n\nПримеры моих работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Есть ли у веб-интерфейса API или данные нужно вводить через браузер?",
+    "Одинакова ли структура всех Excel-файлов, или в них разные шаблоны?",
+    "Сколько примерно файлов и строк в каждом, и нужно ли обрабатывать их регулярно или разово?"
+   ]
+  },
+  "found_at": "2026-12-06T14:17:28+00:00"
+ },
+ {
+  "id": "flru:5531619",
+  "source": "flru",
+  "url": "https://www.fl.ru/projects/5531619/dorabotat-sayt-na-tilda.html",
+  "title": "Доработать сайт на Tilda",
+  "description": "Доработать таблицу на сайте с возможностью фильтров по категориям.",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "Sun, 06 Dec 2026 09:21:12 GMT",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "landing",
+   "fixes"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "fixes",
+   "score": 6,
+   "summary_ru": "Нужно доработать существующую таблицу на сайте Tilda, добавив фильтрацию строк по категориям. Бюджет не указан, задача небольшая и понятная.",
+   "reply": "Здравствуйте! Нужно добавить на сайт Tilda фильтрацию таблицы по категориям: посетитель выбирает категорию и видит только подходящие строки. Сделаю это на JavaScript внутри существующего блока, без переноса сайта на другой конструктор, чтобы сохранить текущую вёрстку и дизайн. Если данные лежат во внешней таблице, подключу их напрямую. Ориентировочный срок — 1–2 дня, включая проверку на мобильных устройствах. Подскажите, пожалуйста, откуда берутся данные таблицы (вводятся вручную в Tilda или загружаются из внешнего источника) и примерно сколько в ней строк и категорий?\nПосмотреть примеры работ с живыми демо можно здесь: https://grachoffprod.github.io/portfolio/\nYakov",
+   "reply_ru": "Здравствуйте! Нужно добавить на сайт Tilda фильтрацию таблицы по категориям: посетитель выбирает категорию и видит только подходящие строки. Сделаю это на JavaScript внутри существующего блока, без переноса сайта на другой конструктор, чтобы сохранить текущую вёрстку и дизайн. Если данные лежат во внешней таблице, подключу их напрямую. Ориентировочный срок — 1–2 дня, включая проверку на мобильных устройствах. Подскажите, пожалуйста, откуда берутся данные таблицы (вводятся вручную в Tilda или загружаются из внешнего источника) и примерно сколько в ней строк и категорий?\nПосмотреть примеры работ с живыми демо можно здесь: https://grachoffprod.github.io/portfolio/\nYakov",
+   "questions": [
+    "Откуда берутся данные таблицы: вводятся вручную в Tilda или загружаются из внешнего источника (Google Sheets, база, API)?",
+    "Сколько примерно строк и категорий в таблице?",
+    "Нужно ли сохранять фильтр в адресной строке, чтобы ссылка открывалась уже с выбранной категорией?"
+   ]
+  },
+  "found_at": "2026-12-06T14:17:28+00:00"
+ },
+ {
+  "id": "flru:5531613",
+  "source": "flru",
+  "url": "https://www.fl.ru/projects/5531613/nastroit-rassyilku-s-rusendera-na-baze-tildyi.html",
+  "title": "настроить рассылку с русендера на базе тильды",
+  "description": "Нужно настроить автоматическое оповещение клиентов об успешной оплате заказа с сайта тильда, а те кто не оплатил - им прислать напоминание со сслыкой на оплату. Рассылка через Русендер",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "Sun, 06 Dec 2026 08:11:30 GMT",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "landing"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "landing",
+   "score": 6,
+   "summary_ru": "Настроить автоматические уведомления через Русендер для заказов с сайта на Tilda: письмо об успешной оплате и напоминание со ссылкой на оплату для тех, кто не оплатил.",
+   "reply": "Вы хотите, чтобы после оплаты заказа на сайте Tilda клиент сразу получал подтверждение, а тем, кто не оплатил, уходило напоминание со ссылкой. Сделаю связку: Tilda передаёт данные заказа и статус оплаты на обработчик (webhook), он отправляет их в API Русендера. По расписанию скрипт проверяет неоплаченные заказы и отправляет напоминание. Шаблоны писем можно будет редактировать прямо в Русендере. Ориентировочно 2–4 дня на настройку и тестирование.\n\nУточню два момента: как сейчас оформлены заказы (корзина Tilda или формы с оплатой) и через сколько часов после заказа слать напоминание?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы хотите, чтобы после оплаты заказа на сайте Tilda клиент сразу получал подтверждение, а тем, кто не оплатил, уходило напоминание со ссылкой. Сделаю связку: Tilda передаёт данные заказа и статус оплаты на обработчик (webhook), он отправляет их в API Русендера. По расписанию скрипт проверяет неоплаченные заказы и отправляет напоминание. Шаблоны писем можно будет редактировать прямо в Русендере. Ориентировочно 2–4 дня на настройку и тестирование.\n\nУточню два момента: как сейчас оформлены заказы (корзина Tilda или формы с оплатой) и через сколько часов после заказа слать напоминание?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Как сейчас оформляются заказы на сайте: через корзину Tilda или через формы с оплатой?",
+    "Через сколько часов после заказа отправлять напоминание об оплате?",
+    "Есть ли у вас доступ к API Русендера и готовые тексты писем?"
+   ]
+  },
+  "found_at": "2026-12-06T14:17:28+00:00"
+ },
+ {
+  "id": "kwork:3277582",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3277582",
+  "title": "Анализ рекламного потенциала ТГ-канала",
+  "description": "Нужно сделать методику оценки целесообразности размещения рекламы в тг канале. Параметры - адрес канала, цена размещения, тип/формат рекламы, время в топе/ время в канале. Например, выдавать оценку от 0 до 100. Нужен бот и Mini App в телеграм, чтобы выводилась форма для ввода параметров и кнопка \"Оценить\"",
+  "budget": 3000.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-12-06 16:54:15",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "mini_app"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "mini_app",
+   "score": 5,
+   "summary_ru": "Заказчик хочет методику оценки целесообразности рекламы в Telegram-канале: по адресу канала, цене, формату и времени в топе система должна выдавать оценку от 0 до 100. Нужны бот и Mini App с формой ввода и кнопкой «Оценить».",
+   "reply": "You want a tool that takes a channel's parameters and an ad placement's details (channel address, price, format, time in top and in channel) and returns a clear score from 0 to 100. I would build a Mini App with the input form and an \"Evaluate\" button, and use a bot to launch it and send the result back to the chat. I'd keep the formula transparent: each parameter gets a weighted contribution, and the result shows a breakdown so the user understands the score. Estimated timeline is 3–5 days, including agreeing on the methodology. Live demos of my projects are at https://grachoffprod.github.io/portfolio/\n\nTwo questions: should the channel data (subscribers, reach) be pulled automatically or entered manually by the user? And do you already have weights for the formula, or should we define them together?\n\nYakov",
+   "reply_ru": "Вы хотите получить инструмент, который по параметрам канала и рекламного размещения (адрес канала, цена, формат, время в топе и в канале) выдаёт понятную оценку от 0 до 100. Я бы сделал Mini App с формой ввода и кнопкой «Оценить», а бота использовал для запуска и отправки результата в чат. Формулу сделаю прозрачной: каждый параметр даёт взвешенный вклад, а результат показывает расшифровку, чтобы было понятно, откуда взялась оценка. Ориентировочный срок — 3–5 дней, включая согласование методики. Живые демо-версии моих проектов: https://grachoffprod.github.io/portfolio/\n\nДва вопроса: данные о канале (подписчики, охваты) должны подтягиваться автоматически или пользователь будет вводить их вручную? И есть ли у вас уже веса для формулы, или их нужно будет определить вместе?\n\nYakov",
+   "questions": [
+    "Данные о канале (подписчики, охваты) должны подтягиваться автоматически или пользователь будет вводить их вручную?",
+    "Есть ли у вас готовые веса для формулы оценки, или их нужно согласовать вместе?"
+   ]
+  },
+  "found_at": "2026-12-06T14:17:28+00:00"
+ },
+ {
+  "id": "freelance_ru:17376",
+  "source": "freelance_ru",
+  "url": "https://freelance.ru/task/view/17376",
+  "title": "Нужен парсер для сбора данных с сайтов",
+  "description": "Нужно разработать программу  с простейшим интерфейсом для сбора общедоступных данных с сайтов. Пользователь вводит список URL, задаёт CSS-селекторы или XPath, настраивает задержку, прокси и пагинацию, запускает сбор кнопкой «Старт» и видит прогресс и журнал. Результат выгружается в CSV и XLSX без ду...",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "06.12.2026 16:58",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "automation",
+   "score": 7,
+   "summary_ru": "Нужна простая программа для сбора общедоступных данных с сайтов: список URL, CSS-селекторы или XPath, задержка, прокси, пагинация, прогресс и журнал, выгрузка в CSV и XLSX. Бюджет не указан.",
+   "reply": "Вы хотите программу с простым интерфейсом, где задаются URL, селекторы или XPath, задержка, прокси и пагинация, а результат выгружается в CSV и XLSX с прогрессом и журналом. Я бы собрал это на Python: запросы через httpx или requests с разбором через lxml или BeautifulSoup, а Playwright подключил бы только для страниц с подгрузкой контента через JavaScript. Интерфейс можно сделать простым веб-UI или на Tkinter, как вам удобнее. Ориентировочно базовая версия с основными функциями займёт 1–2 недели, дальше доработки по необходимости.\n\nУточните, пожалуйста: сайты в основном статичные или с динамической подгрузкой? И программа нужна на вашем компьютере или на сервере с доступом через браузер?\n\nПримеры похожих работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы хотите программу с простым интерфейсом, где задаются URL, селекторы или XPath, задержка, прокси и пагинация, а результат выгружается в CSV и XLSX с прогрессом и журналом. Я бы собрал это на Python: запросы через httpx или requests с разбором через lxml или BeautifulSoup, а Playwright подключил бы только для страниц с подгрузкой контента через JavaScript. Интерфейс можно сделать простым веб-UI или на Tkinter, как вам удобнее. Ориентировочно базовая версия с основными функциями займёт 1–2 недели, дальше доработки по необходимости.\n\nУточните, пожалуйста: сайты в основном статичные или с динамической подгрузкой? И программа нужна на вашем компьютере или на сервере с доступом через браузер?\n\nПримеры похожих работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Сайты в основном статичные или контент подгружается через JavaScript?",
+    "Программа должна работать на вашем компьютере или на сервере с доступом через браузер?"
+   ]
+  },
+  "found_at": "2026-12-06T14:17:28+00:00"
+ },
+ {
+  "id": "telegram:FreelancehuntProjects/911280",
+  "source": "telegram",
+  "url": "https://t.me/FreelancehuntProjects/911280",
+  "title": "Устранить баг в телеграм боте + прочие задачи",
+  "description": "Устранить баг в телеграм боте + прочие задачи\n💰\n 6000 UAH\n🛠\n#веб_программирование\n#разработка_ботов\nУ меня уже есть готовый бот, код которого дам.\nОн рабочий, есть баг - сайтов стало много и интерфейс телеграма перегружается.\nВероятная причина такая:\nКогда сайтов становится много, бот пытается отправить всё одним сообщением и получает отказ API.\n4096 символов в тексте одного сообщения\n100 кнопок в…",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "2026-12-06T13:22:00+00:00",
+  "lang": "ru",
+  "project_type": null,
+  "direct": true,
+  "topics": [
+   "tg_bot",
+   "api_integration",
+   "fixes"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "tg_bot",
+   "score": 6,
+   "summary_ru": "Нужно исправить баг в готовом Telegram-боте: при большом количестве сайтов бот пытается отправить весь список одним сообщением и получает отказ API из-за лимитов на длину текста и число кнопок. Также заявлены прочие задачи, которые пока не расписаны. Бюджет 6000 UAH, клиент работает напрямую.",
+   "reply": "Вижу проблему: при большом количестве сайтов бот упирается в лимиты Telegram API, 4096 символов в тексте и около 100 кнопок в клавиатуре, поэтому отправка одним сообщением не проходит. Предлагаю разбивать список на страницы с пагинацией (кнопки «вперёд/назад») и при необходимости отправлять длинный вывод несколькими сообщениями. Сам фикс обычно занимает 1–2 дня после того, как я посмотрю код. Прочие задачи оценю, когда увижу полный список. Оплата возможна в USDT (TRC20 / TON) или другим удобным способом, обсудим.\n\nПришлите, пожалуйста, полный список остальных задач и код бота или репозиторий. Какая библиотека используется, aiogram или python-telegram-bot?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вижу проблему: при большом количестве сайтов бот упирается в лимиты Telegram API, 4096 символов в тексте и около 100 кнопок в клавиатуре, поэтому отправка одним сообщением не проходит. Предлагаю разбивать список на страницы с пагинацией (кнопки «вперёд/назад») и при необходимости отправлять длинный вывод несколькими сообщениями. Сам фикс обычно занимает 1–2 дня после того, как я посмотрю код. Прочие задачи оценю, когда увижу полный список. Оплата возможна в USDT (TRC20 / TON) или другим удобным способом, обсудим.\n\nПришлите, пожалуйста, полный список остальных задач и код бота или репозиторий. Какая библиотека используется, aiogram или python-telegram-bot?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какие именно «прочие задачи» входят в проект, и можно ли получить их полный список?",
+    "Какая библиотека используется в боте (aiogram или python-telegram-bot) и где лежит код: в репозитории или архивом?"
+   ]
+  },
+  "found_at": "2026-12-06T14:17:28+00:00"
+ },
+ {
   "id": "freelancer:40853015",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/seo/Build-SEO-Friendly-WordPress-Website-40853015",
@@ -14822,399 +15218,5 @@
    ]
   },
   "found_at": "2026-12-04T02:45:54+00:00"
- },
- {
-  "id": "freelancer:40849471",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/php/Website-Change-Monitoring-Scraper",
-  "title": "Website Change Monitoring Scraper",
-  "description": "I need a web scraper to monitor specific websites for changes. The scraper should track:\n\n- New pages or blog posts\n- Changes to existing content (text, images, links)\n- New listings or announcements\n\nAlerts should be sent via email. \n\nIdeal Skills and Experience:\n- Experience with web scraping tools and technologies\n- Familiarity with monitoring website changes\n- Proficient in setting up and managing email alerts\n- Knowledge of handling various types of website content changes",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-12-04T02:13:13+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "automation",
-   "score": 7,
-   "summary_ru": "Клиенту нужен скрапер, который будет отслеживать заданные сайты и отправлять email-уведомления о новых страницах или постах, изменениях текста, изображений и ссылок, а также о новых объявлениях. Бюджет 750 USD.",
-   "reply": "You need a scraper that watches a set of sites and emails you when something changes: new pages or posts, edits to existing text, images or links, and new listings. I would build it in Python, using requests for static pages and Playwright for JavaScript-heavy ones. Each page would be stored as a snapshot with a content hash, and the diff logic would separate real changes from noise like timestamps or ads. Email alerts would include a short summary of what changed. A config file for the site list, scheduling and retries would make it easy to add sources later. A working version for 2–3 sites could be ready in about 5–7 days, with the full setup within two weeks.\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nTwo questions: roughly how many sites do you need to monitor, and how often should they be checked? Do you also need a dashboard, or are email alerts enough?\n\nYakov",
-   "reply_ru": "Вам нужен скрапер, который будет следить за набором сайтов и присылать письмо, когда что-то меняется: новые страницы или посты, правки в текстах, изображениях или ссылках, а также новые объявления. Я бы написал его на Python: для статичных страниц использовал бы requests, а для страниц с большим количеством JavaScript — Playwright. Каждая страница сохранялась бы как снимок с хешем содержимого, а логика сравнения отделяла бы реальные изменения от шума вроде временных меток и рекламы. В email-уведомлениях было бы краткое описание того, что изменилось. Конфигурационный файл со списком сайтов, расписание и повторные попытки упростят добавление новых источников. Рабочая версия для 2–3 сайтов может быть готова примерно за 5–7 дней, полная настройка — в течение двух недель.\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nДва вопроса: сколько сайтов нужно отслеживать и как часто их проверять? Нужна ли панель управления или достаточно email-уведомлений?\n\nYakov",
-   "questions": [
-    "Сколько сайтов нужно отслеживать и как часто их проверять?",
-    "Нужна ли панель управления или достаточно email-уведомлений?"
-   ]
-  },
-  "found_at": "2026-12-04T02:45:54+00:00"
- },
- {
-  "id": "freelancer:40849469",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/web-development/Multi-Service-Online-Recharge-Portal",
-  "title": "Multi Service Online Recharge Portal",
-  "description": "The project centres on a full-featured web portal where visitors can instantly recharge three main categories: mobile prepaid numbers, data and internet packages, and a range of utility or bill payments. Each transaction must flow smoothly through any of these payment routes—credit or debit cards, mobile wallet payment, or direct bank transfer/online banking—so secure, PCI-compliant gateway integration is essential.\n\nScope of work\nI need a clean, responsive interface that guides users from product selection to payment confirmation in just a few clicks. Behind the scenes, API hooks to telecom and utility providers should trigger the actual recharge or bill settlement and then surface a real-time status message for the user. An admin dashboard will let me track transactions, view analytics, issue refunds or reversals, and manage service categories.\n\nDeliverables\n• Front-end and back-end codebase with clear structure \n• Integration of at least one major payment gateway supporting the three payment options above \n• API connections to mobile, data, and utility service providers (test and production modes) \n• Admin panel for transaction oversight and service management \n• Confirmation emails/SMS templates and basic reporting \n• Deployment guide plus short hand-over session\n\nAcceptance criteria\nA transaction that is initiated via any supported payment method must immediately reflect the correct recharge or paid-bill status in both the user interface and the admin panel, with a corresponding success or error notification.\n\nTech stack is flexible—Laravel, Node, React, or any modern equivalent are fine—provided the final code is clear, documented, and easy for another developer to maintain.",
-  "budget": 37500.0,
-  "budget_min": 12500.0,
-  "currency": "INR",
-  "posted_at": "2026-12-04T02:12:57+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "crm",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 4,
-   "summary_ru": "Веб-портал для мгновенного пополнения мобильных номеров, покупки интернет-пакетов и оплаты коммунальных услуг с интеграцией платёжного шлюза, API провайдеров и админ-панелью для управления транзакциями. Бюджет 37 500 INR (около $450) низкий для такого объёма работ.",
-   "reply": "You want one portal where visitors can top up mobile prepaid numbers, buy data packs and pay utility bills, with every transaction showing its real status in both the user interface and the admin panel. The hard part is the provider side: each recharge has to trigger a live call to the operator or utility API and return a result the user sees right away.\n\nMy approach: a responsive front end from product selection to confirmation, a back end with a clear transaction status flow (pending, success, failed, reversed) and webhook handling for asynchronous provider responses, plus an admin panel for transactions, refunds, service categories and basic reports. Email and SMS templates are included. I would build in test mode first and switch to production once the provider calls are verified. The core flow would take about 2–3 weeks, with the admin panel and hand-over after that.\n\nTwo questions: which mobile, data and utility providers are you connected to, and do they offer sandbox access? Is the budget meant for the full scope or for a first phase?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен один портал, где посетители смогут пополнять мобильные номера, покупать интернет-пакеты и оплачивать коммунальные услуги, а статус каждой транзакции будет виден и в интерфейсе, и в админ-панели. Сложная часть — со стороны провайдеров: каждое пополнение должно запускать реальный вызов API оператора или поставщика услуг и возвращать результат, который пользователь увидит сразу.\n\nМой подход: адаптивный фронтенд от выбора услуги до подтверждения, бэкенд с понятной схемой статусов транзакций (ожидание, успех, ошибка, возврат) и обработкой вебхуков для асинхронных ответов провайдеров, а также админ-панель для транзакций, возвратов, категорий услуг и базовых отчётов. Шаблоны писем и SMS входят в работу. Сначала я бы настроил тестовый режим, а после проверки вызовов провайдеров перевёл систему в продакшен. Основной поток займёт около 2–3 недель, после чего добавлю админ-панель и передачу проекта.\n\nДва вопроса: с какими мобильными, интернет- и коммунальными провайдерами у вас уже есть связь и есть ли у них тестовый доступ (sandbox)? Бюджет предназначен для всего объёма работ или для первого этапа?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "С какими мобильными, интернет- и коммунальными провайдерами у вас уже есть связь и предоставляют ли они тестовый доступ (sandbox)?",
-    "Бюджет 37 500 INR предназначен для всего объёма работ или для первого этапа?"
-   ]
-  },
-  "found_at": "2026-12-04T02:45:54+00:00"
- },
- {
-  "id": "freelancer:40849463",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/social-media-management/Dental-Office-Social-Profiles-Creation",
-  "title": "Dental Office Social Profiles Creation",
-  "description": "I need five fresh, fully-branded social channels built from the ground up—Indeed Company Page, Instagram Business profile, Facebook Business Page, Yelp listing, and TikTok account—using copy, photos, and branding that already live on my existing dental website. \n\nThe single purpose for every profile is simple: drive more first-time patient appointments. To make that happen, each page has to spotlight our three core service areas (general dentistry with cleanings and check-ups, cosmetic work such as whitening and veneers, and urgent needs like implants or other emergency care) while keeping the tone friendly, trustworthy, and consistent across all platforms.\n\nKey details patients must see quickly: \n• our phone number and street address \n• the direct online-booking link pulled from the site \n• clear “Message us” prompts so they can book through DMs if they prefer \n\nPlease handle the following deliverables: \n1. Launch and verify each account under my practice’s name, logo, and brand colors. \n2. Write an optimized bio/about section for every platform, weaving in target keywords and our appointment CTA. \n3. Upload high-resolution profile and cover images sized to each network’s specs. \n4. Create and schedule an initial content bundle (three posts per channel—mix of photos, short video, or carousel where relevant) that showcases the services above and invites viewers to book. \n5. Hand over login credentials plus a simple posting guideline so my front-desk team can keep the momentum going. \n\nIf you’ve set up multi-platform presences for healthcare or local businesses before, let me know—especially if you’re comfortable editing short TikTok clips and writing concise, patient-friendly captions.",
-  "budget": 250.0,
-  "budget_min": 30.0,
-  "currency": "USD",
-  "posted_at": "2026-12-04T02:06:04+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "booking"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "booking",
-   "score": 2,
-   "summary_ru": "Заказчик-стоматология просит создать и оформить пять аккаунтов в соцсетях (Indeed, Instagram, Facebook, Yelp, TikTok), написать био, загрузить изображения, подготовить три поста на каждую площадку и передать доступы с инструкцией по публикации. Это работа по SMM и контенту, а не разработка, поэтому под услуги Яакова она не подходит.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Есть ли у вас задача по разработке, например, онлайн-записи или интеграции с сайтом, которую можно выполнить отдельно от SMM?",
-    "Нужна ли вам связка с существующим сайтом, например, кнопка записи или виджет, которые стоит сделать на разработке?"
-   ]
-  },
-  "found_at": "2026-12-04T02:45:54+00:00"
- },
- {
-  "id": "freelancer:40849461",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/plc/PLC-Integration-for-Machine-Coordination",
-  "title": "PLC Integration for Machine Coordination",
-  "description": "I have a PLC in place but the drives, motors, and attached machines still operate as stand-alone units. The assignment is to connect those devices to the PLC and write the logic that runs them in a single automatic sequence.\n\nYou will receive the current program file, I/O map, timing chart, and remote access to the controller. Your work involves wiring or tag mapping as required, coding the start-stop handshakes, speed references, and interlocks, then testing until every machine responds correctly to one “Auto Start” and “Auto Stop” command.\n\nAcceptance criteria \n• All connected drives and motors start, stop, and interlock according to the supplied sequence chart. \n• Faults from any device are detected, displayed, and can be reset without touching individual panels. \n• PLC program compiles error-free, is backed up, and is handed over with a brief commissioning report.\n\nLadder Logic, Structured Text, or Function Blocks are all acceptable as long as they suit the installed platform and can be maintained later. Familiarity with common VFD/servo protocols such as Profibus, Profinet, or EtherNet/IP will be useful.\n\nThe target is to have the line running production within two weeks, so please outline the milestones and any information you need from me right away.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-12-04T02:03:54+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "api_integration",
-   "score": 2,
-   "summary_ru": "Нужно подключить существующие ПЛК, приводы, моторы и станки к одной автоматической последовательности с логикой запуска, остановки, блокировок и сброса ошибок. Работа включает проводку или маппинг тегов и тестирование на реальном оборудовании, срок — 2 недели.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Какая именно платформа ПЛК используется (производитель и модель) и какой язык программирования в текущей программе?",
-    "Будет ли работа выполняться удалённо или требуется присутствие на объекте для проводки и пусконаладки?",
-    "Какие протоколы связи используются для приводов и сервоприводов (Profibus, Profinet, EtherNet/IP или другие)?"
-   ]
-  },
-  "found_at": "2026-12-04T02:45:54+00:00"
- },
- {
-  "id": "freelancer:40849448",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/web-design/Cafe-Menu-Location-Website-40849448",
-  "title": "Cafe Menu & Location Website",
-  "description": "I’m ready to launch a simple, visually appetising site that lets visitors see exactly what we serve and how to find us. The priorities are clear:\n\n• A clean landing page that welcomes guests with one of our professional food shots. \n• A structured menu section where each item appears with price and the matching photo I provide. \n• A location block featuring our address, opening hours, and an embedded Google Map so customers can tap for directions instantly.\n\nAll photos are already retouched and sized; just guide me on optimal dimensions and I’ll send them over. No online ordering or reservation modules are needed right now, but I’d like the build to be flexible enough to add those later without a full redesign.\n\nPlease craft it to load quickly on mobile, follow basic SEO best practices, and hand off with clear instructions so I can update prices or hours myself—WordPress, Webflow, or a lightweight static framework are fine as long as edits stay straightforward. Send a brief outline of your approach and an estimated timeline, and we can get started.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-12-04T01:52:37+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "landing",
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "landing",
-   "score": 7,
-   "summary_ru": "Клиент хочет простой быстрый сайт кафе с главным экраном, меню с ценами и фото и блоком с адресом, часами работы и встроенной картой Google. Бюджет 750 USD, фото готовы, нужна возможность самостоятельно менять цены и часы.",
-   "reply": "You want a simple, fast-loading cafe site with a welcome hero shot, a priced menu using your photos, and a location block with address, hours and an embedded Google Map. I'd build it as a lightweight static site, or in WordPress if you prefer a familiar editor, with menu items and hours kept in a simple structure so you can update prices yourself without touching code. Mobile performance would be a priority, with optimised images (WebP, lazy loading), basic on-page SEO (titles, meta descriptions, alt text, local business markup for the address), and a layout that leaves room for ordering or booking blocks later. I can have a first version ready in about 5–7 days, including one round of revisions. Do you already have the menu items and prices in a list, and do you prefer WordPress or a static setup for editing?\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен простой быстрый сайт кафе с главным изображением, меню с ценами и вашими фото и блоком с адресом, часами работы и встроенной картой Google. Я бы сделал его как лёгкий статичный сайт или на WordPress, если вам удобнее привычный редактор. Структура меню и часов будет простой, чтобы вы могли менять цены самостоятельно, не трогая код. Главный приоритет — скорость на мобильных: оптимизированные изображения (WebP, ленивая загрузка), базовое SEO (заголовки, мета-описания, alt-тексты, разметка локального бизнеса для адреса) и вёрстка, которая позволит позже добавить заказ или бронирование. Первую версию я могу подготовить примерно за 5–7 дней, включая один раунд правок. Есть ли у вас список блюд с ценами и какой вариант для редактирования вам ближе: WordPress или статичный сайт?\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Есть ли у вас уже готовый список блюд с ценами и категориями?",
-    "Что вам удобнее для самостоятельного редактирования: WordPress или статичный сайт с простыми файлами?"
-   ]
-  },
-  "found_at": "2026-12-04T02:45:54+00:00"
- },
- {
-  "id": "freelancer:40849446",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/lead-generation/Cold-Caller-Source-Home-Sellers",
-  "title": "Cold Caller to Source Home Sellers",
-  "description": "I need a fluent English speaker to place outbound calls to single-family homeowners across several cities within the same state. The objective on every call is simple: uncover whether the owner is open to selling, gather basic property details, and pass genuinely interested leads back to me for follow-up.\n\nYou will receive targeted lists and a brief talking script; feel free to adapt the wording so the conversation sounds natural. After each call, log the result—contact info, level of interest, and any relevant notes—so I can quickly evaluate motivation and decide the next step.\n\nExperience with real-estate phone prospecting or CRM/dialer tools is a plus, but the key requirement is clear, confident English and the persistence to work through a call list efficiently. If you can reliably connect me with homeowners ready to discuss selling, I want to work with you.",
-  "budget": 250.0,
-  "budget_min": 30.0,
-  "currency": "USD",
-  "posted_at": "2026-12-04T01:47:55+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "crm"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "crm",
-   "score": 1,
-   "summary_ru": "Заказчик ищет человека для холодных звонков владельцам частных домов в нескольких городах штата, чтобы выяснить готовность продать и передавать заинтересованных лидов. Это работа по прозвону, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": []
-  },
-  "found_at": "2026-12-04T01:49:53+00:00"
- },
- {
-  "id": "freelancer:40849432",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/python/Automation-Suite",
-  "title": "AI FC27 Automation Suite",
-  "description": "I’m looking for an experienced software developer to build a professional Windows desktop application with AI\\-powered workflow automation and a commercial licensing system\\.\n\n**Core Features:**\n\n1. Smart Automation Engine\n\n- Execute predefined and configurable workflows\\.\n- Detect errors and unexpected situations\\.\n- Automatic error handling and recovery\\.\n- Prevent crashes and freezing\\.\n\n2. Account Management\n\n- Manage multiple user accounts\\.\n- Account status monitoring\\.\n- Secure account management\\.\n\n3. Desktop Application\n\n- Modern and professional GUI\\.\n- Start, stop, pause and resume controls\\.\n- Real\\-time activity logs\\.\n- Configurable settings\\.\n\n4. Security & Licensing\n\n- Unique license keys for every customer\\.\n- Online license activation\\.\n- Device\\-based activation\\.\n- License expiration and renewal\\.\n- Admin dashboard to manage customers and licenses\\.\n- Protection against unauthorized copying and tampering\\.\n\n5. Commercial Requirements\n\n- Commercial distribution rights\\.\n- Full source code ownership\\.\n- Scalable architecture\\.\n- Long\\-term maintenance and updates\\.\n\n**Developer Requirements:**\n\n- Advanced Python or C\\+\\+\\.\n- AI and automation experience\\.\n- Windows desktop development\\.\n- Software security and licensing systems\\.\n- Previous commercial software projects\\.\n\nPlease provide your portfolio, estimated budget, development timeline, and proposed architecture\\.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-12-04T01:31:55+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "automation",
-   "score": 5,
-   "summary_ru": "Клиент ищет разработчика для Windows-приложения с AI-автоматизацией рабочих процессов, управлением несколькими аккаунтами, обработкой ошибок, логами в реальном времени и системой лицензирования с онлайн-активацией, привязкой к устройству и админ-панелью. Бюджет 750 USD для такого объёма ограничен, а задачи описаны расплывчато.",
-   "reply": "You need a Windows desktop app that runs configurable AI-driven workflows across multiple accounts, with error recovery, live logs, and an online licensing system with device binding, expiry, and an admin dashboard. I would split this into phases: first the core automation engine with start, stop, pause, and resume controls plus logging, then licensing (keys, online activation, device binding, renewal) and the admin panel. Python with a PySide6 GUI and a small backend for licenses fits this well, and I use modern stacks and AI assistants, so the pace is fast. With a $750 budget, I suggest a clearly scoped MVP covering the engine and basic licensing; a first working version could be ready in about 3–4 weeks. Which workflows should be automated first, and which Windows versions must be supported? You can see live demos at https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужно Windows-приложение, которое запускает настраиваемые AI-процессы автоматизации для нескольких аккаунтов, с восстановлением после ошибок, логами в реальном времени и системой лицензирования с онлайн-активацией, привязкой к устройству, сроком действия и админ-панелью. Я бы разбил работу на этапы: сначала ядро автоматизации с управлением запуском, остановкой, паузой и возобновлением, а также логированием, затем лицензирование (ключи, онлайн-активация, привязка к устройству, продление) и админ-панель. Python с GUI на PySide6 и небольшой backend для лицензий хорошо подходят для этой задачи. Я использую современный стек и ИИ-ассистенты в разработке, поэтому работаю быстро. При бюджете 750 USD я предлагаю чётко ограниченный MVP с ядром и базовым лицензированием; первая рабочая версия может быть готова примерно за 3–4 недели. Какие процессы автоматизировать в первую очередь и какие версии Windows нужно поддерживать? Живые демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какие конкретно процессы нужно автоматизировать в первую очередь и с какими сервисами или программами они работают?",
-    "Какие версии Windows нужно поддерживать и нужна ли поставка в виде установщика .exe?",
-    "Нужен ли этап MVP в рамках бюджета 750 USD, или вы ожидаете полный функционал сразу?"
-   ]
-  },
-  "found_at": "2026-12-04T01:49:53+00:00"
- },
- {
-  "id": "freelancer:40849423",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/digital-marketing/Strategi-Pemasaran-Produk-Digital",
-  "title": "Strategi Pemasaran Produk Digital",
-  "description": "Saya bertekad meraih pendapatan rata-rata Rp1 juta per hari dengan menjual produk digital secara online. Fokus saya adalah file siap pakai—spreadsheet, planner, dan bahan belajar—yang langsung dapat diunduh pembeli tanpa stok fisik. \n\nSaya membutuhkan bantuan untuk: \n• Riset pasar singkat guna menentukan topik dan niche yang paling diminati pembeli Indonesia maupun internasional. \n• Pembuatan batch awal (±10 item) file digital berkualitas: spreadsheet siap pakai, template planner, atau materi belajar praktis. Semua harus disajikan dalam format edit-friendly (Google Sheets, Excel, PDF, atau Canva) serta bersih secara desain. \n• Penulisan deskripsi produk, judul kaya kata kunci, dan poin manfaat agar mudah ditemukan di marketplace atau situs pribadi. \n• Saran kanal penjualan paling tepat (Etsy, Gumroad, Shopify, atau marketplace lokal) beserta langkah upload dan penetapan harga. \n• Pembuatan gambar pratinjau/mock-up sederhana yang menarik mata pembeli. \n\nKriteria hasil: file bebas hak cipta, desain konsisten, dan instruksi pemakaian singkat di dalam paket download. Jika memiliki rekam jejak penjualan produk digital, sertakan contohnya. Saya siap berdiskusi lebih lanjut mengenai tema, gaya visual, serta target pasar sebelum produksi dimulai.",
-  "budget": 30.0,
-  "budget_min": 10.0,
-  "currency": "USD",
-  "posted_at": "2026-12-04T01:27:13+00:00",
-  "lang": "id",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop",
-   "automation"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 2,
-   "summary_ru": "Заказчик хочет запустить продажу цифровых продуктов (таблицы, планнеры, учебные материалы) на Etsy, Gumroad или Shopify. Ему нужны рыночный анализ, создание около 10 файлов, тексты для описаний, советы по каналам продаж и mock-up обложек. По сути это дизайн контента, копирайтинг и маркетинг, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли вам техническая часть, например собственный сайт или автоматическая выдача файлов после оплаты?",
-    "Вы хотите, чтобы файлы делались с нуля или есть готовые шаблоны, которые нужно адаптировать?"
-   ]
-  },
-  "found_at": "2026-12-04T01:49:53+00:00"
- },
- {
-  "id": "freelancer:40849418",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/internet-marketing/Closer-Social-Selling-SaaS-dico",
-  "title": "Closer Social Selling SaaS Médico -- 2",
-  "description": "¡Hola! Estoy buscando vendedores digitales (Social Sellers / Appointment Setters / Closers) con experiencia demostrada para impulsar las ventas de TuMediBot.com, una plataforma integral para médicos y clínicas (gestión de citas, historia clínica, telemedicina y asistente chatbot). \n\nOfrezco un esquema 100% a comisión (20% fijo por cada cierre) sin tope de ganancias, con pagos rápidos y transparentes.\n\n Estructura de Planes y tus Comisiones (20%):\nContamos con 2 planes de suscripción adaptados a las necesidades de cada profesional de la salud: \n\nPlan Fénix (Semestral - $250 USD): Ganas $50 USD por venta. \n\nPlan Pegasus (Anual - $450 USD): Ganas $90 USD por venta.\n(Nota: Con solo cerrar 2 planes anuales a la semana, ya estarías generando más de $720 USD al mes a tu propio ritmo). \nJPG\n\n ¿Cuál será tu misión?\nNuestra estrategia principal de captación está en redes sociales, prioritariamente en Facebook (grupos médicos, páginas de clínicas, consultorios independientes). Tu trabajo consistirá en:\n\nProspectar: Identificar y contactar médicos particulares con presencia en Facebook.\n\nAsesorar y Cerrar: Iniciar conversaciones estratégicas, presentarles las ventajas de los planes de TuMediBot.com y acompañarlos hasta el cierre de la suscripción.\n\nGestionar: Registrar cada prospecto y venta en el panel de control que te proporcionaré.\n\nReportar: Enviar un breve resumen semanal con las métricas básicas (prospectos contactados y cierres logrados).\n\n Lo que te entrego para que vendas desde el día 1:\n\nGuiones de venta probados (scripts), argumentos de valor y manejo de objeciones.\n\nMaterial visual y demostrativo de la plataforma.\n\nEnlaces de pago rastreables (PayPal / Plataforma) para que cada venta que cierres quede asignada a ti de forma automática y transparente.\n\nSoporte directo y continuo de mi parte para resolver cualquier duda técnica o comercial al instante.\n\n ¿Qué busco en tu propuesta?\n\nExperiencia comprobable en ventas por chat, Social Selling o prospección en frío B2B (especialmente en Facebook; si dominas Instagram, LinkedIn o WhatsApp o tienes base de datos propia en el sector salud, es un gran plus).\n\nPara saber que leíste toda la oferta, comienza tu propuesta contándome brevemente qué has vendido antes por redes sociales y cuál es tu disponibilidad semanal.\n\nTrabaja desde cualquier lugar y maneja tus propios horarios. Si te motiva vender un software útil, en un nicho rentable como el médico y con comisiones claras, ¡espero tu propuesta para empezar!",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-12-04T01:17:28+00:00",
-  "lang": "es",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "tg_bot",
-   "booking",
-   "saas"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "saas",
-   "score": 1,
-   "summary_ru": "Работа по продажам: нужен closer/social seller для продажи подписок на SaaS-платформу TuMediBot через Facebook, с оплатой только за комиссию 20%. Это не разработка, поэтому отклик не нужен.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Заказчик ищет продажи по комиссии, а не разработку: есть ли в описании задача по доработке или интеграции платформы?"
-   ]
-  },
-  "found_at": "2026-12-04T01:49:53+00:00"
- },
- {
-  "id": "freelancer:40849417",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/payment-processing/Fix-Account-Payment-Balance-Issue",
-  "title": "Fix Ad Account Payment Balance Issue",
-  "description": "My campaign is on hold because the platform shows “insufficient balance” even after I top up. The transaction clears—my card is charged—but the available credit never updates, so delivery never resumes. \n\nResolving this balance-sync problem is the first priority; tax-number verification and any product-setup tweaks can wait until the funds display correctly and the ads go live. I need a specialist who can:\n\n• Identify why the payment registers on the bank side yet not in the ad account \n• Apply the correct fix (billing API check, payment profile update, or other) so the balance reflects instantly \n• Confirm the campaign is automatically released from “paused/limited” status once the credit appears \n\nAcceptance criteria: after your fix, I can refresh the billing page and see the updated balance, and the campaign begins delivering impressions without manual intervention.\n\nIf you are confident you have handled similar “payment processed but balance unchanged” glitches on ad platforms such as Meta, Google, TikTok, etc., let’s get this sorted quickly.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-12-04T01:15:39+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "api_integration",
-   "score": 2,
-   "summary_ru": "Клиент просит устранить рассинхронизацию баланса в рекламном кабинете: платёж списан с карты, но баланс не обновился и кампания остаётся на паузе. Это задача поддержки рекламной платформы с доступом к биллингу аккаунта, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Есть ли у вас доступ к коду или API, через который приложение взаимодействует с рекламной платформой?",
-    "Используете ли вы собственную интеграцию с биллингом, или проблема только в интерфейсе самой платформы?"
-   ]
-  },
-  "found_at": "2026-12-04T01:49:53+00:00"
- },
- {
-  "id": "flru:5531410",
-  "source": "flru",
-  "url": "https://www.fl.ru/projects/5531410/integratsiya-comfyui-generatsiya-i-skleyka-4k-video-i-dorabotka-animatsii-mimiki-3d-avatara.html",
-  "title": "Интеграция ComfyUI (генерация и склейка 4K-видео) и доработка анимации/мимики 3D-аватара",
-  "description": "Этап 3:\nИнтегрировать локальный движок Stable Diffusion / ComfyUI напрямую в интерфейс диалога, чтобы персонаж по запросу пользователя в реальном времени генерировал графику и...",
-  "budget": 199990.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "Fri, 04 Dec 2026 00:27:52 GMT",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "api_integration",
-   "fixes"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 5,
-   "summary_ru": "Нужно встроить локальный ComfyUI / Stable Diffusion в диалоговый интерфейс, чтобы персонаж по запросу генерировал графику и собирал 4K-видео, а также доработать анимацию и мимику 3D-аватара. Описание обрывается на этапе 3, поэтому объём работ пока неясен.",
-   "reply": "Вы хотите, чтобы персонаж в диалоге по запросу генерировал изображения через локальный ComfyUI, собирал 4K-видео и получал доработанную мимику 3D-аватара. Я бы начал с сервиса-обёртки над API ComfyUI: очередь задач, статусы генерации и передача результатов в чат через WebSocket. Затем добавил бы склейку видео через ffmpeg и доработал анимацию аватара. Ориентировочно интеграция генерации займёт 1–1,5 недели, видео и анимация ещё 1–2 недели, точнее скажу после изучения текущего кода. Какая видеокарта будет у ComfyUI и какие модели и воркфлоу уже используются? Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вы хотите, чтобы персонаж в диалоге по запросу генерировал изображения через локальный ComfyUI, собирал 4K-видео и получал доработанную мимику 3D-аватара. Я бы начал с сервиса-обёртки над API ComfyUI: очередь задач, статусы генерации и передача результатов в чат через WebSocket. Затем добавил бы склейку видео через ffmpeg и доработал анимацию аватара. Ориентировочно интеграция генерации займёт 1–1,5 недели, видео и анимация ещё 1–2 недели, точнее скажу после изучения текущего кода. Какая видеокарта будет у ComfyUI и какие модели и воркфлоу уже используются? Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "На какой видеокарте и в каком окружении будет работать ComfyUI и какая средняя задержка генерации допустима?",
-    "Какие модели и воркфлоу уже используются и нужна ли поддержка готовых пайплайнов?",
-    "Какой стек используется для 3D-аватара (Three.js, Unity, Live2D или другой) и есть ли текущий код для доработки?"
-   ]
-  },
-  "found_at": "2026-12-04T01:49:53+00:00"
- },
- {
-  "id": "freelancer:40849389",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/sales/Commission-Only-Sales-Rep-Websites",
-  "title": "Commission-Only Sales Rep: Websites and Social Media",
-  "description": "About Ocolate\nOcolate is a web design, social media and data company based in Glasgow. We help independent businesses in the UK and abroad get more customers online. Our clients include restaurants, cafés, food shops, salons, trades and local services.\n\nThe role\nWe're looking for self-employed sales reps to find and sign new clients for two fixed-price services. You find the businesses and start the conversation. We handle the design, build, invoicing and support.\n\nWhat you'll sell\n\n • Business websites: £1,495. Up to 5 pages, mobile-friendly, booking and contact links, local SEO, live in 3 weeks.\n • Social media management: £395 a month. 12 posts and 4 videos a month, with scheduling and a monthly report.\n • Add-ons, quoted by us: online shops, payment systems, email campaigns and promotional videos.\n\nWhat you'll do\n\n • Find owner-run businesses with outdated websites or quiet social media accounts\n • Contact owners by phone, email, LinkedIn or walk-ins\n • Offer a free mock-up of their new homepage, which we make for you\n • Show the mock-up, answer questions and close the sale, or book a call with our team\n • Pass every lead and sale to Ocolate so we can take it from there\n\nWhat you'll earn\n\n • 20% on every website: £299 a sale\n • 20% of the first 6 months on social media clients: up to £474 a client\n • 20% of the first 12 months on website care plans\n • 10% on add-ons and referrals\n • Paid within 7 days of the client paying. No cap on earnings.\n\nWhat we're looking for\n\n • Experience in B2B or small business sales\n • Comfortable with cold calling, email and face-to-face conversations\n • Organised, self-motivated and happy working on your own\n • Based in the UK or able to work UK hours\n\nWhat you get from us\n\n • A full sales pack with pricing, scripts, objection handling and a client case study\n • A free homepage mock-up for every prospect you qualify\n • Support from our team on calls and questions\n • Flexible hours, fully remote",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "GBP",
-  "posted_at": "2026-12-04T00:40:56+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "booking"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "booking",
-   "score": 1,
-   "summary_ru": "Вакансия фрилансера-продажника на комиссии (20% с продажи сайтов и соцсетей) для агентства Ocolate из Глазго. Это поиск и продажа клиентов, а не разработка, поэтому проект не подходит.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": []
-  },
-  "found_at": "2026-12-04T00:54:09+00:00"
- },
- {
-  "id": "freelancer:40847873",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/angular-js/Build-SaaS-Project-Management-Platform",
-  "title": "Build SaaS Project Management Platform - 02/12/2026 23:04 EST",
-  "description": "# Project: Develop a Full-Stack SaaS Project Management Platform\n\n**Project Overview**\n\nWe are looking for an experienced Full Stack Developer to design and develop a scalable, modern SaaS project management application.\n\nThe platform should allow organizations to manage projects, assign tasks, collaborate with team members, monitor project progress, and generate reports.\n\n**Core Requirements**\n\n1. Develop a responsive frontend using React.js and TypeScript.\n2. Build scalable backend services using Node.js and Express.js.\n3. Design and implement a PostgreSQL database.\n4. Implement secure user authentication and role-based access control.\n5. Develop project and task management functionality.\n6. Build interactive dashboards and reporting features.\n7. Integrate RESTful APIs.\n8. Implement notifications and file uploads.\n9. Write unit and integration tests.\n10. Deploy the application to a cloud environment.\n\n**Required Skills**\n\n- React.js\n- TypeScript\n- Node.js\n- Express.js\n- PostgreSQL\n- REST APIs\n- AWS\n- Git\n- Docker\n\n**Deliverables**\n\n- Complete source code.\n- Functional frontend and backend.\n- Database implementation.\n- API documentation.\n- Testing documentation.\n- Deployment and setup instructions.\n\n**Budget:** $2,000–$3,000 (negotiable).\n\n**Timeline:** 4–6 weeks.\n\n**When submitting a proposal, please include:**\n- Examples of previous full-stack projects.\n- Your experience with React and Node.js.\n- Your proposed development approach.\n- Estimated completion time.\n- Total project cost.",
-  "budget": 8.0,
-  "budget_min": 2.0,
-  "currency": "USD",
-  "posted_at": "2026-12-04T00:06:22+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "api_integration",
-   "saas"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "saas",
-   "score": 4,
-   "summary_ru": "Нужно разработать полноценное SaaS-приложение для управления проектами на React/TypeScript и Node.js/Express с PostgreSQL, ролевым доступом, дашбордами, уведомлениями, загрузкой файлов, тестами и деплоем в AWS. В описании бюджет 2000–3000 USD, а в шапке указано 8 USD, поэтому бюджет требует уточнения.",
-   "reply": "You need a full-stack project management SaaS with a React and TypeScript frontend, an Express and PostgreSQL backend, role-based access, project and task management, dashboards with reports, notifications, file uploads, tests, and AWS deployment with Docker. I would build it in phases: first authentication with RBAC, the data model, and the core project and task flows with a documented REST API; then dashboards, reporting, notifications, and uploads; and finally tests, Docker setup, and deployment. With a modern stack and AI-assisted development, I can deliver a working MVP in about 3 to 4 weeks and the full scope within 4 to 6 weeks. Which features must be in the first release, and should reports be viewable in the app or exported as files?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Нужно full-stack SaaS для управления проектами: фронтенд на React и TypeScript, бэкенд на Express и PostgreSQL, ролевой доступ, управление проектами и задачами, дашборды с отчетами, уведомления, загрузка файлов, тесты и деплой в AWS с Docker. Я бы разбил работу на этапы: сначала аутентификация с RBAC, модель данных и базовые сценарии проектов и задач с задокументированным REST API; затем дашборды, отчеты, уведомления и загрузка файлов; в конце тесты, настройка Docker и деплой. При современном стеке и разработке с ИИ-ассистентами я могу сдать рабочий MVP примерно за 3–4 недели, а полный объем — за 4–6 недель. Какие функции обязательны для первого релиза и нужно ли смотреть отчеты в приложении или выгружать их в файлах?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какие функции обязательны для первого релиза, а какие можно вынести на следующий этап?",
-    "Отчеты нужно просматривать в приложении или выгружать в файлах (PDF/CSV)?",
-    "Бюджет указан как 8 USD в шапке и 2000–3000 USD в описании. Какой диапазон актуален?"
-   ]
-  },
-  "found_at": "2026-12-04T00:54:09+00:00"
  }
 ]
