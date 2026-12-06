@@ -1,5 +1,374 @@
 [
  {
+  "id": "freelancer:40853207",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/crm/WhatsApp-CRM-Automation-System-Build",
+  "title": "WhatsApp CRM Automation System Build",
+  "description": "Freelancer Brief: WhatsApp Cloud API CRM & Operations System\n\nOverview\nBuild a WhatsApp Business Cloud API CRM and automation system to capture incoming inquiries (from Facebook/Instagram ads and direct WhatsApp messages), manage team replies, screen leads through a 3-button menu, automatically check UPDA university status and alert staff, store initial call details for callbacks, track documentation stages and supporting steps with statuses and dates, auto-file documents in Google Drive, maintain transparent date-stamped follow-up remarks, and handle all service pricing, client-specific spend, collection, expense, and bill tracking directly inside the system (with one-click Excel export). *(No payment links—all tracking and logging happen strictly inside the system.)\nKey Requirements\n\nWhatsApp Cloud API & Bilingual Messaging: Connect directly to the official Meta WhatsApp Cloud API (zero third-party BSP markup) with webhook handlers for messages, statuses, interactive replies, and media, supporting English and Arabic flows while respecting the 24-hour window.\nInquiry Management & Sender Identification: Track lead source, assigned staff member, inquiry status, and last replied-by user; automatically append the active sender's name and role (e.g., *— Sent by [Agent Name]) to outgoing messages from the shared WhatsApp API number and keep an internal audit trail.\n3-Button Screening & UPDA University Auto-Check:** Present incoming leads with **UPDA**, **Designing Software**, and **Management Training** quick-reply buttons. When **UPDA** is selected, ask for the university name, match it (using fuzzy matching) against the master university list (`Listed`, `Unlisted / Equivalency Needed`, or `Flagged / Manual Review`), update the lead status automatically, and send an instant internal alert to our team stating whether the university is **Listed** or **Unlisted**.\n* **Initial Call Details & Callback Tracking:** Store initial call details directly on each lead in the dashboard (call date, outcome such as *Connected*, *No Answer*, or *Call Back Later*, call notes, and callback date) so staff can easily call or follow up by phone when needed.\nPipeline, Documentation Stages, Supporting Steps & Date-Stamped Remarks:**\n* Track leads across stages and documentation sub-stages (`6A. Pending Files`, `6B. Attestation Pending`, `6C. Equivalency In Progress`, `6D. Ready for Portal`, `6E. Submitted to UPDA`), document statuses (`Yes`/`No`/`Pending`/`N/A`), follow-up dates, expected closing dates, and supporting steps (*Checklist Sent*, *Attestation*, *MOEHE Equivalency*, *Reminders*, *Collections Logged*, *UPDA Submission*) with updated statuses and dates.\n* Include a **Date-Stamped Remarks (`Remark 1 - Remark 2 - Remark 3`)** log per lead so dated follow-up notes are preserved sequentially and follow-ups stay transparent across the team.\n\nGoogle Drive Auto-Filing:** Download incoming WhatsApp documents/images and save date-stamped files (`YYYY-MM-DD`) into `[Lead ID] - [Name] - [Phone]` folders, automatically updating document statuses and dates in the system.\n* **Service Pricing, Client Spend, Expenses & Bills (In-System):**\n* Record the services each candidate takes and the price of each service, along with collected amounts and balance due.\n* Link expense entries to a **Lead ID** (or `General`) so the system automatically calculates **how much we spent on each specific student**, **net margin per student**, **daily business expenses (`QAR`)**, and **upcoming bills** (`Scheduled`, `Due Soon`, `Overdue / Urgent`, `Paid` with days-left countdowns), with one-click Excel export.\n\nMeta Cost-Optimization Rules: Leverage the free entry point window on Click-to-WhatsApp ads, combine bot replies into single messages (and skip auto-replies to simple \"thank you\" messages) to stay within the 1,000 free monthly service messages, register document/status reminders as **Utility templates** rather than higher-cost Marketing templates, avoid paid token-based Meta Business Agent features, and send internal team alerts via dashboard/email instead of paid WhatsApp messages.\n\nExpected from the Freelancer\n\n* Recommended tech stack (e.g., n8n/Make + database/Sheets + web dashboard), milestones, timeline, and fixed/milestone quote.\n* Webhook security, error handling, clear handover docs, and a live end-to-end demo before final approval.",
+  "budget": 12500.0,
+  "budget_min": 1500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-06T15:59:44+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "crm",
+   "automation",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "crm",
+   "score": 4,
+   "summary_ru": "Нужно построить CRM на WhatsApp Cloud API для приёма заявок из рекламы и прямых сообщений, с кнопочным скринингом, автоматической проверкой университета UPDA, этапами документов, заметками с датами, автосохранением файлов в Google Drive и учётом расходов с выгрузкой в Excel. Бюджет (около 12 500 INR) сильно меньше объёма работ, поэтому стоит предложить разбивку на этапы.",
+   "reply": "You need a WhatsApp Cloud API CRM that captures ad and direct inquiries, runs a 3-button screening flow with an automatic UPDA university check, tracks documentation stages and dated remarks, auto-files documents to Google Drive, and handles in-system expenses with Excel export. Given the scope and budget, I'd split it into phases. Phase one would cover the official Cloud API webhooks, the lead pipeline, the screening menu, sender identification, and Drive filing. Phase two would add university matching, call tracking, cost and bill tracking, and Utility-template reminders. Phase one can be ready in about two weeks, with the rest following. Could you share the university master list format (CSV or Sheet), and do you already have a verified Meta Business account and number? You can see live demos here: https://grachoffprod.github.io/portfolio/ Yakov",
+   "reply_ru": "Вам нужна CRM на WhatsApp Cloud API, которая принимает заявки из рекламы и прямых сообщений, проводит скрининг через 3 кнопки с автоматической проверкой университета UPDA, ведёт этапы документов и заметки с датами, автоматически сохраняет файлы в Google Drive и учитывает расходы с выгрузкой в Excel. С учётом объёма и бюджета я бы разбил работу на этапы. Первый этап: вебхуки официального Cloud API, воронка лидов, меню скрининга, указание отправителя и сохранение файлов в Drive. Второй этап: проверка университетов, учёт звонков, учёт расходов и счетов, напоминания по шаблонам Utility. Первый этап можно сдать примерно за две недели, остальное — после него. Не могли бы вы прислать список университетов (CSV или таблица) и сказать, есть ли у вас подтверждённый аккаунт Meta Business и номер? Живые демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/ Yakov",
+   "questions": [
+    "В каком формате вы подготовите мастер-список университетов (CSV или Google Таблица)?",
+    "Есть ли у вас уже подтверждённый аккаунт Meta Business и номер WhatsApp для Cloud API?"
+   ]
+  },
+  "found_at": "2026-12-06T16:11:02+00:00"
+ },
+ {
+  "id": "freelancer:40853194",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/web-development/Build-Nonprofit-Donation-Website",
+  "title": "Build a Nonprofit Donation Website",
+  "description": "I need a WordPress/PHP website for my nonprofit that clearly communicates our mission and makes it easy for visitors to support us.\n\nThe homepage should prominently feature a clear donation message and button, with mission-focused content and impact stories supporting the call to action. The site must include a secure one-time donation option and a straightforward donation flow that works well across desktop and mobile devices.\n\nPlease build a clean, trustworthy, easy-to-manage WordPress site, using PHP where needed for custom functionality. The completed website should be ready for us to update content and accept donations confidently.",
+  "budget": 37500.0,
+  "budget_min": 12500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-06T15:50:20+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "site_template",
+   "score": 6,
+   "summary_ru": "Клиент хочет WordPress-сайт для некоммерческой организации с акцентом на миссию, заметным призывом к пожертвованию на главной, историями о результатах и простым процессом разового пожертвования для desktop и mobile. Бюджет 37 500 INR.",
+   "reply": "You need a WordPress site for your nonprofit that puts the mission front and center, with a clear donation call to action on the homepage, impact stories to back it up, and a one-time donation flow that works smoothly on both mobile and desktop. I would build it on WordPress with a clean custom theme, add small PHP functions where the donation section or impact blocks need custom behavior, and set up the content areas so your team can edit text and images without touching code. I use modern tooling and AI-assisted development, so I can usually deliver a first version in about 7 to 10 days, followed by a round of revisions. Do you already have a domain and WordPress hosting? And do you have sites you like the look of, so I can match the style to your brand?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен сайт на WordPress для некоммерческой организации, который ставит миссию на первое место: с заметным призывом к пожертвованию на главной, историями о результатах и простым процессом разового пожертвования, который одинаково удобно работает на мобильных и десктопах. Я бы сделал сайт на WordPress с чистой кастомной темой, добавил небольшие PHP-функции там, где блок пожертвования или истории о результатах требуют особой логики, и настроил контент так, чтобы ваша команда могла менять тексты и изображения без работы с кодом. Я использую современный стек и ИИ-ассистенты в разработке, поэтому обычно могу выдать первую версию примерно за 7–10 дней, затем одна итерация правок. Есть ли у вас уже домен и хостинг под WordPress? И есть ли сайты, стиль которых вам нравится, чтобы я мог подстроить дизайн под ваш бренд?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Есть ли у вас уже домен и хостинг под WordPress?",
+    "Есть ли сайты или примеры дизайна, стиль которых вам нравится, чтобы я мог ориентироваться на них?"
+   ]
+  },
+  "found_at": "2026-12-06T16:11:02+00:00"
+ },
+ {
+  "id": "freelancer:40853192",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/chinese-tutoring/Practical-Mandarin-Speaking-Tutor-Needed",
+  "title": "Practical Mandarin Speaking Tutor Needed",
+  "description": "Looking for a Chinese Language Tutor – Practical Communication & Speaking\n\nI am looking for an experienced Chinese language teacher who can help me improve my Mandarin, with a strong focus on real-life communication rather than just preparing for HSK exams.\n\nI am currently living in China and studying here. My main goal is to become confident communicating with Chinese people in everyday situations.\n\nWhat I am looking for:\n\nPractical daily conversations and speaking practice.\n\nImproving pronunciation and listening comprehension.\n\nLearning how to communicate naturally with native Chinese speakers.\n\nUnderstanding commonly used expressions and vocabulary.\n\nPracticing real-life situations such as shopping, ordering food, making appointments, communicating with colleagues, and handling daily activities in China.\n\nImproving my ability to understand and respond naturally in conversations.\n\nMy expectations:\n\nLessons should be interactive and conversation-based.\n\nA structured learning plan based on my current Chinese level.\n\nCorrections and explanations when I make mistakes.\n\nLess focus on memorizing for exams and more focus on actually using Chinese in daily life.\n\nNative Chinese speakers with teaching experience are preferred.\n\nPlease contact me with your teaching experience, proposed learning approach, availability, and hourly rate.\n\nthe payment is gonna be per week",
+  "budget": 25.0,
+  "budget_min": 15.0,
+  "currency": "USD",
+  "posted_at": "2026-12-06T15:49:37+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "booking"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "booking",
+   "score": 1,
+   "summary_ru": "Клиент ищет преподавателя китайского языка для разговорной практики в повседневных ситуациях, оплата по неделям. Это уроки, а не разработка, поэтому проект не подходит под услуги.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": []
+  },
+  "found_at": "2026-12-06T16:11:02+00:00"
+ },
+ {
+  "id": "freelancer:40853188",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/ai-app-development/Build-Review-Copilot-PWA",
+  "title": "Build AI Review Copilot PWA",
+  "description": "Full-Stack AI SaaS Developer– Review Copilot\n\nProject Overview \n\nBuild Review Copilot, a responsive Progressive Web App (PWA) for local\nbusinesses to connect Google Business Profiles, sync reviews every 15 minutes via a job\nqueue, generate AI replies with safety guardrails, and manage subscriptions via Razorpay.\nScope of Work\n● Setup & Ownership: Create all accounts under our email and connect our custom\ndomain with SSL.\n● Public & Legal Pages: Build Home/Landing page (14-day free trial CTA), 1-click Google\nSign-In, Help/FAQ, Contact Support (MAD AI, Secunderabad, Telangana), Terms &\nConditions, Privacy Policy, and Cancellation/Refund Policy.\n● Core App UI (Mobile, Tablet & Desktop PWA): Build \"Add to Home Screen\" PWA\ncovering Loading, Stores/Accounts, Profile (with 1-click self-serve subscription cancel),\nDashboard, Reply View & Approval Queue, Per-Store Brand Voice, Settings, and Activity\nAudit Log.\n● Sync & AI Engine: Integrate Google OAuth 2.0 & Business Profile API, 15-minute\nscheduled Upstash Redis queue, strict duplicate-reply prevention (idempotency),\nmodular LLM interface, star-rating rules, and risk-keyword guardrails.\n● Payments & Alerts: Integrate Razorpay Subscriptions with UPI Autopay and geo-\ndetected country pricing (billing history, webhooks, and email/in-app alerts.\n● Testing & Handover: Complete security (Supabase RLS, encrypted tokens) and\nduplicate-reply testing, deploy live on Vercel, and provide README.md, a walkthrough\nvideo, and 30-day post-launch support.\nTo Apply: Share 1–2 live Next.js/Supabase SaaS examples, your delivery timeline in days.",
+  "budget": 75000.0,
+  "budget_min": 37500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-06T15:48:20+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "landing",
+   "api_integration",
+   "saas"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "saas",
+   "score": 5,
+   "summary_ru": "Нужно сделать мультиарендное PWA для локального бизнеса: подключение Google Business Profile через OAuth, синхронизация отзывов каждые 15 минут через очередь Upstash Redis, AI-ответы с защитными правилами и подписки через Razorpay (UPI Autopay). Объём большой, а бюджет 75 000 INR относительно скромный.",
+   "reply": "You need a multi-tenant PWA that syncs Google Business reviews every 15 minutes through a Redis queue, drafts AI replies with risk-keyword guardrails, and handles Razorpay subscriptions with UPI Autopay. I'd work in phases: Supabase schema with RLS and encrypted tokens, Google OAuth, and the idempotent sync worker first; then the approval queue and brand voice UI; then the Razorpay billing layer and alerts. My rough estimate for the full scope is 4–5 weeks, and the Google API access approval is the main variable. Does the 75,000 INR budget cover the complete list, including the walkthrough video and 30-day support? Do you already have Business Profile API access approved for your Google account?\n\nLive demos of my work: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужно мультиарендное PWA, которое синхронизирует отзывы Google Business каждые 15 минут через очередь Redis, создаёт AI-ответы с проверкой рискованных ключевых слов и принимает подписки Razorpay с UPI Autopay. Я бы работал поэтапно: сначала схема Supabase с RLS и шифрованием токенов, Google OAuth и идемпотентный воркер синхронизации; затем очередь одобрения и интерфейс бренд-голоса; затем платёжный слой Razorpay и уведомления. Моя предварительная оценка полного объёма — 4–5 недель, главный фактор риска — одобрение доступа к Google API. Бюджет 75 000 INR покрывает весь список, включая видео-инструкцию и 30 дней поддержки? И есть ли у вас уже одобренный доступ к Business Profile API для вашего Google-аккаунта?\n\nЖивые демо моих работ: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Покрывает ли бюджет 75 000 INR весь перечисленный объём, включая видео-инструкцию и 30 дней поддержки?",
+    "Есть ли у заказчика уже одобренный доступ к Google Business Profile API?"
+   ]
+  },
+  "found_at": "2026-12-06T16:11:02+00:00"
+ },
+ {
+  "id": "freelancer:40853187",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/marketing-strategy/Grow-creative-experience-designer-brand",
+  "title": "Grow My creative experience designer brand",
+  "description": "I am a multidisciplinary artist, musician, fire performer, and sound healing facilitator.\n\nI have an existing WordPress website: vikamalayeva.art.\n\nI am looking for someone who can review my website and services, help me understand how to promote my work, reach the right audience, and attract more paying clients.\n\nI need help with:\n\n* Website review and improvement\n* Personal brand and marketing strategy\n* Market research and target audience\n* Organizing and pricing my services\n* WordPress optimization\n* SEO and Google visibility\n* Attracting clients and increasing bookings\n\nI need someone who can suggest new ideas, develop a clear strategy, and help put it into action.\n\nPlease review my website and share your ideas, experience, and estimated cost.\n\nI am open to long-term collaboration.",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "USD",
+  "posted_at": "2026-12-06T15:45:55+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "booking",
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "site_template",
+   "score": 2,
+   "summary_ru": "Клиентка-мультидисциплинарный артист (музыка, фаерshow, звуковые практики) просит проанализировать её WordPress-сайт и помочь с личным брендом, маркетинговой стратегией, исследованием аудитории, ценообразованием услуг, SEO и привлечением платных клиентов. Основная задача — консалтинг и маркетинг, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли вам техническая доработка сайта (код, верстка, плагины), или основной запрос именно на стратегию и консультации?",
+    "Какой конкретный результат вы ожидаете за первый месяц работы и какой бюджет предполагается на длительное сотрудничество?"
+   ]
+  },
+  "found_at": "2026-12-06T16:11:02+00:00"
+ },
+ {
+  "id": "freelancer:40853180",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/automation/WhatsApp-Business-Setup-for-Startup",
+  "title": "WhatsApp Business Setup for Startup",
+  "description": "I need help setting up a WhatsApp Business solution for my new startup. \n\nKey Requirements:\n- Automate customer message responses\n- Facilitate order and booking via staff chat post-welcome message\n- Send updates and promotions to customers\n\nIdeal Skills:\n- Experience with WhatsApp Business\n- Automation setup expertise\n- Strong communication and organizational skills",
+  "budget": 1500.0,
+  "budget_min": 600.0,
+  "currency": "INR",
+  "posted_at": "2026-12-06T15:42:01+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "booking",
+   "automation"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "automation",
+   "score": 4,
+   "summary_ru": "Клиент хочет настроить WhatsApp Business для стартапа: автоматические ответы клиентам, передачу заказов и записей сотрудникам после приветственного сообщения и рассылку обновлений и акций. Бюджет низкий (1500 INR).",
+   "reply": "You want WhatsApp to answer customers automatically, hand orders and bookings to your staff after the welcome message, and send out updates and promotions. I'd build this on the WhatsApp Cloud API with a small backend: a welcome message with quick-reply options, automated replies to common questions, a handoff that routes chats to a shared staff inbox, and order/booking capture into a sheet or CRM. Promotions would go out as approved message templates, since Meta requires them for outbound messages. I estimate 4–6 days including testing, with Meta number verification running in parallel.\n\nDo you already have a Meta Business account and a dedicated phone number? Where should orders and bookings be stored?\n\nLive demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы хотите, чтобы WhatsApp автоматически отвечал клиентам, после приветственного сообщения передавал заказы и записи сотрудникам, а также рассылал обновления и акции. Я бы сделал это на WhatsApp Cloud API с небольшим бэкендом: приветственное сообщение с готовыми вариантами ответа, автоматические ответы на частые вопросы, передачу чатов в общий инбокс сотрудников и сохранение заказов и записей в таблицу или CRM. Акции уходили бы через одобренные шаблоны сообщений, так как Meta требует их для исходящих сообщений. Оценка: 4–6 дней с тестированием, верификация номера в Meta идёт параллельно.\n\nУ вас уже есть аккаунт Meta Business и отдельный номер телефона? Где лучше хранить заказы и записи?\n\nЖивые демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Есть ли у вас уже аккаунт Meta Business и отдельный номер телефона для WhatsApp?",
+    "Где лучше хранить заказы и записи: в Google Sheets, в CRM или в другой системе?"
+   ]
+  },
+  "found_at": "2026-12-06T16:11:02+00:00"
+ },
+ {
+  "id": "freelancer:40853178",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/javascript/Independent-CTO-for-WordPress-Platform",
+  "title": "Independent CTO for B2B WordPress Platform",
+  "description": "Independent Technical Advisor / Fractional CTO — Industrial B2B WordPress Platform\nObjective: Represent the project owner throughout the recruitment, development, independent verification, acceptance and 24-month managed operation of an industrial battery digital intelligence platform.\nScope: Review procurement documents, technical requirements and contracts; evaluate contractors and paid pilots; verify architecture, code quality, structured product data, technical content, RFQ, SEO/GEO/AEO, security, performance, accessibility, asset ownership, recovery, SLA and KPIs; recommend milestone acceptance or corrective action.\nExpertise: Senior WordPress architecture, PHP, JavaScript, Gutenberg, custom plugins, structured data, Git, hosting, cybersecurity, technical SEO, B2B platforms, independent QA and AI-assisted development verification.\nEngagement: Part-time, hourly, long-term advisory and technical assurance. No implementation responsibilities, conflicts of interest or contractor commissions. Final approval remains with the owner.\nApplication: Submit relevant experience, independent audit examples, comparable projects, verification methodology, hourly rate, availability and competency limitations.",
+  "budget": 3000.0,
+  "budget_min": 1500.0,
+  "currency": "USD",
+  "posted_at": "2026-12-06T15:40:14+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "site_template",
+   "score": 2,
+   "summary_ru": "Нужен независимый технический советник (фракционный CTO) на почасовой основе для контроля подрядчиков, приёмки и 24-месячного сопровождения B2B-платформы на WordPress для промышленных батарей. Задача про аудит и представительство владельца, а не про разработку.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли реализация какой-либо части платформы или только консультирование и аудит на всех этапах?",
+    "Какой объём занятости вы ожидаете в часах в месяц и на какой срок?"
+   ]
+  },
+  "found_at": "2026-12-06T16:11:02+00:00"
+ },
+ {
+  "id": "freelancer:40853170",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/chatbot/Create-Chatbot-for-Hot",
+  "title": "Create Chatbot for Hot",
+  "description": "Give your idea how you See it.\nShould IT be bar with Messages on hotel site?\nOr maybe Anything other?\nChatbot in ManyChat should be.\n\nBudget 40 USD",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "USD",
+  "posted_at": "2026-12-06T15:36:33+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "tg_bot"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "tg_bot",
+   "score": 4,
+   "summary_ru": "Клиент хочет чат-бота для сайта отеля, который будет отвечать гостям на сообщения. Бот должен быть сделан в ManyChat. Бюджет в описании указан 40 USD, в карточке 250 USD, а ТЗ пока общее.",
+   "reply": "You want a chatbot for your hotel site that answers guest messages, built in ManyChat. I'd start by collecting the questions guests ask most often, such as room types and prices, check-in and check-out times, amenities, location, and booking requests, and map them into a conversation flow. Anything the bot can't handle would go to a human handoff. Then I'd connect it to the channel you use and test the full flow with sample guest scenarios. For a bot of this scope I'd estimate 3–5 days including testing. Which channel do your guests mostly use, and should the bot take bookings or only answer questions?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы хотите чат-бота для сайта отеля, который будет отвечать гостям на сообщения, сделанного в ManyChat. Я бы начал с сбора самых частых вопросов гостей: типы номеров и цены, время заезда и выезда, удобства, расположение и запросы на бронирование. Затем я бы перенёс их в сценарий диалога. Всё, с чем бот не справится, передавалось бы живому администратору. После этого я бы подключил бота к нужному каналу и протестировал весь сценарий на типичных запросах гостей. Для бота такого объёма оцениваю срок в 3–5 дней, включая тестирование. Каким каналом чаще всего пользуются ваши гости и должен ли бот принимать бронирования или только отвечать на вопросы?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Каким каналом чаще всего пользуются гости: сайт, Instagram, Messenger или WhatsApp?",
+    "Бот должен принимать бронирования или только отвечать на вопросы?",
+    "В описании указан бюджет 40 USD, а в карточке 250 USD. Какой бюджет актуален?"
+   ]
+  },
+  "found_at": "2026-12-06T16:11:02+00:00"
+ },
+ {
+  "id": "freelancer:40853165",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/web-development/Trekking-Trip-Website-Development",
+  "title": "Trekking Trip Website Development",
+  "description": "I'm looking for a skilled web developer to create a comprehensive website for my trekking and traveling company, \"Hikes of India.\" The site should not only showcase our thrilling trekking trips but also allow visitors to book and pay for their adventures online.\n\nKey Features:\n- Detailed trekking trip pages, including:\n - Route, difficulty, itinerary, dates, price, and photos\n - Packing list, safety details, and reviews\n\nThe ideal candidate should have:\n- Proven experience in developing user-friendly booking websites\n- Strong design skills to create an engaging and intuitive interface\n- Knowledge of secure payment integration\n- Ability to provide a mobile-responsive design\n\nPlease share your portfolio with relevant projects. Looking forward to your bids!",
+  "budget": 12500.0,
+  "budget_min": 1500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-06T15:32:02+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "booking",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "booking",
+   "score": 5,
+   "summary_ru": "Заказчик хочет сайт для компании по походам «Hikes of India»: страницы треков с маршрутом, сложностью, программой, датами, ценами, фото, списком снаряжения и информацией о безопасности, а также онлайн-бронирование с адаптивной версткой. Бюджет низкий для такого объёма, поэтому стоит уточнить объём.",
+   "reply": "You need a trekking site for Hikes of India where each trip has its own page with route, difficulty, itinerary, dates, price, photos, packing list and safety details, plus a booking flow that works well on phones. I would build it on a modern stack with trip pages driven by a simple content structure, so you can add new treks without a developer, and a booking form with date selection, group size and availability. Reviews can be a moderated section on each trip page. Rough timeline for a first version with responsive testing: about 2–3 weeks. You can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nHow many trips do you plan to list at launch, and do you already have photos, itineraries and brand materials, or should the design be built from scratch?\n\nYakov",
+   "reply_ru": "Вам нужен сайт для походов Hikes of India, где у каждого маршрута будет своя страница с трассой, сложностью, программой, датами, ценой, фото, списком снаряжения и информацией о безопасности, плюс процесс бронирования, который удобно работает с телефона. Я бы сделал это на современном стеке, со страницами туров на основе простой структуры контента, чтобы новые маршруты можно было добавлять без разработчика, и формой бронирования с выбором дат, количества участников и доступности. Отзывы можно сделать модерируемым разделом на странице каждого тура. Ориентировочный срок первой версии с тестированием адаптивности: около 2–3 недель. Живые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nСколько маршрутов вы планируете выложить к запуску и есть ли у вас уже фото, программы туров и брендовые материалы, или дизайн нужно создавать с нуля?\n\nYakov",
+   "questions": [
+    "Сколько маршрутов планируется выложить к запуску и нужно ли администрирование для их добавления?",
+    "Есть ли у вас готовые фото, программы туров и брендовые материалы или дизайн нужно создавать с нуля?"
+   ]
+  },
+  "found_at": "2026-12-06T16:11:02+00:00"
+ },
+ {
+  "id": "freelancer:40853151",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/textile-design/Handmade-Striped-Cardigan",
+  "title": "Handmade Striped Cardigan",
+  "description": "I need a skilled artisan to create a handmade men's cardigan with buttons. \n\nRequirements:\n- Style: Cardigan with buttons\n- Material: Soft acrylic yarn\n- Design: Striped pattern\n\nIdeal skills and experience:\n- Proficiency in knitting or crocheting\n- Experience with acrylic yarn\n- Ability to create buttoned cardigans and striped patterns\n\nPlease provide samples of previous work.",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "USD",
+  "posted_at": "2026-12-06T15:19:18+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "api_integration",
+   "score": 1,
+   "summary_ru": "Заказчик ищет мастера для ручного вязания мужского кардигана на пуговицах из мягкой акриловой пряжи с полосатым узором. Это ручной труд, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужен ли вам какой-либо программный проект (сайт, бот, интеграция), или задача только про ручное вязание?"
+   ]
+  },
+  "found_at": "2026-12-06T16:11:02+00:00"
+ },
+ {
+  "id": "kwork:3277598",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3277598",
+  "title": "Плата носимого устройства ESP32-S3 + LoRa под серию",
+  "description": "Нужна схема и печатная плата носимого промышленного устройства (терминал работника: экран, кнопки, идентификация, передача данных). Плата сразу под серию (тысячи шт.), первая партия 20–50 шт.\nСостав:\n- ESP32-S3-WROOM-1 (Wi-Fi/BLE)\n- LoRa 868 МГц, модуль на SX1262\n- место под UWB Qorvo DWM3000 (опция)\n- экран Sharp Memory LCD 2,7″\n- сканер отпечатка (UART-модуль)\n- NFC 13,56 МГц, антенна на плате\n- акселерометр, RTC, контроль заряда\n- LiPo 2000 мА·ч, зарядка Qi + USB-C\n- 5 кнопок, вибромотор, RGB-светодиод\nТребования: плата до 80×55 мм, 4 слоя; работа от АКБ 12 ч; −20…+55 °C; монтаж на jlcpcb, компоненты LCSC; учёт сертификации ЭМС; тест-точки для выходного контроля.\nСдать: исходники KiCad/Altium, схему PDF, Gerber, BOM с номерами LCSC, CPL, STEP, таблицу выводов, расчёт потребления и себестоимости. Права переходят заказчику, NDA.\nЭтапы с оплатой: компоненты → схема → трассировка → файлы для производства → доработка после пилотной партии. Срок 6–8 недель.\nВ отклике: цена и сроки по этапам, примеры плат с ESP32 и LoRa, в чём проектируете. Полное ТЗ после NDA.",
+  "budget": 50000.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-12-06 18:35:54",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "fixes"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "fixes",
+   "score": 2,
+   "summary_ru": "Заказчик ищет разработчика схемы и печатной платы носимого промышленного терминала на ESP32-S3 с LoRa, NFC, экраном Sharp и сканером отпечатков, для серии от 20–50 шт. Это аппаратная разработка, которая не входит в услуги Yakov.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли также прошивка ESP32 и серверная часть, или задача ограничивается только схемой и печатной платой?"
+   ]
+  },
+  "found_at": "2026-12-06T16:11:02+00:00"
+ },
+ {
+  "id": "kwork:3277596",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3277596",
+  "title": "Чат-бот WhatsApp/TG + Kaspi Pay + мини-CRM под ключ",
+  "description": "Нужен интегратор под ключ для запуска системы прямых заказов и учёта (срок 5–7 дней).\nЧто нужно сделать:\nРазместить готовый мобильный мини-лендинг (HTML) на домене (HTTPS) и настроить передачу кода креатора (?code=NAME) в WhatsApp и Telegram.\nПодключить WhatsApp Business API + Telegram-бота (Salebot / Mavi / n8n / Make / Python) с автоопределением языка (РУС / ҚАЗ) и ИИ-ассистентом (OpenAI/Claude API).\nНастроить автоматическое выставление счетов через Kaspi Pay (Удалённая оплата, Казахстан) и отслеживание статуса «Оплачено».\nСобрать лёгкую CRM (Google Таблицы / amoCRM / Bitrix24): учёт заказов, расчёт комиссии креаторов (5–10%), проверка дублей чеков для кэшбэка, автоотправка оплаченных заказов в Telegram склада и утренняя сводка продаж в 09:00.\nВ отклике укажите: опыт с Kaspi Pay и WABA, 2–3 примера работ, точную стоимость и срок. Подробное ТЗ прикреплено к проекту.",
+  "budget": 20000.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-12-06 18:29:02",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "landing",
+   "shop",
+   "tg_bot",
+   "crm",
+   "automation",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 3,
+   "summary_ru": "Заказчик ищет интегратора под ключ на 5–7 дней: мини-лендинг с передачей кода креатора, чат-бот WhatsApp/Telegram с ИИ-ассистентом, автоматические счета через Kaspi Pay и лёгкая CRM с расчётом комиссий и утренней сводкой. Бюджет 20 000 ₽ явно не соответствует объёму работ.",
+   "reply": "Вы хотите запустить мини-лендинг с передачей кода креатора в WhatsApp и Telegram, бота с ИИ-ассистентом и автоопределением языка, автоматические счета через Kaspi Pay и лёгкую CRM с расчётом комиссий и утренней сводкой. Предлагаю делать поэтапно: сначала лендинг и Telegram-бота с трекингом ?code=, затем CRM в Google Таблицах и уведомления для склада, потом WhatsApp Business API и интеграцию с Kaspi Pay. Ориентировочно 5–7 дней на Telegram-часть и CRM; WhatsApp зависит от верификации бизнеса в Meta, которая может занять отдельное время.\n\nУточните, пожалуйста: есть ли у вас верифицированный бизнес-аккаунт Meta и номер для WhatsApp? Какой объём ответов ИИ-ассистента нужен на старте?\n\nПримеры работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы хотите запустить мини-лендинг с передачей кода креатора в WhatsApp и Telegram, бота с ИИ-ассистентом и автоопределением языка, автоматические счета через Kaspi Pay и лёгкую CRM с расчётом комиссий и утренней сводкой. Предлагаю делать поэтапно: сначала лендинг и Telegram-бота с трекингом ?code=, затем CRM в Google Таблицах и уведомления для склада, потом WhatsApp Business API и интеграцию с Kaspi Pay. Ориентировочно 5–7 дней на Telegram-часть и CRM; WhatsApp зависит от верификации бизнеса в Meta, которая может занять отдельное время.\n\nУточните, пожалуйста: есть ли у вас верифицированный бизнес-аккаунт Meta и номер для WhatsApp? Какой объём ответов ИИ-ассистента нужен на старте?\n\nПримеры работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Есть ли у вас верифицированный бизнес-аккаунт Meta и номер для WhatsApp Business API?",
+    "Какой объём ответов ИИ-ассистента нужен на старте: только FAQ или оформление заказов?",
+    "Какие системы использует склад для получения уведомлений: только Telegram или нужна выгрузка в таблицу?"
+   ]
+  },
+  "found_at": "2026-12-06T16:11:02+00:00"
+ },
+ {
   "id": "freelancer:40853138",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/sales/Ejecutivo-Ventas-remoto-clientes-Mexico",
@@ -14852,366 +15221,5 @@
    ]
   },
   "found_at": "2026-12-04T04:39:09+00:00"
- },
- {
-  "id": "freelancer:40849625",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/customer-service/Real-Estate-Lead-Qualification-Caller",
-  "title": "Real Estate Lead Qualification Caller",
-  "description": "I’m kicking off a focused follow-up campaign with warm real-estate leads already in our CRM. The purpose of every call is simple: qualify each prospect and understand exactly what they need. During the conversation you’ll confirm their best contact details, uncover whether they’re planning to buy or sell, and note their preferred time to be reached in the future. Once a lead meets our criteria, you’ll immediately reserve a slot on the calendar with the assigned agent so the hand-off feels seamless for the client.\n\nAll calls and notes will be logged in the CRM (or in the provided Google Sheet if you prefer a lighter workflow) so my team can monitor progress in real time. A polite, consultative tone is essential; scripts and quick-reference FAQs are ready to help you hit the ground running.\n\nDeliverables \n• Daily call log with outcome and next step \n• Completed lead profile containing: updated contact info, buy/sell intent, preferred follow-up time \n• Calendar invitation sent to the appropriate agent for every qualified lead\n\nA quick, same-day turnaround on notes keeps the pipeline moving, and I’m happy to review your first few calls together to ensure we’re aligned before you dive into the rest.",
-  "budget": 15.0,
-  "budget_min": 8.0,
-  "currency": "USD",
-  "posted_at": "2026-12-04T04:20:23+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "crm"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "crm",
-   "score": 1,
-   "summary_ru": "Клиент ищет исполнителя для ручного обзвона тёплых лидов по недвижимости: квалификация, уточнение контактов и намерений (покупка или продажа), запись на слот к агенту и ведение журнала звонков в CRM или Google Sheets. Это работа по обзвону, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли клиенту какая-либо разработка, например интеграция CRM с календарём или автоматизация записи, или нужен только человек для звонков?"
-   ]
-  },
-  "found_at": "2026-12-04T04:39:09+00:00"
- },
- {
-  "id": "freelancer:40849608",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/full-stack-development/Join-Our-Long-Term-Software",
-  "title": "Join Our Long-Term Software Team",
-  "description": "# Join Cervidae Technologies — Long-Term Software Development Opportunities\n\nCervidae Technologies is a U.S.-based software development company focused on creating intelligent, affordable, custom technology solutions for businesses across multiple industries.\n\n**Website:** https://fluffy-flan-5cf8fc.netlify.app/\n\n**Our philosophy: Engineered Evolution.**\n\nWe are building a reliable team of talented developers, designers, and technology specialists to support ongoing development projects as our company grows.\n\nWe are not simply looking for someone to complete a single project. Our goal is to establish long-term professional relationships with individuals who take pride in their work, communicate effectively, and deliver high-quality software.\n\n## Our Services\n\n- Custom CRM development\n- Custom business management software\n- Artificial intelligence integration\n- Business process automation\n- Web application development\n- iOS and Android application development\n- Cloud-based software solutions\n- Database development\n- API development and integrations\n- Business analytics and reporting\n- Software maintenance and support\n\n## Positions We Are Looking to Fill\n\n### Full-Stack Developers\nExperienced in developing secure, scalable, production-ready business applications.\n\n### Mobile Application Developers\nExperienced in native or cross-platform iOS and Android development.\n\n### AI and Automation Specialists\nExperienced in AI integrations, intelligent assistants, workflow automation, and business process optimization.\n\n### UI/UX Designers\nCapable of designing sophisticated, intuitive, professional interfaces for business applications and customer-facing platforms.\n\n### Backend and Database Developers\nExperienced in database architecture, authentication, APIs, security, and cloud infrastructure.\n\n### Quality Assurance Specialists\nExperienced in software testing, troubleshooting, performance testing, and identifying potential security vulnerabilities.\n\n## Preferred Technical Experience\n\n- React and Next.js\n- TypeScript and JavaScript\n- Node.js\n- Python\n- Swift and SwiftUI\n- Flutter or React Native\n- PostgreSQL\n- Supabase and Firebase\n- REST APIs\n- OpenAI and Anthropic integrations\n- AWS and other cloud platforms\n- Git and GitHub\n- Netlify and Vercel\n- SaaS and multi-tenant application architecture\n\nYou are not required to know every technology listed. We are interested in individuals with strong expertise in their respective areas.\n\n## What We Expect\n\n- Professional-quality, maintainable code\n- Strong communication skills\n- Dependability and accountability\n- Ability to work independently and collaboratively\n- Accurate project estimates\n- Commitment to agreed deadlines\n- Proper documentation\n- Secure development practices\n- Respect for customer confidentiality\n- Ability to identify problems and recommend solutions\n- Willingness to maintain and support completed applications\n\nAI-assisted development tools such as Claude Code, Cursor, and GitHub Copilot are welcome. However, developers must understand, review, test, and take responsibility for the code they produce.\n\n## Working Relationship\n\nThis is a remote, project-based opportunity with the potential for recurring assignments and long-term collaboration.\n\nCervidae Technologies will manage customer relationships, business development, project requirements, and overall project direction.\n\nSelected team members will collaborate on the design, development, testing, deployment, and maintenance of customer software solutions.\n\nAll project-specific source code, documentation, and intellectual property must be transferred according to the agreed project contract.\n\nConfidentiality and intellectual property agreements may be required before beginning work.\n\n## Application Requirements\n\nPlease include the following in your proposal:\n\n1. Your primary area of expertise.\n2. Your years of professional development experience.\n3. Your preferred technology stack.\n4. Links to three applications or projects you have personally contributed to.\n5. Your specific responsibilities on those projects.\n6. Your hourly rate in USD.\n7. Your weekly availability.\n8. Your country and time zone.\n9. Your experience developing CRM or business management software.\n10. Your experience using AI-assisted development tools.\n11. Whether you are an independent freelancer or represent an agency.\n12. Whether you are interested in a long-term working relationship.\n\nShortlisted candidates may be invited to complete a small, paid technical assessment before receiving larger project assignments.\n\nPlease begin your proposal with \"Engineered Evolution\" so we know you have reviewed the complete project description.\n\nWe value technical ability, integrity, creativity, reliability, and practical problem-solving.\n\nWe look forward to building a team that creates exceptional technology for real businesses.\n\n**Cervidae Technologies**\n\n**Engineered Evolution**",
-  "budget": 25.0,
-  "budget_min": 15.0,
-  "currency": "USD",
-  "posted_at": "2026-12-04T03:54:06+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "crm",
-   "automation",
-   "api_integration",
-   "saas"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "saas",
-   "score": 2,
-   "summary_ru": "Компания Cervidae Technologies (США) ищет разработчиков в долгосрочную удалённую команду для проектов по CRM, автоматизации и веб-приложениям. По сути это набор в команду на регулярные задания, а не конкретный проект с описанным техническим заданием, и бюджет указан всего 25 USD.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Есть ли конкретный проект с техническим заданием или это только набор в команду на будущие задачи?",
-    "Какой объём работ и сроки предполагаются для первого задания за 25 USD?"
-   ]
-  },
-  "found_at": "2026-12-04T04:39:09+00:00"
- },
- {
-  "id": "freelancer:40849602",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/api/Aplikasi-Bayar-Nonton-Instagram",
-  "title": "Aplikasi Bayar Nonton Instagram",
-  "description": "Saya ingin membangun aplikasi sederhana yang memberi pengguna imbalan uang tunai setiap kali mereka menonton dua video Instagram. Alurnya sebagai berikut: pengguna membuka aplikasi, feed video ditarik otomatis dari Instagram, dan setelah dua video berlalu saldo mereka otomatis bertambah. Tidak ada kewajiban menonton sampai akhir—pengguna tetap dibayar meski hanya melewati video.\n\nFitur utama yang saya butuhkan:\n• Integrasi API / web-scraping ringan untuk menarik video Instagram secara otomatis. \n• Mekanisme penghitung: menambah saldo tiap 2 video yang diputar. \n• Dompet internal yang mencatat saldo dan riwayat transaksi. \n• Opsi pencairan (mis. transfer bank, e-wallet). \n• Dashboard admin sederhana untuk memantau jumlah video diputar, total pembayaran, dan daftar pengguna.\n\nSaya terbuka pada pilihan teknologi (mobile, web, atau hybrid) selama prosesnya ringan bagi pengguna dan mudah saya kelola. Beri tahu saya stack yang Anda sarankan, estimasi waktu pengerjaan, dan contoh proyek serupa jika ada.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-12-04T03:53:16+00:00",
-  "lang": "id",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "automation",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "automation",
-   "score": 1,
-   "summary_ru": "Заказчик хочет приложение, которое платит пользователям за просмотр видео из Instagram, забирая ленту через скрейпинг и не требуя досмотра до конца. Модель основана на накрутке просмотров и на использовании чужого контента без разрешения платформы, поэтому я не рекомендую подавать отклик.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": []
-  },
-  "found_at": "2026-12-04T04:39:09+00:00"
- },
- {
-  "id": "freelancer:40849601",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/alibaba/Alibaba-Supplier-Vetting-Assistant",
-  "title": "Alibaba Supplier Vetting Assistant Needed",
-  "description": "TITLE:\nAlibaba Sourcing Assistant - Supplier Vetting & Shortlisting (Ongoing)\n\nDESCRIPTION:\nWe're Hardwick Industrial, an Australian B2B store selling factory-direct equipment. We need a detail-oriented sourcing assistant to find and vet suppliers on Alibaba for the products we give you. This is ongoing work, about 10 hours per week.\n\nWHAT YOU'LL DO (PER PRODUCT):\n1. Search Alibaba using our product brief (specs, target price, MOQ, certifications).\n2. Shortlist 8-10 suppliers that match.\n3. Vet each supplier against our checklist:\n- Verified / Gold Supplier status and years on Alibaba\n- Manufacturer vs trading company\n- Factory photos, certifications (ISO, CE, etc.) and export history\n- Response time and quality of replies\n- Reviews and transaction history\n- Red flags: stock photos, vague specs, prices far below market\n4. Send our standard RFQ message to each shortlisted supplier.\n5. Log everything in our Google Sheet tracker: supplier link, price, MOQ, lead time, warranty, samples, notes and a 1-5 score.\n6. Hand over your top 3 with a short recommendation.\n\nMUST HAVE:\n- Proven Alibaba experience (tell us how long you've sourced on Alibaba and in what categories, e.g. machinery, metal fabrication, vehicles/trailers)\n- Strong written English\n- Able to spot fake or unreliable suppliers\n- Comfortable with Google Sheets\n- 10 hours per week, with some overlap with Australian time (AEST)\n\nNICE TO HAVE:\n- Experience with heavy equipment or metal products\n- Knowledge of Made-in-China.com or 1688\n- Experience importing to Australia or knowledge of Australian standards\n\nTO APPLY, PLEASE INCLUDE:\n1. Your Alibaba experience (years,",
-  "budget": 8.0,
-  "budget_min": 2.0,
-  "currency": "AUD",
-  "posted_at": "2026-12-04T03:52:31+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "automation",
-   "score": 1,
-   "summary_ru": "Австралийский B2B-магазин ищет ассистента для ручного поиска и проверки поставщиков на Alibaba на постоянной основе (около 10 часов в неделю). Работа связана с ведением таблиц и перепиской, а не с разработкой. Бюджет указан 8 AUD.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли клиенту какая-либо автоматизация, например скрипт для поиска или выгрузки данных с Alibaba в Google Sheets, или задача полностью ручная?",
-    "Есть ли в бюджете 8 AUD за проект хоть какая-то возможность для разовой разработки, или это только почасовая ручная работа?"
-   ]
-  },
-  "found_at": "2026-12-04T04:39:09+00:00"
- },
- {
-  "id": "pph:4533444",
-  "source": "pph",
-  "url": "https://www.peopleperhour.com/freelance-jobs/design/web-design/freelance-web-designer-remote-uk-at-axarez-4533444",
-  "title": "Freelance Web Designer (Remote, UK) at Axarez",
-  "description": "Axarez is a web design, SEO and Google Ads agency in Birmingham. We build fast, mobile-first websites for UK local businesses: trades, shops, salons and clinics that need a site that brings in customers.\n\nWe're looking for a freelance web designer to join our team on a project-by-project basis.\n\nWhat you'll do\n- Design and build clean, fast websites for local businesses\n- Turn a brief and our SEO page plan into layouts that convert\n- Work with our team on revisions until the client is happy\n\nWhat we're looking for\n- A portfolio of live websites you designed (not just mock-ups)\n- A strong eye for layout, type and mobile design\n- Comfortable with HTML and CSS; WordPress or similar is a plus\n- UK-based, reliable with deadlines and clear communication\n\nThe details\n- Remote, UK only\n- Freelance, paid per project at a day rate of £150 to £250\n- Steady work for the right person\n\nWhat your proposal should include:\nSearch \"Axarez web design Birmingham\" on Google and open our web design page. Have a look at the kind of sites we build, then email us at the address on that page with:\n1. Your portfolio link (ideally with designs in line with the work on our Birmingham web design page)\n2. Two or three live websites you're proud of\n3. Your day rate and availability\n4. Where you saw this ad",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": null,
-  "lang": "en",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "site_template",
-   "score": 2,
-   "summary_ru": "Агентство из Бирмингема ищет фрилансера-веб-дизайнера для проектной работы над сайтами для местного бизнеса в Великобритании. Требуются живые сайты в портфолио, навыки HTML/CSS, дневная ставка £150–250, и вакансия открыта только для резидентов Великобритании. Это скорее поиск контрактного дизайнера в штат агентства, чем разработка проекта под ключ.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Открыта ли вакансия для кандидатов из-за пределов Великобритании или это строго ограничение по резидентству?",
-    "Нужна ли только верстка и дизайн по готовому плану, или также контент и SEO-структура страниц?"
-   ]
-  },
-  "found_at": "2026-12-04T04:39:09+00:00"
- },
- {
-  "id": "kwork:3277181",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3277181",
-  "title": "Генерация автомобилей для Roblox через Higgsfield",
-  "description": "Доброе утро, исполнители, у нас есть задача в генерации автомобилей через нейросети Higgsfield, то есть, что требуется от исполнителя:\n- Умения и понимание, как работать с генеративными нейросетевыми моделями и какие модели лучше для этого подойдут\n- Качественное выполнение своей работы\nСаму модель мы полностью оплачиваем. Нам надо 10 моделей автомобилей, в них входят, как спорткары, такие и более простые автомобили.\nМодели автомобилей не должны быть похожи на что-то схожее с картофелем, они должны узнаваться.\nАвтомобили должны иметь возможность открытия дверей и багажника + возможность вращения, как колёс, так и руля.",
-  "budget": 10000.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-12-04 07:33:18",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "fixes"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "fixes",
-   "score": 2,
-   "summary_ru": "Заказчик ищет исполнителя, который создаст 10 3D-моделей автомобилей для Roblox с помощью нейросетей Higgsfield. Модели должны узнаваться, а двери, багажник, колёса и руль должны открываться и вращаться. Это создание игровых ассетов с помощью генеративного ИИ, а не разработка ПО.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужны ли готовые файлы моделей для импорта в Roblox Studio или достаточно рендеров и исходников?",
-    "Будут ли модели использоваться как статичные ассеты или им нужна анимация и подвижные части в самой игре?"
-   ]
-  },
-  "found_at": "2026-12-04T04:39:09+00:00"
- },
- {
-  "id": "kwork:3277173",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3277173",
-  "title": "LenDenClub: регистрация, скриншоты и карта страниц",
-  "description": "1. Зарегистрироваться в LenDenClub https://app.lendenclub.com/ . Если для доступа нужен KYC, пройти его. Сделать скриншоты каждого шага регистрации и проверки.\n2. Собрать полноразмерные скриншоты всех доступных страниц веб-сервиса, публичных и доступных после входа. Каждую страницу снять целиком, от верха до конца прокрутки. Отдельно снять вкладки, формы, раскрывающиеся меню и всплывающие окна.\n3. Собрать карту страниц и переходов. Для каждого экрана указать название, URL (если есть) и ссылку на соответствующий скриншот. Соединить экраны стрелками и подписать, по какой кнопке или ссылке происходит переход. Например, Главная → Sign up → Ввод номера → Подтверждение SMS.\n4. Если для дальнейшего перехода нужны пополнение, сделка или дополнительные права, снять экран с этим требованием и отметить его на карте. \nРезультат - папка со скриншотами и карта. По карте должно быть понятно, к какому разделу относится каждый скриншот, откуда открывается экран и куда с него можно перейти.\n*необходим полный отчет кабинета сервиса.\nВ отклике укажите, можете ли вы самостоятельно зарегистрироваться и при необходимости пройти KYC, а также стоимость и срок работы.",
-  "budget": 5000.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-12-04 07:26:59",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "saas"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "saas",
-   "score": 1,
-   "summary_ru": "Заказчик просит зарегистрироваться на платформе LenDenClub (с прохождением KYC при необходимости), сделать скриншоты всех страниц кабинета и составить карту переходов. Это ручная работа по сбору скриншотов и документации, а не разработка, и она требует регистрации и KYC от имени исполнителя на стороннем финансовом сервисе.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Зачем нужна регистрация и KYC именно от исполнителя, а не от вашего аккаунта или тестового стенда?",
-    "Есть ли у вас доступ к тестовой или демо-версии сервиса, с которой можно снять все экраны?"
-   ]
-  },
-  "found_at": "2026-12-04T04:39:09+00:00"
- },
- {
-  "id": "kwork:3277172",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3277172",
-  "title": "Ищу специалиста по масслукингу и лайкам Stories",
-  "description": "Ищу опытного исполнителя для регулярного масслукинга и проставления лайков Stories Telegram с целью привлечения целевой аудитории в Telegram.\n[:1f3af] НАША целевая аудитория:\n[:2705] Предприниматели и владельцы бизнеса.\n[:2705] Продавцы на Авито, Wildberries и Ozon.\n[:2705] Товарный бизнес и интернет-магазины.\n[:2705] Риелторы, мастера и сфера услуг.\n[:2705] Поставщики, оптовики и малый бизнес.\n[:1f525] ЧТО необходимо:\n— Организовать массовый просмотр историй и взаимодействия с целевой аудиторией.\n— Подбирать активные аккаунты по нашей тематике.\n— Обеспечить регулярную работу с соблюдением ограничений площадки.\n— Привлекать заинтересованных пользователей в наш Telegram-канал и бот.\n[:1f48e] Рассматриваем долгосрочное сотрудничество!\n[:1f4f2] В отклике укажите:\nЕсть ли опыт в масслукинге и лайках Stories?\nКакие объёмы действий можете обеспечить ежедневно?\nКакая стоимость теста и дальнейшего сотрудничества?\nЕсть ли реальные кейсы привлечения трафика в Telegram?\n[:1f680] При успешном тестировании готовы увеличивать объёмы и работать на постоянной основе!",
-  "budget": 500.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-12-04 07:23:27",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 1,
-   "summary_ru": "Заказчик ищет исполнителя для регулярного массового просмотра и лайков Stories в Telegram, чтобы привлекать аудиторию в канал и бот. Это ручное или ботовое накручивание активности, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Предполагается ли здесь разработка программного решения или только выполнение действий в аккаунтах?"
-   ]
-  },
-  "found_at": "2026-12-04T04:39:09+00:00"
- },
- {
-  "id": "freelancer:40849564",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/3d-animation/Interactive-Rubik-Cube-Game",
-  "title": "Interactive Rubik’s Cube Game",
-  "description": "I want to launch an interactive 3D Rubik’s Cube that people can actually play, seamlessly embedding it on my website and later packaging the same build for iOS and Android. Touch or mouse gestures should let users rotate any face, with real-time feedback, a move counter, and an optional timer. A “Scramble” button mixes the cube randomly; a separate “Solve” or “Hint” mode shows the optimal solution step-by-step.\n\nAlongside the playable build, I also need a short promo video that starts with the cube fully scrambled, then shows it being solved in one continuous, visually appealing sequence. This clip will live on the landing page and in app-store previews.\n\nKey points you’ll handle:\n• Modern WebGL or similar tech (Three.js, Babylon.js, Unity WebGL, or another lightweight engine) for smooth performance on desktop and mobile browsers. \n• Clean, well-commented source code plus clear deployment instructions so I can host it on a standard HTTPS server and export to native wrappers later. \n• A high-quality MP4/WEBM video (≈15–30 seconds) of the cube scramble-to-solve animation, matching the in-game visuals. \n• Final deliverables packaged and sent through Freelancer’s hand-over system.\n\nIf you’ve built interactive 3D puzzles, casual games, or WebGL apps before, this should be right up your alley.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-12-04T03:24:13+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "landing"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "landing",
-   "score": 5,
-   "summary_ru": "Клиент хочет интерактивный 3D-кубик Рубика для браузера: вращение граней касанием или мышью, счётчик ходов, таймер, кнопки перемешивания и пошаговой подсказки решения, а также промо-видео сборки и решения. Нужна версия для сайта с возможностью последующей упаковки для iOS и Android. Бюджет 750 USD.",
-   "reply": "You want a Rubik's Cube that people can play right in the browser: drag to turn any face, a move counter and optional timer, a scramble button, and a step-by-step solve hint. I'd build it with Three.js because it's lightweight and runs smoothly on desktop and mobile. Pointer events would handle touch and mouse the same way, and the cube state would live in a separate logic layer that drives both the scramble and the hint mode. The hint would use a near-optimal solver (Kociemba-style), animated one move at a time. For the promo clip, I'd render the same scene with a fixed camera path and export MP4/WEBM. The code will be commented, with deployment notes for HTTPS hosting and a structure ready for native packaging later. Rough timeline: 2–3 weeks for the playable build and 3–4 days for the video.\n\nTwo questions: should the hint show the shortest possible solution, or a beginner-friendly layer-by-layer method? And should the iOS/Android packaging be part of this scope or handled in a later phase?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен кубик Рубика, в который можно играть прямо в браузере: вращение любой грани перетаскиванием, счётчик ходов и необязательный таймер, кнопка перемешивания и пошаговая подсказка решения. Я бы сделал это на Three.js: он лёгкий и плавно работает на десктопе и мобильных устройствах. Pointer events одинаково обрабатывают касания и мышь, а состояние кубика хранилось бы в отдельном слое логики, который управляет и перемешиванием, и режимом подсказки. Подсказка использовала бы близкий к оптимальному солвер (в стиле Kociemba) и анимировала бы каждый ход отдельно. Для промо-ролика я бы отрисовал ту же сцену по фиксированной траектории камеры и экспортировал её в MP4/WEBM. Код будет с комментариями, с инструкцией по развёртыванию на HTTPS-хостинге, а структура будет готова к последующей упаковке в нативные приложения. Ориентировочные сроки: 2–3 недели на играбельную версию и 3–4 дня на видео.\n\nДва вопроса: подсказка должна показывать кратчайшее возможное решение или более простой послойный метод для новичков? И входит ли упаковка под iOS/Android в этот объём или её делаем отдельным этапом?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Подсказка должна показывать кратчайшее возможное решение или более простой послойный метод для новичков?",
-    "Входит ли упаковка под iOS и Android в этот бюджет или её делаем отдельным этапом?"
-   ]
-  },
-  "found_at": "2026-12-04T03:42:21+00:00"
- },
- {
-  "id": "freelancer:40849561",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/flutter/Informative-Mobile-App-Development",
-  "title": "Informative Mobile App Development",
-  "description": "I need a mobile app that lets users open the app and immediately reach the information and simple tools I will provide. The core idea is clarity and speed: clean navigation, quick load times, and an intuitive interface so people of any tech level can find what they need without digging through menus.\n\nScope\n• End-to-end development for iOS and Android (cross-platform frameworks such as Flutter or React Native are fine if they keep delivery efficient).\n• Basic account system (email or social login) only if required for saving user preferences; otherwise guest access is acceptable.\n• A searchable, well-structured information section with categories I can update from a simple admin panel or a connected Google Sheet / lightweight CMS.\n• Two or three in-app “tools” (simple calculators or checklists) that run locally—nothing heavy or server-intensive.\n• Push notifications for occasional tips or updates.\n• Smooth hand-off: full source code, build instructions, and short documentation on how to add new content.\n\nAcceptance criteria\n1. Both Android and iOS builds install and run without crashes on current OS versions.\n2. All information pages and tools load in under two seconds on a normal 4G connection.\n3. Content can be updated by me without touching code.\n4. Source, assets, and build steps are delivered and compile cleanly.\n\nIf you already have a proven UI kit or component library that speeds things up, mention it. I’m ready to provide wireframes and exact content once development starts, so focus now on architecture, tech stack, and timeline.",
-  "budget": 75000.0,
-  "budget_min": 37500.0,
-  "currency": "INR",
-  "posted_at": "2026-12-04T03:20:04+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "crm",
-   "calculator"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "calculator",
-   "score": 6,
-   "summary_ru": "Нужно мобильное приложение для iOS и Android с быстрым доступом к информационному разделу, который клиент сможет обновлять без кода. В приложение также войдут 2–3 локальных инструмента (калькулятора или чек-листа) и push-уведомления.",
-   "reply": "You want a fast, clutter-free app where people land on the information and tools they need right away, with content you can edit yourself. I'd build it in Flutter so one codebase covers iOS and Android, and pull the information section from a Google Sheet, caching it on the device so pages open quickly even on a weak 4G connection. The calculators and checklists would run fully locally, with guest access by default and push notifications handled through Firebase. For this scope, I estimate about 3–4 weeks from wireframes to store-ready builds, including a short guide for adding content. Would you prefer a Google Sheet or a lightweight CMS for editing content? And do you already have developer accounts for the App Store and Google Play?\n\nSee my live demos in the portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужно быстрое приложение без лишних элементов, где люди сразу попадают к нужной информации и инструментам, а контент можно редактировать самостоятельно. Я бы сделал его на Flutter, чтобы одна кодовая база работала на iOS и Android. Информационный раздел подгружался бы из Google Sheets и кэшировался на устройстве, поэтому страницы открывались бы быстро даже при слабом 4G. Калькуляторы и чек-листы работали бы полностью локально, по умолчанию был бы гостевой доступ, а push-уведомления обрабатывались бы через Firebase. Для такого объёма я оцениваю работу примерно в 3–4 недели от вайрфреймов до готовых сборок для сторов, включая короткую инструкцию по добавлению контента. Что вам удобнее для редактирования контента: Google Sheets или лёгкая CMS? И есть ли у вас уже аккаунты разработчика в App Store и Google Play?\n\nПосмотреть живые демо можно в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Что вам удобнее для редактирования контента: Google Sheets или лёгкая CMS?",
-    "Есть ли у вас уже аккаунты разработчика в App Store и Google Play?",
-    "Какие именно два-три инструмента (калькуляторы или чек-листы) нужны в приложении?"
-   ]
-  },
-  "found_at": "2026-12-04T03:42:21+00:00"
- },
- {
-  "id": "freelancer:40849559",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/customer-support/SaaS-Support-Specialist-Needed",
-  "title": "SaaS Support Specialist Needed",
-  "description": "SaaS Customer Support Specialist – Long-Term, On-Demand\n\nWe are a growing software company looking for an experienced, reliable customer support specialist for a long-term working relationship.\n\nResponsibilities:\n\nProvide professional customer support via phone and email.\n\nLearn our software thoroughly and become an expert in its functionality.\n\nAssist customers with onboarding, setup, and training.\n\nTroubleshoot issues independently.\n\nReproduce and document bugs and communicate with our development team.\n\nAssist with software testing and documentation as needed.\n\nRequirements:\n\nExcellent spoken and written English.\n\nPrevious SaaS customer support experience.\n\nStrong technical understanding and problem-solving skills.\n\nProfessional, patient, and personable phone manner.\n\nAbility to learn complex software quickly.\n\nAbility to work independently without constant supervision.\n\nAvailability and Compensation:\n\nThis is not a traditional full-time position. Initially, the actual workload is expected to be relatively low. However, we need someone consistently available during agreed-upon US Eastern business hours who can respond to customer inquiries within 15–30 minutes.\n\nWe are open to a small recurring availability retainer plus hourly compensation for actual work performed. You may work with other clients, provided you can reliably meet our response-time expectations.\n\nTraining will be paid. There is significant potential for increased hours and responsibilities as our customer base grows.\n\nWhen applying, please include:\n\nYour previous SaaS support experience.\n\nYour availability in US Eastern Time.\n\nYour expected hourly rate and availability retainer.\n\nHow you would ensure consistent responsiveness while working with other clients.\n\nWhether you are comfortable providing live phone support and customer training.",
-  "budget": 15.0,
-  "budget_min": 8.0,
-  "currency": "USD",
-  "posted_at": "2026-12-04T03:19:17+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "saas"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "saas",
-   "score": 1,
-   "summary_ru": "Требуется специалист технической поддержки SaaS-продукта на долгосрочной основе: ответы клиентам по телефону и email, онбординг, обучение, воспроизведение багов. Это найм на роль поддержки с ожиданием ответа за 15–30 минут в часы работы US Eastern, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Есть ли в проекте задачи по разработке или доработке самого ПО, например, интеграции, скрипты или инструменты для поддержки?",
-    "Рассматриваете ли вы разовые проекты на разработку, а не постоянную позицию поддержки с телефонными дежурствами?"
-   ]
-  },
-  "found_at": "2026-12-04T03:42:21+00:00"
- },
- {
-  "id": "freelancer:40849516",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/data-visualization/Interactive-KPI-Dashboard-Development",
-  "title": "Interactive KPI Dashboard Development",
-  "description": "I’m looking for help turning a series of large, ever-growing spreadsheets (Excel and Google Sheets) into a living dashboard that lets me monitor operations, costs and staff performance at a glance. My priority is real-time visibility into the numbers that actually run the business, with the flexibility to slice, drill down and compare trends whenever management questions come up.\n\nHere’s what I have and what I need: the raw data is already structured in multiple sheets; what’s missing is a polished, interactive layer—built in Power BI, Tableau, Looker Studio or a similar platform—that can pull the data automatically, refresh on a schedule and present the metrics clearly. Visual cues for variances, heat-mapping of costs, and quick filters by location or team will turn routine reviews into genuine insight instead of manual number crunching.\n\nDeliverables \n• Fully interactive dashboard focused on key operational, cost and workforce KPIs \n• Automated data connection to my existing Excel/Google Sheets, with scheduled refresh \n• Clean, intuitive layout that works on desktop and tablet \n• A brief hand-off guide or video so I can maintain and expand it myself \n\nThis is an ongoing, casual engagement: once the first version is live I’ll want periodic tweaks and additional views as new questions arise, so I value clear communication and a collaborative mindset. If you’re comfortable wrangling complex spreadsheets into streamlined visuals, I’d love to see examples of similar work and discuss next steps.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "AUD",
-  "posted_at": "2026-12-04T02:52:21+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "automation",
-   "score": 6,
-   "summary_ru": "Клиент хочет превратить большие растущие таблицы Excel и Google Sheets в интерактивный дашборд KPI по операциям, затратам и персоналу с автообновлением по расписанию, фильтрами и инструкцией для самостоятельной поддержки. Проект рассчитан на продолжение с регулярными доработками.",
-   "reply": "You need your scattered Excel and Google Sheets data turned into a live dashboard covering operations, costs and staff KPIs, with scheduled refresh and a guide so you can extend it yourself. My approach: connect the sheets directly to a clean data model in Looker Studio or Power BI, depending on what your team already uses. We'd agree on the KPI definitions first, then build the views with variance indicators, cost heat maps and location/team filters, and check the layout on desktop and tablet. A first working version can be ready in about 1–2 weeks, followed by a short recorded hand-off. Ongoing tweaks suit this kind of collaboration well. Which platform does your management use, and how often do the sheets get updated? Live demos of my automation and integration work: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужно превратить разрозненные данные из Excel и Google Sheets в живой дашборд с KPI по операциям, затратам и персоналу, с автообновлением по расписанию и инструкцией, чтобы вы могли развивать его сами. Мой подход: подключить таблицы напрямую к чистой модели данных в Looker Studio или Power BI, в зависимости от того, что уже использует ваша команда. Сначала согласуем определения KPI, затем построим представления с индикаторами отклонений, тепловыми картами затрат и фильтрами по локациям и командам, и проверим раскладку на десктопе и планшете. Первая рабочая версия может быть готова примерно за 1–2 недели, затем короткая записанная инструкция для передачи. Регулярные доработки хорошо подходят для такой совместной работы. Какой платформой пользуется ваше руководство и how часто обновляются таблицы? Живые демо моих работ по автоматизации и интеграциям: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какой инструмент (Looker Studio, Power BI или Tableau) уже используется вашим руководством и предпочтителен для дашборда?",
-    "Как часто обновляются таблицы и сколько строк в них сейчас, и есть ли уже список ключевых KPI, которые нужно отслеживать?"
-   ]
-  },
-  "found_at": "2026-12-04T03:42:21+00:00"
  }
 ]
