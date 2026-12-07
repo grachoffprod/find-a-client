@@ -1,5 +1,247 @@
 [
  {
+  "id": "freelancer:40854157",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/ai-chatbot-development/DeepSeek",
+  "title": "DeepSeek AI聊天网页开发",
+  "description": "我有一套已写好的 AI 提示词，需要接入 DeepSeek API，开发一个类似 ChatGPT 的简洁网页聊天工具。\n\n我会在后台填写自己的 API Key 和提示词，用户在前端即可进行多轮对话，并保留当前会话上下文，实现连续聊天体验。聊天记录只需在当前浏览器中临时保存，关闭或重新打开后无需继续保留，也不需要服务器端存储。\n\n界面希望采用类似 ChatGPT 的简洁深色或浅色聊天风格，重点保证聊天输入、消息展示、多轮记忆和基础使用体验流畅即可。该工具仅供我自己测试使用。\n\n完成后请协助部署上线，并提供一个可直接访问的测试链接。",
+  "budget": 2000.0,
+  "budget_min": 240.0,
+  "currency": "HKD",
+  "posted_at": "2026-12-07T07:08:49+00:00",
+  "lang": "zh",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 6,
+   "summary_ru": "Нужно сделать простую веб-страницу в стиле ChatGPT с подключением DeepSeek API, многоходовым диалогом и заранее заданным промптом. История чата хранится только в браузере, а после публикации заказчику нужна рабочая тестовая ссылка. Бюджет небольшой (2000 HKD), но задача ясная.",
+   "reply": "Вам нужна простая веб-страница в стиле ChatGPT: подключение к DeepSeek API, многоходовой диалог с сохранением контекста, ваш готовый промпт и история чата только в браузере. После этого нужно развернуть проект и передать рабочую тестовую ссылку. Я бы сделал интерфейс на современном фронтенд-стеке: поле ввода, лента сообщений, индикатор загрузки, светлая и тёмная темы. API-ключ лучше хранить на лёгком серверном прокси, чтобы он не попадал в браузер. Контекст диалога буду собирать на клиенте и сохранять в localStorage. Ориентировочный срок: 3–4 дня, включая деплой.\n\nПодскажите, пожалуйста: промпт будет зашит в код или его нужно будет менять через интерфейс? И есть ли у вас сервер или домен для публикации, или подойдёт временный тестовый адрес?\n\nПримеры моих работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужна простая веб-страница в стиле ChatGPT: подключение к DeepSeek API, многоходовой диалог с сохранением контекста, ваш готовый промпт и история чата только в браузере. После этого нужно развернуть проект и передать рабочую тестовую ссылку. Я бы сделал интерфейс на современном фронтенд-стеке: поле ввода, лента сообщений, индикатор загрузки, светлая и тёмная темы. API-ключ лучше хранить на лёгком серверном прокси, чтобы он не попадал в браузер. Контекст диалога буду собирать на клиенте и сохранять в localStorage. Ориентировочный срок: 3–4 дня, включая деплой.\n\nПодскажите, пожалуйста: промпт будет зашит в код или его нужно будет менять через интерфейс? И есть ли у вас сервер или домен для публикации, или подойдёт временный тестовый адрес?\n\nПримеры моих работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Промпт будет зашит в код или его нужно менять через интерфейс?",
+    "Есть ли у вас сервер или домен для публикации, или достаточно временного тестового адреса?"
+   ]
+  },
+  "found_at": "2026-12-07T07:10:27+00:00"
+ },
+ {
+  "id": "freelancer:40854150",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/business-analysis/Senior-Product-Manager-Business",
+  "title": "Senior B2B Product Manager / Business Architect (Custom Cabinetry / Manufacturing ERP Blueprint & UI/UX Prototype)",
+  "description": "Project Overview\nWe are a custom cabinetry and whole-house customization company based in Australia, operating a hybrid cross-border supply chain (\"overseas manufacturing in China + local Australian processing & assembly + local installation & delivery\").\nCurrently, our team manages daily operations using Excel (Google Sheets) alongside a lightweight internal order-tracking system (handling basic order workflows, hardware/benchtop tracking, and payment milestones). As our business scales, we need to comprehensively upgrade our existing processes and design a complete, end-to-end business management system.\n\nCore Scope of Work (Discovery & Design Phase Only – No Development)\nWe are looking for an experienced B2B Product Manager to work closely with our business leads, analyze our existing Excel spreadsheets and system pain points, and deliver the following:\n\nBusiness Blueprint & Process Mapping: End-to-end workflow diagrams (Swimlane/BPMN), user role & permission matrix, and core data flow logic.\n\nSystem Architecture & PRD: Detailed module breakdown, core business rules, and status/state machine designs for each stage.\n\nInteractive UI/UX Prototype: Clean, efficient, and intuitive system interface prototypes tailored to frontline operational staff (system UI must be in English).\n\nBusiness Modules to Cover\nQuoting Management: Drawing preparation based on client requirements, quoting, and follow-up tracking.\n\nOrder Management: Project onboarding, site measurement scheduling, CAD/3D drawing creation and client sign-off, milestone payment tracking, coordinating dual-track (overseas & local) production, scheduling cabinetry installation, scheduling stone benchtop installation, final payment collection, and handling repair issues.\n\nDual-Track Production (Overseas & Local):\n\nOverseas Component Production & Container Logistics: Sending drawings, production tracking, container loading lists, ETA tracking, and container unloading/warehousing.\n\nLocal Component Production: CNC file management, outsourced panels, panel cutting scheduling, and external spray painting tracking.\n\nLocal Factory Operations: Workshop assembly management and delivery scheduling (in-house fleet & third-party logistics).\n\nSubcontracting & Procurement: Outsourced stone benchtops (price comparison, check-measure, ordering, arrival tracking) and outsourced hardware/accessories procurement.\n\nWarehousing & Inventory: Internal hardware/accessories inventory and internal finished goods inventory.\n\nAfter-Sales & Repairs: Repair ticket logging, replacement part production management, scheduling repairs, and final payment collection.\n\nReporting: Multi-dimensional business performance and project progress dashboards/reports.\n\nRequirements\n3+ years of experience in complex B2B product management; experience designing manufacturing ERP, MES, WMS, supply chain, or custom cabinetry/joinery systems is strongly preferred.\n\nProven ability to translate complex offline spreadsheets (Excel) and fragmented communications into clean, intuitive, and practical digital interfaces.\n\nStrong communication skills; able to independently lead discovery interviews and deliver high-quality documentation in phases.\n\nHow to Apply\nPlease include the following in your application:\n\nRelevant case studies or prototype portfolios of B2B systems, ERP, or supply chain projects you have led.\n\nYour preliminary work plan, estimated timeline, and pricing model (fixed-price project or milestone-based).\n\nPlease start your proposal with the word \"CABINETRY\" so I know you read the requirements.",
+  "budget": 50.0,
+  "budget_min": 25.0,
+  "currency": "AUD",
+  "posted_at": "2026-12-07T07:04:47+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "automation",
+   "mvp"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "automation",
+   "score": 2,
+   "summary_ru": "Австралийская компания по изготовлению мебели на заказ ищет senior B2B product manager для discovery и проектирования ERP: бизнес-blueprint, PRD и UI/UX-прототип без разработки. Бюджет 50 AUD, что несопоставимо с объёмом работ.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли только документация и прототип, или после этого планируется разработка системы?",
+    "Что именно входит в бюджет 50 AUD и какой объём работ вы ожидаете?"
+   ]
+  },
+  "found_at": "2026-12-07T07:10:27+00:00"
+ },
+ {
+  "id": "freelancer:40854137",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/ui-design/Comprehensive-Learner-Management-System",
+  "title": "Comprehensive Learner Management System Development",
+  "description": "I'm seeking an experienced developer to create a robust Learner Management System (LMS) that caters to the needs of administrators, instructors, and learners.\n\nKey functionalities include:\n- Course Management: Administrators should be able to manage courses, lessons, and track learner progress.\n- Online Training Modules: The system should host training videos, quizzes, and issue certificates upon completion.\n- Registration and Attendance: Handle learner registration, track attendance, and generate reports.\n\nLearner features should encompass:\n- Access to lessons and progress tracking\n- Quizzes and certificate acquisition\n- Course registration, schedule viewing, and notifications\n\nIdeal Skills and Experience:\n- Proven experience in LMS development\n- Strong UI/UX design skills\n- Expertise in video hosting and quiz integration\n- Robust backend for report generation and progress tracking\n- Excellent communication skills for collaboration\n\nPlease provide examples of previous LMS projects.",
+  "budget": 100.0,
+  "budget_min": 10.0,
+  "currency": "USD",
+  "posted_at": "2026-12-07T06:55:43+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration",
+   "calculator"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 3,
+   "summary_ru": "Заказчик ищет разработчика LMS с ролями администратора, преподавателя и ученика: управление курсами и уроками, видео, тесты, сертификаты, регистрация, посещаемость и отчёты. Бюджет 100 USD очень мал для такого объёма.",
+   "reply": "You need an LMS with three roles: admins managing courses and reports, instructors, and learners who watch lessons, take quizzes and earn certificates. I'd start with a focused first version: course and lesson management, video lessons through an external host with an embedded player, quizzes with automatic scoring, and PDF certificates on completion. Attendance tracking and schedule notifications can come in a second stage. With a modern stack and AI-assisted development, the core MVP could be ready in about 2–3 weeks. At $100 the full scope won't fit, so we'd need to agree on which features matter most. Which video hosting do you plan to use, and which features are must-have for the first release?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужна LMS с тремя ролями: администраторы, которые управляют курсами и отчётами, преподаватели и ученики, которые смотрят уроки, проходят тесты и получают сертификаты. Я бы начал с сфокусированной первой версии: управление курсами и уроками, видеоуроки через внешний хостинг со встроенным плеером, тесты с автоматической проверкой и PDF-сертификаты по завершении курса. Учёт посещаемости и уведомления о расписании можно добавить на втором этапе. Благодаря современному стеку и разработке с помощью ИИ-ассистентов базовая MVP-версия может быть готова примерно за 2–3 недели. При бюджете 100 USD полный объём не уместится, поэтому нужно согласовать, какие функции важнее всего. Какой видеохостинг вы планируете использовать и какие функции обязательны для первого релиза?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какой видеохостинг вы планируете использовать (YouTube, Vimeo, собственное хранилище или что-то другое)?",
+    "Какие функции обязательны для первого релиза, а какие можно добавить позже?"
+   ]
+  },
+  "found_at": "2026-12-07T07:10:27+00:00"
+ },
+ {
+  "id": "freelancer:40854134",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/content-marketing/LinkedIn-Personal-Brand-Growth-dont",
+  "title": "LinkedIn Personal Brand Growth (dont past gtp proposals our budget is low read all and then apply)",
+  "description": "Looking for an experienced LinkedIn Content Marketer / Personal Branding Specialist to manage a tech founder's LinkedIn presence end to end.\n\nResponsibilities:\n\nDevelop and execute LinkedIn content strategy.\nCreate engaging posts, carousels, stories and thought-leadership content.\nBuild a strong personal brand for a technology founder.\nManage daily posting, scheduling and content calendars.\nHandle audience engagement, comments and networking.\nDrive organic reach, followers and relevant business leads.\nProvide creative, graphic design and content writing support through your team.\n\nRequirements:\n\nProven experience managing LinkedIn profiles for founders, CEOs or tech entrepreneurs.\nStrong content writing, storytelling and design skills.\nA creative team to support graphics and content production.\nUnderstanding of technology, startups, SaaS and B2B marketing.",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "USD",
+  "posted_at": "2026-12-07T06:53:51+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "saas"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "saas",
+   "score": 1,
+   "summary_ru": "Ведение LinkedIn-профиля технологического фаундера: контент-стратегия, посты, карусели, календарь публикаций, работа с комментариями и нетворкингом, а также дизайн и копирайтинг силами команды. Это маркетинг и персональный брендинг, а не разработка, и бюджет 250 USD низкий.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Есть ли в задаче какой-либо разработочный компонент, например интеграция расписания публикаций через LinkedIn API или своя панель для календаря контента?",
+    "Какой бюджет и срок заявлены на ежемесячную работу, и входит ли в него дизайн и копирайтинг?"
+   ]
+  },
+  "found_at": "2026-12-07T07:10:27+00:00"
+ },
+ {
+  "id": "freelancer:40854115",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/b2b-marketing/Global-Sales-Partners-Wanted",
+  "title": "Global B2B Sales Partners Wanted",
+  "description": "We are looking for a commission-based B2B sales and marketing representative to help us acquire new clients globally.\n\nWe are a UAE-based engineering and technology consultancy offering services in AI integration, industrial symbiosis (turning waste to products), industrial process optimization, engineering consultancy, automation, data analytics, custom software development and digital transformation.\n\nYour primary responsibility will be to identify potential clients, promote our services, generate business opportunities and assist in securing projects. Our internal team will handle technical discussions, proposals and project execution.\n\nCompensation will be performance-based, with an agreed percentage of the revenue generated from successfully secured projects. For example, if you bring in a client and we secure a $10,000 project, you could earn $1,000–$2,000 based on the agreed commission rate.\n\nCommission rates are negotiable depending on your experience, network and level of involvement in securing deals.\n\nThere are no geographical restrictions, fixed working hours or limits on commission earnings. We are open to working with individuals and agencies worldwide.\n\nExperience in B2B sales, business development or industrial and technology sectors is preferred.\n\nWhen applying, please include your experience, target markets and expected commission percentage.\n\nWe are looking to establish long-term, mutually beneficial partnerships.",
+  "budget": 1000.0,
+  "budget_min": 100.0,
+  "currency": "USD",
+  "posted_at": "2026-12-07T06:46:07+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "automation",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "automation",
+   "score": 1,
+   "summary_ru": "Компания из ОАЭ ищет комиссионных B2B-продавцов по всему миру, которые будут находить клиентов для её инжиниринговых и IT-услуг. Это работа по продажам и развитию бизнеса, а не проект по разработке.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Есть ли в вашем предложении задачи по разработке, например, автоматизация или интеграции для ваших собственных процессов?",
+    "Нужен ли вам исполнитель для технической реализации проектов, которые ваша команда продаёт клиентам?"
+   ]
+  },
+  "found_at": "2026-12-07T07:10:27+00:00"
+ },
+ {
+  "id": "freelancer:40854088",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/textile-design/website-design-shopify-for-home",
+  "title": "website design on shopify for home decor",
+  "description": "Title: Shopify Website Designer & Developer Needed for Indian Home Decor Brand\n\nAbout the Project: We are building an online storefront for a home decor brand selling to customers across India. We need a freelancer who can design a clean, warm, editorial shopping experience and implement it on Shopify.\n\nKey Requirements:\n\nDesign and build mobile-first Home, Collection, Product Detail, and info pages.\n\nSet up clear product specs (dimensions, material/finish options, care notes) and collection filters.\n\nIntegrate Indian payment options (UPI, cards, EMI, COD) and shipping/pincode delivery checks.\n\nOptimize images and page speed for mobile shoppers.\n\nWhat to Include in Your Proposal:\n\nYour estimated timeline 15 days and fixed/milestone pricing in INR.\n\nOne question or suggestion to improve conversion for home decor shoppers.",
+  "budget": 12500.0,
+  "budget_min": 1500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-07T06:24:48+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "shop",
+   "score": 4,
+   "summary_ru": "Нужно создать мобильную витрину интернет-магазина на Shopify для бренда декора из Индии: страницы Home, Collection, Product и информационные, спецификации товаров, фильтры, проверка доставки по пинкоду и оптимизация изображений. Бюджет 12 500 INR, срок 15 дней.",
+   "reply": "You need a mobile-first Shopify storefront for an Indian home decor brand, with Home, Collection, Product, and info pages in a warm editorial style. The key parts are detailed product specs, collection filters, a pincode delivery check, and fast-loading images on mobile. I'd start by setting up the theme structure and layout, then build the templates and spec blocks, and finish with filters, the pincode check, and speed testing on real mobile connections. I work with a modern stack and AI-assisted development, so the full build should fit your 15-day timeline, with milestones tied to design approval. Could you tell me roughly how many products and collections you expect at launch? Also, do you have a brand style guide, or should the visual direction be built from scratch? You can see live demos of my previous work here: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужна витрина на Shopify, адаптированная под мобильные устройства, для индийского бренда декора для дома: страницы Home, Collection, Product и информационные в тёплом редакционном стиле. Ключевые задачи: подробные характеристики товаров, фильтры по коллекциям, проверка доставки по пинкоду и быстрая загрузка изображений на телефонах. Я бы начал с настройки структуры темы и вёрстки, затем собрал шаблоны и блоки характеристик, а в конце добавил фильтры и проверку пинкода и протестировал скорость на реальных мобильных соединениях. Я работаю с современным стеком и разработкой с помощью ИИ-ассистентов, поэтому весь проект должен уложиться в ваши 15 дней, а этапы оплаты можно привязать к утверждению дизайна. Подскажите, пожалуйста, примерно сколько товаров и коллекций вы планируете к запуску? И есть ли у вас гайдлайн бренда, или визуальный стиль нужно разрабатывать с нуля? Живые демо моих работ можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Сколько товаров и коллекций планируется к запуску?",
+    "Есть ли у бренда гайдлайн или визуальный стиль нужно разрабатывать с нуля?"
+   ]
+  },
+  "found_at": "2026-12-07T07:10:27+00:00"
+ },
+ {
+  "id": "kwork:3277676",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3277676",
+  "title": "B2B-продавец: тест 1 500 ₽ и постоянная работа",
+  "description": "AgentFlows — AI-проект для производств и пекарен. Ищем не оператора, а B2B-продавца, который умеет выходить на ЛПР, вести содержательный разговор и фиксировать следующий шаг.\nМы предоставляем проверенную базу компаний класса A/B, собственную CRM, телефонию, скрипты, отраслевые гипотезы и материалы по продукту. Основатель подключается к тёплым контактам.\nПервый оплачиваемый тест: 30 состоявшихся содержательных разговоров — 1 500 ₽ через безопасную сделку Kwork. Недозвоны, автоответчики и мгновенные отказы без разговора не засчитываются. В результате разговора должны быть зафиксированы собеседник и его должность, задача или возражение, итог и следующий шаг.\nДополнительная мотивация: 500 ₽ за квалифицированного заинтересованного ЛПР, 1 000 ₽ за состоявшуюся встречу с основателем, отдельный бонус за закрытую сделку. При хорошем результате — постоянная работа с доходом до 150 000 ₽ и выше без потолка.\nВ отклике напишите: опыт B2B-продаж, ниши, как выходите на ЛПР, сколько содержательных разговоров готовы провести в день и когда можете начать.",
+  "budget": 1500.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-12-07 09:42:25",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "crm",
+   "automation"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "crm",
+   "score": 1,
+   "summary_ru": "Ищут B2B-продавца для обзвона производств и пекарен с оплатой за содержательные разговоры (тест 30 разговоров за 1 500 ₽) и возможной постоянной работой. Это продажи и холодные звонки, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужны ли в этой вакансии какие-либо разработка или интеграции с собственной CRM компании?"
+   ]
+  },
+  "found_at": "2026-12-07T07:10:27+00:00"
+ },
+ {
+  "id": "telegram:freelancetaverna/4272",
+  "source": "telegram",
+  "url": "https://t.me/freelancetaverna/4272",
+  "title": "Ищут аналитика",
+  "description": "#ищу\n#аналитик\n#вакансии\nИщут аналитика\nПодробнее: \nАналитик IT-рынка на частичную занятость\nРабота с готовыми данными об IT-рынке: анализ, структурирование и подготовка отчётов. Опыт не требуется.\n📎\n Что нужно делать:\n— Анализировать и структурировать предоставленные данные об IT-рынке, включая результаты анкетирования и интервьюирования\n— Оформлять данные в таблицах\n— Готовить отчёты на основе данных\n— Обновлять и дополнять данные по мере их поступления\n🗂\n Условия:\n— Удалённо\n— Частичная занятость\n— Самостоятельный поиск информации не требуется\n— Премия до 8000 ₽\n📌\n Требования:\n— Базовые навыки работы с таблицами (Excel, Google Sheets) и презентациями\n— Умение вести деловую переписку\n— Возраст 19–60 лет\n— Гражданство РФ\n— Опыт в аналитике будет преимуществом, но не обязателен\n🍬\nЗарплата\n: 38 100 ₽ в месяц + премия до 8000 ₽\nОткликнуться\n: \n@soofilmi",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "2026-12-07T07:00:04+00:00",
+  "lang": "ru",
+  "project_type": null,
+  "direct": true,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "automation",
+   "score": 1,
+   "summary_ru": "Вакансия на частичную занятость: удалённый аналитик IT-рынка для обработки анкет и интервью, оформления таблиц и подготовки отчётов. Оплата 38 100 ₽ в месяц плюс премия до 8000 ₽. Это трудоустройство, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Есть ли в этой работе задачи по разработке или автоматизации обработки данных, или это только ручной анализ и оформление таблиц?"
+   ]
+  },
+  "found_at": "2026-12-07T07:10:27+00:00"
+ },
+ {
   "id": "freelancer:40854066",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/sales/GST-MSME-Referral-Partner-Opportunity",
@@ -14932,249 +15174,5 @@
    ]
   },
   "found_at": "2026-12-04T12:13:57+00:00"
- },
- {
-  "id": "telegram:FreelancehuntProjects/911205",
-  "source": "telegram",
-  "url": "https://t.me/FreelancehuntProjects/911205",
-  "title": "Прикрутить виджет Google AdSense",
-  "description": "Прикрутить виджет Google AdSense\n🛠\n#html_и_css_верстка\n#php\nВсем привет, есть сайт для конвертации сниппетов кода:\nhttps://code-profi.com\nОн полностью рабочий, но необходимо прикрутить в шапке сайта или в обеих сайдбарах пару рекламных виджетов Google AdSense.\nСпасибо за внимание, буду ждать ваши бюджетные предложения и сроки)\nДоступы к серверу скину уже…",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "2026-12-04T11:41:42+00:00",
-  "lang": "ru",
-  "project_type": null,
-  "direct": true,
-  "topics": [
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "site_template",
-   "score": 5,
-   "summary_ru": "Нужно добавить 1–2 рекламных блока Google AdSense в шапку или сайдбары уже работающего сайта code-profi.com (конвертер сниппетов кода, PHP/HTML/CSS). Доступ к серверу клиент обещает передать. Бюджет не указан.",
-   "reply": "Здравствуйте! Вам нужно вывести пару блоков Google AdSense в шапке или сайдбарах сайта для конвертации сниппетов кода. Сам сайт уже работает, поэтому менять его логику не придётся. Я бы сначала разобрал PHP-шаблоны и подключение скрипта, затем вставил блоки адаптивно, без поломки вёрстки и заметного замедления загрузки, и проверил отображение на десктопе и мобильных. После получения доступа к серверу задача занимает примерно 1–2 дня. Оплата возможна в USDT (TRC20 / TON) или другим удобным способом, обсудим.\n\nПодскажите, пожалуйста: аккаунт AdSense и подтверждение сайта уже есть, и готовы ли ad-блоки (код или ID слотов)? И какие места важнее, шапка или сайдбар?\n\nПосмотреть мои демо-работы можно здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Здравствуйте! Вам нужно вывести пару блоков Google AdSense в шапке или сайдбарах сайта для конвертации сниппетов кода. Сам сайт уже работает, поэтому менять его логику не придётся. Я бы сначала разобрал PHP-шаблоны и подключение скрипта, затем вставил блоки адаптивно, без поломки вёрстки и заметного замедления загрузки, и проверил отображение на десктопе и мобильных. После получения доступа к серверу задача занимает примерно 1–2 дня. Оплата возможна в USDT (TRC20 / TON) или другим удобным способом, обсудим.\n\nПодскажите, пожалуйста: аккаунт AdSense и подтверждение сайта уже есть, и готовы ли ad-блоки (код или ID слотов)? И какие места важнее, шапка или сайдбар?\n\nПосмотреть мои демо-работы можно здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Есть ли у вас уже аккаунт Google AdSense с подтверждённым сайтом и готовые рекламные блоки (код или ID слотов)?",
-    "Какие места важнее: шапка сайта или сайдбары (оба или один)?"
-   ]
-  },
-  "found_at": "2026-12-04T12:13:57+00:00"
- },
- {
-  "id": "freelancer:40850197",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/javascript/BRAZIL-DEVELOPERS-ONLY-SENIOR-FULL",
-  "title": "BRAZIL DEVELOPERS ONLY – SENIOR FULL-STACK ASP.NET WEB FORMS / VB.NET DEVELOPER REQUIRED",
-  "description": "BRAZIL DEVELOPERS ONLY!!!! ## COMPLETE WEBSITE UPGRADE – LAYOUT, FEATURES, FUNCTIONALITY, BUG FIXING & OPTIMISATION\n\nThis project involves much more than simply upgrading ASP.NET Web Forms or updating the .NET Framework.\n\nI need a senior full-stack developer to go through the entire existing website and actively improve, upgrade, fix and optimise ALL areas of the application.\n\nThe work includes:\n\n**1. Layout and Frontend Upgrades**\n\n- Update and improve existing website layouts.\n- Fix broken, outdated or inconsistent page layouts.\n- Improve navigation, menus, forms, tables, dashboards and user interfaces.\n- Make every page fully responsive across mobile, tablet and desktop.\n- Fix overlapping elements, display problems, scrolling issues and alignment.\n- Preserve the existing website design and identity while improving usability.\n\n**2. Existing Features and Functionality**\n\n- Review and improve ALL existing website features.\n- Fix features that are broken, unreliable or not working correctly.\n- Improve existing functionality and user workflows.\n- Optimise existing features to make them faster, more efficient and reliable.\n- Identify unnecessary processes, inefficient code and performance bottlenecks.\n- Improve interactions between frontend pages, backend code and SQL Server.\n- Ensure all existing features continue working correctly.\n\n**3. Bug Fixing and Troubleshooting**\n\n- Identify and fix bugs throughout the entire application.\n- Resolve frontend, backend and database-related errors.\n- Fix JavaScript errors, ASP.NET errors and broken functionality.\n- Resolve session, login, account and permissions issues.\n- Fix problems affecting games, credits, payments, forums, messaging and administration.\n- Investigate recurring issues rather than applying temporary workarounds.\n\n**4. Feature Optimisation and Improvements**\n\n- Optimise existing features rather than unnecessarily rebuilding them.\n- Improve loading speeds and database response times.\n- Improve backend processing and SQL queries.\n- Reduce unnecessary database calls and inefficient operations.\n- Improve reliability, usability and overall application performance.\n- Recommend and implement agreed improvements to existing features.\n\n**5. New Features and Enhancements**\n\n- Identify opportunities to introduce additional functionality.\n- Develop new features that integrate properly with the existing application.\n- Improve existing systems and workflows.\n- Ensure new features work correctly across desktop and mobile devices.\n\n**IMPORTANT: I expect the developer to work across the ENTIRE website, including every relevant page, layout, feature, function, backend process and database integration. This is a comprehensive upgrade, improvement, bug-fixing and optimisation project – NOT simply a framework update.**",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "GBP",
-  "posted_at": "2026-12-04T11:15:48+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration",
-   "fixes"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "fixes",
-   "score": 3,
-   "summary_ru": "Комплексная доработка существующего сайта на ASP.NET Web Forms / VB.NET: адаптивная верстка, исправление багов (логин, сессии, кредиты, платежи), оптимизация SQL Server и новые функции. Бюджет 750 GBP, объём работ большой и не до конца определён, а заказчик просит разработчиков только из Бразилии.",
-   "reply": "You need a full pass over an existing ASP.NET Web Forms / VB.NET site: responsive layouts, fixing broken features and login/session issues, SQL performance, and a few new features that fit the current app. I would start with an audit of the code and database to list problems by severity, then fix the critical ones (login, credits, payment flows) first. Layout and optimisation would follow in agreed batches, with a short status update after each one. The first audit and critical fixes should take a few days, and the rest depends on what the audit finds. My main stack is modern rather than Web Forms, so I'd like to confirm how much legacy code is involved. Could you share read access to the repository and database schema, and tell me which features are the top priority?\n\nSee live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен полный проход по существующему сайту на ASP.NET Web Forms / VB.NET: адаптивная верстка, исправление сломанных функций и проблем с логином и сессиями, оптимизация SQL и несколько новых функций, которые подходят к текущему приложению. Я бы начал с аудита кода и базы данных, чтобы разложить проблемы по степени важности, и сначала исправил критичные (логин, кредиты, платёжные сценарии). Верстка и оптимизация пойдут следующими партиями по согласованному плану, с коротким статусом после каждой. Первый аудит и критичные исправления займут несколько дней, остальное зависит от результатов аудита. Мой основной стек современный, а не Web Forms, поэтому хочу уточнить, сколько устаревшего кода предстоит разбирать. Не могли бы вы дать доступ на чтение к репозиторию и схеме базы данных и сказать, какие функции важнее всего?\n\nЖивые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какой объём кода и сколько таблиц в базе данных примерно нужно разобрать и есть ли доступ к репозиторию?",
-    "Какие функции нужно исправить в первую очередь: логин, кредиты, платежи или что-то другое?",
-    "Готовы ли вы работать поэтапно, с оценкой каждого этапа, а не одной фиксированной ценой на весь объём?"
-   ]
-  },
-  "found_at": "2026-12-04T11:17:26+00:00"
- },
- {
-  "id": "freelancer:40850180",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/elementor/Elementor-Logo-Fix",
-  "title": "Elementor Logo & 404 Fix",
-  "description": "I run ejuice-dubai.com on WordPress with Elementor. Right after the most recent core or plugin update my header broke: the site logo and the entire top-bar menu no longer render anywhere—front-end or when I’m logged in. At the same time only a handful of internal links now return a 404, while the rest of the site behaves normally.\n\nI need someone who can quickly trace the root cause (likely a conflict introduced by the update), repair the header so the logo and top-bar display on every page, and eliminate those selective 404s without harming existing content, SEO settings, or customizer tweaks.\n\nDeliverables \n• Visible logo and top-bar menu across desktop and mobile views \n• All pages load without 404 errors \n• Clear outline of what you changed (theme edits, permalinks, plugin tweaks, etc.) so I can track future updates\n\nPlease be comfortable with Elementor, WordPress core troubleshooting, caching/CDN layers, and safe rollback practices. I’ll provide full admin and FTP access the moment we start; a staging fix that can be merged to live is preferred but not mandatory if you document well.",
-  "budget": 30.0,
-  "budget_min": 10.0,
-  "currency": "USD",
-  "posted_at": "2026-12-04T11:01:11+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "site_template",
-   "score": 5,
-   "summary_ru": "Клиент просит исправить сайт на WordPress с Elementor: после обновления ядра или плагина пропали логотип и верхнее меню, а несколько внутренних ссылок дают 404. Нужно найти причину, восстановить шапку на всех страницах и убрать 404 без потери контента и SEO-настроек.",
-   "reply": "Your header disappeared right after an update, so the logo and top bar are missing sitewide, and a few internal links return 404s. I'd start by identifying which core, plugin, or Elementor change lines up with the breakage, checking the theme's header template and Elementor's global header settings, and testing the fix on a staging copy first. For the 404s, I'd compare the affected URLs against the permalink structure and any redirect or rewrite rules, then flush permalinks and clear the cache and CDN layers. I'll document every change so you can track future updates. Realistic timeline: 1–2 days for diagnosis and the staging fix, plus a short day for the live merge and documentation, assuming access is smooth. Could you tell me which update ran just before the break? Also, is a caching plugin or CDN in front of the site? See my work with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Шапка сайта пропала сразу после обновления: логотип и верхнее меню не выводятся на всех страницах, а несколько внутренних ссылок отдают 404. Я бы сначала определил, какое обновление ядра, плагина или Elementor совпадает с поломкой, проверил шаблон шапки темы и глобальные настройки header в Elementor, и протестировал исправление сначала на staging-копии. Для 404 я бы сравнил проблемные URL со структурой постоянных ссылок и правилами редиректов или перезаписи, затем сбросил постоянные ссылки и очистил кэш и CDN. Все изменения я буду документировать, чтобы вы могли отслеживать будущие обновления. Ориентировочные сроки: 1–2 дня на диагностику и исправление на staging, плюс короткий день на перенос на продакшн и документацию, если доступ пройдёт без проблем. Не могли бы вы сказать, какое обновление установилось непосредственно перед поломкой? И есть ли перед сайтом кэширующий плагин или CDN? Мои работы с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какое обновление (ядро WordPress, плагин или Elementor) было установлено непосредственно перед поломкой?",
-    "Используется ли кэширующий плагин или CDN (например, Cloudflare) перед сайтом?"
-   ]
-  },
-  "found_at": "2026-12-04T11:17:26+00:00"
- },
- {
-  "id": "freelancer:40850166",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/shopify-site/Shopify-SEO-Optimisation-for-Auto",
-  "title": "Shopify SEO Optimisation for Auto Parts",
-  "description": "Project: Complete SEO Audit & Optimisation – Tonal Auto Parts\n\nWe are looking for an experienced Shopify SEO freelancer to audit and fully optimise our newly built website.\n\nOur store is an Australian online retailer specialising in aftermarket car parts, replacement components and automotive accessories.\n\nWhat we need:\n\nFull website SEO audit and technical checks.\n\nKeyword research targeting Australian aftermarket car parts searches.\n\nSEO titles and meta descriptions for all website pages.\n\nOptimisation of all Shopify collection pages and product listings.\n\nImprove headings, image alt text and internal linking.\n\nCheck Google indexing, sitemap and website performance.\n\nOur goal:\n\nTo improve Google rankings, increase organic website traffic and attract more customers searching for quality, affordable aftermarket car parts in Australia.\n\nWe want someone who can implement all SEO improvements, not just provide an audit or recommendations.\n\nPlease provide your experience, estimated timeframe and a fixed price for the complete project.",
-  "budget": 250.0,
-  "budget_min": 30.0,
-  "currency": "AUD",
-  "posted_at": "2026-12-04T10:50:22+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 3,
-   "summary_ru": "Австралийскому интернет-магазину автозапчастей нужен полный SEO-аудит Shopify-сайта и внедрение оптимизации: подбор ключевых слов, мета-теги, оптимизация коллекций и товаров, перелинковка, проверка индексации и скорости. Основная часть работы относится к SEO и маркетингу, а не к разработке.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужны ли доработки темы или кода Shopify, или работа ограничивается настройками SEO и контентом?",
-    "Есть ли у вас доступ к Google Search Console и аналитике, и планируете ли вы поддерживать результат после запуска?"
-   ]
-  },
-  "found_at": "2026-12-04T11:17:26+00:00"
- },
- {
-  "id": "freelancer:40850162",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/ui-design/commerce-Site-for-Solar-Kits",
-  "title": "E-commerce Site for Solar Kits",
-  "description": "I'm looking to build a comprehensive e-commerce website dedicated to selling complete solar kits, specifically targeting businesses as our primary customers. \n\nKey Features Required:\n- User-friendly navigation\n- Detailed product pages with high-quality images and descriptions\n- Secure payment gateway integration\n- Customer account creation and order tracking\n- Search functionality and filters\n- Mobile-responsive design\n\nIdeal Skills & Experience:\n- Proven experience in developing e-commerce websites\n- Familiarity with solar products and industry\n- Strong UI/UX design skills\n- Knowledge of SEO best practices\n- Experience with secure payment systems\n\nI look forward to your proposals!",
-  "budget": 12500.0,
-  "budget_min": 1500.0,
-  "currency": "INR",
-  "posted_at": "2026-12-04T10:43:49+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "shop",
-   "score": 4,
-   "summary_ru": "Клиент хочет создать B2B-интернет-магазин готовых комплектов солнечных панелей с подробными карточками товаров, личным кабинетом с отслеживанием заказов, поиском с фильтрами и адаптивным дизайном. Бюджет небольшой (12 500 INR) для такого объёма функций.",
-   "reply": "You're looking for a B2B e-commerce site for complete solar kits, with detailed product pages, customer accounts with order tracking, search with filters, and a mobile-friendly layout. I'd build it on a modern stack with AI-assisted development, starting with the catalog, cart, and accounts, then adding order tracking, SEO setup, and responsive polish. For this scope I'd estimate about 2–3 weeks for a first working version, depending on the number of product categories and integrations. How many products do you plan to launch with, and do your business customers need bulk pricing or quote requests? You can see live demos of my work here: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен B2B-интернет-магазин готовых комплектов солнечных панелей с подробными карточками товаров, личным кабинетом с отслеживанием заказов, поиском с фильтрами и адаптивным дизайном. Я бы строил его на современном стеке с помощью ИИ-ассистентов в разработке, начав с каталога, корзины и аккаунтов, а затем добавив отслеживание заказов, настройку SEO и адаптивную доработку. Для такого объёма я оцениваю первую рабочую версию примерно в 2–3 недели, в зависимости от количества категорий товаров и интеграций. Сколько товаров вы планируете запустить на старте и нужны ли вашим бизнес-клиентам оптовые цены или запросы на коммерческое предложение? Живые демо моих работ можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nЯков",
-   "questions": [
-    "Сколько товаров и категорий комплектов планируется запустить на старте?",
-    "Нужны ли бизнес-клиентам оптовые цены, квоты или запросы на коммерческое предложение?",
-    "Есть ли уже готовые материалы (фото, описания, характеристики) или их нужно подготовить?"
-   ]
-  },
-  "found_at": "2026-12-04T11:17:26+00:00"
- },
- {
-  "id": "freelancer:40850161",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/woocommerce/Commerce-Website-Development-40850161",
-  "title": "E-Commerce Website Development",
-  "description": "I need a clean, responsive online store that lets visitors browse products, add them to a cart, and check out securely. The primary objective is to generate sales, so smooth navigation and a friction-free payment flow are essential.\n\nVisitors must be able to reach me instantly. Please make sure the site includes: \n• Contact form \n• Phone call button \n• WhatsApp chat button \n\nFeel free to suggest the most suitable platform—whether that’s WordPress + WooCommerce, Shopify, or a custom build—as long as it supports easy product management, secure payments, and good mobile performance. I will provide branding assets, product details, and any copy you need once we kick off.\n\nWhen you deliver, I should be able to: \n• Add or update products on my own \n• Track orders and receive payment notifications \n• See that each contact method sends inquiries directly to my chosen inbox or number\n\nIf you have recent e-commerce work to showcase, a quick link would help me gauge style and functionality. Let’s create a store that converts visitors into customers with minimal hassle.",
-  "budget": 1500.0,
-  "budget_min": 600.0,
-  "currency": "INR",
-  "posted_at": "2026-12-04T10:43:29+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop",
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "shop",
-   "score": 3,
-   "summary_ru": "Клиент хочет адаптивный интернет-магазин с каталогом, корзиной и оформлением заказа, а также кнопками связи: форма обратной связи, звонок и WhatsApp, которые отправляют обращения на его почту и номер. Нужна возможность самостоятельно добавлять и обновлять товары. Бюджет очень маленький: 1500 INR.",
-   "reply": "You need a responsive online store where visitors can browse products, add them to a cart, and check out smoothly, with a contact form, call button, and WhatsApp button that all route inquiries to your inbox and number. You also want to manage products yourself. I would build it on a modern stack with an easy-to-edit catalog so you can add or update items without help, and focus on fast mobile performance since most visitors will likely arrive from phones. Given the budget, I can start with a core version covering the catalog, cart, checkout, and the three contact options, then add extras later. Estimated timeline for the first version is about 1–2 weeks after I receive your branding and product details.\n\nYou can see live demos of my work here: https://grachoffprod.github.io/portfolio/\n\nHow many products do you plan to launch with, and which WhatsApp number and email should the inquiries go to?\n\nYakov",
-   "reply_ru": "Вам нужен адаптивный интернет-магазин, где посетители смогут просматривать товары, добавлять их в корзину и удобно оформлять заказ, а также форма обратной связи, кнопка звонка и кнопка WhatsApp, которые отправляют обращения на вашу почту и номер. Вы также хотите самостоятельно управлять товарами. Я бы сделал это на современном стеке с простым в редактировании каталогом, чтобы вы могли добавлять и обновлять позиции без посторонней помощи, и уделил бы внимание быстрой работе на мобильных устройствах, так как большинство посетителей, скорее всего, будут приходить с телефонов. С учетом бюджета я могу начать с базовой версии: каталог, корзина, оформление заказа и три способа связи, а дополнительные функции добавить позже. Примерный срок первой версии — 1–2 недели после получения брендинга и данных о товарах.\n\nЖивые демо моих работ можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nС сколькими товарами вы planируете запуститься и на какой номер WhatsApp и почту отправлять обращения?\n\nYakov",
-   "questions": [
-    "С каким количеством товаров вы планируете запустить магазин?",
-    "На какой номер WhatsApp и адрес электронной почты должны приходить обращения?"
-   ]
-  },
-  "found_at": "2026-12-04T11:17:26+00:00"
- },
- {
-  "id": "freelancer:40850149",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/project-management/Rencana-Kerja-Tim-Terstruktur",
-  "title": "Rencana Kerja Tim Terstruktur",
-  "description": "Saya membutuhkan dukungan profesional untuk menyusun rencana kerja yang lebih jelas bagi proyek-proyek tim saya. Fokus utamanya adalah merinci pembagian tugas setiap anggota agar setiap peran, tenggat, dan alur komunikasi tertata rapi.\n\nLingkup tugas\n• Menganalisis proses kerja tim yang ada saat ini. \n• Menyusun matriks tanggung jawab (mis. RASCI) dan daftar deliverable per anggota. \n• Menetapkan urutan aktivitas beserta tenggat realistis untuk setiap fase proyek. \n• Menyajikan template rencana kerja siap pakai—cukup fleksibel untuk proyek bisnis mendatang—dalam format spreadsheet maupun alat kolaborasi populer seperti Trello, Asana, atau Microsoft Planner. \n• Menambahkan panduan singkat agar tim dapat memperbarui dan memantau progres secara mandiri.\n\nHasil yang saya harapkan\n1. Dokumen rencana kerja lengkap dalam bahasa Indonesia (PDF + file sumber). \n2. Template editable (Excel/Google Sheets dan satu opsi di platform manajemen proyek pilihan Anda). \n3. Panduan penggunaan singkat (maks. 2 halaman) untuk memastikan implementasi lancar.\n\nKriteria keberhasilan\n– Tugas setiap anggota terdefinisi jelas, tanpa area abu-abu. \n– Durasi dan dependensi antar-tugas logis, mudah dipahami oleh anggota non-teknis. \n– Template dapat direplikasi untuk proyek berikutnya dengan penyesuaian minimal.\n\nSaya terbuka berdiskusi mengenai metode, contoh referensi, maupun alat yang menurut Anda paling efisien. Jika Anda pernah membuat rencana kerja tim bisnis sebelumnya, sertakan contoh ringkas atau studi kasus relevan.",
-  "budget": 25.0,
-  "budget_min": 15.0,
-  "currency": "USD",
-  "posted_at": "2026-12-04T10:38:22+00:00",
-  "lang": "id",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "automation",
-   "score": 2,
-   "summary_ru": "Клиент просит составить структурированный план работы для команды: анализ процессов, матрица RASCI, сроки по фазам, готовые шаблоны в Excel/Sheets и Trello/Asana и краткое руководство. Это в основном консалтинг по управлению проектами и написание документов, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужны ли вам какие-либо интеграции или автоматизация самих шаблонов (например, автоматические напоминания или синхронизация между таблицей и Trello/Asana), или достаточно статичных файлов?"
-   ]
-  },
-  "found_at": "2026-12-04T11:17:26+00:00"
- },
- {
-  "id": "freelancer:40850148",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/crm/Lead-Follow-Calling-Assistant-Preferred",
-  "title": "Lead Follow-Up Calling Assistant - Preferred location Philippines",
-  "description": "I’m looking for a reliable virtual assistant who can jump straight into phone-based follow-ups with prospects that have already shown interest in our offer. Your main focus will be to re-engage these warm leads, answer basic questions, and convert the conversation into a firmly booked meeting on my calendar.\n\nYou will be calling from a contact list I provide, logging every interaction in our CRM, and immediately sending calendar invitations once a time slot is confirmed. Clear, concise call notes and timely updates are essential so I always know the status of each lead.\n\nDeliverables \n• Daily call log captured in the CRM (name, outcome, next step) \n• Confirmed meeting entries on Google Calendar with accurate prospect details \n• End-of-week summary highlighting total calls made, meetings booked, and any issues that need my attention\n\nStrong spoken English, a professional phone presence, and experience handling warm leads will make you a great fit. If you are comfortable dialing, keeping meticulous records, and politely moving prospects toward a scheduled meeting, I’d love to hear how soon you can start.",
-  "budget": 750.0,
-  "budget_min": 400.0,
-  "currency": "INR",
-  "posted_at": "2026-12-04T10:36:44+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "crm"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "crm",
-   "score": 1,
-   "summary_ru": "Нужен виртуальный ассистент для телефонного обзвона тёплых лидов: назначение встреч, ведение записей в CRM и обновление Google Calendar. Это работа по продажам и обзвону, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли здесь разработка или интеграция CRM/календаря, или заказчику нужен только исполнитель для звонков и ведения записей?",
-    "Работа предполагает постоянный обзвон и часовой график в Филиппинах, это полная занятость или проектная задача?"
-   ]
-  },
-  "found_at": "2026-12-04T11:17:26+00:00"
  }
 ]
