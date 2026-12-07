@@ -1,5 +1,424 @@
 [
  {
+  "id": "freelancer:40854400",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/web-development/Fashion-Dropshipping-Website-Development",
+  "title": "Fashion Dropshipping Website Development",
+  "description": "I'm seeking a skilled developer to create a dropshipping website focused on selling fashion and accessories. The website should enable customers to search and filter products by size, color, or price. Additionally, customers should be able to create an account to track their orders and save favorite items to a wishlist.\n\nKey Requirements:\n- User-friendly interface\n- Secure payment gateway integration\n- Robust search and filter options\n- Account creation and order tracking functionality\n- Wishlist feature\n\nIdeal Skills and Experience:\n- Experience in developing e-commerce websites, particularly for dropshipping businesses\n- Strong understanding of UI/UX design principles\n- Proficiency in integrating secure payment gateways\n- Familiarity with fashion and accessories market trends\n- Ability to provide ongoing support and maintenance after launch",
+  "budget": 37500.0,
+  "budget_min": 12500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-07T09:55:12+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "shop",
+   "score": 6,
+   "summary_ru": "Нужен сайт для дропшиппинга одежды и аксессуаров с фильтрами по размеру, цвету и цене, личным кабинетом с отслеживанием заказов и списком избранного. Бюджет скромный, но задача ясная.",
+   "reply": "You want a fashion dropshipping storefront where shoppers can filter by size, color and price, create an account to track orders, and save favorites to a wishlist. I would build it on a modern stack with a clean, mobile-first catalog, fast client-side filtering, and a product import so listings and stock can be updated without manual work. Accounts, order history, and the wishlist would be built as core features, with a simple admin panel for managing products. I can deliver a first working version in about 2 to 3 weeks, with a review checkpoint after the catalog and account flows. Two quick questions: how many products and suppliers do you expect at launch, and do you already have a supplier feed or will product data need to be collected manually?\n\nLive demos are in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен сайт-витрина для дропшиппинга одежды и аксессуаров, где покупатели смогут фильтровать товары по размеру, цвету и цене, создавать аккаунт для отслеживания заказов и сохранять понравившееся в список избранного. Я бы построил его на современном стеке с удобным каталогом, в первую очередь для мобильных устройств, быстрой фильтрацией на стороне клиента и импортом товаров, чтобы карточки и остатки обновлялись без ручной работы. Аккаунты, история заказов и избранное были бы основными функциями, а для управления товарами я сделал бы простую админ-панель. Первую рабочую версию могу подготовить примерно за 2–3 недели, с промежуточной проверкой после каталога и сценариев аккаунта. Два быстрых вопроса: сколько товаров и поставщиков вы ожидаете на старте, и есть ли у вас готовый фид от поставщиков или данные о товарах придётся собирать вручную?\n\nЖивые демо-примеры смотрите в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Сколько товаров и поставщиков вы ожидаете на старте?",
+    "Есть ли у вас готовый фид от поставщиков или данные о товарах нужно собирать вручную?"
+   ]
+  },
+  "found_at": "2026-12-07T09:59:41+00:00"
+ },
+ {
+  "id": "freelancer:40854401",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/ai-chatbot/Creating-Chatbot-for-Hotel",
+  "title": "Creating Chatbot for Hotel",
+  "description": "We are working on reserveation engine Profitroom\nwww/bookingengine.\n\nWe want to save reservations on profitroom from message bar and also on our crm from profitrom.\n\nOn what model AI you want to create this chatbot?\nOn Chat GPT ? Or Claude?\nWhat are the fees for using these model AI?\n\nBudget 40 USD",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "USD",
+  "posted_at": "2026-12-07T09:54:55+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "tg_bot",
+   "crm",
+   "booking"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "booking",
+   "score": 5,
+   "summary_ru": "Клиент отеля использует систему бронирования Profitroom и хочет, чтобы бронирования автоматически сохранялись в CRM и в чат-бот/мессенджер. Вопрос выбора AI-модели и стоимости её использования тоже поднимается.",
+   "reply": "You want reservations from Profitroom to land automatically both in your CRM and in the message bar, with a chatbot on top. I'd start by checking what Profitroom exposes, such as webhooks or an API for new and changed bookings. The bot would receive those events, normalize the data, and write it to the CRM through its API, with the chat handling notifications and simple queries. For the AI part, I'd pick a model based on what the bot actually has to do, and I can compare the usage costs for the options you're considering. A working MVP with one booking flow would take about 1–2 weeks. You can see my work with live demos at https://grachoffprod.github.io/portfolio/\n\nWhich CRM are you using, and does your Profitroom account have API or webhook access?\n\nYakov",
+   "reply_ru": "Вам нужно, чтобы бронирования из Profitroom автоматически попадали и в CRM, и в чат, а поверх этого работал чат-бот. Я бы сначала проверил, что Profitroom предоставляет: вебхуки или API для новых и изменённых броней. Бот получал бы эти события, нормализовал данные и записывал их в CRM через её API, а чат отвечал бы за уведомления и простые запросы. Для AI-части я бы выбрал модель исходя из того, что бот должен делать, и могу сравнить стоимость использования вариантов, которые вы рассматриваете. Рабочий MVP с одним сценарием бронирования займёт примерно 1–2 недели. Мои работы с живыми демо: https://grachoffprod.github.io/portfolio/\n\nКакой CRM вы используете и есть ли у вашего аккаунта Profitroom доступ к API или вебхукам?\n\nYakov",
+   "questions": [
+    "Какой CRM вы используете и есть ли у него публичный API?",
+    "Есть ли у вашего аккаунта Profitroom доступ к API или вебхукам для новых и изменённых броней?",
+    "Бюджет в описании указан 40 USD, а в карточке проекта 250 USD. Какой бюджет актуален и что входит в его объём?"
+   ]
+  },
+  "found_at": "2026-12-07T09:59:41+00:00"
+ },
+ {
+  "id": "freelancer:40854394",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/ai-voice-agents/Senior-Friendly-Computer-Assistant",
+  "title": "Senior-Friendly AI Computer Assistant",
+  "description": "I want to create a first version of an app that combines computer help with a simple AI voice assistant in one easy-to-use experience.\n\nThe app is primarily for older adults who want voice-controlled support while using their computer. It should help them open applications, navigate basic computer tasks, and troubleshoot simple issues through clear, friendly voice guidance.\n\nThe experience should be intuitive for users with limited technical confidence, with an accessible interface and straightforward voice interactions. The first version should focus on reliable computer assistance and practical guidance rather than trying to cover every possible AI feature.",
+  "budget": 1250.0,
+  "budget_min": 750.0,
+  "currency": "INR",
+  "posted_at": "2026-12-07T09:47:42+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "mvp"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "mvp",
+   "score": 3,
+   "summary_ru": "Заказчик хочет создать первую версию приложения с простым голосовым ИИ-ассистентом для пожилых людей: помощь с открытием программ, базовой навигацией по компьютеру и простыми решениями типичных проблем через понятные голосовые подсказки. Бюджет очень низкий для такого объёма.",
+   "reply": "You want a first version of a voice-driven computer helper for older adults: it should open apps, handle basic navigation, and walk users through simple fixes in plain, friendly speech. I would keep the MVP tightly scoped to a short list of core voice commands and a few guided troubleshooting flows, with a large-text, high-contrast interface and speech recognition tested at a comfortable pace for non-technical users. Using modern tools and AI-assisted development, I can deliver a working build for testing in about 2–3 weeks, then iterate based on feedback. Which operating system should the first version target, and would you prefer an installed desktop app or a browser-based version? Which languages should the voice assistant support at launch?\n\nFor live demos of my previous work, see https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы хотите создать первую версию голосового помощника для компьютера, ориентированного на пожилых людей: он должен открывать программы, помогать с базовой навигацией и через простую, дружелюбную речь проводить через решения типичных проблем. Я бы ограничил MVP коротким списком основных голосовых команд и несколькими пошаговыми сценариями устранения неполадок, с крупным текстом, высококонтрастным интерфейсом и распознаванием речи, протестированным в комфортном для неопытных пользователей темпе. Используя современные инструменты и разработку с помощью ИИ, я могу подготовить рабочую сборку для тестирования примерно за 2–3 недели, а затем дорабатывать её по отзывам. Под какую операционную систему нужна первая версия и что вы предпочитаете: установленное десктop-приложение или версию для браузера? Какие языки должен поддерживать голосовой ассистент на старте?\n\nПосмотреть живые демо моих предыдущих работ можно здесь: https://grachoffprod.github.io/portfolio/\n\nЯков",
+   "questions": [
+    "Под какую операционную систему (Windows, macOS, Linux) нужна первая версия?",
+    "Нужно ли установленное десктop-приложение или достаточно версии для браузера?",
+    "Какие языки должен поддерживать голосовой ассистент на старте?"
+   ]
+  },
+  "found_at": "2026-12-07T09:59:41+00:00"
+ },
+ {
+  "id": "freelancer:40854384",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/deep-learning/Building-Intelligent-Powered-Systems",
+  "title": "Building Intelligent AI-Powered Systems",
+  "description": "I'm looking for an experienced Senior AI/ML Engineer or AI Development Team to design, develop, implement, and deploy advanced AI-powered applications and intelligent software systems.\nThe ideal candidate should have strong hands-on experience in Artificial Intelligence, Machine Learning, Deep Learning, Large Language Models (LLMs), Computer Vision, predictive analytics, and production-ready software development.\nThis opportunity involves developing scalable, reliable, and production-grade AI solutions, from research and model development to API integration, deployment, optimization, and ongoing maintenance.\n\nRequired Qualifications:\n- Strong professional experience in AI, Machine Learning, Deep Learning, and software engineering.\n- Advanced Python programming skills and practical experience with PyTorch and/or TensorFlow.\n- Proven experience developing and deploying real-world AI/ML applications.\n- Strong understanding of algorithms, data structures, model architectures, and system design.\n- Experience integrating AI models with backend services, databases, and frontend applications.\n- Ability to write clean, maintainable, well-documented, and production-ready code.\n- Strong problem-solving, analytical, and debugging skills.\n- Ability to work independently, communicate effectively, and meet agreed deadlines.\n\nProject Responsibilities:\n- Analyze technical requirements and propose appropriate AI/ML architectures.\n- Design and implement AI-powered applications and intelligent systems.\n- Develop, train, fine-tune, and optimize machine learning models.\n- Integrate AI models with APIs, databases, and full-stack applications.\n- Build scalable and production-ready deployment infrastructure.\n- Perform testing, debugging, performance optimization, and technical validation.\n- Maintain technical documentation and provide regular development updates.\n- Collaborate on ongoing development and future AI-related projects.\n\nExpected Deliverables:\n- Complete and functional source code.\n- Well-structured and documented software architecture.\n- Trained or fine-tuned models and associated configuration files, where applicable.\n- API integrations and deployment configurations.\n- Testing results and technical documentation.\n- Deployment instructions and handover documentation.\n- Post-delivery technical support as agreed.\n\nApplication Requirements:\n- A brief introduction and your professional AI/ML development experience.\n- Your strongest technical areas within the requirements listed above.\n- Examples of production AI systems you have developed and deployed.\n- Your preferred technology stack and development approach.\n- Your estimated hourly rate or project-based pricing.\n- Your availability and estimated project delivery timeline.\n\nPlease include specific examples of your actual work rather than submitting generic descriptions of your technical skills.",
+  "budget": 50.0,
+  "budget_min": 25.0,
+  "currency": "USD",
+  "posted_at": "2026-12-07T09:35:52+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "api_integration",
+   "score": 2,
+   "summary_ru": "Заказчик ищет Senior AI/ML-инженера для разработки и деплоя ИИ-систем: обучение и fine-tuning моделей на PyTorch/TensorFlow, Computer Vision, LLM, интеграция с бэкендом и продакшн-инфраструктура. Бюджет 50 USD не соответствует объёму работ, а ML-разработка выходит за рамки услуг.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Какие конкретно задачи нужно решить: обучение собственной модели, использование готовых LLM через API или интеграцию с существующими сервисами?",
+    "Какой у вас бюджет и срок на этот этап, учитывая, что в описании указаны 50 USD и полный цикл ML-разработки?"
+   ]
+  },
+  "found_at": "2026-12-07T09:59:41+00:00"
+ },
+ {
+  "id": "freelancer:40854367",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/cold-calling/Dansktalende-debooker-ges-Remote",
+  "title": "Dansktalende B2B-mødebooker søges | Remote |",
+  "description": "Jeg søger en dygtig og erfaren freelance-mødebooker til Nordspire, hvor vi hjælper danske virksomheder med AI-automatisering og digitale løsninger, der kan spare dem tid og penge.\n\nDine arbejdsopgaver:\n- Foretage cold calls til danske virksomheder.\n- Kontakte ejere, direktører og relevante beslutningstagere.\n- Tilbyde et gratis og uforpligtende AI-tjek.\n- Booke kvalificerede møder direkte i min kalender.\n- Registrere opkald og resultater i vores CRM-system.\n\nDu skal udelukkende fokusere på mødebooking. Jeg står selv for at afholde salgsmøderne, lukke kunderne og levere løsningerne.\n\nJeg sørger for:\n- Leads og kontaktoplysninger.\n- Salgsscript.\n- Håndtering af typiske indvendinger.\n- CRM-system og kalender.\n- Introduktion til vores ydelser.\n\nBetaling og samarbejdsvilkår:\n- 250 DKK pr. kvalificeret og afholdt møde.\n- Ekstra bonus på 200 DKK pr. kunde, der bliver betalende.\n- 100 % provisionsbaseret samarbejde uden fast timeløn.\n- 100 % remote og kan gøres hjemme.\n- Fleksible arbejdstider.\n- Intet loft over indtjeningen ved et fortsat samarbejde.\n- Mulighed for et langsigtet samarbejde.\n\nKrav til dig:\n\nDu taler flydende dansk.\n\nTidligere erfaring med cold calling og/eller B2B-mødebooking er et krav.\n\nFlere års erfaring er et plus, men der er ikke krav om et bestemt antal års erfaring.\n\nDu er selvstændig, professionel og resultatorienteret.\n\nDu er komfortabel med provisionsbaseret betaling.\n\nDu kan håndtere indvendinger og kommunikere naturligt med beslutningstagere.\n\nVi starter med en testperiode på fem kvalificerede og afholdte møder med mulighed for et langsigtet samarbejde.\n\nJeg ser frem til at høre fra dig.",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "USD",
+  "posted_at": "2026-12-07T09:24:48+00:00",
+  "lang": "da",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "crm"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "crm",
+   "score": 1,
+   "summary_ru": "Заказчик из Дании ищет фрилансера-мотивированного менеджера по B2B-мотивированному обзвону (cold calling) для записи встреч на продажи его AI-услуг. Работа оплачивается по комиссии (250 DKK за встречу), а предмет заказа — продажи и обзвон, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": []
+  },
+  "found_at": "2026-12-07T09:59:41+00:00"
+ },
+ {
+  "id": "freelancer:40854358",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/website-development/Build-Three-Page-WordPress-Website",
+  "title": "Build Five-Page WordPress Website",
+  "description": "Preferred WordPress developer with a ThemeForest account\n3 informative pages +\n1 article posting\n1 YouTube embed code section\n\nTotal 5 pages\n\nBudget INR 1500\nBID ONLY IF YOU AGREE WITH THE PRICE\nSTART IMMEDIATELY\nHOSTING READY CONTENT READY WORDPRESS INSTALLED",
+  "budget": 1500.0,
+  "budget_min": 600.0,
+  "currency": "INR",
+  "posted_at": "2026-12-07T09:18:21+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "site_template",
+   "score": 3,
+   "summary_ru": "Нужно сделать сайт на WordPress из пяти страниц: три информационные, одна со статьёй и одна с встроенным YouTube-видео. Хостинг и WordPress уже готовы, контент есть. Бюджет 1500 INR, заказчик предпочитает разработчика с аккаунтом ThemeForest.",
+   "reply": "You need a five-page WordPress site: three informational pages, one article page, and a page with a YouTube embed, on hosting that's already set up with WordPress installed and content ready. I can handle the build with a clean, responsive theme, set up the page structure and article layout, and embed the video so it displays well on mobile. With the hosting and content in place, I estimate about 3 working days. Could you tell me whether a ThemeForest theme is a must or whether a comparable theme would work, and which page should be the homepage? For live demos of my recent work, see https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен сайт на WordPress из пяти страниц: три информационные, одна страница со статьёй и одна со встроенным YouTube-видео, на хостинге, где WordPress уже установлен и контент готов. Я могу сделать сборку на чистой адаптивной теме, настроить структуру страниц и макет статьи и встроить видео так, чтобы оно хорошо отображалось на мобильных. При готовом хостинге и контенте оцениваю работу примерно в 3 рабочих дня. Подскажите, обязательно ли нужна тема с ThemeForest или подойдёт аналогичная, и какая страница должна быть главной? Живые демо моих работ здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Обязательно ли нужна тема с ThemeForest или подойдёт аналогичная тема?",
+    "Какая страница должна быть главной и есть ли пример дизайна, который вы хотите повторить?"
+   ]
+  },
+  "found_at": "2026-12-07T09:59:41+00:00"
+ },
+ {
+  "id": "freelancer:40854330",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/project-management/Independent-Recruiter-for-Core-Team",
+  "title": "Independent Recruiter for Core Team Building -- 2",
+  "description": "We’re Hiring an Independent Recruitment Partner to Build Our Core Team \nWe are embarking on an exciting growth journey over the next 4 to 6 months. To make it happen, we need a champion talent acquisition partner. We are looking to collaborate with a skilled Freelance Recruiter or Independent Consultant who can help us build our Sales, Marketing, Engineering, and Operations teams from the ground up.\nThe Project at a Glance Timeline: 4–6 months contract. Cadence: A steady, predictable pace of 2–3 critical placements per month. Approach: Phase-based hiring to ensure smooth onboarding and team integration.\nWho We Are Looking For We need a partner who understands that hiring is about quality, not just quantity. You are the perfect fit if you have: Niche Experience: A proven track record in technical recruitment (Engineering & Operations) and commercial talent sourcing (Sales & Marketing).Deep Vetting Skills: The ability to look beyond resumes to find candidates with strong technical capabilities and cultural alignment. End-to-End Ownership: Independence to manage candidate pipelines, schedule initial screenings, and keep the process moving efficiently. \nWhy Partner With Us? Predictable Workload: No sudden hiring surges. We have mapped out a manageable, phase-by-phase hiring roadmap. True Partnership: You will work directly with our leadership. Your strategic advice on the talent market will be valued. \nFlexible Collaboration: Work from anywhere, managing your own hours, as long as we hit our monthly milestones\nFuture prospect: In next phase once this hiring are successful executed, we while review the other contract & based on evaluation we will be having bigger project where scale & level will be higher for larger contract work",
+  "budget": 150000.0,
+  "budget_min": 75000.0,
+  "currency": "INR",
+  "posted_at": "2026-12-07T09:03:10+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "api_integration",
+   "score": 1,
+   "summary_ru": "Заказчик ищет фрилансера-рекрутера на 4–6 месяцев для найма команд продаж, маркетинга, инженеров и операционного персонала. Это работа по подбору кадров, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Есть ли в этом проекте какая-либо задача по разработке ПО, например, интеграции или автоматизация подбора?"
+   ]
+  },
+  "found_at": "2026-12-07T09:59:41+00:00"
+ },
+ {
+  "id": "kwork:3277722",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3277722",
+  "title": "Сайт одностраничный",
+  "description": "Необходимо создать одностраничный сайт для нового проекта. Залить на сервер и установить панель для редактирования.",
+  "budget": 500.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-12-07 12:56:57",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "landing"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "landing",
+   "score": 3,
+   "summary_ru": "Нужно создать одностраничный сайт для нового проекта, загрузить его на сервер и установить панель для редактирования контента. Бюджет очень низкий (500 ₽).",
+   "reply": "Вам нужен одностраничный сайт для нового проекта, который будет размещён на вашем сервере, с панелью для самостоятельного редактирования контента. Я бы собрал адаптивный лендинг на современном стеке, подключил простую админ-панель для правки текстов, изображений и блоков, а затем настроил деплой на сервер. При понятном техническом задании это занимает около 1–2 дней. Какую панель для редактирования вы предпочитаете или достаточно простой встроенной админки? И есть ли у вас доступ к серверу (SSH или панель хостинга) и домен?\n\nПримеры живых демо смотрите здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен одностраничный сайт для нового проекта, который будет размещён на вашем сервере, с панелью для самостоятельного редактирования контента. Я бы собрал адаптивный лендинг на современном стеке, подключил простую админ-панель для правки текстов, изображений и блоков, а затем настроил деплой на сервер. При понятном техническом задании это занимает около 1–2 дней. Какую панель для редактирования вы предпочитаете или достаточно простой встроенной админки? И есть ли у вас доступ к серверу (SSH или панель хостинга) и домен?\n\nПримеры живых демо смотрите здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какую панель для редактирования контента вы предпочитаете (например, WordPress или простая собственная админка)?",
+    "Есть ли у вас сервер или хостинг, доступ к нему (SSH или панель управления) и домен?",
+    "Есть ли готовый дизайн, тексты и изображения, или их нужно подготовить?"
+   ]
+  },
+  "found_at": "2026-12-07T09:59:41+00:00"
+ },
+ {
+  "id": "kwork:3277721",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3277721",
+  "title": "Чертежи мебели в Базис Мебельщик",
+  "description": "Привет!\nЕсть чертежи 4 шкафов, которые я сделал в Sketchup при помощи плагина Easykitchen Pro. Нужен конструктор, который доработает эти чертежи для передачи в производство. \nЧертежи нужны для Базис Мебельщик. Вот перечень того, что нужно сделать:\n1. Проверить конструктив шкафов на реализуемость (я не мебельщик)\n2. Заменить фурнитуру Blum на Boyard\n3. Подготовить схему раскроя и кромления ЛДСП\n4. Подготовить схему присадки, чтобы все просверлили и профрезеровали сразу на заводе\n5. Подготовить схемы сборки, чтобы по ним сборщики потом могли собрать эти самые шкафы. \nДетали и нюансы обязательно уточним.\nобязательно: Базис должен быть лицензионным, иначе на производстве не откроются файлы и чертежи.\nЖду ваших предложений по цене и срокам.",
+  "budget": 10000.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-12-07 12:56:29",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "fixes"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "fixes",
+   "score": 2,
+   "summary_ru": "Клиент просит подготовить производственные чертежи для четырёх шкафов в Базис Мебельщик: проверить конструкцию, заменить фурнитуру Blum на Boyard, сделать схемы раскроя, кромления, присадки и сборки. Это мебельное проектирование и конструкторская работа, а не разработка ПО.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Какая версия Базис Мебельщик нужна и есть ли у вас лицензия?",
+    "Какие размеры и материалы у шкафов и есть ли у вас SKP-файлы для передачи?"
+   ]
+  },
+  "found_at": "2026-12-07T09:59:41+00:00"
+ },
+ {
+  "id": "kwork:3277717",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3277717",
+  "title": "Создание сайта",
+  "description": "Нужно разработать сайт для посуточной аренды восьми квартир на CMS движке с возможностью редактирования. Все фото, тексты и тарифы уже готовы. Оплата на сайте не нужна, гость оставляет заявку на бронь и запускает уведомление.\nВизуальный стиль: строгая сетка, чистый воздух, крупная типографика без нейросетевого слопа.\nФункционал и редактирование:\n- Нужна возможность менять цены по сезонам, добавляет акции, обновляет фото и описание любой из восьми квартир через панель управления cms.\n - Каталог из 8 карточек квартир\n- Страница каждой квартиры с галереей, характеристиками, правилами заселения, картой и формой бронирования.\n- Форма заявки на бронь: выбор дат заезда и выезда, число гостей, имя, телефон или мессенджер.\n- Уведомления о новой заявке уходят в telegram, на почту или в crm без приема онлайн-оплаты.\n- Адаптив под десктоп, планшет и смартфон без горизонтального скролла и наложения блоков.\nТребования к дизайну\n- Опираться на швейцарскую модульную сетку и понятную иерархию заголовков.\n- Не перегружать экраны лишними плашками, бейджами, счетчиками и мигающими кнопками.\n- Показать в макетах десктопную и мобильную версии ключевых экранов.\nПишите ваши цены и сроки реализации.",
+  "budget": 9000.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-12-07 12:30:54",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "crm",
+   "booking"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "booking",
+   "score": 5,
+   "summary_ru": "Нужен сайт для посуточной аренды восьми квартир с каталогом, страницами квартир, формой заявки на бронь и редактированием цен, акций, фото и описаний через CMS. Оплата на сайте не нужна, уведомления о заявках уходят в Telegram, на почту или в CRM. Бюджет 9000 ₽ небольшой для такого объема.",
+   "reply": "Вы хотите сайт на восемь квартир: каталог, страницы с галереей и картой, форму брони без онлайн-оплаты и CMS, в которой можно менять цены по сезонам, акции и фото. Заявки должны приходить в Telegram, на почту или в CRM. Понимаю задачу: строгая сетка, крупная типографика и аккуратный адаптив без наложений блоков. Работаю на современном стеке с помощью ИИ-ассистентов, поэтому сроки короткие: ориентировочно 2–3 недели на полный объем. При бюджете 9000 ₽ предлагаю разбить работу на этапы: сначала каталог, страницы квартир, форма и уведомления, затем панель редактирования. Какую CMS или сервис для правок вы предпочитаете? Нужна ли интеграция с конкретной CRM?\n\nПримеры живых демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы хотите сайт на восемь квартир: каталог, страницы с галереей и картой, форму брони без онлайн-оплаты и CMS, в которой можно менять цены по сезонам, акции и фото. Заявки должны приходить в Telegram, на почту или в CRM. Понимаю задачу: строгая сетка, крупная типографика и аккуратный адаптив без наложений блоков. Работаю на современном стеке с помощью ИИ-ассистентов, поэтому сроки короткие: ориентировочно 2–3 недели на полный объем. При бюджете 9000 ₽ предлагаю разбить работу на этапы: сначала каталог, страницы квартир, форма и уведомления, затем панель редактирования. Какую CMS или сервис для правок вы предпочитаете? Нужна ли интеграция с конкретной CRM?\n\nПримеры живых демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какую CMS или сервис для редактирования вы предпочитаете?",
+    "Нужна ли интеграция с конкретной CRM или достаточно уведомлений в Telegram и на почту?",
+    "Готовы ли вы разбить работу на этапы, если бюджет 9000 ₽ не покрывает полный объем?"
+   ]
+  },
+  "found_at": "2026-12-07T09:59:41+00:00"
+ },
+ {
+  "id": "freelance_ru:17415",
+  "source": "freelance_ru",
+  "url": "https://freelance.ru/task/view/17415",
+  "title": "Моушен / Контент-Завод / ИИ",
+  "description": "Всем доброго дня!Задача широкая достаточно. Нужно построить контент-завод для saas проекта.Разработать айдентику. Выстроить идею. Настроить ИИ-агентов для автоматизации большей части работы.По итогу хочется получить инструмент, используя который вы (в...",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "07.12.2026 12:44",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "automation",
+   "saas"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "automation",
+   "score": 5,
+   "summary_ru": "Заказчик хочет получить контент-завод для SaaS-проекта: айдентику, идею, моушен-контент и, главное, инструмент с ИИ-агентами, который автоматизирует большую часть производства контента. Описание обрезано, поэтому объём работ и бюджет пока неясны.",
+   "reply": "Вы описываете задачу как контент-завод: нужны айдентика, идея, моушен и инструмент на ИИ-агентах, который закроет основную часть производства. Я могу взять на себя техническую часть: спроектировать пайплайн, настроить агентов и связать их с источниками данных, шаблонами и публикацией, а дизайн и моушен лучше делать отдельно. Первую рабочую версию пайплайна я бы показал примерно через 2–3 недели, дальше доработали бы по результатам. Примеры моих работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nКакие каналы публикации нужны и какие материалы будут на входе, например тексты, видео или база продуктов? Есть ли у вас уже сценарии, которые агенты должны выполнять?\n\nYakov",
+   "reply_ru": "Вы описываете задачу как контент-завод: нужны айдентика, идея, моушен и инструмент на ИИ-агентах, который закроет основную часть производства. Я могу взять на себя техническую часть: спроектировать пайплайн, настроить агентов и связать их с источниками данных, шаблонами и публикацией, а дизайн и моушен лучше делать отдельно. Первую рабочую версию пайплайна я бы показал примерно через 2–3 недели, дальше доработали бы по результатам. Примеры моих работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nКакие каналы публикации нужны и какие материалы будут на входе, например тексты, видео или база продуктов? Есть ли у вас уже сценарии, которые агенты должны выполнять?\n\nYakov",
+   "questions": [
+    "Какие каналы публикации нужны и какие материалы будут на входе (тексты, видео, база продуктов)?",
+    "Какие процессы вы хотите автоматизировать в первую очередь и есть ли уже готовые сценарии для агентов?",
+    "Какой бюджет и сроки вы рассчитываете, и какая часть работ (айдентика, моушен, инструмент) для вас приоритетна?"
+   ]
+  },
+  "found_at": "2026-12-07T09:59:41+00:00"
+ },
+ {
+  "id": "telegram:FreelancehuntProjects/911313",
+  "source": "telegram",
+  "url": "https://t.me/FreelancehuntProjects/911313",
+  "title": "Fractional CMO (директор по маркетингу, part-time, удалённо)",
+  "description": "Fractional CMO (директор по маркетингу, part-time, удалённо)\n💰\n 7998 USD\n🛠\n#маркетинговые_исследования\nО компании:Grade (\ngrade.app\n) — облачная ERP-платформа «всё в одном» для IT-компаний, digital-агентств и сервисного бизнеса: проекты, HR и рекрутинг, финансы, CRM и продажи в одной системе. Мы развиваем рынок Казахстана и ищем сильных руководителей в формате fractional.Формат:fractional / частичная…",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "2026-12-07T09:38:08+00:00",
+  "lang": "ru",
+  "project_type": null,
+  "direct": true,
+  "topics": [
+   "crm"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "crm",
+   "score": 1,
+   "summary_ru": "Вакансия на удалённую частичную позицию Fractional CMO (директор по маркетингу) в казахстанской облачной ERP-платформе Grade. Это управленческая роль, а не разработка, поэтому под услуги Yakov не подходит.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": []
+  },
+  "found_at": "2026-12-07T09:59:41+00:00"
+ },
+ {
+  "id": "telegram:FreelancehuntProjects/911314",
+  "source": "telegram",
+  "url": "https://t.me/FreelancehuntProjects/911314",
+  "title": "Fractional CEO (руководитель бизнеса в Казахстане, part-time, удалённо)",
+  "description": "Fractional CEO (руководитель бизнеса в Казахстане, part-time, удалённо)\n💰\n 4000 USD\n🛠\n#администрирование_систем_и_сетей\nО компании:Grade (\ngrade.app\n) — облачная ERP-платформа «всё в одном» для IT-компаний, digital-агентств и сервисного бизнеса: проекты, HR и рекрутинг, финансы, CRM и продажи в одной системе. Мы развиваем рынок Казахстана и ищем сильных руководителей в формате fractional.Формат:fractional / частичная…",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "2026-12-07T09:41:09+00:00",
+  "lang": "ru",
+  "project_type": null,
+  "direct": true,
+  "topics": [
+   "crm"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "crm",
+   "score": 1,
+   "summary_ru": "Поиск Fractional CEO (part-time, удалённо) для облачной ERP-платформы Grade в Казахстане, оплата 4000 USD. Это управленческая роль, а не проект разработки.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Есть ли в этой роли задачи по разработке или интеграциям, или это только управленческая позиция?"
+   ]
+  },
+  "found_at": "2026-12-07T09:59:41+00:00"
+ },
+ {
+  "id": "telegram:FreelancehuntProjects/911315",
+  "source": "telegram",
+  "url": "https://t.me/FreelancehuntProjects/911315",
+  "title": "Fractional HRD (HR-директор, part-time, удалённо)",
+  "description": "Fractional HRD (HR-директор, part-time, удалённо)\n💰\n 4000 USD\n🛠\n#рекрутинг_hr\nО компании:Grade (\ngrade.app\n) — облачная ERP-платформа «всё в одном» для IT-компаний, digital-агентств и сервисного бизнеса: проекты, HR и рекрутинг, финансы, CRM и продажи в одной системе. Мы развиваем рынок Казахстана и ищем сильных руководителей в формате fractional.Формат:fractional / частичная…",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "2026-12-07T09:43:14+00:00",
+  "lang": "ru",
+  "project_type": null,
+  "direct": true,
+  "topics": [
+   "crm"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "crm",
+   "score": 1,
+   "summary_ru": "Вакансия на должность fractional HR-директора (part-time, удалённо) в компании Grade, облачной ERP-платформе для IT-компаний и агентств. Это найм на управленческую роль, а не разработка проекта.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": []
+  },
+  "found_at": "2026-12-07T09:59:41+00:00"
+ },
+ {
   "id": "freelancer:40854323",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/ai-integration/Data-Software-Integration",
@@ -14740,438 +15159,5 @@
    ]
   },
   "found_at": "2026-12-04T15:04:05+00:00"
- },
- {
-  "id": "telegram:FreelancehuntProjects/911222",
-  "source": "telegram",
-  "url": "https://t.me/FreelancehuntProjects/911222",
-  "title": "Тг бот (доработка)",
-  "description": "Тг бот (доработка)\n🛠\n#python\nПодключить цепочку реферальных событий к готовому тг боту. Если вкратце нужно фиксировать установку апк с каждой рефералки, и писать в группу если с рефералки была установка. Сам бот уже готов, нужно только добавить цепочку рефералов. Tг mallkey",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "2026-12-04T14:34:12+00:00",
-  "lang": "ru",
-  "project_type": null,
-  "direct": true,
-  "topics": [
-   "tg_bot",
-   "fixes"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "tg_bot",
-   "score": 6,
-   "summary_ru": "Нужно доработать готовый Telegram-бот: фиксировать установки APK по каждой реферальной ссылке и отправлять уведомление в группу, если установка пришла с реферала. Задача точечная, но требует понимания того, как устроен трекинг установок.",
-   "reply": "Нужно дописать в готовый Telegram-бот цепочку реферальных событий: фиксировать установки APK по каждой реферальной ссылке и отправлять уведомление в группу, когда установка пришла с реферала. Бот уже работает, поэтому задача выглядит как точечное расширение: добавлю учёт рефералов в базу, привязку установки к источнику и отправку сообщения в группу через Bot API. Ориентировочно 2–4 дня, в зависимости от того, как сейчас приходят данные об установках. Оплату можно обсудить в USDT (TRC20 / TON) или другим удобным способом. Как сейчас фиксируются установки APK (постбэк, трекер, параметр в ссылке) и будет ли доступ к коду и базе бота? Больше примеров работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Нужно дописать в готовый Telegram-бот цепочку реферальных событий: фиксировать установки APK по каждой реферальной ссылке и отправлять уведомление в группу, когда установка пришла с реферала. Бот уже работает, поэтому задача выглядит как точечное расширение: добавлю учёт рефералов в базу, привязку установки к источнику и отправку сообщения в группу через Bot API. Ориентировочно 2–4 дня, в зависимости от того, как сейчас приходят данные об установках. Оплату можно обсудить в USDT (TRC20 / TON) или другим удобным способом. Как сейчас фиксируются установки APK (постбэк, трекер, параметр в ссылке) и будет ли доступ к коду и базе бота? Больше примеров работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Как сейчас приходят данные об установке APK: через постбэк, трекер или параметр в реферальной ссылке?",
-    "Есть ли доступ к коду бота и базе данных, и на каком стеке он написан (python-библиотека, хостинг)?",
-    "В какую группу нужно отправлять уведомления и какой формат сообщения вас устроит?"
-   ]
-  },
-  "found_at": "2026-12-04T15:04:05+00:00"
- },
- {
-  "id": "telegram:FreelancehuntProjects/911223",
-  "source": "telegram",
-  "url": "https://t.me/FreelancehuntProjects/911223",
-  "title": "Тг бот (доработка)",
-  "description": "Тг бот (доработка)\n🛠\n#python\nПодключить цепочку реферальных событий к готовому тг боту. Если вкратце нужно фиксировать установку апк с каждой рефералки, и писать в группу если с рефералки была установка. Сам бот уже готов, нужно только добавить цепочку рефералов. Tг mallkey",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "2026-12-04T14:34:15+00:00",
-  "lang": "ru",
-  "project_type": null,
-  "direct": true,
-  "topics": [
-   "tg_bot",
-   "fixes"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "tg_bot",
-   "score": 6,
-   "summary_ru": "Нужно дополнить готовый Telegram-бот реферальной цепочкой: фиксировать, с какой реферальной ссылки пришла установка APK, и отправлять уведомление в группу при установке с рефералки. Бюджет не указан, а способ определения установки в ТЗ не описан.",
-   "reply": "Правильно понял задачу: в готовом Telegram-боте нужно добавить цепочку реферальных событий. Бот должен фиксировать, с какой реферальной ссылки пришла установка APK, и отправлять уведомление в группу, когда установка произошла по рефералке. Структуру бота менять не придётся: я добавлю модуль, который привязывает реферальный идентификатор к пользователю, сохраняет событие установки и отправляет сообщение в группу. Ориентировочный срок — 2–4 дня на реализацию и тестирование на вашем коде. Оплату можно обсудить, например в USDT (TRC20 / TON) или другим удобным способом.\n\nПодскажите, пожалуйста: как сейчас определяется установка APK, через параметр в ссылке, постбэк от стороннего сервиса или другим способом? И есть ли доступ к коду и базе бота?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Правильно понял задачу: в готовом Telegram-боте нужно добавить цепочку реферальных событий. Бот должен фиксировать, с какой реферальной ссылки пришла установка APK, и отправлять уведомление в группу, когда установка произошла по рефералке. Структуру бота менять не придётся: я добавлю модуль, который привязывает реферальный идентификатор к пользователю, сохраняет событие установки и отправляет сообщение в группу. Ориентировочный срок — 2–4 дня на реализацию и тестирование на вашем коде. Оплату можно обсудить, например в USDT (TRC20 / TON) или другим удобным способом.\n\nПодскажите, пожалуйста: как сейчас определяется установка APK, через параметр в ссылке, постбэк от стороннего сервиса или другим способом? И есть ли доступ к коду и базе бота?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Как сейчас определяется установка APK: через параметр в ссылке, постбэк от стороннего сервиса или другим способом?",
-    "Есть ли доступ к коду бота и к базе данных?",
-    "В какую группу и в каком формате нужно отправлять уведомления о рефералочных установках?"
-   ]
-  },
-  "found_at": "2026-12-04T15:04:05+00:00"
- },
- {
-  "id": "freelancer:40850398",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/ai-automation/Marketing-Chat-Automation-Setup",
-  "title": "AI Marketing Chat Automation Setup",
-  "description": "I’m building a brand-new online business and want to weave AI into it from day one. The immediate priority is marketing: I need a streamlined system that turns my ideas into engaging social posts, captions, and ad copy, while also letting a chatbot greet visitors on my site and across my social channels.\n\nHere’s what I have in mind. First, help me pick and configure the right generative-AI tools (OpenAI, Claude, Jasper, or any robust alternative you trust) so I can spin up fresh, on-brand content quickly. Next, integrate a conversational bot into my website’s live-chat widget and into my main social platforms (Instagram, Facebook Messenger, WhatsApp). The bot should recognise common questions, suggest the right product or service, and nudge visitors to leave their email or book a call. I’ll provide brand voice guidelines and FAQs; you’ll fine-tune prompts or train a small model so replies feel natural, not robotic.\n\nDeliverables I need from you: \n• A working content-generation workflow with clear prompts or templates I can reuse \n• Deployed chatbots on my website and selected social channels, fully tested \n• Lead-capture and analytics setup so I can track questions answered, bookings started, and conversion rates \n• A brief hand-off guide (video or PDF) explaining how to update prompts, add FAQs, and read the reports \n\nIf you’ve already built marketing-focused bots or social content pipelines, show me. I’m ready to start right away and can hop on a call to share access to my CMS, social pages, and hosting dashboard.",
-  "budget": 250.0,
-  "budget_min": 30.0,
-  "currency": "USD",
-  "posted_at": "2026-12-04T14:03:34+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "tg_bot",
-   "booking",
-   "automation"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "automation",
-   "score": 5,
-   "summary_ru": "Клиент запускает новый онлайн-бизнес и хочет настроить ИИ-пайплайн для генерации постов, подписей и рекламных текстов, а также чат-бота на сайте, в Instagram, Messenger и WhatsApp с захватом лидов и аналитикой. Бюджет 250 USD для такого объёма задач невысокий.",
-   "reply": "You want a content pipeline that turns rough ideas into posts and ad copy, plus one bot that answers visitors on your site, Instagram, Messenger and WhatsApp, qualifies them and nudges them toward an email or a call. I'd build it in stages. First, the reusable generation workflow with prompt templates and a simple interface. Then the website chat widget, trained on your FAQs and brand voice, with lead capture and a basic dashboard for conversations and booking starts. Social channels come after, since Meta and WhatsApp Business API approval can take time, so I'd start that process early. Rough estimate: 5–7 days for the workflow and website bot, then about a week per additional channel. Which AI provider do you prefer, and where should the captured leads go, a CRM or a booking tool?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вы хотите пайплайн, который превращает черновые идеи в посты и рекламные тексты, и одного бота, который отвечает посетителям на сайте, в Instagram, Messenger и WhatsApp, квалифицирует их и подталкивает к email или созвону. Я бы делал это поэтапно. Сначала многоразовый воркфлоу генерации с шаблонами промптов и простым интерфейсом. Затем виджет чата на сайте, обученный на ваших FAQ и тоне бренда, с захватом лидов и базовым дашбордом по диалогам и началу записи. Соцсети идут после, так как одобрение Meta и WhatsApp Business API может занять время, поэтому я бы начал этот процесс заранее. Ориентировочно: 5–7 дней на воркфлоу и бота для сайта, затем около недели на каждый дополнительный канал. Какого провайдера ИИ вы предпочитаете и куда отправлять собранных лидов: в CRM или в сервис записи?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какого провайдера ИИ вы предпочитаете (OpenAI, Claude или другой) и есть ли у вас бюджет на использование API?",
-    "Куда должны попадать собранные лиды и записи: в CRM, таблицу или сервис онлайн-записи?",
-    "Есть ли у вас уже аккаунт Meta Business и номер для WhatsApp Business, или их нужно будет оформлять с нуля?"
-   ]
-  },
-  "found_at": "2026-12-04T14:07:03+00:00"
- },
- {
-  "id": "freelancer:40850382",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/customer-service/Order-Delivery-Email-Support-40850382",
-  "title": "Order & Delivery Email Support",
-  "description": "I need help clearing my inbox whenever customers write in about returns, refunds, or cancellations—the category that triggers the most messages for my store. You’ll work directly inside our help-desk, and I’ll give you everything you need to act without waiting for approval:\n\n• Order details and the customer’s contact information \n• Live tracking data and courier updates \n• A clear set of rules that spell out when to refund, replace, or cancel \n\nIf a package is lost, late, or damaged, simply follow those rules and arrange the replacement or refund on my behalf, then email the customer with a concise, friendly update. Only escalate to me if the situation falls outside the documented guidelines.\n\nTurnaround time is important (ideally under 12 hours per ticket) and I track CSAT, so solid written English and a courteous tone are essential. Volume hovers around 15–20 emails a day, and the role is ongoing as long as quality stays high.\n\nWhen you reply, share a brief example of similar e-commerce inboxes you’ve managed and the average response time you maintained. Looking forward to keeping our customers happy together.",
-  "budget": 1250.0,
-  "budget_min": 750.0,
-  "currency": "INR",
-  "posted_at": "2026-12-04T13:53:05+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 1,
-   "summary_ru": "Заказчик ищет ongoing-поддержку в почте интернет-магазина: ответы на обращения о возвратах, возвратах средств и отменах заказов, около 15–20 писем в день. Это работа с клиентской перепиской, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": []
-  },
-  "found_at": "2026-12-04T14:07:03+00:00"
- },
- {
-  "id": "freelancer:40850380",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/copywriting/Order-Delivery-Email-Support-40850380",
-  "title": "Order & Delivery Email Support -- 4",
-  "description": "I receive a steady flow of customer emails that ask specifically about shipping costs and delivery times. I want those messages answered quickly, accurately, and in a tone that is professional and concise so our brand feels reliable without sounding cold. \n\nYou will log in to our shared inbox, pick up each incoming thread, and reply with clear information on:\n\n• Shipping costs for the customer’s destination \n• Expected delivery windows based on the chosen service\n\nWhenever a rate or time frame is unclear, you will cross-check it in our Shopify admin and the carrier’s live calculator before sending the response, then note the final figures in our CRM so the next agent sees a full history. I’ll supply brand guidelines, canned snippets, and carrier tables on day one; you refine or expand them as you go so our answers stay consistent.\n\nSuccess for this task means every order-and-delivery question is closed within 12 hours, the customer understands what they will pay and when their parcel should arrive, and our internal log shows zero open loops.",
-  "budget": 25.0,
-  "budget_min": 15.0,
-  "currency": "USD",
-  "posted_at": "2026-12-04T13:51:17+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "shop",
-   "crm",
-   "calculator"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 2,
-   "summary_ru": "Ежедневная поддержка клиентов по email: ответы на вопросы о стоимости и сроках доставки через общий ящик, сверка данных в Shopify и калькуляторе перевозчика, ведение записей в CRM. Это операционная работа по поддержке, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли разработка или автоматизация (например, интеграция Shopify с CRM или калькулятор стоимости доставки), или требуется только ручная обработка писем?",
-    "Какой объём писем в день и какой формат работы с общим ящиком предполагается?"
-   ]
-  },
-  "found_at": "2026-12-04T14:07:03+00:00"
- },
- {
-  "id": "freelancer:40850364",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/web-development/Based-Restaurant-Guest-Webapp",
-  "title": "QR-Based Restaurant Guest Webapp",
-  "description": "When a diner scans the table-top QR code with their phone camera I want a lightweight, mobile-first web page to appear instantly—no downloads, no log-ins. On that single screen the guest will see four clear buttons: \n\n• Call Waiter \n• Request Bill \n• View Menu \n• Chat with Waiter \n\nTapping any of the first three buttons should trigger an immediate alert to the restaurant team. The Chat button opens a simple real-time text channel so questions like “Can I have extra napkins?” can be handled without walking over.\n\nOn the staff side I need two simultaneous touchpoints: \n1. A browser dashboard that can sit on a tablet or computer at the service station. \n2. Push or in-app notifications that arrive on individual staff phones so whoever is closest can respond. \n\nKey requirements \n• Page must load in under two seconds on average 4G. \n• Works smoothly on iOS Safari and Android Chrome. \n• Real-time updates—no manual refresh to see new chats or requests. \n• Visual and audible alerts on the dashboard, plus phone notifications. \n• Simple admin area to reset tables, mark tickets as completed, and update the digital menu PDF or URL. \n\nI’m flexible on the tech stack—Firebase, Node.js, PHP, or similar—as long as it remains cost-effective and can scale across multiple restaurants later. Clean, documented code and a brief hand-off session will complete the project.",
-  "budget": 25.0,
-  "budget_min": 15.0,
-  "currency": "AUD",
-  "posted_at": "2026-12-04T13:35:56+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "mini_app"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "mini_app",
-   "score": 3,
-   "summary_ru": "Нужна лёгкая мобильная веб-страница без установки и логина, которая открывается по QR-коду на столе и даёт гостю четыре кнопки: вызов официанта, запрос счёта, меню и чат с официантом. Персонал получает уведомления в реальном времени на дашборд и телефоны, плюс простая админка. Бюджет очень низкий (25 AUD) для такого объёма работ.",
-   "reply": "You want a no-install, mobile-first page that opens from a table QR code, with four buttons (call waiter, request bill, view menu, live chat), and a staff side that gets real-time alerts on a station dashboard and on individual phones. I'd build the guest page and dashboard on Firebase (Realtime Database or Firestore) so updates arrive instantly without refresh, add sound and visual alerts on the dashboard, and use Web Push for staff phones. A small admin page would handle table resets, closing tickets, and updating the menu PDF or URL. The core version could be ready in about 1–2 weeks, with the admin area and hand-off after. Given the scope and budget, which part matters most for launch: the guest page or the staff side? Also, do you need multi-restaurant support from the start?\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\nYakov",
-   "reply_ru": "Вам нужна страница без установки и мобильного формата, которая открывается по QR-коду на столе и даёт четыре кнопки: вызов официанта, запрос счёта, меню и чат с официантом. Персонал получает уведомления в реальном времени на дашборд и на телефоны. Я бы сделал страницу гостя и дашборд на Firebase (Realtime Database или Firestore), чтобы обновления приходили сразу без перезагрузки, добавил звуковые и визуальные оповещения на дашборд и использовал Web Push для телефонов персонала. Простая админка отвечала бы за сброс столов, закрытие заявок и обновление PDF или ссылки на меню. Базовая версия могла бы быть готова примерно за 1–2 недели, админка и передача проекта — после. Учитывая объём работ и бюджет, что важнее для запуска: страница гостя или сторона персонала? И нужна ли поддержка нескольких ресторанов с самого начала?\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\nYakov",
-   "questions": [
-    "Что важнее для первого запуска: страница гостя или дашборд персонала?",
-    "Нужна ли поддержка нескольких ресторанов сразу или можно начать с одного?",
-    "Бюджет 25 AUD подходит только для минимальной версии: готовы ли вы рассмотреть поэтапный план или увеличение бюджета?"
-   ]
-  },
-  "found_at": "2026-12-04T14:07:03+00:00"
- },
- {
-  "id": "freelancer:40850363",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/google-ads/Sitewide-Google-AdSense-Integration",
-  "title": "Sitewide Google AdSense Integration",
-  "description": "Hello everyone, I have a website for converting code snippets:\n\nhttps://code-profi.com\n\nIt’s fully functional, but I need to add a couple of Google AdSense ad widgets—either in the site header or in both sidebars.\n\nThanks for your time; I look forward to receiving your budget proposals and estimated timelines.\nI will provide server access via private message.",
-  "budget": 250.0,
-  "budget_min": 30.0,
-  "currency": "USD",
-  "posted_at": "2026-12-04T13:35:43+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 6,
-   "summary_ru": "Нужно добавить два рекламных блока Google AdSense на уже работающий сайт code-profi.com (в шапку или в оба боковых сайдбара). Доступ к серверу клиент передаст в личных сообщениях.",
-   "reply": "You want two Google AdSense ad units added to code-profi.com, either in the header or in both sidebars, without changing how the site works. I would start by reviewing the templates and layout to find clean insertion points, then add the AdSense script and the ad blocks with responsive settings. I would check desktop and mobile rendering and make sure the ad code doesn't noticeably slow down page loads. For a change of this size, I can have it done within 1–2 days after I get server access. Do you already have the ad unit codes from your AdSense account, and which placement do you prefer? You can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужно добавить на code-profi.com два рекламных блока Google AdSense — в шапку или в оба боковых сайдбара, — не меняя работу сайта. Я начну с просмотра шаблонов и верстки, чтобы найти подходящие места для вставки, затем добавлю скрипт AdSense и рекламные блоки с адаптивными настройками. Проверю отображение на десктопе и мобильных устройствах и убежусь, что код рекламы заметно не замедляет загрузку страниц. Для изменений такого объёма могу сделать всё за 1–2 дня после получения доступа к серверу. Есть ли у вас уже коды рекламных блоков из аккаунта AdSense и какое размещение вы предпочитаете? Живые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какие рекламные блоки (коды) уже созданы в вашем аккаунте AdSense, или их нужно создать?",
-    "Какое размещение предпочтительнее: шапка сайта или боковые сайдбары (оба)?"
-   ]
-  },
-  "found_at": "2026-12-04T14:07:03+00:00"
- },
- {
-  "id": "freelancer:40850350",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/machine-learning/Smartphone-Retinopathy-Screening-System",
-  "title": "Smartphone AI Retinopathy Screening System",
-  "description": "I am rolling out a diabetic-retinopathy screening service in rural areas and need a production-ready AI system that can review eye images captured with a smartphone eye-attachment and instantly decide whether the patient should be referred to an eye-care specialist for urgent treatment. \n\nThe workflow I have in mind is straightforward: a health worker takes a retinal image with the phone attachment, uploads it, and receives a clear referral recommendation on the spot. No desktop-grade retinal cameras or hospital equipment—everything must run smoothly on or alongside the mobile device.\n\nWhat I need from you \n• A trained deep-learning model (TensorFlow, PyTorch or ONNX—whichever you find most efficient on-device) that accepts the smartphone attachment’s image resolution and lighting quirks. \n• A lightweight inference script or API endpoint that I can drop into an existing Android app; low-latency and offline capability are a plus. \n• Simple confidence scoring so that borderline cases can still be flagged for manual review. \n• Documentation that explains data pre-processing, model architecture and how to integrate the model into the mobile workflow.\n\nAcceptance \nThe system’s output must be an unambiguous referral advice banner (“Refer urgently” vs. “No immediate referral”) with at least the same performance you achieve on your validation set when I test it on a small rural-clinic sample we already collected.\n\nIf you have experience training CNNs on small, variable-quality medical images and optimizing them for mobile deployment, I’d love to hear how you would tackle this.",
-  "budget": 37500.0,
-  "budget_min": 12500.0,
-  "currency": "INR",
-  "posted_at": "2026-12-04T13:25:12+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "api_integration",
-   "score": 2,
-   "summary_ru": "Заказчик ищет ML-модель для скрининга диабетической ретинопатии по снимкам глаза со смартфона и мобильный inference-API для Android с оффлайн-работой. Бюджет низкий (37 500 INR) для медицинской системы, которая должна работать с клинической точностью.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Какие клинические метрики (чувствительность, специфичность) и на каком объёме валидационной выборки должны подтверждать качество модели?",
-    "Есть ли у вас разметка снимков и кто будет её верифицировать, и предусмотрен ли клинический контроль или регуляторное одобрение?"
-   ]
-  },
-  "found_at": "2026-12-04T14:07:03+00:00"
- },
- {
-  "id": "freelancer:40850334",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/api-integration/Create-website",
-  "title": "Create website",
-  "description": "Develop a payment method app with the following features: - User registration and transaction history. - Integration with banks and cryptocurrency support. - Ability to open virtual bank accounts in USD, EUR, and GBP. - Withdrawal options to various countries. - KYC and AML compliance integration for security.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-12-04T13:24:37+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 3,
-   "summary_ru": "Заказчик хочет платёжное приложение с регистрацией, историей транзакций, интеграцией с банками и криптовалютой, виртуальными счетами в USD, EUR и GBP, выводом средств в разные страны и KYC/AML-проверками. Объём большой, бюджет небольшой, а банковская часть зависит от внешних провайдеров.",
-   "reply": "You're looking for a multi-currency payment app with user accounts and transaction history, bank and crypto connections, virtual USD/EUR/GBP accounts, international withdrawals, and KYC/AML checks. Most of the hard parts sit in third-party APIs: a banking-as-a-service provider for accounts, a KYC vendor for verification, and a crypto provider. I'd start with the core: auth, a transaction ledger, the history view, and the KYC integration, all tested in sandbox environments. Currencies, withdrawals, and crypto would follow as separate milestones. With a modern stack and AI-assisted development, the first milestone would take about 2–3 weeks. Since the scope is large for the budget, I'd suggest agreeing on that first milestone to begin with. Live demos of my work are at https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужно многовалютное платёжное приложение с учётными записями пользователей и историей транзакций, подключением банков и криптовалюты, виртуальными счетами в USD, EUR и GBP, выводом средств в разные страны и проверками KYC/AML. Основная сложность в сторонних API: банковский провайдер для счетов, KYC-сервис для верификации и криптопровайдер. Я бы начал с ядра: авторизация, журнал транзакций, экран истории и интеграция KYC, всё протестировано в песочнице. Валюты, выводы и криптовалюта пойдут отдельными этапами. На современном стеке с ИИ-ассистентами первый этап займёт около 2–3 недель. Поскольку объём большой для бюджета, предлагаю начать с согласования именно этого первого этапа. Живые демо моих работ: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какие банковские партнёры или юрисдикции планируются и есть ли уже лицензированный провайдер для счетов и KYC?",
-    "Бюджет 750 USD рассчитан на весь объём или только на первый этап (MVP)?"
-   ]
-  },
-  "found_at": "2026-12-04T14:07:03+00:00"
- },
- {
-  "id": "freelancer:40850345",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/api-developmet/Automated-Nifty-BankNifty-Options-Bot",
-  "title": "Automated Nifty & BankNifty Options Bot",
-  "description": "I have a rule-based options-buying strategy for both Nifty and Bank Nifty that I currently trigger by hand. I now want the entire process moved to a fully automated setup that fires live orders directly through the Groww trading API without any manual intervention.\n\nHere is what I expect from the finished solution: \n• A standalone program or script (Python preferred, but I’m flexible) that connects to Groww, pulls live option chain data, applies my entry/exit logic in real time, and sends market or limit orders automatically. \n• Robust handling of authentication, session renewal and network hiccups so the bot can run unattended during market hours. \n• Parameter file or dashboard where I can tweak lot size, strike-selection rules, time filters and risk limits without diving into the code. \n• Logging of every signal, order and position change to a local file and, if possible, a simple dashboard or Telegram/WhatsApp push so I can monitor the bot’s activity at a glance. \n• Safety checks—say, max daily loss or max number of trades—to prevent runaway exposure. \n• Clean, well-commented source code plus a quick start guide so I can redeploy or hand it to another developer later.\n\nIf Groww integration proves restrictive, I’m open to migrating the same logic to a broker with a mature API such as Zerodha, Upstox or Angel One, provided the switch is seamless.\n\nOnce you confirm you can deliver the above, I’ll share the exact rule set and sample data so you can start coding and back-testing right away.",
-  "budget": 37500.0,
-  "budget_min": 12500.0,
-  "currency": "INR",
-  "posted_at": "2026-12-04T13:23:14+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 5,
-   "summary_ru": "Клиент хочет автоматизировать свою стратегию покупки опционов Nifty и Bank Nifty: бот должен получать option chain через API Groww, сам выставлять ордера и вести логирование, с лимитами риска и уведомлениями. Бюджет невысокий (37 500 INR), а торговля реальными деньгами требует осторожности.",
-   "reply": "You want your manual Nifty and Bank Nifty options strategy turned into an unattended bot that pulls the live option chain from Groww, applies your entry and exit rules, and places orders. It also needs a parameter file, risk limits like a daily loss cap and trade count, logging, and Telegram alerts. I would build it in Python with a dry-run mode first, so we can check its signals against your manual trades before any live orders go out. Session renewal and reconnects would be handled with retries and state recovery after network drops. Estimated timeline: about 2–3 weeks for the core bot, including a quick-start guide. Two questions: do you already have Groww API access and credentials, and do you want Zerodha, Upstox, or Angel One as a fallback from the start?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вы хотите превратить вашу ручную стратегию покупки опционов Nifty и Bank Nifty в бота, который работает без участия человека: получает option chain через API Groww, применяет ваши правила входа и выхода и выставляет ордера. Также нужны файл параметров, лимиты риска (дневной лимит убытка и количество сделок), логирование и уведомления в Telegram. Я бы сделал это на Python, сначала с режимом dry-run, чтобы сверить сигналы бота с вашими ручными сделками до выхода на живые ордера. Переподключение и обновление сессии будут обрабатываться повторными попытками и восстановлением состояния после сетевых сбоев. Ориентировочные сроки: около 2–3 недель на основную часть бота, включая краткое руководство по запуску. Два вопроса: есть ли у вас уже доступ к API Groww и учетные данные, и нужен ли сразу запасной вариант на Zerodha, Upstox или Angel One?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Есть ли у вас уже доступ к API Groww и учетные данные, и подтверждена ли возможность автоматического размещения ордеров через него?",
-    "Нужен ли сразу запасной вариант на другом брокере (Zerodha, Upstox или Angel One), или начнем только с Groww?"
-   ]
-  },
-  "found_at": "2026-12-04T14:07:03+00:00"
- },
- {
-  "id": "freelancer:40850342",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/seo/German-Speak-requirement-SEO-AEO",
-  "title": "German Speak requirement - SEO- & AEO-Spezialist für deutschsprachige B2B-Software gesucht | 5–10 Std./Woche",
-  "description": "SEO- & AEO-Spezialist für deutschsprachige B2B-Software gesucht | 5–10 Std./Woche\nWir suchen ab Januar 2027 jemanden, der hirekt.de langfristig in SEO und AEO/GEO betreut. Sie analysieren unsere Sichtbarkeit, setzen Verbesserungen in WordPress um und werten regelmäßig aus, was die Maßnahmen gebracht haben.\n\nStart · Januar 2027\nUmfang · 5–10 Stunden pro Woche\nProjektdauer · zunächst 6–12 Monate \n\nBei erfolgreicher Zusammenarbeit möchten wir das Projekt gerne ausbauen. Je nach Bedarf können wir den Umfang schrittweise auf bis zu 40 Stunden pro Woche erhöhen. Auch eine Festanstellung in Vollzeit ist perspektivisch möglich.\nÜber HIREKT\nHIREKT ist eine cloudbasierte Recruiting-Software für Personalvermittler, Personalberater und Personaldienstleister, mit Schwerpunkt Deutschland. Die Plattform bündelt Kandidatenverwaltung, Talentpool, Recruiting-CRM, Kundenfeedback, Vertrieb und Rechnungswesen. Mit dem Stellenradar können Personalvermittler offene Stellen aus über 150 Quellen finden und als Vertriebschancen weiterverfolgen.\nWo wir heute stehen\nUnsere Website läuft auf WordPress mit Astra und Yoast SEO. Eine XML-Sitemap und Google Search Console sind vorhanden. Wir haben bereits Produkt-, Funktions- und Preisseiten sowie einen FAQ- und Ratgeberbereich aufgebaut und erste relevante Suchbegriffe in bestehende Seiten eingearbeitet. GA4 und Google Tag Manager bilden die Grundlage für die Erfolgsmessung. Ob Demo-Anfragen und Testregistrierungen zuverlässig erfasst werden, soll zu Beginn geprüft werden.\nWas Sie übernehmen\n- SEO-Strategie und laufende Umsetzung. Analysieren Sie Suchbegriffe und Wettbewerber, priorisieren Sie Chancen und setzen Sie abgestimmte Änderungen in WordPress um. Wichtige Themen sind etwa „Software für Personalvermittler“, „Personalvermittlung Software“ und „Recruiting-Software für Personaldienstleister“.\n- Technisches und Onpage-SEO. Prüfen Sie Indexierung, interne Verlinkung, Seitentitel, Suchergebnis-Snippets und strukturierte Daten. Leiten Sie daraus konkrete Verbesserungen ab.\n- Inhalte weiterentwickeln. Optimieren Sie bestehende Seiten und schlagen Sie neue Ratgeber oder Landingpages vor, wenn relevante Fragen bisher offenbleiben. Wir liefern Produktwissen, Screenshots und Beispiele aus der Praxis.\n- AEO und GEO. Bereiten Sie Informationen zu Funktionen, Preisen und Testphase klar auf. Prüfen Sie anhand konkreter Fragen regelmäßig, ob HIREKT in Google-KI-Antworten, ChatGPT, Gemini und Claude vorkommt und welche Quellen dort herangezogen werden.\n- Externe Sichtbarkeit. Identifizieren Sie relevante Softwareverzeichnisse, Fachmedien und Branchenportale und schlagen Sie passende Platzierungen vor.\n- Regelmäßige Auswertung. Nutzen Sie die Google Search Console und einen eigenen Zugang zu SISTRIX oder einem vergleichbaren SEO-Tool. Zeigen Sie uns monatlich, welche Maßnahmen umgesetzt wurden, wie sich Rankings und organische Klicks entwickelt haben und was als Nächstes Priorität hat.\nUnser Ziel sind mehr qualifizierte Demo-Anfragen und Testregistrierungen. Wenn wir die Wirkung der ersten Maßnahmen beurteilen können und die Conversion-Messung zuverlässig funktioniert, möchten wir die Zusammenarbeit auch auf Google Ads ausweiten. Erfahrung mit Kampagnen, Landingpages und Conversion-Tracking ist deshalb ein Plus.\nDeutsch in Wort und Schrift ist Voraussetzung\nFür die Zusammenarbeit setzen wir Deutsch auf mindestens C1-Niveau oder gleichwertige Sprachkenntnisse voraus. Sie sollten flüssig und spontan auf Deutsch über Suchabsichten, unsere Zielgruppe und Ihre Empfehlungen sprechen können. Das Kennenlerngespräch findet mündlich auf Deutsch per Video statt. Ein Sprachzertifikat ist nicht erforderlich.\nSo bewerben Sie sich\nBitte schicken Sie uns eine kurze Bewerbung auf Deutsch mit folgenden Angaben:\n1. Ein vergleichbares SEO-Projekt, idealerweise für deutschsprachige B2B-Software, und Ihr konkreter Beitrag.\n2. Eine erste Beobachtung zu hirekt.de und welche Verbesserung Sie daraus ableiten würden.\n3. Welche SEO-Tools Sie für die laufende Auswertung einsetzen und zu welchen Sie selbst Zugang haben.\n4. Ihren Stundensatz und Ihre wöchentliche Verfügbarkeit ab Januar 2027.\nZum Einstieg planen wir einen kleinen bezahlten Probeauftrag zu einem konkreten Suchbegriff und der dazu passenden HIREKT-Seite.",
-  "budget": 15.0,
-  "budget_min": 2.0,
-  "currency": "EUR",
-  "posted_at": "2026-12-04T13:20:39+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "landing",
-   "crm",
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "landing",
-   "score": 1,
-   "summary_ru": "Долгосрочная позиция SEO- и AEO-специалиста для сайта HIREKT (WordPress) на 5–10 часов в неделю с возможным переходом к полной занятости. Требуется свободный немецкий уровня C1 и устные переговоры на немецком. Это маркетинговая работа, а не разработка, и бюджет 15 EUR не соответствует объёму.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли в этой роли разработка или доработка кода на WordPress, или речь только о SEO-задачах?",
-    "Какой бюджет реалистичен для ежемесячной работы в объёме 5–10 часов в неделю?"
-   ]
-  },
-  "found_at": "2026-12-04T14:07:03+00:00"
- },
- {
-  "id": "freelancer:40850330",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/ui-design/Enterprise-Website-Overhaul",
-  "title": "Enterprise Website UI Overhaul",
-  "description": "Our current web application works, but its look and feel no longer measures up to the enterprise-level standard our clients expect. Every touch-point—homepage, global navigation, dashboards, forms, settings, and dense data views—needs a visual rethink that projects polish and trustworthiness while remaining highly usable.\n\nWhat I already have:\n• A logo and defined brand colours. \n• No comprehensive style guide or component library yet.\n\nWhat I need from you:\n• A cohesive UI/UX concept that elevates the entire site to an enterprise aesthetic. \n• High-fidelity, responsive mock-ups (Figma, Sketch, or Adobe XD are all fine) covering each key template. \n• A lightweight design system: typography scale, colour palette usage, button states, form elements, grid, and spacing rules so our development team can implement quickly. \n• Interactive prototype(s) to demonstrate flows and micro-interactions.\n\nAcceptance criteria:\n1. Visual language aligns with our logo/colours and instantly communicates credibility. \n2. Components are reusable and documented clearly inside the file. \n3. All screens are responsive for desktop and tablet; mobile views optional but appreciated. \n4. Handoff includes exported assets and a short Loom or PDF walkthrough explaining decisions.\n\nIf questions arise about workflows or technical constraints, I’m available for quick feedback so iterations stay on target.",
-  "budget": 1500.0,
-  "budget_min": 600.0,
-  "currency": "INR",
-  "posted_at": "2026-12-04T13:13:31+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "saas",
-   "mvp"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "saas",
-   "score": 2,
-   "summary_ru": "Клиенту нужен редизайн интерфейса существующего веб-приложения в корпоративном стиле: UI/UX-концепция, адаптивные макеты в Figma, дизайн-система и интерактивный прототип. Это работа дизайнера, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли только дизайн-работа в Figma, или также реализация новых интерфейсов в коде на существующем стеке?",
-    "Какой стек используется сейчас и есть ли ограничения по компонентам UI-библиотек?"
-   ]
-  },
-  "found_at": "2026-12-04T14:07:03+00:00"
- },
- {
-  "id": "flru:5531469",
-  "source": "flru",
-  "url": "https://www.fl.ru/projects/5531469/skript-dlya-avtomatizatsii-telegram.html",
-  "title": "Скрипт для автоматизации Telegram",
-  "description": "Нужно починить скрипт, который сам постит контент в 10 каналов одновременно. Остались файлы от прошлого разработчика. Я не умею в код, помогите настроить.\n\nПароль для архива -...",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "Fri, 04 Dec 2026 14:04:31 GMT",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "automation",
-   "fixes"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "fixes",
-   "score": 6,
-   "summary_ru": "Заказчик просит починить и настроить скрипт, который автоматически публикует контент в 10 Telegram-каналов одновременно. Код остался от предыдущего разработчика, заказчик сам в коде не разбирается. Бюджет не указан.",
-   "reply": "Вам нужно починить скрипт, который публикует контент сразу в 10 Telegram-каналов, и настроить его так, чтобы дальше он работал без вашего участия. Сначала разберу файлы прошлого разработчика и найду, где ломается постинг: обычно это токены ботов, права администратора в каналах, лимиты API или порядок запусков. После исправления настрою автоматический запуск по расписанию и коротко опишу, как всё проверять, не зная кода. По срокам ориентируюсь на 1–3 дня, точнее скажу после просмотра кода. Какие ошибки сейчас появляются при запуске? И можете прислать код не архивом с паролем, а отдельными файлами или ссылкой на репозиторий? Примеры моих работ с живыми демо: https://grachoffprod.github.io/portfolio/\nYakov",
-   "reply_ru": "Вам нужно починить скрипт, который публикует контент сразу в 10 Telegram-каналов, и настроить его так, чтобы дальше он работал без вашего участия. Сначала разберу файлы прошлого разработчика и найду, где ломается постинг: обычно это токены ботов, права администратора в каналах, лимиты API или порядок запусков. После исправления настрою автоматический запуск по расписанию и коротко опишу, как всё проверять, не зная кода. По срокам ориентируюсь на 1–3 дня, точнее скажу после просмотра кода. Какие ошибки сейчас появляются при запуске? И можете прислать код не архивом с паролем, а отдельными файлами или ссылкой на репозиторий? Примеры моих работ с живыми демо: https://grachoffprod.github.io/portfolio/\nYakov",
-   "questions": [
-    "Какие ошибки появляются при запуске скрипта и на каком этапе он перестаёт постить?",
-    "Как удобнее передать код: отдельными файлами, ссылкой на репозиторий или архивом? Пароль от архива прошу прислать отдельно, если архив всё же нужен.",
-    "Что сейчас публикуется в каналы (текст, фото, видео) и по какому расписанию?"
-   ]
-  },
-  "found_at": "2026-12-04T14:07:03+00:00"
- },
- {
-  "id": "flru:5531467",
-  "source": "flru",
-  "url": "https://www.fl.ru/projects/5531467/ii-avtomatizatsiya-dlya-kosmetologii.html",
-  "title": "Ии-автоматизация для косметологии",
-  "description": "ИИ-сотрудника, который работает 24/7:\n\n• Отвечает за 3–7 секунд и консультирует пациентов 24/7 — по телефону и в мессенджерах.\n• Передает информацию администратору и помогает...",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "Fri, 04 Dec 2026 12:34:39 GMT",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "automation",
-   "score": 6,
-   "summary_ru": "Нужен ИИ-ассистент для косметологической клиники, который круглосуточно отвечает пациентам по телефону и в мессенджерах, консультирует и передаёт информацию администратору. Описание обрезано, поэтому часть требований пока не ясна.",
-   "reply": "Правильно понимаю, что нужен ИИ-ассистент для клиники: он круглосуточно отвечает пациентам в мессенджерах и по телефону, консультирует по процедурам и передаёт заявки администратору. Предлагаю строить решение на языковой модели с базой знаний клиники (услуги, цены, врачи, расписание), Telegram-боте для мессенджеров и голосовом канале через подключение телефонии. Обращения будут передаваться в CRM или таблицу с уведомлением администратора. Быстрые ответы за несколько секунд обеспечим выбором быстрой модели и кэшированием частых вопросов. Ориентировочно MVP с текстовым чатом и передачей администратору займёт 2–3 недели, голосовой канал добавлю отдельным этапом. Какой телефонией пользуется клиника и какие мессенджеры нужны? Есть ли CRM, куда передавать заявки?\n\nПримеры работ с живыми демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Правильно понимаю, что нужен ИИ-ассистент для клиники: он круглосуточно отвечает пациентам в мессенджерах и по телефону, консультирует по процедурам и передаёт заявки администратору. Предлагаю строить решение на языковой модели с базой знаний клиники (услуги, цены, врачи, расписание), Telegram-боте для мессенджеров и голосовом канале через подключение телефонии. Обращения будут передаваться в CRM или таблицу с уведомлением администратора. Быстрые ответы за несколько секунд обеспечим выбором быстрой модели и кэшированием частых вопросов. Ориентировочно MVP с текстовым чатом и передачей администратору займёт 2–3 недели, голосовой канал добавлю отдельным этапом. Какой телефонией пользуется клиника и какие мессенджеры нужны? Есть ли CRM, куда передавать заявки?\n\nПримеры работ с живыми демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какой телефонией пользуется клиника и нужен ли голосовой канал с первого этапа?",
-    "Какие мессенджеры нужны (Telegram, WhatsApp и другие) и есть ли CRM, куда передавать заявки?",
-    "Какой объём информации должен знать ассистент: прайс, врачи, расписание, онлайн-запись?"
-   ]
-  },
-  "found_at": "2026-12-04T14:07:03+00:00"
  }
 ]
