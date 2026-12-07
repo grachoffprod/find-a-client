@@ -1,5 +1,307 @@
 [
  {
+  "id": "freelancer:40854323",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/ai-integration/Data-Software-Integration",
+  "title": "AI and Data/Software Integration",
+  "description": "Required :\n\nLocation : INDONESIA.\n\nintegration of AI capabilities with the existing product, enabling users to ask questions in natural language and receive accurate, relevant answers based on available system data and documents.\n\nThe solution must be designed to ensure reliability, accuracy, and ease of use, with a flexible knowledge base that can be automatically updated whenever source documents change and synchronized or replicated across other systems.\n\nThe integration should also be scalable and maintainable, allowing future enhancements and additional data sources without requiring significant changes to the existing product.",
+  "budget": 20000.0,
+  "budget_min": 10000.0,
+  "currency": "AUD",
+  "posted_at": "2026-12-07T09:01:05+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 6,
+   "summary_ru": "Нужно подключить ИИ к существующему продукту, чтобы пользователи задавали вопросы на естественном языке и получали ответы на основе данных системы и документов. База знаний должна автоматически обновляться при изменении источников и синхронизироваться с другими системами. Бюджет 20 000 AUD, но есть требование по локации (Индонезия).",
+   "reply": "You need a natural-language Q&A layer on top of your existing product, grounded in its data and documents, with a knowledge base that refreshes when sources change and syncs to other systems. I would build it as a retrieval pipeline: documents and records are chunked and embedded into a vector store, a change listener (webhook or scheduled diff) re-indexes updated sources, and the LLM answers only from retrieved context with source citations to keep answers accurate. The API layer stays separate from your product, so new data sources can be added as connectors without touching the core. For a first working version with one or two sources and the sync pipeline, I estimate 3–4 weeks. Which data sources and document formats should be covered first, and does the Indonesia location requirement apply to the contractor or to where the data is hosted? You can see live demos at https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен слой вопросов и ответов на естественном языке поверх существующего продукта, который опирается на данные и документы системы, с базой знаний, которая обновляется при изменении источников и синхронизируется с другими системами. Я бы построил это как конвейер поиска: документы и записи разбиваются на фрагменты и индексируются в векторном хранилище, слушатель изменений (вебхук или плановое сравнение) переиндексирует обновлённые источники, а LLM отвечает только на основе найденного контекста с указанием источников, чтобы ответы были точными. Слой API остаётся отдельным от продукта, поэтому новые источники данных можно добавлять как коннекторы без изменения ядра. Для первой рабочей версии с одним-двумя источниками и конвейером синхронизации я оцениваю срок в 3–4 недели. Какие источники данных и форматы документов нужно покрыть в первую очередь, и требование по локации (Индонезия) относится к исполнителю или к месту хранения данных? Живые демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какие источники данных и форматы документов нужно подключить в первую очередь?",
+    "Требование по локации (Индонезия) относится к исполнителю или к месту хранения и обработки данных?"
+   ]
+  },
+  "found_at": "2026-12-07T09:03:15+00:00"
+ },
+ {
+  "id": "freelancer:40854306",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/web-development/Fitness-Challenge-Competition-App",
+  "title": "Fitness Challenge Competition App",
+  "description": "I'm looking to develop a web application for a fitness challenge that will engage users in competition. The app should facilitate a fun and motivating environment where users can compete against each other by tracking their steps or distance.\n\nKey Features:\n- Competition Setup: Allow users to create and join competitions.\n- Tracking: Participants can track their steps or distance using fitness trackers, health apps, or entering manual screenshots.\n- Leaderboards: Display real-time rankings based on the tracked metrics.\n- User Profiles: Allow users to create profiles showcasing their progress and achievements.\n- Notifications: Send reminders and updates about the competition.\n\nIdeal Skills and Experience:\n- Proficiency in web development (front-end and back-end).\n- Experience with fitness tracking APIs and integrating health apps.\n- Strong UI/UX design skills to ensure the app is user-friendly and engaging.\n- Knowledge of database management to handle user data and competition metrics.\n\nLooking for someone who can deliver a high-quality, reliable, and engaging web application.",
+  "budget": 37500.0,
+  "budget_min": 12500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-07T08:43:49+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "saas"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "saas",
+   "score": 5,
+   "summary_ru": "Клиент хочет веб-приложение для фитнес-челленджей, где пользователи создают и проходят соревнования по шагам или дистанции, видят рейтинг в реальном времени, ведут профиль с прогрессом и получают уведомления. Бюджет небольшой (37 500 INR), а интеграции с трекерами сильно увеличивают объем работ.",
+   "reply": "You want a web app where people create and join step or distance challenges, follow live leaderboards, keep profiles with their progress, and get reminders. I would build it with a React front end, a Node.js back end, and PostgreSQL, using AI-assisted development to keep the timeline short. Tracker integrations such as Google Fit, Apple Health, or Strava are the costliest part, so I would start with manual entry and screenshot upload plus one tracker, then add the rest. A focused MVP should take about 3–4 weeks. You can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nWhich tracker or health app should come first, and do you need email, Telegram, or push notifications?\n\nYakov",
+   "reply_ru": "Вам нужно веб-приложение, где пользователи создают и проходят челленджи по шагам или дистанции, следят за рейтингом в реальном времени, ведут профиль с прогрессом и получают напоминания. Я бы собрал его на React для фронтенда, Node.js для бэкенда и PostgreSQL, используя разработку с помощью ИИ-ассистентов, чтобы сократить сроки. Интеграции с трекерами, такими как Google Fit, Apple Health или Strava, самая дорогая часть работы, поэтому я бы начал с ручного ввода и загрузки скриншотов плюс один трекер, а остальные добавил позже. Сфокусированный MVP займет около 3–4 недель. Живые демо можно посмотреть в моем портфолио: https://grachoffprod.github.io/portfolio/\n\nКакой трекер или приложение для здоровья нужно подключить в первую очередь и нужны ли уведомления по email, в Telegram или push?\n\nYakov",
+   "questions": [
+    "Какой фитнес-трекер или приложение для здоровья нужно подключить в первую очередь?",
+    "Нужны ли уведомления по email, в Telegram или push-уведомления?",
+    "Требуется ли мобильная версия или достаточно адаптивного веб-интерфейса?"
+   ]
+  },
+  "found_at": "2026-12-07T09:03:15+00:00"
+ },
+ {
+  "id": "freelancer:40854303",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/sales/MENA-Region-Sales-Representative-Needed-40854303",
+  "title": "MENA Region Sales Representative Needed for Liwan Studio",
+  "description": "Project Details\n₹5000.00 – 6000.00 INR\n\nTitle: MENA Region Liwan Studio Sales Representative - for Creative Design & Social Media Software | Freelance | Commission-Based\n\nCompany: Flowzant Technologies Pvt. Ltd.\nProduct: Liwan Studio\nEngagement: Freelance / Commission-Based\n\nAbout Liwan Studio\n\nLiwan Studio is an Arabic-first graphic design and publishing application developed for creating professional social media graphics, marketing materials, bilingual designs, and print-ready documents.\n\nAvailable on both the Apple App Store (iPad/iOS and macOS), Liwan Studio is designed to make professional graphic design and Arabic publishing more accessible.\nApp Store:https://apps.apple.com/app/liwan-studio/id6802339751\n\nWebsite: https://flowzant.com\n\nJob Description\n\nWe are looking for enthusiastic and results-driven Freelance Sales Representatives to promote Liwan Studio and acquire new customers internationally.\n\nYou will be responsible for introducing the application to potential customers, demonstrating its value, generating interest, and converting prospects into paying subscribers.\n\nThis is a remote, freelance opportunity with a performance-based commission structure.\n\nResponsibilities\n\n- Identify and approach potential customers who may benefit from Liwan Studio.\n- Promote Liwan Studio through LinkedIn, Facebook, Instagram, WhatsApp, email, and other relevant channels.\n- Reach out to graphic designers, design studios, marketing agencies, publishers, content creators, and businesses.\n- Explain the application's features, benefits, and subscription plans to prospective customers.\n- Generate qualified leads and convert them into paying subscribers.\n- Maintain communication with potential customers and follow up on enquiries.\n- Use your assigned referral and promotional codes to track customer acquisitions.\n- Provide periodic updates on sales activities and results.\n\nIdeal Candidate\n\n- Previous experience in sales, business development, or digital marketing.\n- Experience selling software subscriptions or digital services is preferred.\n- Good communication and interpersonal skills.\n- Ability to identify potential customers and generate leads independently.\n- Comfortable communicating with international customers.\n- Self-motivated, proactive, and target-oriented.\n- Experience in graphic design, publishing, or creative software sales will be an advantage.\n\nTarget Customers\n\nPotential customers include:\n\n- Graphic designers and freelance designers.\n- Marketing and advertising agencies.\n- Social media managers and content creators.\n- Publishers and printing businesses.\n- Small and medium-sized businesses.\n- Arabic-speaking professionals and organisations.\n- Businesses requiring Arabic-English bilingual design materials.\n\nCompensation\n\n- Freelance, commission-based engagement.\n- Commission will be paid for successful paid subscriptions generated through your assigned promotional code.\n- No commission is payable for downloads or free-trial registrations alone.\n- Commission rates, eligibility conditions, and payment schedules will be communicated before engagement.\n\nWork Arrangement\n\n- Fully remote.\n- Flexible working hours.\n- International sales opportunities.\n- Individual promotional links and codes will be provided for tracking performance.\n- Performance will be evaluated based on successful customer acquisition and paid subscriptions.\n\nHow to Apply\n\nPlease include the following information in your proposal:\n\n1. Brief introduction and relevant sales experience.\n2. Experience selling SaaS products or software subscriptions, if any.\n3. Your proposed approach for promoting Liwan Studio.\n4. Target markets or regions you can cover.\n5. Examples of previous sales or business development achievements, if available.\n\nWe are looking for motivated individuals interested in building a long-term working relationship based on performance and mutual growth.\n\n**Join us in bringing Liwan Studio to designers, creators, and businesses worldwide!**",
+  "budget": 12500.0,
+  "budget_min": 1500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-07T08:42:13+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "saas"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "saas",
+   "score": 1,
+   "summary_ru": "Фриланс-позиция по продажам и привлечению клиентов для Liwan Studio (графический редактор для соцсетей и публикаций) с оплатой только за комиссию. Это не разработка, а торговый агент, поэтому проект не подходит под услуги.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": []
+  },
+  "found_at": "2026-12-07T09:03:15+00:00"
+ },
+ {
+  "id": "freelancer:40854296",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/administrative-support/Admin-Sales-Marketing-Support",
+  "title": "Admin, Sales and Marketing Support",
+  "description": "I need ongoing support with day-to-day administration, sales activities, and marketing tasks to help keep my work organized and moving forward.\n\nYour core responsibilities will include:\n- Managing emails, calendar appointments, and reminders\n- Finding sales leads and following up with potential customers\n- Organizing documents, reports, and customer information\n\nI also need support across general marketing activities as needed, including social media, content, and campaigns. Please be proactive, well organized, comfortable communicating professionally, and able to manage tasks reliably on a daily basis.",
+  "budget": 12500.0,
+  "budget_min": 1500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-07T08:38:50+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "booking"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "booking",
+   "score": 1,
+   "summary_ru": "Нужен ежедневный помощник по административной работе: почта, календарь, напоминания, поиск лидов, работа с документами и отчётами, а также маркетинг (соцсети, контент, кампании). Это не разработка, поэтому проект не подходит.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Есть ли в задаче какая-либо разработка, например CRM, автоматизация или интеграции с почтой и календарём?",
+    "Нужен ли постоянный сотрудник на ежедневную поддержку или разовые задачи?"
+   ]
+  },
+  "found_at": "2026-12-07T09:03:15+00:00"
+ },
+ {
+  "id": "freelancer:40854273",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/web-development/Pharma-Synthesis-Website-Development",
+  "title": "Pharma Synthesis Website Development",
+  "description": "I need a website to extract pharmaceutical synthesis information. Users can enter a chemical structure or SMILES string to retrieve detailed synthesis routes.\n\nKey Features:\n- Input: Chemical structure or SMILES string\n- Output: Step-by-step synthesis routes with reaction conditions\n- Data Source: Private database I will provide\n\nIdeal Skills & Experience:\n- Web development\n- Database integration\n- Familiarity with chemical structures and synthesis\n\nLooking for someone who can create a user-friendly interface and ensure accurate data retrieval from the private database.",
+  "budget": 37500.0,
+  "budget_min": 12500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-07T08:29:53+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 6,
+   "summary_ru": "Нужен веб-сайт, где пользователь вводит химическую структуру или SMILES-строку и получает пошаговые маршруты синтеза с условиями реакций из вашей приватной базы данных. Главная задача — точный поиск и интеграция с базой, а также понятный интерфейс.",
+   "reply": "You need a web app where users enter a structure or SMILES string and get back step-by-step synthesis routes with conditions, pulled from your private database. The core challenge is mapping that input to your data reliably, so I'd start by validating SMILES input and matching it against the database (exact and substructure search), then build a clean results view showing each step, reagents, and conditions. I'd use a modern stack with AI-assisted development, which keeps delivery fast. A first working version with search and results could be ready in about 1–2 weeks, with interface polish after that. Could you share the database format (SQL dump, CSV, or API) and whether you need substructure search or only exact matches? For a closer look at my recent work, see https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужно веб-приложение, где пользователь вводит структуру или SMILES-строку и получает пошаговые маршруты синтеза с условиями из вашей приватной базы данных. Основная задача — надёжно сопоставлять ввод с данными, поэтому я начну с валидации SMILES и поиска по базе (точное совпадение и поиск по подструктуре), а затем сделаю понятный экран результатов с каждым шагом, реагентами и условиями. Я использую современный стек и ИИ-ассистенты в разработке, что ускоряет сроки. Первая рабочая версия с поиском и результатами может быть готова примерно за 1–2 недели, а полировка интерфейса — после этого. Не могли бы вы передать формат базы данных (SQL-дамп, CSV или API) и уточнить, нужен ли поиск по подструктуре или только точное совпадение? Посмотреть мои последние работы можно здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "В каком формате будет предоставлена приватная база данных (SQL-дамп, CSV, API) и как она структурирована?",
+    "Нужен ли поиск по подструктуре и сходству структур, или достаточно точного совпадения по SMILES?"
+   ]
+  },
+  "found_at": "2026-12-07T09:03:15+00:00"
+ },
+ {
+  "id": "freelancer:40854258",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/ui-design/Product-Designer-Tester",
+  "title": "Product Designer and QA Tester",
+  "description": "1. Design: about 50% of the role\nDesign new features and screens from scratch, from user flows and wireframes to polished, high-fidelity Figma designs.\nBuild and maintain the Wozo design system: colors, typography, spacing, icons, buttons, and page themes.\nCreate a premium, clean, original look, never generic or template-like.\nMake interactive Figma prototypes so ideas can be tested before they're built.\nHand designs to developers with clear specs, and check that the final build matches the design.\nImprove existing screens based on user feedback and data.\n2. Testing: about 50% of the role\nWrite test plans and test cases for every new feature.\nDo manual testing across browsers (Chrome, Safari, Firefox, Edge) and mobile devices.\nRun regression tests before every release, so old features don't break.\nDo visual testing, so the screens match the designs to the pixel.\nTest accessibility (color contrast, keyboard use, screen readers) and basic performance.\nWrite clear bug reports with steps, screenshots, and videos, and follow each one until it's fixed.",
+  "budget": 37500.0,
+  "budget_min": 12500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-07T08:15:45+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "mvp"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "mvp",
+   "score": 1,
+   "summary_ru": "Вакансия на роль Product Designer и QA-тестировщика для продукта Wozo: примерно половина времени уходит на дизайн (Figma, дизайн-система, прототипы), половина на тестирование. Это найм на роль, а не разработка проекта.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Это постоянная позиция в штате или проектная работа с оплатой за результат?",
+    "Нужен ли один специалист сразу на дизайн и QA, или задачи разделены между людьми?"
+   ]
+  },
+  "found_at": "2026-12-07T09:03:15+00:00"
+ },
+ {
+  "id": "freelancer:40854206",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/full-stack-development/Full-Stack-Developer-for-Multi-40854206",
+  "title": "Full-Stack Developer for Multi-Tenant CRM",
+  "description": "We are looking for a talented and experienced Full Stack Developer to work on our CRM project.\n\nThe ideal candidate should have at least 5+ years of professional software development experience, with strong expertise in full-stack development, multi-tenant architecture, scalable system design, and modern JavaScript frameworks.\n\nWe are looking for someone who has practical experience in designing, developing, and maintaining scalable applications with secure and efficient architecture.\n\nKey Requirements:\n\n- Minimum 5+ years of professional Full Stack Development experience.\n- Strong knowledge of JavaScript and TypeScript.\n- Hands-on experience with modern JavaScript frameworks such as React.js, Next.js, Node.js, Express.js, or NestJS.\n- Strong understanding and practical experience with Multi-Tenant Architecture.\n- Good knowledge of scalable system design and application architecture.\n- Experience designing secure, maintainable, and scalable backend systems and APIs.\n- Strong understanding of databases such as MongoDB and PostgreSQL.\n- Experience with REST APIs, authentication, authorization, and tenant data isolation.\n- Knowledge of performance optimization, application security, and deployment practices.\n- Ability to review existing code, understand project architecture, identify improvements, and contribute to ongoing development.\n\nPreferred Experience:\n\n- Experience working on SaaS or CRM applications.\n- Experience designing systems for multiple organizations or tenants.\n- Knowledge of cloud platforms, Redis, background job processing, and AWS.\n- Ability to make sound technical decisions and suggest improvements to the existing architecture.\n\nWe are looking for a skilled developer who has real-world experience, strong technical knowledge, and the ability to understand complex application architectures.\n\nPlease share your relevant experience, previous projects involving multi-tenant architecture or scalable systems, and your preferred technology stack when applying.",
+  "budget": 100000.0,
+  "budget_min": 50000.0,
+  "currency": "INR",
+  "posted_at": "2026-12-07T08:15:35+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "crm",
+   "api_integration",
+   "saas"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "crm",
+   "score": 5,
+   "summary_ru": "Клиент ищет full-stack разработчика для доработки мультитенантной CRM: нужно проанализировать существующую архитектуру, улучшить изоляцию данных арендаторов, безопасность API и вести дальнейшую разработку. Бюджет 100 000 INR, требуется опыт от 5 лет и работа с MongoDB, PostgreSQL, React/Next.js/NestJS.",
+   "reply": "You're looking for a full-stack developer to take over a multi-tenant CRM: review the existing architecture, improve tenant data isolation and API security, and continue feature development. I build CRM systems, admin panels and SaaS web apps on a modern stack, with AI assistants in the workflow, which keeps delivery fast. My approach: first a short review of the codebase and tenancy model (auth, authorization, query scoping per tenant), then a prioritized list of improvements with estimates, then development in small iterative releases. An initial audit would take about 3–5 days. You can see my work with live demos here: https://grachoffprod.github.io/portfolio/\n\nWhat is the current stack, and is tenancy handled by separate databases or a shared schema? What would you like delivered in the first milestone?",
+   "reply_ru": "Вам нужен full-stack разработчик, который возьмёт на себя мультитенантную CRM: проверит существующую архитектуру, усилит изоляцию данных арендаторов и безопасность API и продолжит разработку функций. Я создаю CRM-системы, админ-панели и SaaS-веб-приложения на современном стеке, с ИИ-ассистентами в процессе работы, что ускоряет сроки. Мой подход: сначала короткий обзор кодовой базы и модели мультитенантности (аутентификация, авторизация, разделение запросов по арендаторам), затем приоритизированный список улучшений с оценками, после чего разработка небольшими итеративными релизами. Первичный аудит займёт около 3–5 дней. Мои работы с живыми демо здесь: https://grachoffprod.github.io/portfolio/\n\nКакой сейчас стек и как реализована мультитенантность: отдельные базы для каждого арендатора или общая схема? Что нужно получить в первом этапе?",
+   "questions": [
+    "Какой сейчас стек проекта и на каком этапе находится код?",
+    "Как реализована мультитенантность: отдельные базы данных для каждого клиента или общая схема с разделением по tenant_id?",
+    "Что должно быть готово в первом этапе работы?"
+   ]
+  },
+  "found_at": "2026-12-07T09:03:15+00:00"
+ },
+ {
+  "id": "flru:5531702",
+  "source": "flru",
+  "url": "https://www.fl.ru/projects/5531702/provesti-30-b2b-zvonkov-po-gotovoy-baze.html",
+  "title": "Провести 30 B2B-звонков по готовой базе",
+  "description": "Разовый проект с фиксированным объёмом. Нужно провести 30 B2B-звонков по предоставленной базе компаний и зафиксировать результат каждого контакта в нашей CRM.\n\nМы...",
+  "budget": 1500.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "Mon, 07 Dec 2026 08:38:55 GMT",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "crm"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "crm",
+   "score": 1,
+   "summary_ru": "Заказчик ищет исполнителя для разового проведения 30 B2B-звонков по готовой базе компаний с фиксацией результатов в его CRM. Это ручная работа по продажам, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли разработка или интеграция с CRM, или только ручное внесение результатов звонков?",
+    "Какой сценарий разговора и какие критерии результата нужно фиксировать?"
+   ]
+  },
+  "found_at": "2026-12-07T09:03:15+00:00"
+ },
+ {
+  "id": "flru:5531700",
+  "source": "flru",
+  "url": "https://www.fl.ru/projects/5531700/parser-saytov.html",
+  "title": "Парсер сайтов",
+  "description": "Необходимо спарсить сайты и телефонный номера указанных на них.",
+  "budget": 3000.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "Mon, 07 Dec 2026 08:24:31 GMT",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "automation",
+   "score": 4,
+   "summary_ru": "Нужно спарсить указанные сайты и извлечь с них телефонные номера. Бюджет небольшой (3000 ₽), объём и структура сайтов пока не уточнены.",
+   "reply": "Вы хотите собрать телефонные номера с заданного списка сайтов. Напишу скрипт на Python: он обойдёт страницы, включая разделы с контактами, найдёт номера регулярными выражениями, приведёт их к единому формату, уберёт дубли и выгрузит результат в Excel или CSV. Если сайты подгружают контент через JavaScript, подключу headless-браузер. Базовая версия и проверка на ваших сайтах займут около 1–2 дней.\n\nСколько сайтов нужно обработать и в каком формате удобнее получить результат? Есть ли на сайтах контент, который подгружается динамически?\n\nПримеры моих работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы хотите собрать телефонные номера с заданного списка сайтов. Напишу скрипт на Python: он обойдёт страницы, включая разделы с контактами, найдёт номера регулярными выражениями, приведёт их к единому формату, уберёт дубли и выгрузит результат в Excel или CSV. Если сайты подгружают контент через JavaScript, подключу headless-браузер. Базовая версия и проверка на ваших сайтах займут около 1–2 дней.\n\nСколько сайтов нужно обработать и в каком формате удобнее получить результат? Есть ли на сайтах контент, который подгружается динамически?\n\nПримеры моих работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Сколько сайтов нужно обработать и есть ли у них список адресов?",
+    "В каком формате нужен результат: Excel, CSV или что-то другое?",
+    "Есть ли на сайтах контент, который подгружается через JavaScript?"
+   ]
+  },
+  "found_at": "2026-12-07T09:03:15+00:00"
+ },
+ {
+  "id": "kwork:3274631",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3274631",
+  "title": "Скопировать сайт на Тильда",
+  "description": "Добрый вечер. Есть готовый сайт, мне нужна точная его копия на тильде (это делается за 3 минуты, знающие люди поймут) \nТак же нужно добавить небольшую страничку в дизайне сайта, там по сути добавлять то нечего",
+  "budget": 500.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-12-07 11:44:47",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "landing"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "landing",
+   "score": 3,
+   "summary_ru": "Нужно перенести готовый сайт в Tilda с максимально точным копированием дизайна и добавить одну небольшую страницу в том же стиле. Бюджет очень низкий (500 ₽), а ожидание «за 3 минуты» нереалистично.",
+   "reply": "Вам нужно перенести готовый сайт в Tilda с точной визуальной копией и добавить одну небольшую страницу в том же стиле. Я бы сначала разобрал структуру и блоки существующего сайта, затем повторил сетку, шрифты, цвета и отступы в Tilda и сверил результат с оригиналом по каждой странице. Новую страницу сделаю в той же системе блоков, чтобы она выглядела органично. Ориентировочно это 1–2 рабочих дня. Подскажите, пожалуйста: есть ли у вас доступ к исходникам или только ссылка на сайт, и что должна делать новая страница (текст, форма, ссылки)?\n\nПримеры моих работ с живыми демо смотрите здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужно перенести готовый сайт в Tilda с точной визуальной копией и добавить одну небольшую страницу в том же стиле. Я бы сначала разобрал структуру и блоки существующего сайта, затем повторил сетку, шрифты, цвета и отступы в Tilda и сверил результат с оригиналом по каждой странице. Новую страницу сделаю в той же системе блоков, чтобы она выглядела органично. Ориентировочно это 1–2 рабочих дня. Подскажите, пожалуйста: есть ли у вас доступ к исходникам или только ссылка на сайт, и что должна делать новая страница (текст, форма, ссылки)?\n\nПримеры моих работ с живыми демо смотрите здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Есть ли у вас доступ к исходникам сайта (код, файлы, хостинг) или только его публичная ссылка?",
+    "Что должна делать новая страница: просто текст и изображения, форма заявки или другие элементы?"
+   ]
+  },
+  "found_at": "2026-12-07T09:03:15+00:00"
+ },
+ {
   "id": "freelancer:40854232",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/backend-development/Build-Backend-for-Flutter-Booking",
@@ -14871,309 +15173,5 @@
    ]
   },
   "found_at": "2026-12-04T14:07:03+00:00"
- },
- {
-  "id": "kwork:3277297",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3277297",
-  "title": "Сверстать сайт по макету",
-  "description": "Нужно выполнить качественную верстку по макету Figma. Сделать нужно быстро, ссылку на макет скину в лс исполнителю.",
-  "budget": 500.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-12-04 16:35:52",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "site_template",
-   "score": 3,
-   "summary_ru": "Нужно сверстать сайт по макету из Figma с качественной вёрсткой. Бюджет 500 рублей, срок небольшой, ссылку на макет заказчик передаст исполнителю в личные сообщения.",
-   "reply": "Правильно понимаю, что нужна вёрстка сайта по макету из Figma: аккуратная разметка, точное соблюдение отступов, шрифтов и цветов, адаптивность под мобильные. Работаю на современном стеке и с помощью ИИ-ассистентов, поэтому для одной-двух страниц можно уложиться в 1–2 дня. Сначала сверю макет, затем сверстаю страницы и покажу результат для правок. Ссылку на Figma можно прислать сюда или в личные сообщения. Живые демо смотрите в портфолио: https://grachoffprod.github.io/portfolio/\n\nСколько страниц в макете и нужна ли адаптация под планшеты и телефоны? Есть ли анимации или интерактивные элементы, которые нужно повторить?\n\nYakov",
-   "reply_ru": "Правильно понимаю, что нужна вёрстка сайта по макету из Figma: аккуратная разметка, точное соблюдение отступов, шрифтов и цветов, адаптивность под мобильные. Работаю на современном стеке и с помощью ИИ-ассистентов, поэтому для одной-двух страниц можно уложиться в 1–2 дня. Сначала сверю макет, затем сверстаю страницы и покажу результат для правок. Ссылку на Figma можно прислать сюда или в личные сообщения. Живые демо смотрите в портфолио: https://grachoffprod.github.io/portfolio/\n\nСколько страниц в макете и нужна ли адаптация под планшеты и телефоны? Есть ли анимации или интерактивные элементы, которые нужно повторить?\n\nYakov",
-   "questions": [
-    "Сколько страниц нужно сверстать и есть ли в макете несколько разрешений (десктоп, планшет, мобильная версия)?",
-    "Есть ли в макете анимации, слайдеры, формы или другие интерактивные элементы, которые нужно реализовать?"
-   ]
-  },
-  "found_at": "2026-12-04T14:07:03+00:00"
- },
- {
-  "id": "telegram:FreelancehuntProjects/911212",
-  "source": "telegram",
-  "url": "https://t.me/FreelancehuntProjects/911212",
-  "title": "Налаштувати GA4 події та фільтри на Opencart",
-  "description": "Налаштувати GA4 події та фільтри на Opencart\n💰\n 900 UAH\n🛠\n#интернет_магазины_и_e_commerce\n#сопровождение_сайтов\nЩо потрібно зробити:\n1) Додати потрібні GA4 події в списки товарів, карту товарів, оформлення замовлення, зміну оплати та доставки\n2) поправити фільтри в каталозі згідно дизайну в Figma",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "2026-12-04T13:27:16+00:00",
-  "lang": "ru",
-  "project_type": null,
-  "direct": true,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "shop",
-   "score": 5,
-   "summary_ru": "Настройка событий GA4 (списки товаров, карточка товара, оформление заказа, смена оплаты и доставки) и правка фильтров каталога в OpenCart по макету Figma. Бюджет небольшой (900 UAH), задача понятная.",
-   "reply": "Привіт! Правильно розумію, що потрібно додати GA4-події для списку й картки товару, оформлення замовлення, зміни оплати та доставки в OpenCart, а також привести фільтри каталогу у відповідність до макета у Figma? Підхід такий: спочатку перевірю поточні шаблони та наявний GTM/gtag, далі додам події за схемою GA4 ecommerce з коректними параметрами (item_id, item_name, price, currency), а фільтри доопрацюю по Figma. Орієнтовний термін — 2–3 дні. Для прямого замовлення можу прийняти оплату в USDT (TRC20 / TON) або іншим зручним способом, обговоримо.\n\nЧи є доступ до адмінки та GA4/GTM, і яка версія OpenCart?\n\nПортфоліо з живими демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Привет! Правильно ли я понимаю, что нужно добавить события GA4 для списка и карточки товара, оформления заказа, смены оплаты и доставки в OpenCart, а также привести фильтры каталога в соответствие с макетом в Figma? Подход такой: сначала проверю текущие шаблоны и имеющийся GTM/gtag, затем добавлю события по схеме GA4 ecommerce с корректными параметрами (item_id, item_name, price, currency), а фильтры доработаю по Figma. Ориентировочный срок — 2–3 дня. Для прямого заказа могу принять оплату в USDT (TRC20 / TON) или другим удобным способом, обсудим.\n\nЕсть ли доступ к админке и GA4/GTM, и какая версия OpenCart?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какая версия OpenCart используется и уже установлен ли GTM или GA4 на сайте?",
-    "Есть ли доступ к админке, хостингу и макету в Figma?"
-   ]
-  },
-  "found_at": "2026-12-04T14:07:03+00:00"
- },
- {
-  "id": "freelancer:40850318",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/javascript/BRAZIL-DEVELOPERS-ONLY-MANDATORY-NET-40850318",
-  "title": "BRAZIL DEVELOPERS ONLY – MANDATORY VB.NET / ASP.NET WEB FORMS TEST – SENIOR FULL-STACK DEVELOPER -- 2",
-  "description": "# IMPORTANT – MANDATORY TECHNICAL SCREENING TEST – READ BEFORE BIDDING\n\n**BRAZIL-BASED DEVELOPERS ONLY.**\n\nI am receiving too many automated, generic and irrelevant bids. Therefore, ALL applicants must complete the following technical screening test as part of their proposal.\n\n**IF YOU DO NOT ANSWER ALL 5 QUESTIONS BELOW, YOUR BID WILL BE IGNORED.**\n\nDo not send generic introductions, AI-generated copy-and-paste proposals or statements saying you can do everything.\n\nI am looking for a genuine SENIOR FULL-STACK DEVELOPER with real commercial experience upgrading existing ASP.NET Web Forms applications using VB.NET and SQL Server.\n\n## MANDATORY TECHNICAL TEST\n\n**QUESTION 1 – ASP.NET WEB FORMS**\n\nYou inherit an existing website containing hundreds of ASP.NET Web Forms pages using VB.NET code-behind files.\n\nHow would you upgrade and modernise the application while preserving its existing functionality, page structure, session handling and business logic?\n\nExplain the actual technical approach you would take.\n\n**QUESTION 2 – VB.NET**\n\nAn existing ASP.NET Web Forms page has complicated VB.NET code-behind containing database calls, business logic and event handlers.\n\nHow would you identify inefficient code, fix bugs, improve performance and refactor the code without breaking existing functionality?\n\nGive a practical example.\n\n**QUESTION 3 – SQL SERVER**\n\nAn existing website is experiencing slow page loading because of inefficient SQL queries and stored procedures.\n\nHow would you investigate and optimise the database performance?\n\nMention the actual SQL Server tools and techniques you would use.\n\n**QUESTION 4 – EXISTING WEBSITE FEATURES AND BUG FIXING**\n\nYou are given an established website with user accounts, games, credits, payments, forums and administration.\n\nHow would you systematically upgrade the existing layouts, improve features, fix bugs, optimise functionality and ensure everything continues working correctly?\n\nExplain your testing and regression prevention process.\n\n**QUESTION 5 – MOBILE RESPONSIVENESS**\n\nThe existing website was originally designed for desktop computers and contains fixed-width layouts, tables, forms and complex interfaces.\n\nHow would you make the entire application responsive across mobile phones, tablets and desktop computers without redesigning the whole website?\n\nExplain your approach.\n\n## IMPORTANT APPLICATION REQUIREMENTS\n\nYour proposal MUST ALSO INCLUDE:\n\n1. Confirmation that you are physically based in Brazil and your city.\n2. Your actual years of ASP.NET Web Forms experience.\n3. Your actual years of VB.NET experience.\n4. Your SQL Server experience.\n5. Examples of existing applications you have personally upgraded.\n6. Your availability and expected project budget.\n\n**NO ANSWERS = NO CONSIDERATION.**\n\nI will assess applicants based on the technical quality and relevance of their answers, not how quickly they bid or how impressive their profile sounds.\n\nI will only consider developers who can demonstrate genuine experience with ASP.NET Web Forms, VB.NET and SQL Server.\n\nThis is a substantial full-stack website upgrade involving layouts, features, functionality, bug fixing, optimisation, backend improvements, database work and mobile responsiveness.\n\n**AUTOMATED BIDDERS, JUNIOR DEVELOPERS AND DEVELOPERS WITHOUT REAL VB.NET / ASP.NET WEB FORMS EXPERIENCE: PLEASE DO NOT BID.**",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "GBP",
-  "posted_at": "2026-12-04T13:04:39+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "fixes"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "fixes",
-   "score": 2,
-   "summary_ru": "Заказчик ищет разработчика, который модернизирует большой legacy-сайт на ASP.NET Web Forms и VB.NET с SQL Server, исправит баги и адаптирует вёрстку под мобильные устройства. Работать можно только разработчикам из Бразилии, и нужно подтвердить опыт VB.NET/Web Forms.",
-   "reply": "Your brief describes an established ASP.NET Web Forms site with hundreds of VB.NET code-behind pages. The goal is to modernise it while keeping session handling, business logic and the SQL Server layer intact. I would start with an audit: map pages to their data access, find slow queries using execution plans and Query Store, and cover the critical flows (accounts, credits, payments) with regression tests before changing anything. After that I would fix the most serious bugs first, then make layouts responsive page by page instead of redesigning everything. I can't confirm the Brazil-only requirement or the years of VB.NET and Web Forms experience you ask for, so I may not meet your screening criteria. Would you consider a remote developer based outside Brazil, and is performance or mobile layout the higher priority? You can see my recent work at https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "В вашем брифе описан действующий сайт на ASP.NET Web Forms с сотнями страниц VB.NET code-behind. Задача — модернизировать его, сохранив обработку сессий, бизнес-логику и работу с SQL Server. Я бы начал с аудита: сопоставил бы страницы с обращениями к данным, нашёл медленные запросы через планы выполнения и Query Store и покрыл бы критичные сценарии (аккаунты, кредиты, платежи) регрессионными тестами до любых изменений. Затем я бы сначала исправил самые серьёзные баги, а вёрстку сделал адаптивной постранично, без полного редизайна. Я не могу подтвердить требование о том, что исполнитель должен быть из Бразилии, и опыт работы с VB.NET и Web Forms в указанных вами годах, поэтому могу не соответствовать критериям отбора. Рассмотрите ли вы удалённого разработчика не из Бразилии и что важнее: производительность или мобильная вёрстка? Мои последние работы можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nЯков",
-   "questions": [
-    "Рассматриваете ли вы удалённого разработчика не из Бразилии, если опыт работы с этим стеком подтверждён примерами?",
-    "Что для вас приоритетнее на старте: производительность и исправление багов или адаптивная вёрстка?"
-   ]
-  },
-  "found_at": "2026-12-04T13:10:41+00:00"
- },
- {
-  "id": "freelancer:40850314",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/web-design/Lead-Generating-Business-Website-Build-40850314",
-  "title": "Lead-Generating Business Website Build",
-  "description": "I need a clean, fast and conversion-focused business website built from the ground up. The sole purpose of the site is to generate more customer enquiries, so every element—from layout and copy placement to load speed—has to push visitors toward getting in touch.\n\nYou’ll handle the full build: planning the site structure, designing a professional look that matches my brand, developing the pages, and setting up all enquiry-driving features such as clear calls-to-action, an intuitive contact form, click-to-call buttons and basic on-page SEO. WordPress, Webflow or another modern CMS is fine as long as it lets me edit content easily later.\n\nPlease share recent sites you’ve launched for service-based businesses, outline your proposed approach, and include a realistic turnaround time. I’m ready to start as soon as I find the right fit and I’m available for quick feedback to keep things moving smoothly.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-12-04T13:00:33+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "site_template",
-   "score": 6,
-   "summary_ru": "Заказчик ищет быстрый, ориентированный на конверсию сайт для бизнеса с нуля: структура, дизайн под бренд, призывы к действию, форма обратной связи, кнопки звонка и базовое SEO, с удобным редактированием контента. Бюджет 750 USD.",
-   "reply": "You need a fast, conversion-focused company website that turns visitors into enquiries, with a design matched to your brand, clear calls-to-action, a contact form, click-to-call buttons, basic SEO, and content you can edit yourself later. My approach: map the site structure and key messages first, then design the main pages around the enquiry path, build with a modern stack and AI-assisted development to keep the site fast and lightweight, and set up an easy-to-edit content system. For a site of around 5–7 pages, I estimate 2–3 weeks including two rounds of feedback. Could you share your brand assets (logo, colours, fonts) and the list of services to feature? Also, do you have a preferred CMS, or would you like me to recommend one?\n\nYou can see live demos of my work here: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен быстрый сайт компании, ориентированный на конверсию, который превращает посетителей в заявки: с дизайном под ваш бренд, понятными призывами к действию, формой обратной связи, кнопками звонка, базовым SEO и контентом, который вы сможете редактировать сами. Мой подход: сначала продумаю структуру сайта и ключевые сообщения, затем спроектирую основные страницы вокруг пути к заявке, соберу сайт на современном стеке с помощью ИИ-ассистентов, чтобы он был быстрым и лёгким, и настрою удобную систему редактирования контента. Для сайта примерно из 5–7 страниц оцениваю срок в 2–3 недели, включая два раунда правок. Не могли бы вы поделиться фирменными материалами (логотип, цвета, шрифты) и списком услуг для вывода на сайт? И есть ли у вас предпочтительная CMS, или порекомендовать вам вариант?\n\nЖивые демо моих работ здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какие фирменные материалы есть (логотип, цвета, шрифты) и нужен ли новый дизайн с нуля?",
-    "Какие услуги и сколько страниц нужно вывести на сайт?",
-    "Есть ли предпочтение по CMS (WordPress, Webflow и др.) или порекомендовать вам вариант?"
-   ]
-  },
-  "found_at": "2026-12-04T13:10:41+00:00"
- },
- {
-  "id": "freelancer:40850302",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/electrical-engineering/Albanian-Grid-Stability-Study-using",
-  "title": "Albanian Grid PV Stability Study using DigSilent Power Factory",
-  "description": "I'm looking for an experienced power systems engineer to help me with a dynamic simulation study. The study looks at how large solar PV plants affect the stability of the Albanian transmission system.\n\nWhat I need help with:\n\nGrid model. Build or adapt a model of the Albanian 220 kV / 400 kV transmission network. It needs the major hydro power plants and the Karavasta PV plant.\nIntegration scenarios. Simulate several cases:\nKaravasta PV only\nKaravasta + Spitalla PV\nEach of the above with and without Battery Energy Storage (BESS)\nDynamic performance under disturbances:\nFrequency response and rate of change of frequency (RoCoF)\nVoltage stability and reactive power demand\nFault ride-through (FRT) compliance of the PV inverters\nMitigation strategies:\nBESS for frequency and voltage support\nSynthetic inertia and fast frequency response from PV inverters\nTransmission reinforcement, such as FACTS devices (SVC/STATCOM) and synchronous condensers\nComparison against ENTSO-E criteria. Check the results against ENTSO-E stability requirements and network codes (e.g., RfG).\nRecommendations. Give practical recommendations for Albanian grid codes and renewable integration policy.\n\nDeliverables:\n\nSimulation model files with documented assumptions\nPlots and tables of results for each scenario\nA short technical report explaining the findings and recommendations\nA walkthrough or explanation session so I understand the methods and results\n\nRequired skills:\n\nStrong experience in power system dynamics and stability studies\nHands-on use of DIgSILENT PowerFactory, PSSE, or a similar tool (please say which you use)\nModelling of inverter-based resources (PV, BESS, grid-forming/grid-following control)\nKnowledge of ENTSO-E network codes and grid code compliance studies\nExperience with Balkan or ENTSO-E grids is a plus",
-  "budget": 250.0,
-  "budget_min": 30.0,
-  "currency": "USD",
-  "posted_at": "2026-12-04T12:49:46+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "api_integration",
-   "score": 1,
-   "summary_ru": "Заказчик ищет инженера по энергосистемам для динамического моделирования устойчивости сети Албании с солнечными электростанциями и BESS в DIgSILENT PowerFactory или PSSE, включая соответствие требованиям ENTSO-E. Это инженерный расчётный проект, а не разработка ПО, поэтому он не подходит под услуги Якова.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Есть ли у вас готовая модель сети в PowerFactory или PSSE, или её нужно строить с нуля?",
-    "Нужна ли только техническая часть расчётов, или также разработка каких-либо программных инструментов для автоматизации сценариев?"
-   ]
-  },
-  "found_at": "2026-12-04T13:10:41+00:00"
- },
- {
-  "id": "freelancer:40850285",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/lead-generation/Real-Estate-Lead-Appointment-Setter",
-  "title": "Real Estate Lead Appointment Setter",
-  "description": "Tengo una cartera de leads inmobiliarios que ya mostraron interés y necesitan seguimiento inmediato. Tu labor será llamarlos, confirmar si desean comprar o vender y en qué zona, y, sobre todo, dejar cerrada una cita en mi calendario con el agente adecuado.\n\nProporciono: acceso al CRM, guion base y enlace directo al calendario. Necesito un registro diario de cada llamada, el estado del lead actualizado en el sistema y la confirmación de las citas programadas. Busco a alguien que hable español con soltura, sea persistente, organizado y cómodo trabajando con herramientas tipo dialer y CRM. Si puedes empezar cuanto antes, hablemos.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-12-04T12:29:34+00:00",
-  "lang": "es",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "crm",
-   "booking"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "booking",
-   "score": 2,
-   "summary_ru": "Заказчик ищет человека для обзвона лидов по недвижимости: уточнить намерения клиентов, внести результаты в CRM и записать встречи в календарь агента. Это телефонная работа с ручным обзвоном, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли какая-либо разработка или настройка CRM и календаря, или требуется только обзвон и работа в существующих инструментах?",
-    "Есть ли у заказчика планы на интеграцию CRM с календарем или телефонией, например через API?"
-   ]
-  },
-  "found_at": "2026-12-04T13:10:41+00:00"
- },
- {
-  "id": "freelancer:40850269",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/python/Build-Powered-Microsoft-Teams-App",
-  "title": "Build AI-Powered Microsoft Teams App",
-  "description": "Microsoft Teams Native App Developer – Custom Teams App, AI Copilot & Notifications\n\nWe are looking for an experienced Microsoft Teams developer to design and build a custom native Microsoft Teams application with integrated AI Copilot capabilities, team chat functionality, and automated Teams notifications.\n\nProject Scope\n\nThe project will involve developing the following core components:\n\n1. Custom Microsoft Teams Native App\n\n* Build a custom application that integrates natively with Microsoft Teams.\n* Develop a user-friendly interface within the Teams environment.\n* Integrate with Microsoft Graph API and relevant Microsoft Teams services.\n* Support appropriate Teams functionality, permissions, and authentication.\n\n2. Team Chat with AI Copilot\n\n* Develop an AI-powered Copilot experience integrated into Teams chat.\n* Enable users to interact with an AI assistant through natural language.\n* Support contextual conversations and relevant team information.\n* Integrate with LLMs and backend services as required.\n* Enable AI-powered responses, assistance, and workflow automation.\n\n3. Microsoft Teams Notifications\n\n* Implement automated notifications within Microsoft Teams.\n* Send real-time notifications based on defined events and triggers.\n* Support targeted notifications to individual users, groups, or teams.\n* Configure notification workflows and delivery mechanisms.\n\nRequired Technical Expertise\n\n* Microsoft Teams App Development\n* Microsoft Teams Toolkit / Teams SDK\n* Microsoft Graph API\n* Microsoft Bot Framework or Microsoft 365 Agents SDK\n* Azure Functions and Azure App Services\n* Microsoft Entra ID and OAuth 2.0\n* Python / Node.js / TypeScript\n* LLM and AI Copilot integrations\n* Adaptive Cards and Teams notifications\n\nIdeal Candidate\n\n* Proven experience building and deploying custom Microsoft Teams applications.\n* Hands-on experience integrating AI assistants or Copilots into enterprise applications.\n* Strong understanding of Microsoft 365 ecosystem and Teams architecture.\n* Experience with secure authentication, API integrations, and enterprise-grade development.\n* Ability to deliver clean, scalable, and maintainable code.\n\nExpected Deliverables\n\n1. Fully functional custom Microsoft Teams application.\n2. Integrated AI-powered team chat Copilot.\n3. Working Teams notification system.\n4. Source code and technical documentation.\n5. Deployment and configuration support.\n6. Testing and troubleshooting.\n\nHow to Apply\n\nPlease share:\n\n* Examples of Microsoft Teams applications you have previously developed.\n* Your experience with Microsoft Graph API and AI Copilot integrations.\n* Your proposed technical architecture and development approach.\n* Estimated timeline and project cost.\n\nImportant: We are looking for someone with actual hands-on Microsoft Teams application development experience, not just general chatbot or AI development experience.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-12-04T12:19:30+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "tg_bot",
-   "automation",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 3,
-   "summary_ru": "Заказчик ищет разработчика, который создаст нативное приложение для Microsoft Teams с AI-копилотом в чате и автоматическими уведомлениями по событиям. Бюджет 750 USD, и заказчик прямо просит опыт разработки именно Teams-приложений, а не только чатботов.",
-   "reply": "You're looking for a custom Teams app with an AI Copilot in chat, plus event-driven notifications to users, groups and channels. I'd split it into three parts: a Teams app manifest with Microsoft Entra ID sign-in, a Node.js/TypeScript backend on Azure Functions that calls Microsoft Graph and an LLM, and an Adaptive Cards notification service triggered by events. To be upfront, I haven't shipped a Teams app before, so I'd work from Microsoft's Teams Toolkit docs and scope a first milestone (chat Copilot plus one notification flow) that fits the budget. Rough timeline for that milestone: 3–4 weeks. Which events should trigger notifications, and do you already have an Azure tenant and Entra app registration? See my live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужно кастомное приложение для Teams с AI-копилотом в чате и уведомлениями пользователям, группам и каналам по событиям. Я бы разбил работу на три части: манифест Teams-приложения с входом через Microsoft Entra ID, бэкенд на Node.js/TypeScript в Azure Functions, который обращается к Microsoft Graph и LLM, и сервис уведомлений на Adaptive Cards, который запускается событиями. Честно скажу: Teams-приложений я раньше не выпускал, поэтому буду опираться на документацию Teams Toolkit и предложу первый этап (копилот в чате плюс один сценарий уведомлений), который укладывается в бюджет. Ориентировочный срок этого этапа: 3–4 недели. Какие события должны запускать уведомления, и есть ли у вас уже Azure-тенант и регистрация приложения в Entra? Посмотреть живые демо можно здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какие события должны запускать уведомления в Teams (например, новые записи, изменения статуса, дедлайны)?",
-    "Есть ли у вас уже Azure-тенант и регистрация приложения в Microsoft Entra ID, или это нужно настроить с нуля?"
-   ]
-  },
-  "found_at": "2026-12-04T13:10:41+00:00"
- },
- {
-  "id": "freelancer:40850262",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/n8n/Email-Google-Automation",
-  "title": "n8n Email-to-Google Automation",
-  "description": "I need a compact n8n workflow that springs into action the moment a new email lands in my Gmail inbox. The flow must read the key details from the message, place those values into the correct columns of an existing Google Sheet, and—if the email contains attachments—file each one neatly into a designated Google Drive folder while writing the Drive link back into the same row.\n\nEverything should run unattended, handle basic errors gracefully, and be easy for me to tweak later (node labels, a few comments, and clear environment variables are perfect). Once it is working in your test environment, hand over the JSON export plus a short Loom or text walkthrough so I can import, update credentials, and hit “activate”.\n\nAcceptance will be simple:\n• New email ➜ new or updated row in the right Sheet\n• Attachments saved in Drive with shareable links returned to Sheet\n• No duplicate rows on re-processing\n\nIf you are comfortable using n8n’s native Gmail, Google Sheets, and Google Drive nodes—as well as simple JavaScript functions for parsing—this will be a quick win for both of us.",
-  "budget": 30.0,
-  "budget_min": 10.0,
-  "currency": "USD",
-  "posted_at": "2026-12-04T12:14:39+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "automation",
-   "score": 6,
-   "summary_ru": "Клиенту нужен компактный workflow в n8n: при новом письме в Gmail извлекать данные в существующую Google Sheets, сохранять вложения в папку Google Drive и записывать ссылки обратно в ту же строку, без дубликатов при повторной обработке. Бюджет 30 USD.",
-   "reply": "You need an n8n workflow that starts on each new Gmail message, writes the sender, subject and key body fields into the right columns of your Sheet, uploads any attachments to a Drive folder, and writes the share links back to the same row. I would build it with the native Gmail, Google Sheets and Drive nodes, a small JavaScript step for parsing, and a duplicate check based on the message ID so re-runs never create extra rows. Failures would go to an error branch that logs to a separate tab. Sheet IDs, folder IDs and column mappings would sit in environment variables, with labelled nodes and short comments for easy edits. I estimate 2–3 days including testing and a short walkthrough. Two questions: which exact fields should go into which columns, and should a reply in an existing thread update its row or be skipped?\n\nSee live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен workflow в n8n, который запускается на каждое новое письмо в Gmail, записывает отправителя, тему и ключевые поля из текста в нужные столбцы вашей таблицы, загружает вложения в папку Drive и записывает ссылки на них в ту же строку. Я бы собрал его на нативных нодах Gmail, Google Sheets и Drive, с небольшим JavaScript-шагом для парсинга и проверкой дубликатов по ID сообщения, чтобы повторный запуск не создавал лишние строки. Ошибки уходили бы в отдельную ветку и логировались на отдельный лист. ID таблицы, ID папок и соответствие столбцов вынесу в переменные окружения, а ноды будут подписаны и снабжены короткими комментариями для удобного редактирования. Оцениваю срок в 2–3 дня, включая тестирование и короткую инструкцию. Два вопроса: какие именно поля должны попадать в какие столбцы и нужно ли обновлять строку, если письмо является ответом в существующей переписке, или такие письма пропускать?\n\nПримеры работ с живыми демо в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какие именно поля из письма должны попадать в какие столбцы таблицы?",
-    "Если письмо является ответом в существующей переписке, нужно обновлять строку или пропускать его?",
-    "Какой формат имён файлов и структуру папок в Drive вы предпочитаете?"
-   ]
-  },
-  "found_at": "2026-12-04T13:10:41+00:00"
- },
- {
-  "id": "kwork:3277281",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3277281",
-  "title": "Верстка сайта",
-  "description": "Необходимо сверстать адаптивный сайт на HTML/CSS/JavaScript по готовому макету figma из 7 блоков\nВ отклике пришлите: сроки, стоимость",
-  "budget": 3000.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-12-04 15:35:51",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "site_template",
-   "score": 5,
-   "summary_ru": "Нужно сверстать адаптивный сайт из 7 блоков по готовому макету Figma на HTML, CSS и JavaScript. Бюджет 3000 ₽, в отклике просят указать сроки и стоимость.",
-   "reply": "Нужно сверстать адаптивную страницу из 7 блоков по готовому макету Figma на HTML, CSS и JavaScript. Сначала проверю макет и сетку, затем сверстаю блоки по порядку с проверкой на мобильных и десктопных экранах. JavaScript добавлю только там, где нужна интерактивность: меню, слайдеры, формы. Ориентировочный срок — 2–3 дня, бюджет 3000 ₽ подходит под такой объём. Уточните, пожалуйста: есть ли в макете интерактивные элементы и нужны ли анимации? Можно ли получить доступ к Figma или достаточно экспорта ассетов? Примеры живых демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Нужно сверстать адаптивную страницу из 7 блоков по готовому макету Figma на HTML, CSS и JavaScript. Сначала проверю макет и сетку, затем сверстаю блоки по порядку с проверкой на мобильных и десктопных экранах. JavaScript добавлю только там, где нужна интерактивность: меню, слайдеры, формы. Ориентировочный срок — 2–3 дня, бюджет 3000 ₽ подходит под такой объём. Уточните, пожалуйста: есть ли в макете интерактивные элементы и нужны ли анимации? Можно ли получить доступ к Figma или достаточно экспорта ассетов? Примеры живых демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Есть ли в макете интерактивные элементы (меню, слайдеры, формы) и нужны ли анимации?",
-    "Можно ли получить доступ к файлу Figma или достаточно экспорта изображений и иконок?"
-   ]
-  },
-  "found_at": "2026-12-04T13:10:41+00:00"
- },
- {
-  "id": "telegram:FreelancehuntProjects/911208",
-  "source": "telegram",
-  "url": "https://t.me/FreelancehuntProjects/911208",
-  "title": "Looking for a Crazy Time Live Prediction API",
-  "description": "Looking for a Crazy Time Live Prediction API\n💰\n 500 EUR\n🛠\n#c_и_c\n#java\nI am looking for a reliable API key or API provider specifically for Evolution Crazy Time.\nI already own and have working Crazy Time software. I am not looking to purchase another software package. I only need an API integration that can connect to my existing application.\nMy main requirement:\nI am…",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "2026-12-04T13:00:02+00:00",
-  "lang": "ru",
-  "project_type": null,
-  "direct": true,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "api_integration",
-   "score": 1,
-   "summary_ru": "Клиент ищет API-провайдера с предсказаниями для игры Evolution Crazy Time, чтобы подключить его к уже имеющемуся у него ПО. Суть задачи связана с прогнозированием исходов казино-игры, поэтому проект не подходит.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Какие данные должен получать API и откуда они берутся?"
-   ]
-  },
-  "found_at": "2026-12-04T13:10:41+00:00"
  }
 ]
