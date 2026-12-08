@@ -1,5 +1,338 @@
 [
  {
+  "id": "freelancer:40856504",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/computer-vision/Build-Industrial-IoT-Intelligence",
+  "title": "Build Industrial AI IoT Intelligence Platform",
+  "description": "Industrial AI Vision & IoT Intelligence Platform\nProject Type: Enterprise-Grade AI, Computer Vision & IoT Platform \nEngagement: Full-Stack Development / AI Engineering / Distributed Systems\n\nProject Overview\n\nDesign and develop an intelligent industrial monitoring platform that combines real-time computer vision, IoT sensor integration, event-driven microservices, and AI-powered analytics into a unified operational intelligence system.\n\nThe platform will enable organizations to connect industrial cameras and IoT devices, monitor physical environments, detect operational events, analyze sensor data, and receive actionable real-time alerts through a centralized enterprise dashboard.\n\nThis is not a basic video surveillance application. The objective is to engineer a scalable, modular, and production-oriented intelligence platform capable of processing continuous video streams and high-volume sensor events.\n\nCore Engineering Requirements\n\n1. AI-Powered Computer Vision\n- Real-time video stream processing.\n- Object detection, classification, and tracking.\n- Configurable safety and operational event detection.\n- Multi-camera processing architecture.\n- AI inference services using Python, OpenCV, and YOLO.\n\n2. IoT Integration & Sensor Intelligence\n- Integration with IP cameras and IoT devices.\n- MQTT-based device communication.\n- Real-time sensor data collection and processing.\n- Device registration, management, and health monitoring.\n- Sensor-based anomaly detection.\n\n3. Distributed Backend Architecture\n- Modular microservices architecture.\n- RESTful APIs and gRPC communication.\n- Event-driven processing with Apache Kafka.\n- Secure authentication and role-based access control.\n- Multi-tenant architecture and isolated organizational data.\n\n4. Real-Time Intelligence Dashboard\n- Live camera monitoring.\n- Real-time event notifications.\n- Operational analytics and reporting.\n- Device and infrastructure monitoring.\n- Historical event investigation and visualization.\n\n5. Infrastructure & DevOps\n- Docker-based containerization.\n- Kubernetes deployment architecture.\n- CI/CD automation.\n- Prometheus and Grafana monitoring.\n- Distributed tracing with OpenTelemetry and Jaeger.\n- Scalable storage and database architecture.\n\nProposed Technology Stack\n\nFrontend: Next.js, React, TypeScript \nBackend: Node.js, Go, Python, FastAPI \nComputer Vision: OpenCV, YOLO \nCommunication: gRPC, REST, MQTT \nEvent Streaming: Apache Kafka \nDatabase: PostgreSQL, TimescaleDB, Redis \nInfrastructure: Docker, Kubernetes \nObservability: Prometheus, Grafana, OpenTelemetry\n\n Expected Deliverables\n\n1. Complete system architecture and technical documentation.\n2. Functional computer vision and video-processing services.\n3. IoT device integration and real-time data pipelines.\n4. Distributed backend services and API infrastructure.\n5. Interactive enterprise monitoring dashboard.\n6. Automated event detection and notification workflows.\n7. Containerized deployment and CI/CD configuration.\n8. Monitoring, observability, testing, and deployment documentation.\n\nEngineering Expectations\n\nThe implementation should prioritize scalability, reliability, modularity, security, and maintainability. Architectural decisions should be documented, services should be independently testable, and the system should demonstrate measurable performance under realistic workloads.\n\nFinal Objective: Deliver a working industrial intelligence platform that demonstrates the convergence of AI engineering, computer vision, IoT, distributed systems, and modern infrastructure engineering.",
+  "budget": 30.0,
+  "budget_min": 10.0,
+  "currency": "USD",
+  "posted_at": "2026-12-08T16:36:13+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "automation",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "automation",
+   "score": 2,
+   "summary_ru": "Клиент хочет создать промышленную платформу мониторинга на базе компьютерного зрения (YOLO), IoT-датчиков по MQTT, Kafka, микросервисов, Kubernetes и дашборда. Полный объём очень большой, а бюджет всего 30 USD.",
+   "reply": "You're looking for a platform that pulls camera streams and MQTT sensor data into one pipeline, runs YOLO detection with configurable event rules, and shows live alerts and event history in a dashboard. The full scope (Kubernetes, Kafka, gRPC, multi-tenant access) is much larger than the budget, so I'd suggest a focused first phase: camera stream processing with a Python/FastAPI YOLO inference service, MQTT ingestion with basic sensor anomaly checks, event storage in PostgreSQL, and a Next.js dashboard with live alerts, all containerized with Docker. Kafka and Kubernetes can follow in later phases. I estimate the first phase at about 2 weeks. Which camera models and sensor protocols do you use, and which events matter most for the first release? You can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужна платформа, которая объединяет видеопотоки с камер и данные MQTT-датчиков в один конвейер, запускает детекцию YOLO с настраиваемыми правилами событий и показывает живые уведомления и историю событий на дашборде. Полный объём (Kubernetes, Kafka, gRPC, мультитенантность) сильно превышает бюджет, поэтому я предлагаю сфокусированную первую фазу: обработку видеопотоков с сервисом инференса YOLO на Python/FastAPI, приём данных MQTT с базовой проверкой аномалий датчиков, хранение событий в PostgreSQL и дашборд на Next.js с живыми уведомлениями, всё в Docker-контейнерах. Kafka и Kubernetes можно добавить в следующих фазах. Оцениваю первую фазу примерно в 2 недели. Какие модели камер и протоколы датчиков вы используете и какие события важнее всего для первого релиза? Живые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какие модели IP-камер и протоколы IoT-датчиков используются в вашей системе?",
+    "Какие события (например, нарушения техники безопасности или аномалии датчиков) нужно детектировать в первую очередь?",
+    "Сколько камер и датчиков планируется подключить на старте и какая нагрузка ожидается?"
+   ]
+  },
+  "found_at": "2026-12-08T16:38:39+00:00"
+ },
+ {
+  "id": "freelancer:40856718",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/app-development/Build-Complete-Store-App",
+  "title": "Build a Complete Store App",
+  "description": "I need an online store app where customers can browse products, place orders, pay securely in the app, and track orders and delivery.\n\nI have the product details, but I need help preparing and organizing them for the app, including product photos, prices, and descriptions where needed. The completed app should provide a smooth, user-friendly shopping experience from product discovery through checkout and order tracking.",
+  "budget": 37500.0,
+  "budget_min": 12500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-08T16:19:19+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "shop",
+   "score": 5,
+   "summary_ru": "Заказчику нужно приложение интернет-магазина: просмотр товаров, оформление заказа, оплата внутри приложения и отслеживание заказа и доставки. Он также просит помочь с подготовкой и структурированием данных о товарах (фото, цены, описания). Бюджет 37 500 INR, а объём работ большой.",
+   "reply": "You need a shopping app that covers the whole path: browsing products, cart and checkout, then order and delivery tracking, with your product data cleaned up and structured before launch. I would build it as a responsive web app, or as a Telegram Mini App if your customers already use Telegram, on a modern stack. It would include a simple admin panel so you can update products, prices and order statuses yourself. I would start by importing and organizing your product data so the rest of the work runs on clean information. For an MVP with these features, I estimate 3–4 weeks, with a working demo after the first two. Could you tell me roughly how many products you have and what format the details are in now? Also, is a mobile-friendly web app enough, or do you need a native mobile app?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужно приложение магазина, которое покрывает весь путь: просмотр товаров, корзину и оформление, затем отслеживание заказа и доставки, а перед запуском ваши данные о товарах будут приведены в порядок и структурированы. Я бы сделал адаптивное веб-приложение или Telegram Mini App, если ваши клиенты уже пользуются Telegram, на современном стеке. Туда войдёт простая админ-панель, чтобы вы сами могли обновлять товары, цены и статусы заказов. Я бы начал с импорта и организации ваших данных о товарах, чтобы дальнейшая работа шла на чистой информации. Для MVP с такими функциями я оцениваю срок в 3–4 недели, с рабочим демо после первых двух недель. Не могли бы вы сказать, примерно сколько у вас товаров и в каком формате сейчас хранятся данные? Также подойдёт ли вам адаптивное веб-приложение или нужно нативное мобильное приложение?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Примерно сколько у вас товаров и в каком формате сейчас хранятся данные (таблица, файлы, другая система)?",
+    "Подойдёт ли адаптивное веб-приложение или нужно нативное мобильное приложение?"
+   ]
+  },
+  "found_at": "2026-12-08T16:38:39+00:00"
+ },
+ {
+  "id": "freelancer:40856695",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/chatbot/WhatsApp-Appointment-Booking-Setup",
+  "title": "WhatsApp Appointment Booking Setup",
+  "description": "I need a clear WhatsApp-based booking flow that encourages people to place orders or book appointments/services through my WhatsApp number.\n\nThe customer message should request their name and what they are interested in, so I can understand their needs and respond efficiently. The final setup should make it easy for customers to contact me and begin the booking process.",
+  "budget": 12500.0,
+  "budget_min": 1500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-08T16:15:12+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "booking"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "booking",
+   "score": 5,
+   "summary_ru": "Нужно настроить поток записи через WhatsApp: клиент пишет на номер владельца, сообщает имя и интересующую услугу, после чего заявка быстро обрабатывается. Бюджет небольшой (12 500 INR).",
+   "reply": "You need a WhatsApp flow that turns visitors into booking requests. I would set up a click-to-chat link that opens a chat with your number, pre-filled with a short message asking for the customer's name and what they're interested in. Then I'd add an automatic reply that confirms the request and passes the details to you in a clean format. If you want the replies handled automatically, I can connect the WhatsApp Business API to a small bot that saves each request to a spreadsheet or CRM. For the basic link and auto-reply setup, I estimate 3–5 days; adding the bot and integrations would take a bit longer.\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nDo you already have a WhatsApp Business account, and where would you like the requests stored, such as a spreadsheet or CRM?\n\nYakov",
+   "reply_ru": "Вам нужен поток в WhatsApp, который превращает посетителей в заявки на запись. Я бы настроил ссылку click-to-chat, которая открывает чат с вашим номером и заранее заполненным коротким сообщением с просьбой указать имя и интересующую услугу. Затем добавил бы автоматический ответ, который подтверждает заявку и передаёт данные вам в удобном формате. Если хотите, чтобы ответы обрабатывались автоматически, могу подключить WhatsApp Business API к небольшому боту, который сохраняет каждую заявку в таблицу или CRM. Для базовой настройки со ссылкой и автоответом оценка составляет 3–5 дней; добавление бота и интеграций займёт немного больше времени.\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nУ вас уже есть аккаунт WhatsApp Business и куда бы вы хотели сохранять заявки, например в таблицу или CRM?\n\nYakov",
+   "questions": [
+    "У вас уже есть аккаунт WhatsApp Business с подтверждённым номером?",
+    "Куда сохранять заявки: в Google Sheets, CRM или вам достаточно уведомлений в WhatsApp?",
+    "Какие услуги или заказы клиенты будут выбирать через бота?"
+   ]
+  },
+  "found_at": "2026-12-08T16:38:39+00:00"
+ },
+ {
+  "id": "freelancer:40856698",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/figma/Figma-SaaS-Payment-Dashboard-Design",
+  "title": "Figma SaaS Payment Dashboard Design",
+  "description": "I need a modern and colorful Figma UI design for a SaaS payment platform, starting with the Payment gateway dashboard.\n\nThe dashboard should clearly present Payment summary and recent transactions in an intuitive, polished layout. Please create a cohesive interface with strong visual hierarchy, user-friendly navigation, and components that can support a scalable payment platform experience.\n\nThe final deliverable should be an organized, editable Figma file with the complete dashboard design ready for review and handoff.",
+  "budget": 1500.0,
+  "budget_min": 600.0,
+  "currency": "INR",
+  "posted_at": "2026-12-08T16:00:43+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration",
+   "saas"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "saas",
+   "score": 2,
+   "summary_ru": "Клиент ищет дизайнера для создания в Figma UI-макета дашборда платёжной SaaS-платформы с сводкой платежей и списком последних транзакций. Это чисто дизайнерская работа без разработки.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли только статичная Figma-разработка или также реализация интерфейса в коде (React, Vue и т.п.)?",
+    "Есть ли готовый гайд по стилю, логотип или дизайн-система, которую нужно соблюдать?"
+   ]
+  },
+  "found_at": "2026-12-08T16:38:39+00:00"
+ },
+ {
+  "id": "freelancer:40856691",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/user-experience-research/Female-Beta-Testers-for-Fashion",
+  "title": "Female Beta Testers for AI Fashion App",
+  "description": "## Female Beta Testers Wanted – AI Fashion Web App (30 Minutes)\n\nI'm looking for 3 female beta testers from India who are interested in fashion, online shopping and AI tools.\n\nWe have developed an AI-powered fashion web application and would love to receive honest feedback from potential users.\n\n**Your tasks:**\n- Test the web application on your smartphone and computer.\n- Try its main features (approximately 5–7 minutes of testing).\n- Write a short feedback report answering the following questions:\n - Did you immediately understand what the application does?\n - Was the application easy to use?\n - What was your first impression?\n - What did you like or dislike?\n - What do you think about the pricing?\n - Would you personally use or pay for this application?\n - What would you improve?\n - Did you experience any technical issues?\n\n**Requirements:**\n- Based in India.\n- Female, aged 18 or older.\n- Interested in fashion and online clothes shopping.\n- Familiar with or interested in AI tools.\n- Access to a smartphone and computer.\n- Basic English communication skills.\n\nNo software installation is required. Everything works directly in your web browser.\n\n**Estimated total time: 20–30 minutes.**\n\nNo professional software testing experience is required. We are looking for genuine and honest feedback from potential customers.\n\nWhen applying, please briefly describe your interest in fashion, how often you shop for clothes online and whether you have used any AI applications before.",
+  "budget": 12.0,
+  "budget_min": 5.0,
+  "currency": "USD",
+  "posted_at": "2026-12-08T15:48:59+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "saas"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "saas",
+   "score": 1,
+   "summary_ru": "Заказчик ищет трёх женщин из Индии для бета-тестирования AI-приложения для моды: тестирование в браузере и письменный отзыв за 20–30 минут. Это тестирование пользователями, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": []
+  },
+  "found_at": "2026-12-08T16:38:39+00:00"
+ },
+ {
+  "id": "freelancer:40856686",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/java/Platform-Architecture-Consultation",
+  "title": "AI Platform Architecture Consultation -",
+  "description": "We are building a new AI powered sourcing and RFP platform, with development planned for Q1 2027.\n\nBefore development begins, we want to connect with experienced AI developers for paid consulting to help us make smart decisions around AI architecture, workflows, integrations, scalability, and product development.\n\nThis is not a job posting. We are looking for experienced developers who can provide practical advice as we prepare the product for development.\n\nIf we work well together, there may also be an opportunity to hire you or your team for the actual development in 2027.\n\nInterested? Send us a short introduction with your experience and areas of expertise.",
+  "budget": 30.0,
+  "budget_min": 10.0,
+  "currency": "USD",
+  "posted_at": "2026-12-08T15:45:47+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "api_integration",
+   "score": 2,
+   "summary_ru": "Клиент ищет платного консультанта по архитектуре AI-платформы для поиска поставщиков и RFP (разработка запланирована на Q1 2027). Это не вакансия на разработку, а консультация перед стартом проекта, за 30 USD.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли только консультация без последующей разработки, или будет понятен этап реализации?",
+    "Какой формат консультации предполагается: созвон, письменные рекомендации или документ с архитектурой?"
+   ]
+  },
+  "found_at": "2026-12-08T16:38:39+00:00"
+ },
+ {
+  "id": "freelancer:40856687",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/api/Zoho-CRM-Support-Automation",
+  "title": "Zoho CRM Support and Automation",
+  "description": "Project title:\nExperienced Zoho CRM Developer for Ongoing Support and System Improvements\n\nDescription:\nWe're a UK company running an advanced Zoho CRM setup with several custom modules. We're looking for an experienced Zoho developer for ongoing freelance support.\n\nThe work:\n\nFix day-to-day issues such as broken workflows, automation errors, data problems and user queries\nMaintain and improve our custom modules, layouts, fields and relationships\nTroubleshoot and improve Deluge scripts, workflow rules, blueprints and custom functions\nHelp us make our system more reliable and easier to maintain\n\nBackground:\nWe recently used Claude, an AI assistant, through GitHub to review our Zoho system and our internal and external processes. That review produced a set of findings and recommendations. We'd like a Zoho expert to review them with us, advise on what to do first, and put the agreed changes in place.\n\nYou must have:\n\nProven Zoho CRM development experience on complex or heavily customised setups\nStrong Deluge scripting skills\nHands-on experience with custom modules, blueprints, workflows and the Zoho CRM API\nGood written English and clear communication with non-technical users\nSome working-hours overlap with the UK (GMT)\n\nNice to have:\n\nExperience with Zoho Creator, Analytics, Flow or Desk\nAPI or webhook integrations with third-party systems\nFamiliarity with Git or GitHub\nZoho certification or Zoho Partner status\n\nTo bid, please include:\n\nA short summary of your Zoho CRM experience\nOne or two examples of complex Zoho work you've delivered\nYour hourly rate and typical availability per week",
+  "budget": 36.0,
+  "budget_min": 36.0,
+  "currency": "GBP",
+  "posted_at": "2026-12-08T15:45:39+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "crm",
+   "automation",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "crm",
+   "score": 4,
+   "summary_ru": "Британская компания ищет Zoho-разработчика для постоянной поддержки сложной CRM: исправление workflow и Deluge-скриптов, доработка кастомных модулей и разбор рекомендаций, полученных после ИИ-аудита системы. Бюджет низкий (36 GBP), а требования к опыту с Zoho высокие.",
+   "reply": "You need someone to take over day-to-day Zoho fixes, tidy up the custom modules and Deluge scripts, and go through the audit findings to decide what to tackle first. I build CRM systems, admin panels and API integrations using a modern stack and AI assistants, which keeps fixes and refactors quick. To be upfront, my background is custom web CRMs and integrations rather than Zoho specifically, so I'd want to confirm how much Deluge and blueprint work you expect. My plan is a read-only review of the workflows and scripts first, then ranking the findings by impact and effort, and fixing the top items in small, tested batches. I'd estimate about a week for the initial review. Could you share a sandbox for testing, and is the budget for a fixed task or a weekly allowance?\n\nSee my work with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен специалист, который возьмёт на себя текущие исправления в Zoho, наведёт порядок в кастомных модулях и Deluge-скриптах и разберёт результаты аудита, чтобы определить, что делать в первую очередь. Я создаю CRM-системы, админ-панели и интеграции по API, используя современный стек и ИИ-ассистенты, поэтому исправления и рефакторинг идут быстро. Честно скажу: мой опыт в основном связан с веб-CRM и интеграциями, а не с Zoho напрямую, поэтому хочу уточнить, сколько работы с Deluge и blueprint вы ожидаете. План такой: сначала проверка workflow и скриптов без внесения изменений, затем ранжирование находок по влиянию и трудоёмкости и исправление главных пунктов небольшими протестированными партиями. Ориентировочно первичный разбор займёт около недели. Не могли бы вы предоставить песочницу для тестов, и бюджет рассчитан на фиксированную задачу или на еженедельную оплату?\n\nПосмотреть мои работы с живыми демо можно здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Есть ли у вас песочница (sandbox) Zoho для тестирования изменений без риска для продакшена?",
+    "Бюджет 36 GBP рассчитан на фиксированную задачу или на почасовую/еженедельную работу?",
+    "Какие пункты из рекомендаций ИИ-аудита вы считаете самыми критичными прямо сейчас?"
+   ]
+  },
+  "found_at": "2026-12-08T16:38:39+00:00"
+ },
+ {
+  "id": "freelancer:40856683",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/lead-generation/Real-Estate-Lead-Follow-Calls",
+  "title": "Real Estate Lead Follow-Up Calls",
+  "description": "I need follow-up calls made to my existing real estate acquisition leads. The goal is to reconnect with homeowners, qualify their current interest in selling, and identify leads ready to move forward.\n\nDuring each call, please confirm:\n- Whether they still want to sell and their asking price\n- Their property condition and reason for selling\n- The best time for an appointment with my team\n\nWhen a lead is ready to move forward, transfer the call live to someone on my team. Clear call notes and accurate lead details are essential so my team can take the next step efficiently.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-12-08T15:43:04+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "booking"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "booking",
+   "score": 1,
+   "summary_ru": "Клиент хочет, чтобы живые люди обзвонили его существующие лиды по недвижимости, уточнили намерение продавать, цену, состояние объекта и время встречи, а горячих лидов передали команде. Это телефонные продажи и обзвон, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли здесь какая-либо разработка, например CRM или автоматизация записи на встречи, или проект только про сам обзвон?"
+   ]
+  },
+  "found_at": "2026-12-08T16:38:39+00:00"
+ },
+ {
+  "id": "kwork:3278024",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3278024",
+  "title": "Сценарии видео: инвестиции, БАДы и спортивное питание",
+  "description": "Нужен сценарист для коротких вертикальных видео на 40–70 секунд в двух нишах. Всего 100 сценариев.\n1. Инвестиции и деньги простыми словами. Один вопрос — разбор на цифрах. Пример темы: «Сколько акций Сбера нужно, чтобы получать 20 000 в месяц».\n2. БАДы и спортивное питание: похудение и лишний вес, отёки, кожа и её упругость. В каждом сценарии — нативная интеграция продукта бренда: сначала польза и объяснение проблемы, продукт появляется только как вывод, одной-двумя фразами, без рекламы.\nФормат: текст диктора, хук в первые 2–3 секунды, одна мысль на ролик, в конце практичный совет и призыв написать слово в комментариях.\nВ отклике покажите в портфолио сценарии именно в таком формате: один про инвестиции и один про БАДы или спортивное питание с интеграцией продукта. Сценарии в другом формате не рассматриваем.\nБюджет: 20 000 ₽ за 100 сценариев.",
+  "budget": 20000.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-12-08 19:33:07",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "api_integration",
+   "score": 1,
+   "summary_ru": "Заказчик ищет сценариста для 100 коротких вертикальных видео (40–70 секунд) по инвестициям и БАДам/спортивному питанию с нативной интеграцией продукта бренда. Бюджет 20 000 ₽. Это копирайтинг, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужны ли какие-либо технические элементы, например, интеграция со сервисом публикации или таблицей с готовыми сценариями?",
+    "Есть ли у заказчика готовый список тем и требования к продукту бренда?"
+   ]
+  },
+  "found_at": "2026-12-08T16:38:39+00:00"
+ },
+ {
+  "id": "kwork:3278015",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3278015",
+  "title": "Обзвонить базу 100 компаний",
+  "description": "Обзвонить базу 100 руководителей компаний по скрипту. \nУ вас должен быть компьютер и гарнитура. \n1. Скачать приложение Битрикс 24\n2. Сделать тестовый звонок проверить связь. \n3. Выучить скрипт. \n4. Сделать 500 звонков строго по скрипту. \nУчитываются только состоявшиеся разговоры длительностью от 40 секунд качественно обработанные по скрипту. \nПримечание:\nНе менее 30% инициаций вызова будут неудачными - абонент не поднял трубку или вы попали на автоответчик. Такие \nзвонки не учитываются. \nРазговоры длительностью до 40 секунд тоже.",
+  "budget": 5000.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-12-08 19:17:33",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "automation",
+   "score": 1,
+   "summary_ru": "Нужно вручную обзвонить 100 руководителей компаний по скрипту (500 звонков в Битрикс24) и выполнять задачу самому, без разработки. Это ручной труд, а не проект по разработке.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли разработка или автоматизация звонков, или требуется только выполнение обзвона вручную?",
+    "Предусмотрена ли интеграция скрипта или базы с Битрикс24 через API?"
+   ]
+  },
+  "found_at": "2026-12-08T16:38:39+00:00"
+ },
+ {
+  "id": "kwork:3278016",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3278016",
+  "title": "2D-спрайты pixel и легкая покадровая анимация",
+  "description": "ужны 2D пиксель-арт спрайты (64×64 / 128×128 px) и лёгкая покадровая анимация (стойка Idle и удар Hit) для мобильной игры в современном военном/тактическом сеттинге.\nВсего 17 спрайтов в едином стиле: 6 одиночных бойцов, 6 тактических отрядов и 5 боссов. Подробное ТЗ со списком и описанием всех персонажей прикреплено в PDF-файле.\nИспользование ИИ при создании и доработке приветствуется, если результат выглядит цельно и аккуратно. Допускается небольшое отклонение от концепции, если видите образ персонажа интереснее.",
+  "budget": 10000.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-12-08 19:09:48",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "fixes"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "fixes",
+   "score": 1,
+   "summary_ru": "Заказчик ищет художника для создания 17 пиксель-арт спрайтов (64×64 / 128×128) в тактическом военном стиле для мобильной игры, с анимациями Idle и Hit. Это работа по дизайну, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли какая-либо программная интеграция спрайтов и анимаций в игровой движок или это только графические ассеты?",
+    "В каком формате должны быть переданы финальные спрайты и анимации (PNG-спрайтшиты, отдельные кадры, GIF)?"
+   ]
+  },
+  "found_at": "2026-12-08T16:38:39+00:00"
+ },
+ {
   "id": "freelancer:40856670",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/web-development/commerce-website-Dynamic-Spare-Parts",
@@ -14778,340 +15111,5 @@
    ]
   },
   "found_at": "2026-12-05T20:14:19+00:00"
- },
- {
-  "id": "freelancer:40852179",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/bot-development/Diecast-Car-Checkout-Bot",
-  "title": "Diecast Car Checkout Bot",
-  "description": "I need a fully-automated purchasing bot that snaps up limited-stock die-cast cars the moment they appear online. As soon as an item is detected in stock, the bot must take it all the way through checkout using my pre-saved shipping, billing and payment details—no manual clicks from me. \n\nThe stores will vary; I’ll provide the exact URLs and any login credentials once the build starts, so please design the code to be modular enough to add or swap sites without rewriting everything from scratch. Fast page-load monitoring, human-like cart behaviour, proxy support and captcha-solve options will be essential to avoid bans. \n\nDeliverables: \n• Source code with clear setup instructions \n• Config file or admin panel where I can add new product links, size/variant choices and personal checkout info \n• Demonstration of a successful auto-checkout on at least one target store \n• Basic log/report that shows time stamps for stock detection, add-to-cart and checkout steps \n\nOnce tested and confirmed working, I’ll handle ongoing use for both my own collection and occasional resale. Let me know the stack you prefer and any libraries or API services you’ll incorporate so I can plan hosting accordingly.",
-  "budget": 1500.0,
-  "budget_min": 600.0,
-  "currency": "INR",
-  "posted_at": "2026-12-05T20:12:32+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "crm",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "api_integration",
-   "score": 1,
-   "summary_ru": "Заказчик просит бота для автоматической покупки ограниченных коллекционных моделей машинок: мониторинг наличия, добавление в корзину и оформление заказа без участия человека, с обходом защит магазинов (капчи, баны, прокси). Проект связан с обходом антибот-защит и массовой перепродажей дефицитного товара, поэтому я за него не берусь.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": []
-  },
-  "found_at": "2026-12-05T20:14:19+00:00"
- },
- {
-  "id": "freelancer:40852172",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/docker/Private-Self-Hosted-Music-Platform",
-  "title": "Private Self-Hosted Music Platform",
-  "description": "I want to run my own SoundCloud-style site on a VPS so I can share tracks only with people I personally invite. The platform must sit entirely on my server, not a SaaS, and every listener will get an account protected by a username and password that I create for them.\n\nCore experience\n• I upload tracks or playlists through a clean web dashboard. \n• Invited listeners can log in, stream & Download in the browser or mobile, download the file if they wish, and post comments under each track or playlist. \n• No one without an account should be able to see, stream, or index any music.\n\nTech flexibility\nI am fine with Next JS, Django, Node.js, or another modern stack as long as the code is well-documented, runs on Linux, and can be deployed with Docker or a simple script. A responsive front-end (React, Vue, or standard HTML/CSS/JS) is important so the site feels smooth on phones.\n\nDeliverables\n• Source code in a private Git repo \n• One-command deploy script or Docker Compose file \n• Admin guide covering user creation, track upload, backups, and basic theming \n• Brief hand-off call or recorded walkthrough confirming everything works\n\nAcceptance criteria\n1. A new user added from the admin dashboard can log in, stream, download, and comment. \n2. Attempting to access a track URL while logged out redirects to the login page. \n3. FLAC, WAV, and MP3 upload without manual transcoding; the player handles playback. \n4. Page loads remain under two seconds with ten simultaneous streams on a 2 GB RAM VPS.\n\nWith these pieces in place I can handle the hosting; I just need a solid, maintainable application that keeps my music private yet easily shareable with friends and collaborators.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-12-05T19:57:13+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "saas"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "saas",
-   "score": 5,
-   "summary_ru": "Заказчик хочет развернуть на своём VPS приватную музыкальную платформу в стиле SoundCloud, доступную только по приглашениям. Нужны загрузка треков (FLAC, WAV, MP3), стриминг, скачивание, комментарии, админ-панель и деплой одной командой.",
-   "reply": "You want a private, invite-only music site on your own VPS: uploads through a dashboard, accounts you create, streaming and downloads in the browser, and comments on tracks and playlists, with nothing visible to logged-out visitors. I'd build it on Django with a responsive front-end and serve audio through authenticated, range-enabled endpoints, so FLAC, WAV and MP3 play without transcoding. Deployment would be a Docker Compose stack with Postgres, plus an admin guide covering users, uploads, backups and theming. For this scope I'd estimate about 3 weeks, including the walkthrough call. Would you prefer Django or Next.js, and do you need playlist sharing beyond invited accounts?\n\nSee live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вы хотите закрытый сайт с музыкой по приглашениям на собственном VPS: загрузка треков через панель, аккаунты, которые создаёте вы, стриминг и скачивание в браузере, комментарии к трекам и плейлистам, а гостям без входа ничего не видно. Я бы сделал это на Django с адаптивным фронтендом и отдавал аудио через авторизованные эндпоинты с поддержкой Range, чтобы FLAC, WAV и MP3 воспроизводились без перекодирования. Деплой - стек в Docker Compose с Postgres, плюс админ-гайд по пользователям, загрузкам, бэкапам и теме оформления. Для такого объёма я оцениваю работу примерно в 3 недели, включая созвон для передачи проекта. Вам больше подходит Django или Next.js, и нужен ли обмен плейлистами за пределами приглашённых аккаунтов?\n\nЖивые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какой стек вам ближе: Django или Next.js?",
-    "Нужно ли делать общие плейлисты для нескольких приглашённых пользователей с разными правами?",
-    "Сколько примерно треков и какой объём хранилища ожидается в первый год?"
-   ]
-  },
-  "found_at": "2026-12-05T20:14:19+00:00"
- },
- {
-  "id": "freelancer:40852171",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/android-app-development/Android-Vehicle-Tracking-Application",
-  "title": "Android Vehicle Tracking Application",
-  "description": "I’m building an Android app aimed at drivers who want one place to track their vehicle’s location, trip logs, and ongoing maintenance. Beyond simple tracking, the app must also let users:\n\n• book or modify a service appointment directly from their phone \n• review their full service history and live repair updates \n• receive automated reminders for upcoming maintenance as well as occasional special offers\n\nFast, friction-free access is essential, so sign-in will be by phone number with a one-time verification code—no passwords or third-party logins.\n\nWhat I need from you is the complete Android solution: clean, modern UI, the tracking and scheduling logic, secure OTP flow, and any lightweight backend or cloud components required to store trip data, service records, and notification settings. Source code and a ready-to-install APK are both part of the final hand-off. If you’ve worked with vehicle telematics, Firebase authentication, or similar notification frameworks, let me know; that experience will be a strong plus.",
-  "budget": 37500.0,
-  "budget_min": 12500.0,
-  "currency": "INR",
-  "posted_at": "2026-12-05T19:55:25+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "booking"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "booking",
-   "score": 4,
-   "summary_ru": "Клиент хочет Android-приложение для водителей: отслеживание местоположения автомобиля, журнал поездок, запись на сервис, история ремонтов, напоминания о ТО и вход по номеру телефона с OTP. Бюджет небольшой для такого объёма, поэтому стоит предлагать поэтапную реализацию.",
-   "reply": "You're looking for one Android app that combines live vehicle location and trip logs with service booking, repair updates, and reminders, all behind phone-number OTP sign-in. I'd split it into milestones: first the OTP auth and backend, then tracking and trip logging, then booking and service history, and finally push reminders and offers. Using a modern stack with AI-assisted development, I can deliver a working first milestone quickly, with source code and an installable APK at each stage. Given the scope and budget, starting with the core flows makes the most sense. Two questions: will location come only from the phone's GPS, or from an external telematics device? And will service centers have their own booking system to integrate with, or should bookings be stored in the app's backend?\n\nSee live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужно одно Android-приложение, которое объединяет отслеживание местоположения автомобиля и журнал поездок с записью на сервис, историей ремонтов и напоминаниями, а вход выполняется по номеру телефона с OTP. Я бы разбил работу на этапы: сначала OTP-авторизация и бэкенд, затем трекинг и журнал поездок, потом запись на сервис и история обслуживания, и в конце push-напоминания и предложения. Используя современный стек и разработку с помощью ИИ-ассистентов, я могу быстро сделать первый рабочий этап, с исходным кодом и готовым APK на каждом этапе. С учётом объёма и бюджета логично начать с основных сценариев. Два вопроса: местоположение будет только с GPS телефона или с внешнего телематического устройства? И есть ли у сервисных центров своя система записи для интеграции, или записи должны храниться в бэкенде приложения?\n\nПримеры работ с живыми демо в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Местоположение будет только с GPS телефона или с внешнего телематического устройства/API автомобиля?",
-    "Есть ли у сервисных центров своя система записи, с которой нужна интеграция, или записи должны храниться в бэкенде приложения?"
-   ]
-  },
-  "found_at": "2026-12-05T20:14:19+00:00"
- },
- {
-  "id": "freelancer:40852170",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/android-app-development/Optimisation-appli-Android",
-  "title": "Optimisation appli Android",
-  "description": "J’ai besoin que mon application Android présente sur Google Play (https://play.google.com/store/apps/details?id=remotepro.myapp&hl=ln) gagne en stabilité et en rapidité. \n\nObjectif prioritaire \n• Corriger les bugs récurrents et éliminer les fermetures inopinées. \n• Réduire les temps de chargement et l’utilisation mémoire afin d’obtenir une expérience fluide, même en multitâche. \n\nCe que j’attends de vous \n1. Télécharger l’application, reproduire les crashs et relever les lenteurs. \n2. Faire un audit du code (Java/Kotlin, API niveau 21 – 34) et des dépendances. \n3. Proposer un plan d’optimisation : refactorisation, nettoyage des appels réseau, gestion du cache, optimisation des bases de données SQLite/Room, analyse ANR. \n4. Implémenter les correctifs puis livrer : \n • un APK/Bundle prêt pour mise en production, \n • un rapport récapitulatif listant chaque bug corrigé, la méthode de test et les gains mesurés (FPS, temps d’ouverture, taille mémoire). \n5. Effectuer une batterie de tests sur différentes configurations Android (mobiles récents, anciens, tablettes) afin de vérifier qu’aucune régression n’apparaisse. \n\nCritères d’acceptation \n– L’application ne doit plus se fermer de façon inattendue pendant un cycle complet d’usage de 30 minutes. \n– Les écrans clés doivent se charger en moins de 2 s sur un appareil milieu de gamme. \n– Aucune erreur critique dans Google Play Console après déploiement test. \n\nSi vous avez déjà travaillé sur l’optimisation de performances, les rapports de profilage (Android Studio Profiler, Firebase Performance, Crashlytics) seront un plus. Je reste disponible pour fournir le code source privé et répondre à toutes vos questions techniques.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "EUR",
-  "posted_at": "2026-12-05T19:53:46+00:00",
-  "lang": "fr",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 4,
-   "summary_ru": "Нужно стабилизировать Android-приложение с Google Play: устранить регулярные падения, ускорить загрузку экранов и снизить потребление памяти. В работу входят аудит кода и зависимостей (API 21–34), оптимизация сети, кэша и SQLite/Room, исправления, тестирование на разных устройствах и отчёт с замерами.",
-   "reply": "Bonjour,\n\nVous souhaitez stabiliser votre application Android en supprimant les fermetures inopinées et en réduisant les temps de chargement, avec un audit du code Java/Kotlin, des dépendances et de la gestion réseau, cache et SQLite/Room. Je commencerais par reproduire les crashs et relever les lenteurs avec Android Studio Profiler, puis je proposerais un plan priorisé avant d'implémenter les correctifs. Vous recevriez un bundle prêt pour la production et un rapport listant les bugs corrigés avec les gains mesurés. Selon le volume de code, je pense pouvoir tenir environ 2 à 3 semaines pour l'audit et les correctifs principaux.\n\nLes crashs remontent-ils déjà dans Crashlytics ou la Play Console, avec des traces exploitables ?\nQuelle version minimale de Room et de Kotlin/Java utilisez-vous actuellement ?\n\nVous pouvez consulter mes démos en ligne ici : https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Здравствуйте,\n\nВы хотите стабилизировать ваше Android-приложение: убрать неожиданные падения и сократить время загрузки, с аудитом кода на Java/Kotlin, зависимостей и работы с сетью, кэшем и SQLite/Room. Я начну с воспроизведения падений и замеров медленных мест в Android Studio Profiler, затем предложу приоритизированный план и только после этого внедрю исправления. Вы получите сборку, готовую к продакшену, и отчёт со списком исправленных багов и измеренными улучшениями. В зависимости от объёма кода я думаю, что смогу уложиться примерно в 2–3 недели на аудит и основные исправления.\n\nПадения уже отображаются в Crashlytics или Play Console с пригодными трассировками?\nКакие версии Room и Kotlin/Java вы используете сейчас?\n\nМои демо-работы можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Падения уже отображаются в Crashlytics или Play Console с пригодными трассировками?",
-    "Какие версии Room и Kotlin/Java вы используете сейчас?"
-   ]
-  },
-  "found_at": "2026-12-05T20:14:19+00:00"
- },
- {
-  "id": "freelancer:40852161",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/graphic-design/Book-Website-Development",
-  "title": "Book Website Development",
-  "description": "I'm looking for a skilled web developer to create a website for my upcoming book. The site will primarily serve to inform visitors about the book and myself as the author. \n\nThe site needs to support multiple purchasing options: \n- Buy a printed copy\n- Buy a digital copy\n- Pre-order before the release\n\nContent requirements:\n- Book summary and sample chapters\n- Author biography and photos\n- Reviews and media mentions\n\nIdeal skills and experience:\n- Proven experience in developing e-commerce websites\n- Strong design skills to create an engaging and professional layout\n- Familiarity with SEO best practices to ensure the site is easily discoverable\n- Ability to integrate secure payment gateways\n\nI'm looking for a developer who can bring my vision to life and create a site that will attract and inform potential readers.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-12-05T19:48:38+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "shop",
-   "score": 7,
-   "summary_ru": "Заказчик хочет сайт-визитку для книги и автора с описанием, отрывками, биографией, отзывами и тремя вариантами покупки: печатная книга, электронная версия и предзаказ. Нужны также базовые SEO и современный дизайн.",
-   "reply": "You need an author site that does three jobs: explain the book, introduce you as the author, and sell three formats (print, digital, pre-order). I'd build a fast, responsive site with a summary page, sample chapters, an author bio with a photo gallery, and a reviews and media section. The purchase layer would cover all three options, with pre-order products switching to a regular buy button on release day. SEO basics such as meta tags, structured data for the book, clean URLs, and fast loading would be part of the build from the start. I can deliver a first version in about 2 weeks and share a design draft early for your feedback.\n\nDo you already have a design direction or brand colors, or should I propose one? And what is your target release date, so I can plan the pre-order switch?\n\nFor more examples of my work with live demos, see https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен сайт об авторе, который решает три задачи: рассказывает о книге, знакомит с вами как с автором и продаёт три формата (печатная книга, электронная версия и предзаказ). Я бы сделал быстрый адаптивный сайт со страницей описания, отрывками, биографией с фотогалереей и разделом отзывов и упоминаний в СМИ. Покупка будет реализована для всех трёх вариантов: товары с предзаказом в день релиза переключаются на обычную кнопку покупки. Базовое SEO (мета-теги, структурированные данные для книги, понятные URL, быстрая загрузка) заложу в проект с самого начала. Первую версию могу сдать примерно за 2 недели и заранее покажу черновой дизайн для обратной связи.\n\nЕсть ли у вас уже дизайн-концепция или фирменные цвета, или предложить свой вариант? И какая дата релиза планируется, чтобы я заложил переключение предзаказа?\n\nПримеры моих работ с живыми демо смотрите здесь: https://grachoffprod.github.io/portfolio/\n\nЯков",
-   "questions": [
-    "Есть ли у вас готовая дизайн-концепция или фирменные цвета, или предложить свой вариант?",
-    "Какая дата релиза книги запланирована, чтобы заложить переключение предзаказа на обычную продажу?"
-   ]
-  },
-  "found_at": "2026-12-05T20:14:19+00:00"
- },
- {
-  "id": "freelancer:40852156",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/web-development/Ongoing-Web-Development-Social-Ads",
-  "title": "Ongoing Web Development & Social Ads",
-  "description": "I manage a steady flow of digital projects and I’m looking for a dependable partner who can move easily between two core needs: building modern, responsive websites/web apps and designing eye-catching social media ads that grow brand awareness.\n\nOn the development side you’ll take ideas from wireframe to launch, handling front-end layout, clean semantic code, CMS or custom back-end work where needed, and the inevitable tweaks that follow a live release. Fast load times, mobile-first responsiveness, and clear, maintainable code are non-negotiable.\n\nBetween builds I’ll send you briefs for social posts and ad creatives aimed squarely at boosting our brand reach. That means thumb-stopping visuals sized correctly for channels like Facebook, Instagram, LinkedIn, or X, plus layered source files so I can edit copy later.\n\nKey deliverables for each assignment \n• Fully-tested website or web app pushed to production (or staging) \n• Optimised graphics for the requested social platforms, with editable originals \n• Concise documentation or hand-off notes explaining what was done and how to iterate\n\nConsistency, clear communication, and the ability to juggle overlapping timelines matter more to me than a single standout portfolio piece. If you’re comfortable switching hats between coder and designer and you enjoy long-term collaboration, let’s talk about the first project and set up a smooth workflow for everything that follows.",
-  "budget": 250.0,
-  "budget_min": 30.0,
-  "currency": "AUD",
-  "posted_at": "2026-12-05T19:41:09+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "saas"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "saas",
-   "score": 4,
-   "summary_ru": "Клиент ищет постоянного исполнителя для разработки адаптивных сайтов и веб-приложений от вайрфрейма до запуска, с последующими доработками. Дополнительно нужны рекламные креативы для соцсетей, но это дизайн и маркетинг, поэтому я предлагаю взяться только за разработку. Бюджет низкий (250 AUD) для долгосрочного сотрудничества.",
-   "reply": "You need a developer for responsive websites or web apps, from wireframe to launch, with fast load times, clean code, and ongoing tweaks after release. I'd focus on that development side. I'd start with a short scope call, set up a staging environment, build mobile-first with semantic markup and performance checks, then push to production with hand-off notes on how to iterate. For a first project of this size I'd estimate roughly 1–2 weeks. I can't take the social ad design, so that would need a separate designer. Could you share the brief for the first project and say whether it's a CMS site or a custom web app? Which hosting or stack do you already use?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен разработчик для адаптивных сайтов или веб-приложений от вайрфрейма до запуска, с быстрой загрузкой, чистым кодом и доработками после релиза. Я бы сосредоточился на части разработки. Сначала короткий созвон для уточнения объёма, затем staging-окружение, мобильная верстка с семантической разметкой и проверкой производительности, после этого выкладка в продакшн и заметки по дальнейшей работе. Для первого проекта такого размера оцениваю примерно в 1–2 недели. Рекламные креативы для соцсетей я не беру, для них понадобится отдельный дизайнер. Не могли бы вы прислать бриф по первому проекту и сказать, это сайт на CMS или кастомное веб-приложение? Какой хостинг или стек вы уже используете?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Можете прислать бриф по первому проекту?",
-    "Это сайт на CMS или кастомное веб-приложение?",
-    "Какой хостинг или стек вы уже используете?"
-   ]
-  },
-  "found_at": "2026-12-05T20:14:19+00:00"
- },
- {
-  "id": "freelancer:40852152",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/power-automate/Power-Automate-SAP-Report-Monitoring",
-  "title": "Power Automate SAP BO Report Monitoring",
-  "description": "We are looking for an experienced Power Automate developer to build an automated monitoring solution for our SAP BusinessObjects (SAP BO) CMC Production environment.\n\nCurrently, we receive around 30–40 reports on a daily, weekly, and monthly schedule. We need a centralized monitoring system using Microsoft Power Automate to monitor the successful delivery of these reports.\n\nKey Requirements:\n\n* Monitor all scheduled reports and verify whether they are received on the expected date and time.\n* Send an automated alert if a scheduled report is not received within the expected timeframe.\n* Identify report execution or delivery failures and notify the concerned team.\n* Detect cases where a report is successfully delivered but the underlying data has not been refreshed or updated.\n* Send notifications for missing reports, failed reports, and reports containing outdated data.\n* Provide success and failure notifications through Microsoft Teams, similar to our existing monitoring solution.\n\nEnvironment: SAP BO CMC (Production), Microsoft Power Automate, Outlook and Microsoft Teams.\n\nWe are looking for someone with hands-on experience in Power Automate, Outlook integration, and preferably SAP BusinessObjects or CMC scheduling.",
-  "budget": 12500.0,
-  "budget_min": 1500.0,
-  "currency": "INR",
-  "posted_at": "2026-12-05T19:39:01+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 5,
-   "summary_ru": "Нужно построить автоматический мониторинг 30–40 плановых отчётов SAP BO (CMC, Production): контроль своевременной доставки, ошибок и устаревших данных с уведомлениями в Microsoft Teams через Power Automate и Outlook. Бюджет низкий, а SAP BO и Power Automate не входят в основной стек.",
-   "reply": "You need a central monitor that tracks 30–40 scheduled SAP BO reports and alerts your Teams channels when a report is late, failed, or carries stale data. I would first map each report's schedule and expected delivery window, then build the checks: delivery confirmation through Outlook, report status from CMC where accessible, and a freshness check based on the data refresh timestamp. Alerts would follow the format of your current Teams solution. A first working version covering the daily reports could be ready in about a week, with weekly and monthly reports added afterwards. Could you share an example of your existing Teams alert, and is the data refresh time recorded anywhere I can read it?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Нужен центральный монитор, который отслеживает 30–40 плановых отчётов SAP BO и отправляет в каналы Teams уведомления, если отчёт опаздывает, завершился с ошибкой или содержит устаревшие данные. Сначала я бы разобрал расписание каждого отчёта и ожидаемое окно доставки, затем реализовал проверки: подтверждение доставки через Outlook, статус отчёта из CMC там, где это доступно, и проверку актуальности данных по времени последнего обновления. Уведомления будут в том же формате, что и в вашем текущем решении в Teams. Первая рабочая версия с ежедневными отчётами может быть готова примерно за неделю, после чего добавим еженедельные и ежемесячные. Не могли бы вы показать пример существующего уведомления в Teams и есть ли место, где фиксируется время обновления данных, к которому я могу получить доступ?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Покажите пример текущего уведомления в Teams, чтобы я мог повторить его формат.",
-    "Где фиксируется время последнего обновления данных и есть ли к этому доступ у автоматизации?"
-   ]
-  },
-  "found_at": "2026-12-05T20:14:19+00:00"
- },
- {
-  "id": "freelancer:40852140",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/devops/Agentic-DevOps-RAG-Assistant-Build",
-  "title": "Build an agentic RAG AI customer support assistant",
-  "description": "I need an AI customer support assistant built with agentic RAG. It answers questions from a store's own documents, and it can call tools to look up live data before it answers.\n\nWhat it should do\n- Answer questions from product pages, FAQs, policy docs and PDFs, and show the source for each answer\n- Decide by itself when to search the docs and when to call a tool, and search again with a better query when the first results aren't good enough\n- Use tools to check order status, track shipments, look up stock and suggest similar products\n- Start returns or refunds only after a human approves them\n- Hand the chat to a human agent when it isn't sure, with a short summary of the conversation\n- Reply in English and Arabic\n\nTechnical requirements\n- Python, with LangGraph or a similar agent framework\n- Tools built as MCP servers so new ones are easy to add\n- pgvector or Qdrant, with hybrid search and re-ranking\n- Works with any LLM through an OpenAI-compatible API (OpenAI, Claude, Gemini, local models)\n- Ingestion pipeline that only re-indexes what changed\n- Chat widget for a website plus a WhatsApp or Telegram bot\n- Every tool call logged, with tracing (Langfuse or OpenTelemetry)\n- Docker setup so it runs on any server\n\nBuild it on sample data: a demo product catalog with FAQ and policy docs, plus a mock order API.\n\nDeliverables\n- Source code in a private Git repo that I own\n- Evaluation set of about 30 customer questions with answer quality scores\n- README with setup steps and an architecture diagram\n- Handover call and two weeks of bug fixes\n\nMilestones\n1. Ingestion and basic Q&A over the sample docs\n2. Agent loop with the tools\n3. Human approval and handoff, plus the chat widget and bot\n4. Evaluation report and handover\n\nIn your bid, include:\n- An agent or RAG system you built that people actually use\n- The stack you'd use and why\n- How you'd stop the agent from making things up\n- Your timeline and price per milestone\n\nStart your bid with the word \"refund\" so I know you read this. Copy-paste bids will be ignored.",
-  "budget": 250.0,
-  "budget_min": 30.0,
-  "currency": "USD",
-  "posted_at": "2026-12-05T19:28:43+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "tg_bot",
-   "api_integration",
-   "fixes"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "api_integration",
-   "score": 3,
-   "summary_ru": "Заказчик ищет разработку AI-ассистента поддержки на основе agentic RAG: ответы по документам магазина с источниками, вызов инструментов (статус заказа, доставка, остатки, похожие товары), передача человеку и поддержка английского и арабского языков. Бюджет 250 USD при очень большом объёме работ.",
-   "reply": "refund and return actions would sit behind a human approval step, which I'd build first. You want an agent that decides on its own when to search your docs and when to call order, shipment or stock tools, and that cites a source for every answer. I'd use Python with LangGraph, MCP servers for the tools, pgvector with hybrid search and re-ranking, and an OpenAI-compatible LLM client, all packaged in Docker. Grounding comes from answering only from retrieved passages, with low-confidence chats handed to a human with a short summary, and every tool call traced. Milestone 1 (ingestion and Q&A) should take about a week, and the full scope about four to five weeks. 250 USD is tight for everything listed, so we should agree which milestones fit that budget. Which LLM provider are you planning to use, and do you need WhatsApp or Telegram first?\n\nSee live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Возврат и возврат средств я бы сделал через шаг одобрения человеком и реализовал его в первую очередь. Вы описываете агента, который сам решает, когда искать по вашим документам, а когда вызывать инструменты для заказов, доставки или остатков, и указывает источник для каждого ответа. Я бы использовал Python с LangGraph, MCP-серверы для инструментов, pgvector с гибридным поиском и re-ranking, OpenAI-совместимый клиент для LLM, всё упаковано в Docker. Ответы строятся только на найденных фрагментах; чаты с низкой уверенностью передаются человеку с короткой сводкой, каждый вызов инструмента логируется. Первый этап (индексация и Q&A) займёт около недели, весь объём примерно четыре–пять недель. 250 USD мало для всего перечисленного, поэтому стоит договориться, какие этапы в этот бюджет укладываются. Какого провайдера LLM вы планируете использовать и нужен ли сначала WhatsApp или Telegram?\n\nЖивые демо в портфолио: https://grachoffprod.github.io/portfolio/\n\nЯков",
-   "questions": [
-    "Какого провайдера LLM вы планируете использовать (OpenAI, Claude, Gemini или локальная модель)?",
-    "Что нужно в первую очередь: виджет на сайте или бот в WhatsApp/Telegram?",
-    "Какие этапы из четырёх вы хотите включить в бюджет 250 USD?"
-   ]
-  },
-  "found_at": "2026-12-05T20:14:19+00:00"
- },
- {
-  "id": "kwork:3277506",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3277506",
-  "title": "Сделать скрипт",
-  "description": "скрипт для автоматизации пересылки сообщений из одного чата тг в другой. беру без отзывов. Подробности в лс",
-  "budget": 500.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-12-05 23:12:19",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "automation",
-   "score": 3,
-   "summary_ru": "Нужен скрипт для автоматической пересылки сообщений из одного Telegram-чата в другой. Бюджет 500 ₽, заказчик без отзывов, детали предлагает обсудить в личных сообщениях.",
-   "reply": "Вам нужно автоматически пересылать сообщения из одного Telegram-чата в другой. Я могу написать такой скрипт на Python через Telegram API: он будет отслеживать новые сообщения в исходном чате и копировать их в целевой, сохраняя текст и, при необходимости, медиа. Обычно такой скрипт занимает 1–2 дня, включая настройку и проверку. Прежде чем приступить, уточните, нужно ли пересылать только текст или также фото, видео и файлы, и будет ли скрипт работать постоянно на сервере или запускаться вручную? Посмотреть живые демо можно здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужно автоматически пересылать сообщения из одного Telegram-чата в другой. Я могу написать такой скрипт на Python через Telegram API: он будет отслеживать новые сообщения в исходном чате и копировать их в целевой, сохраняя текст и, при необходимости, медиа. Обычно такой скрипт занимает 1–2 дня, включая настройку и проверку. Прежде чем приступить, уточните, нужно ли пересылать только текст или также фото, видео и файлы, и будет ли скрипт работать постоянно на сервере или запускаться вручную? Посмотреть живые демо можно здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Нужно ли пересылать только текст или также фото, видео и файлы?",
-    "Скрипт должен работать постоянно на сервере или запускаться вручную?"
-   ]
-  },
-  "found_at": "2026-12-05T20:14:19+00:00"
- },
- {
-  "id": "kwork:3277505",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3277505",
-  "title": "Разработка и автоматизация задач для фермы с платами",
-  "description": "требуется собрать на основе laixi , igmatrix или другого софта автоматизацию для фермы плат\nпотребуется\n-авторизация аккаунтов\n-прогрев аккаунтов\n-реализация нужных действий с этих аккаунтов",
-  "budget": 10000.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-12-05 22:51:48",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "automation",
-   "score": 2,
-   "summary_ru": "Клиент хочет автоматизировать «ферму плат» (с использованием laixi, igmatrix или аналогов): авторизацию аккаунтов, их прогрев и выполнение действий с этих аккаунтов. Судя по описанию, это массовое управление аккаунтами, которое обычно нарушает правила платформ и используется для накрутки.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Для какой платформы или сервиса нужны эти аккаунты и какие именно действия должны выполняться?"
-   ]
-  },
-  "found_at": "2026-12-05T20:14:19+00:00"
- },
- {
-  "id": "freelancer:40852110",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/laravel/Directory-Website-Rebuild-Upgrade",
-  "title": "Directory Website Rebuild & Upgrade",
-  "description": "My business directory has outgrown its WordPress stack; plug-ins conflict, the theme is dated, and extending new features has become painful. I want the entire site rebuilt in lean, well-commented PHP—Laravel, Slim, or even vanilla MVC is fine—as long as the final codebase is fast, secure, and easy for me to maintain.\n\nCore functions that must carry over and improve\n• Business listings searchable by category\n• Self-service user accounts to add or edit listings\n• An admin panel for reviewing, editing, and approving submissions\n\nUser discovery experience\nVisitors should be able to find listings by keyword and category, drill down on a map, and refine results with filters such as service type, rating, or opening hours. Autocomplete, location biasing, and clean URL structures are highly desirable.\n\nDesign and performance\nA fresh, mobile-first interface is a priority. Please keep the page weight minimal, follow modern accessibility guidelines, and protect all forms with CSRF tokens and prepared SQL statements.\n\nData migration\nI will supply a full WordPress database export; the new build must migrate those records cleanly so no listings, user accounts, or images are lost.\n\nDeliverables\n1. Source code (PHP + any framework you choose) stored in a Git repository\n2. SQL schema and migration scripts\n3. Responsive front-end templates and assets\n4. One-click installation or clear setup documentation\n5. A brief handover session to walk me through the system\n\nThe faster the core directory is up and running, the sooner I can decommission WordPress, so a phased rollout approach is welcome.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-12-05T18:38:51+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "crm",
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "site_template",
-   "score": 5,
-   "summary_ru": "Клиент хочет переписать сайт-каталог бизнесов с WordPress на собственный код (PHP, Laravel/Slim или MVC) с поиском по категориям и карте, личными кабинетами для пользователей, админ-панелью модерации и миграцией всех данных. Бюджет 750 USD на такой объём небольшой, поэтому стоит предложить поэтапный запуск.",
-   "reply": "You want the directory moved off WordPress into lean PHP, with listings, accounts and images migrated intact and new search, map and filter features added. I would start with the core: a clean SQL schema, category and keyword search, self-service accounts for adding and editing listings, and an admin queue for approving submissions. The WordPress export would go through a separate migration script that I test on a copy first, so nothing is lost before you switch off WordPress. The map, filters and autocomplete would follow in a second phase. With a modern stack and AI-assisted development, I estimate the first phase at about 2–3 weeks. Two questions: roughly how many listings and images are in the export, and do you prefer Google Maps or OpenStreetMap for the map?\n\nLive demos of my work: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вы хотите перенести каталог с WordPress на собственный код на PHP, сохранив все объявления, аккаунты и изображения, и добавить новые функции поиска, карту и фильтры. Я бы начал с основы: чистая SQL-схема, поиск по категориям и ключевым словам, личные кабинеты для добавления и редактирования объявлений и очередь модерации в админ-панели. Миграция данных из выгрузки WordPress пойдёт отдельным скриптом, который я сначала проверю на копии, чтобы ничего не потерять до отключения WordPress. Карта, фильтры и автодополнение будут во втором этапе. При современном стеке и разработке с помощью ИИ-ассистентов оцениваю первый этап примерно в 2–3 недели. Два вопроса: примерно сколько объявлений и изображений в выгрузке и что предпочтительнее для карты, Google Maps или OpenStreetMap?\n\nЖивые демо моих работ: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Примерно сколько объявлений, пользователей и изображений в выгрузке WordPress?",
-    "Что предпочтительнее для карты: Google Maps или OpenStreetMap?",
-    "Какие функции важнее всего в первом этапе запуска каталога?"
-   ]
-  },
-  "found_at": "2026-12-05T19:18:34+00:00"
  }
 ]
