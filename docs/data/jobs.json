@@ -1,5 +1,195 @@
 [
  {
+  "id": "freelancer:40857111",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/gamemaker/Build-Scalable-Educational-Game-Platform",
+  "title": "Build Scalable 2D Educational Game Platform",
+  "description": "# Development of OVA City – Expandable 2D Educational Gaming Platform & CMS\n\nWe are looking for an experienced game developer or development team to build **OVA City**, a professional, browser-based 2D educational gaming platform.\n\n## About OVA City\n\nOnline Veiligheidsacademie (OVA) is a Dutch educational company specialising in professional training and education within the safety and security sector.\n\nOVA City is our vision for a scalable educational gaming platform where students learn through realistic situations, interactive environments, characters and decision-making.\n\nThe platform will consist of multiple educational game worlds, each focused on a different professional field.\n\nOur planned programmes include:\n\n- **BOA City:** Training for municipal enforcement officers (BOAs), starting with public space enforcement (Domain 1).\n- **Security City:** Training for private security professionals.\n- **Police City:** Training focused on police work, law enforcement and investigative situations.\n- **Future programmes:** Additional educational game worlds for other professional safety and security occupations.\n\n**BOA City will be the first programme we develop and launch.**\n\nThe goal is to create an engaging game experience rather than traditional e-learning with multiple-choice questions. Students should feel like they are playing a real game while developing professional knowledge and practical skills.\n\n## 1. Game Development\n\nWe want a professional, browser-based 2D game with:\n\n- Interactive cities, districts and locations.\n- Character interactions, dialogues, animations and reactions.\n- Interactive environments and objects.\n- Branching storylines and meaningful decisions.\n- Different consequences for each answer.\n- Recovery routes after incorrect decisions.\n- Missions, XP, badges, achievements and leaderboards.\n- Responsive gameplay for desktop, tablet and mobile.\n\n## 2. CMS and Content Management\n\nThis is one of the most important parts of the project.\n\nWe need a user-friendly CMS that allows us to independently create, manage and expand the platform without programming knowledge.\n\nThe CMS must support:\n- Creating and managing multiple educational programmes and cities.\n- Creating districts and locations.\n- Adding characters, dialogues and reactions.\n- Creating and duplicating complete scenarios.\n- Managing questions, answers and feedback.\n- Building branching storylines and recovery routes.\n- Connecting different scenario paths.\n- Uploading images, animations and sounds.\n- Managing Dutch and English content.\n- Previewing, testing and publishing scenarios.\n\nA visual branching editor is highly desirable.\n\nThe game content must be separated from the game engine. Adding a new city, programme or scenario should not require rebuilding the game.\n\n## 3. WordPress Integration\n\nOur existing OVA platform uses WordPress, LearnDash and BuddyBoss.\n\nWe want students to access OVA City through their existing OVA accounts.\n\nRequired functionality:\n- WordPress authentication.\n- LearnDash enrolment-based access.\n- Student progress tracking.\n- Scenario completion tracking.\n- XP, ranks, badges and achievements.\n- Leaderboards and performance tracking.\n\n## 4. Data Management\n\nStudent accounts, progress, completed scenarios, XP, ranks and achievements must remain intact when new content or game updates are published.\n\nWe require a reliable backend, database structure, backup strategy and safe update process.\n\n## 5. Future Expansion\n\nThe architecture must support multiple educational programmes within one platform.\n\nWe want to develop BOA City first, followed by Security City, Police City and potentially other professional training programmes.\n\nEach programme should be independently manageable while using the same underlying game engine, CMS and student account system.\n\n## Existing Materials\n\nWe already have an existing BOA City platform, educational content, developed scenarios, a working demo created with Claude Code, visual references and technical documentation.\n\nWe will provide:\n- A presentation showing a competitor's concept.\n- Videos of our own demo.\n- The complete project scope document.\n\nThese materials will help you understand our vision and expectations.\n\n## Project Deadlines\n\n- January 2027: Playable BOA City demonstration for Dutch educational institutions.\n- May 2027: Complete first release of BOA City, ready for market launch.\n\n## Budget\n\nMaximum total budget: **$3,000 USD** for the complete agreed project.\n\nThis includes game development, CMS, backend, necessary WordPress integration, testing and delivery.\n\n## Developer Requirements\n\nWe are looking for someone with experience in:\n- Unity 2D or comparable 2D game engines.\n- Browser-based game development.\n- C# and/or JavaScript.\n- CMS and backend development.\n- Database architecture and API integration.\n- WordPress and LearnDash integration.\n- Game progression and persistent student data.\n\n## Application Requirements\n\nPlease include:\n\n1. Your experience with similar educational games.\n2. Examples or demonstrations of previous work.\n3. Your recommended technology and architecture.\n4. How you would build the CMS and visual branching editor.\n5. How you would preserve student data during updates.\n6. Whether you can meet our deadlines.\n7. What you can deliver within our budget.\n\nWe are looking for a long-term development partner who can help us build OVA City into a scalable educational gaming platform for the professional safety and security sector.",
+  "budget": 3000.0,
+  "budget_min": 1500.0,
+  "currency": "EUR",
+  "posted_at": "2026-12-08T22:16:38+00:00",
+  "lang": "nl",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration",
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 4,
+   "summary_ru": "Клиент из Нидерландов ищет команду для создания браузерной 2D-обучающей игровой платформы OVA City с CMS для управления сценариями и интеграцией с WordPress, LearnDash и BuddyBoss. Бюджет 3000 EUR при таком объёме работ выглядит занижённым, а разработка игр не входит в основные услуги.",
+   "reply": "Jullie willen een browsergebaseerd 2D-leerspel (BOA City) met een CMS waarin jullie zelf scenario's, vertakkingen en herstelroutes beheren, en een koppeling met jullie bestaande WordPress-, LearnDash- en BuddyBoss-omgeving, zodat studenten met hun OVA-account inloggen en voortgang, XP en badges worden bijgehouden. Ik zou dit in fasen aanpakken: eerst de backend, de database en de WordPress-koppeling (authenticatie, LearnDash-toegang, voortgangsregistratie), daarna het CMS met scheiding tussen content en engine, en tot slot de game-laag met jullie bestaande BOA-scenario's. Voor de eerste fase met koppeling en een werkend CMS-prototype reken ik op ongeveer 3 tot 4 weken. Gaat het budget van 3000 EUR om deze eerste fase? En is de bestaande Claude Code-demo al in een gestructureerd formaat beschikbaar? Bekijk ook mijn werk met live demo's: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы хотите браузерную 2D-обучающую игру (BOA City) с CMS, в которой вы сами управляете сценариями, ветвлениями и маршрутами восстановления, и с интеграцией в вашу существующую среду WordPress, LearnDash и BuddyBoss, чтобы студенты входили со своим аккаунтом OVA и у них отслеживались прогресс, XP и значки. Я бы подошёл к этому поэтапно: сначала backend, база данных и интеграция с WordPress (аутентификация, доступ через LearnDash, фиксация прогресса), затем CMS с разделением контента и движка, и в конце игровой слой с вашими существующими сценариями BOA. Для первого этапа с интеграцией и рабочим прототипом CMS я рассчитываю примерно на 3–4 недели. Бюджет 3000 EUR предназначен для этого первого этапа? И есть ли у вас уже существующая демо-версия Claude Code в структурированном формате? Также посмотрите мои работы с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Бюджет 3000 EUR предназначен только для первого этапа (интеграция с WordPress и基础 CMS) или для всего проекта?",
+    "Доступны ли существующие BOA-сценарии и демо из Claude Code в структурированном формате (например, JSON или таблицы), или их нужно перенести вручную?"
+   ]
+  },
+  "found_at": "2026-12-08T22:17:10+00:00"
+ },
+ {
+  "id": "freelancer:40857094",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/google-ads/Trafficker-Digital-para-Agencia",
+  "title": "Trafficker Digital para Agencia",
+  "description": "¡Estamos buscando Trafficker Digital!\n\nBuscamos un especialista en tráfico pago con experiencia comprobable creando, gestionando y optimizando campañas en Google Ads y Meta Ads.\n\nRequisitos clave:\n\n-Experiencia demostrable con buenos resultados en Google y Meta Ads.\n\n-Dominio de métricas, conversión (ROAS/CPA) y herramientas de medición.\n\n-Enfoque analítico y proactivo.\n\n-Integración de campañas con CRM\n\nPor favor compartir sus presupuesto por cuentas publicitarias\nTomando en cuenta que somos una agencia no el cliente final",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "USD",
+  "posted_at": "2026-12-08T22:03:46+00:00",
+  "lang": "es",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "crm"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "crm",
+   "score": 2,
+   "summary_ru": "Агентство ищет специалиста по платному трафику для ведения кампаний в Google Ads и Meta Ads с оптимизацией ROAS/CPA и интеграцией кампаний с CRM. Основная задача относится к performance-маркетингу, а не к разработке, и бюджет 250 USD для такой работы невысок.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли только разработка интеграции кампаний с CRM или от исполнителя требуется полное ведение рекламных кампаний?",
+    "Какой объём рекламного бюджета и какие объекты рекламы планируются?"
+   ]
+  },
+  "found_at": "2026-12-08T22:17:10+00:00"
+ },
+ {
+  "id": "freelancer:40857081",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/3d-cad/Three-Product-CAD-Models-Needed",
+  "title": "Three Product CAD Models Needed",
+  "description": "I need three CAD models for mechanical or product parts completed this week, primarily for 3D printing prototypes.\n\nThe work includes:\n- Amending an existing CAD model using marked-up notes or drawings I will provide.\n- Replicating that model for a larger bottle.\n- Creating one new model from scratch.\n\nClear English communication is essential, as we will need to discuss details through video calls. Please ensure the final files are accurate and ready for prototype 3D printing.",
+  "budget": 75.0,
+  "budget_min": 10.0,
+  "currency": "USD",
+  "posted_at": "2026-12-08T21:47:29+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "mvp"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "mvp",
+   "score": 1,
+   "summary_ru": "Заказчик ищет исполнителя для трёх CAD-моделей механических деталей под 3D-печать: доработка существующей модели, её копия для большего флакона и создание новой модели с нуля. Бюджет 75 USD, срок — на этой неделе.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Это проект по 3D-моделированию, а не разработка ПО или веб-сервисов. Есть ли у заказчика задачи по разработке, которые входят в наши услуги?",
+    "Какой CAD-софт используется в проекте и в каком формате нужны итоговые файлы?"
+   ]
+  },
+  "found_at": "2026-12-08T22:17:10+00:00"
+ },
+ {
+  "id": "freelancer:40857073",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/erp/Build-Custom-ERP-Business-Platform-40857073",
+  "title": "Build Custom ERP Business Platform -- 2",
+  "description": "Mehwar ERP – Complete Business Management & ERP System\n\nDeveloped by Global Gates | Software Development Company\n\nLooking for a comprehensive ERP solution to manage and streamline your business operations?\n\nMehwar ERP is an integrated Enterprise Resource Planning system designed to help businesses manage their daily operations through one centralized platform.\n\nKey Modules & Features\n\nAccounting & Finance: Chart of Accounts, Journal Entries, General Ledger, Financial Reports, and Financial Closing.\n\nSales Management: Sales Invoices, Customers, Pricing, Collections, and Returns.\n\nPurchasing Management: Purchase Orders, Supplier Management, Purchase Invoices, and Returns.\n\nInventory Management: Warehouses, Products, Stock Transfers, Barcode Management, and Inventory Audits.\n\nHuman Resources: Employee Management, Attendance, Shifts, and Leave Management.\n\nManufacturing: Production Orders, Bills of Materials (BOM), Raw Materials, and Production Costs.\n\nRestaurant Management: Orders, Tables, Reservations, Kitchen Operations, and KDS.\n\nMaintenance Management: Repair Orders, Warranty Tracking, and Maintenance Invoices.\n\nReports & Analytics: Operational Reports, Financial Reports, and Business Performance Monitoring.\n\nIntegrations: E-commerce, WhatsApp, GPS, Shipping Services, and other business integrations.\n\nWhy Global Gates?\n\nAt Global Gates, we don't just provide ready-made software. We design and develop customized software solutions based on your actual business requirements.\n\nWe can help you:\n\nBuild an ERP system similar to Mehwar.\n\nCustomize existing business management systems.\n\nDevelop dedicated websites and web applications.\n\nBuild mobile applications for Android and iOS.\n\nIntegrate your existing business tools and platforms.\n\nHave a business idea or need a custom ERP solution? Let's build it together.\n\nWebsite: https://ggatessoft.com/\n\nGlobal Gates – Technology Beyond Borders.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-12-08T21:36:59+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop",
+   "api_integration",
+   "saas"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "saas",
+   "score": 2,
+   "summary_ru": "Заказчик (компания Global Gates, которая сама продаёт разработку ERP) ищет команду для создания модульной ERP-системы с учётом, продажами, закупками, складом, HR, производством и интеграциями с WhatsApp и доставкой. Бюджет 750 USD явно не соответствует объёму, а текст похож на маркетинговое описание агентства.",
+   "reply": "From the brief, you need a modular ERP covering accounting, sales, purchasing, inventory and HR, with integrations for WhatsApp, e-commerce and shipping. The full scope is far larger than 750 USD allows, so I'd suggest starting with one core slice: customers, sales invoices and warehouse stock, built as a web app with a role-based admin panel and an API hook for your other tools. With a modern stack and AI-assisted development, I could deliver a working first module in about 2–3 weeks, then add the remaining modules in stages.\n\nCheck live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Из описания я понял, что нужна модульная ERP с учётом, продажами, закупками, складом и HR, а также интеграциями с WhatsApp, e-commerce и доставкой. Полный объём заметно больше 750 USD, поэтому я бы начал с одного ключевого блока: клиенты, счета на продажу и складские остатки. Это может быть веб-приложение с админ-панелью и разграничением ролей и API-точкой для других ваших сервисов. На современном стеке с помощью ИИ-ассистентов я могу сдать рабочий первый модуль примерно за 2–3 недели, а затем поэтапно добавлять остальные.\n\nЖивые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какой модуль нужен в первую очередь: продажи, склад или учёт?",
+    "Есть ли уже база данных или существующая система, к которой нужно подключиться?"
+   ]
+  },
+  "found_at": "2026-12-08T22:17:10+00:00"
+ },
+ {
+  "id": "freelancer:40857068",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/erp/Build-Custom-ERP-Business-Platform",
+  "title": "Build Custom ERP Business Platform",
+  "description": "Mehwar ERP – Complete Business Management & ERP System\n\nDeveloped by Global Gates | Software Development Company\n\nLooking for a comprehensive ERP solution to manage and streamline your business operations?\n\nMehwar ERP is an integrated Enterprise Resource Planning system designed to help businesses manage their daily operations through one centralized platform.\n\nKey Modules & Features\n\nAccounting & Finance: Chart of Accounts, Journal Entries, General Ledger, Financial Reports, and Financial Closing.\n\nSales Management: Sales Invoices, Customers, Pricing, Collections, and Returns.\n\nPurchasing Management: Purchase Orders, Supplier Management, Purchase Invoices, and Returns.\n\nInventory Management: Warehouses, Products, Stock Transfers, Barcode Management, and Inventory Audits.\n\nHuman Resources: Employee Management, Attendance, Shifts, and Leave Management.\n\nManufacturing: Production Orders, Bills of Materials (BOM), Raw Materials, and Production Costs.\n\nRestaurant Management: Orders, Tables, Reservations, Kitchen Operations, and KDS.\n\nMaintenance Management: Repair Orders, Warranty Tracking, and Maintenance Invoices.\n\nReports & Analytics: Operational Reports, Financial Reports, and Business Performance Monitoring.\n\nIntegrations: E-commerce, WhatsApp, GPS, Shipping Services, and other business integrations.\n\nWhy Global Gates?\n\nAt Global Gates, we don't just provide ready-made software. We design and develop customized software solutions based on your actual business requirements.\n\nWe can help you:\n\nBuild an ERP system similar to Mehwar.\n\nCustomize existing business management systems.\n\nDevelop dedicated websites and web applications.\n\nBuild mobile applications for Android and iOS.\n\nIntegrate your existing business tools and platforms.\n\nHave a business idea or need a custom ERP solution? Let's build it together.\n\nWebsite: https://ggatessoft.com/\n\nGlobal Gates – Technology Beyond Borders.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-12-08T21:30:22+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop",
+   "api_integration",
+   "saas"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "saas",
+   "score": 3,
+   "summary_ru": "Клиент хочет заказать собственную ERP-систему уровня Mehwar с модулями учёта, продаж, закупок, склада, HR, производства и ресторана, а также интеграциями с WhatsApp, GPS и доставкой. Бюджет 750 USD явно не соответствует объёму работ.",
+   "reply": "You're looking for a custom ERP covering accounting, sales, purchasing, inventory, HR and restaurant operations, with integrations to WhatsApp, GPS and shipping. A full Mehwar-level system is more than 750 USD can cover, so I'd suggest starting with a focused first release: the modules that run your daily operations (sales, inventory and accounting basics), built on a modern stack with AI-assisted development to keep the timeline short. The remaining modules can then be added in phases, each with its own estimate. I'd expect the first phase to take about 3–4 weeks, depending on scope.\n\nWhich modules must be in the first release? And do you have a preferred tech stack or an existing database I'd need to work with?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужна индивидуальная ERP-система, которая охватывает учёт, продажи, закупки, склад, HR и работу ресторана, с интеграциями с WhatsApp, GPS и доставкой. Полноценная система уровня Mehwar на 750 USD не поместится, поэтому я бы предложил начать с сфокусированного первого релиза: модули, которые ведут ежедневные операции (продажи, склад и базовый учёт), на современном стеке с использованием ИИ-ассистентов в разработке, что позволяет сократить сроки. Остальные модули можно добавить следующими этапами, каждый с отдельной оценкой. Первый этап, по моей оценке, займёт около 3–4 недель в зависимости от объёма.\n\nКакие модули должны войти в первый релиз? И есть ли у вас предпочтительный стек или существующая база данных, с которой нужно работать?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какие модули обязательны для первого релиза?",
+    "Есть ли предпочтительный стек или существующая база данных, с которой нужно работать?",
+    "Вы ищете полную ERP с нуля или поэтапную разработку, и готовы ли вы к более широкому бюджету на весь проект?"
+   ]
+  },
+  "found_at": "2026-12-08T22:17:10+00:00"
+ },
+ {
+  "id": "freelancer:40857059",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/software-development/Custom-Software-Digital-Solutions",
+  "title": "Custom Software and Digital Solutions",
+  "description": "Global Gates Soft – Software Development & Digital Solutions\n\nGlobal Gates Soft is a software development company specializing in building innovative, scalable, and customized digital solutions that help businesses grow, improve operations, and achieve their goals.\n\nWe transform ideas into powerful digital products through modern technologies, creative design, and reliable engineering.\n\nOur Services\n\nWeb Development: Professional websites, web applications, and custom platforms.\n\nMobile App Development: Android and iOS applications tailored to business needs.\n\nCustom Software Development: Tailor-made software solutions designed around your business requirements.\n\nERP & CRM Systems: Business management, automation, accounting, and customer relationship solutions.\n\nSaaS Development: Scalable cloud-based platforms and subscription-based software.\n\nUI/UX Design: Modern, intuitive, and user-focused digital experiences.\n\nE-commerce Solutions: Complete online stores and customized e-commerce platforms.\n\nSystem Integration & API Development: Connecting business systems and third-party services seamlessly.\n\nMaintenance & Technical Support: Continuous improvements, optimization, and technical assistance.\n\nWhy Choose Global Gates Soft?\n\nExperienced and dedicated development team.\n\nCustomized solutions, not one-size-fits-all products.\n\nClean, scalable, and maintainable code.\n\nModern technologies and industry best practices.\n\nCommitment to quality, deadlines, and client satisfaction.\n\nEnd-to-end project delivery, from concept and planning to development and deployment.\n\nOur Mission: To empower businesses with technology-driven solutions that simplify operations, unlock opportunities, and create long-term value.\n\nLet's build something great together.\n\nWebsite: https://ggatessoft.com/",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-12-08T21:24:04+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop",
+   "crm",
+   "automation",
+   "api_integration",
+   "saas"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "saas",
+   "score": 2,
+   "summary_ru": "Компания Global Gates Soft описывает свои услуги по разработке (веб, мобильные приложения, CRM, SaaS, интеграции), но конкретной задачи, требований и объёма работ в описании нет. Похоже на рекламный текст агентства, а не на проект.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Есть ли у вас конкретная задача или функционал, который нужно реализовать?",
+    "Ищете ли вы разработчика на отдельный проект или под поддержку уже существующей системы?"
+   ]
+  },
+  "found_at": "2026-12-08T22:17:10+00:00"
+ },
+ {
   "id": "freelancer:40857036",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/react-native/React-Native-Travel-App-Takeover",
@@ -14947,183 +15137,5 @@
    ]
   },
   "found_at": "2026-12-06T07:25:41+00:00"
- },
- {
-  "id": "freelancer:40852594",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/artificial-intelligence/SEO-Visibility-for-The-Moksha",
-  "title": "SEO & AI Visibility for The Moksha",
-  "description": "**SEO + AI Search Optimization Specialist Needed** \n**The Moksha Ayurveda (themokshaayurveda.com)**\n\n**Project Title** \nSEO & AI Search Optimization for The Moksha Ayurveda – Improve Google Rankings & AI Search Visibility for Classical Ayurveda in Nepal (Foreign Tourist Focus)\n\n**About the Business** \nWebsite: https://www.themokshaayurveda.com/\n\nThe Moksha Ayurveda is a classical Ayurveda clinic located in Jwagal / Kupandole-10, Lalitpur, Nepal. \n\nPositioning: “Where Classical Ayurveda Meets Clinical Excellence.”\n\nKey features of the clinic:\n- Team of NAMC-registered BAMS Ayurvedic specialist physicians\n- In-depth Nāḍī Parīkṣā (radial pulse diagnosis)\n- Classical Panchakarma therapy suites\n- Handcrafted wooden Droni tables\n- Pure herbal dispensary\n- Range of classical therapies\n\nThe website is modern and newly developed. The homepage is live, but several important internal pages currently return 404 errors. Fixing the site structure and completing key pages is part of the required work.\n\n**Project Goals**\n1. Significantly improve organic rankings for high-intent keywords related to classical Ayurveda, Panchakarma, and pulse diagnosis in Nepal / Lalitpur / Kathmandu Valley.\n2. Increase visibility and accurate citations in AI search platforms (Google AI Overviews, ChatGPT, Perplexity, Gemini, etc.).\n3. Attract more qualified foreign tourists searching for authentic classical Ayurveda experiences in Nepal.\n4. Drive higher quality inquiries and bookings through organic and AI search.\n5. Build long-term domain authority as a clinical classical Ayurveda center.\n\n**Scope of Work**\n\n**Phase 1: Audit & Strategy**\n- Full technical SEO audit (including fixing 404s, crawlability, site structure, Core Web Vitals, mobile-friendliness)\n- On-page and content audit\n- Competitor analysis\n- Keyword research focused on foreign tourist intent and classical Ayurveda terms\n- AI search / Generative Engine Optimization (GEO) baseline analysis\n- Deliverable: Strategy document + 6–12 month roadmap with clear priorities and measurable KPIs\n\n**Phase 2: Technical SEO**\n- Resolve all broken pages and improve site architecture\n- Optimize page speed, mobile experience, and Core Web Vitals\n- Implement proper schema markup (LocalBusiness / MedicalBusiness, Physician, Service, FAQ, Review, etc.)\n- Google Business Profile optimization and local citation consistency\n- Set up correct redirects and internal linking structure\n\n**Phase 3: On-Page SEO & Content**\n- Optimize the homepage and all key existing pages\n- Create or complete missing essential pages (Services, Doctors/Consultants, About, FAQ, Contact, etc.)\n- Develop high-quality, accurate content that highlights:\n - Physician credentials and Nāḍī Parīkṣā\n - Classical Panchakarma approach\n - Difference from typical spa-style wellness centers\n- Focus on strong E-E-A-T signals\n- Structure content so it performs well for both traditional Google rankings and AI answer engines\n\n**Phase 4: Off-Page & Authority Building**\n- Quality backlink acquisition from relevant tourism, wellness, and health-related sites\n- Review generation strategy\n- Digital PR efforts to support AI citations\n\n**Phase 5: AI Search Optimization (GEO)**\n- Optimize content structure and wording so AI models are more likely to cite and recommend the clinic accurately\n- Create clear, factual, unique content suitable for generative search engines\n\n**Required Skills & Experience**\n- Proven track record ranking health, medical, wellness, or tourism websites\n- Strong technical SEO and site architecture skills\n- Experience with Generative Engine Optimization (GEO) / AI search optimization\n- Excellent English writing ability (clinical yet accessible tone)\n- Ability to work with a modern website\n\n**Preferred**\n- Previous experience with Ayurveda, medical tourism, or Nepal/Asia wellness clients\n- Understanding of E-E-A-T requirements for health-related websites\n\n**How to Apply**\nPlease include in your proposal:\n1. Relevant case studies or past results (especially health/wellness/tourism projects)\n2. Your proposed approach for this website\n3. Pricing options (monthly retainer or project-based)\n4. Estimated timeline\n5. Portfolio or examples of previous work\n\nWe are looking for a results-oriented specialist or small agency who understands both traditional SEO and AI search optimization. Quality and strategic thinking are more important than the lowest price.",
-  "budget": 250.0,
-  "budget_min": 30.0,
-  "currency": "USD",
-  "posted_at": "2026-12-06T06:23:56+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "booking"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "booking",
-   "score": 2,
-   "summary_ru": "Заказчик ищет SEO-специалиста для клиники аюрведы в Непале: аудит, работа с ключевыми словами, контент, backlink-стратегия, PR и оптимизация под ИИ-поиск (GEO). Технические правки в основном относятся к SEO и маркетингу, а не к разработке, и требуются кейсы по здоровью и туризму.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли заказчику разработка (исправление 404, новые страницы, схема разметки), или основная задача — SEO-стратегия и контент?"
-   ]
-  },
-  "found_at": "2026-12-06T06:29:38+00:00"
- },
- {
-  "id": "freelancer:40852588",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/web-development/Shasha-Baking-House-Freelance-Baker",
-  "title": "Shasha Baking House – Freelance Baker / Home Baker Started and managed a home-based baking business. Prepared homemade eggless cakes and brownies. Specialized in wheat flour and nattusakkarai-based baking. Managed product preparation, quality, and present",
-  "description": "I’m ready to launch an online store and need a designer-developer who can take me from concept to a polished, secure, responsive website. I already have a domain and brand direction; what’s missing is the full e-commerce experience—product pages, checkout flow, and a clean back-office so I can add items and track sales without touching code.\n\nI’m open to the stack you prefer—Shopify, WooCommerce, custom Laravel or React build—so long as the final site is fast, mobile-friendly, and easy for me to manage. If you have suggestions on payment gateways, shipping integrations, or digital-delivery add-ons, feel free to recommend them; I’ll choose what fits once I see your plan.\n\nDeliverables I expect:\n• Fully designed and coded storefront, ready to go live \n• Admin dashboard with clear documentation for adding products, editing prices, and viewing orders \n• Basic SEO setup and analytics connection so I can track traffic and conversions \n\nPlease include a brief outline of your proposed workflow, timeline, and two or three live store links you personally built. I’ll review portfolios and move quickly to hire the best fit.",
-  "budget": 37500.0,
-  "budget_min": 12500.0,
-  "currency": "INR",
-  "posted_at": "2026-12-06T06:19:54+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "shop",
-   "score": 6,
-   "summary_ru": "Клиент запускает онлайн-магазин для своей домашней кондитерской: нужны дизайн и вёрстка адаптивного витринного сайта, карточки товаров, оформление заказа и простая админ-панель для добавления товаров, изменения цен и просмотра заказов, а также базовое SEO и подключение аналитики. Домен и концепция бренда уже есть, бюджет около 37 500 INR.",
-   "reply": "You're launching an online store for your baking business: product pages, a smooth checkout, and an admin area where you can add items, change prices, and track orders without touching code. Since your domain and brand direction are already set, we can focus on building the storefront itself.\n\nMy approach: a short call to lock down the catalog and brand look, then a responsive storefront on a stack that fits your budget and how you plan to manage the site. Next comes the admin panel with a short how-to guide, basic SEO, and analytics connected. I'd expect a first working version within about 2 weeks, followed by revisions after your review.\n\nHow many products do you plan to launch with, and will you deliver to one area or several cities?\n\nYou can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вы запускаете онлайн-магазин для своего кондитерского бизнеса: карточки товаров, удобное оформление заказа и админ-панель, где можно добавлять товары, менять цены и отслеживать заказы без работы с кодом. Так как домен и направление бренда уже определены, можно сосредоточиться на самом магазине.\n\nМой подход: короткий созвон, чтобы зафиксировать каталог и визуальный стиль, затем адаптивная витрина на стеке, который подходит под ваш бюджет и способ управления сайтом. Далее админ-панель с короткой инструкцией, базовое SEO и подключённая аналитика. Ожидаю первую рабочую версию примерно за 2 недели, затем правки по вашему обзору.\n\nСколько товаров вы планируете запустить и будете ли доставлять в один регион или в несколько городов?\n\nЖивые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Сколько товаров вы планируете выложить на старте?",
-    "Будете ли вы доставлять в один регион или в несколько городов?"
-   ]
-  },
-  "found_at": "2026-12-06T06:29:38+00:00"
- },
- {
-  "id": "freelancer:40852563",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/backend-development/Custom-Learning-Platform-Development-EST",
-  "title": "Custom E-Learning Platform Development - 06/12/2026 00:45 EST",
-  "description": "I need a developer who can build a custom online-learning platform geared toward students only. The course itself will be delivered through text-based lessons complemented by interactive quizzes, so the system must make it seamless to read, practice, and track progress in one place.\n\nCore workflow \n• Students sign up, log in, and land on a clean dashboard showing their current lesson, completion percentage, and quiz history. \n• Each lesson page should support rich text (headings, images, code blocks) and let me edit or add material through a simple admin view. \n• Quizzes need multiple-choice, true/false, and short-answer formats, auto-graded where possible, with instant feedback and a running score. \n• Progress is stored in a database so learners can leave and return without losing their spot.\n\nDeliverables \n1. Fully responsive front-end (mobile-first, modern JS or a framework you prefer). \n2. Secure back-end with user authentication, lesson/quiz CRUD, and progress tracking. \n3. Admin interface for uploading lessons and building quizzes. \n4. Clear deployment instructions plus a short hand-off call or video outlining how to maintain content.\n\nI’m flexible on tech stack—Laravel, Node, Django, or another proven solution—as long as it stays lightweight and easy for a non-technical person to update. Clean code, straightforward documentation, and good communication throughout the build are essential. If this sounds like your kind of project, let’s discuss timelines and milestones.",
-  "budget": 1500.0,
-  "budget_min": 600.0,
-  "currency": "INR",
-  "posted_at": "2026-12-06T05:56:06+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "calculator"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "calculator",
-   "score": 4,
-   "summary_ru": "Заказчик хочет разработать веб-платформу онлайн-обучения только для студентов: текстовые уроки с богатым форматированием, тесты (с выбором ответа, да/нет и короткими ответами) с автопроверкой, личный кабинет с прогрессом и простая админ-панель для обновления материалов. Бюджет небольшой (1500 INR) при широком объёме работ.",
-   "reply": "You need a student-only learning platform with text lessons, auto-graded quizzes (multiple choice, true/false, short answer), progress that persists between sessions, and a simple admin view for content. I would build it with a lightweight stack, either Node or Laravel, and a mobile-first front end. The first steps would be auth and the lesson/quiz data model, then the dashboard, the quiz engine, and the admin view. A working MVP covering the core workflow could be ready in about 2–3 weeks, with deployment notes and a hand-off session at the end. Since the budget is tight, which features are must-haves for the first phase? And roughly how many lessons and quiz questions do you expect at launch?\n\nFull portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужна платформа для обучения только студентов: текстовые уроки, тесты с автопроверкой (выбор ответа, да/нет и короткие ответы), сохранение прогресса между сеансами и простая админ-панель для обновления материалов. Я бы делал это на легковесном стеке, Node или Laravel, с мобильной адаптивной версткой. Сначала займусь авторизацией и моделью данных для уроков и тестов, затем личным кабинетом, движком тестов и админ-панелью. Рабочий MVP, покрывающий основной сценарий, можно подготовить примерно за 2–3 недели, в конце будут инструкции по развёртыванию и созвон для передачи проекта. Так как бюджет ограничен, какие функции обязательны для первого этапа? И примерно сколько уроков и вопросов для тестов вы ожидаете к запуску?\n\nПолное портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какие функции обязательны для первого этапа, если бюджет ограничен 1500 INR?",
-    "Примерно сколько уроков и вопросов для тестов планируется к запуску?"
-   ]
-  },
-  "found_at": "2026-12-06T06:29:38+00:00"
- },
- {
-  "id": "flru:5531572",
-  "source": "flru",
-  "url": "https://www.fl.ru/projects/5531572/avtomatizatsiya-v-igre.html",
-  "title": "Автоматизация в игре",
-  "description": "В разделе метро рояль нужно чтобы персонаж сам делал себе закуп в игру, запускался в катку, бежал к боссу игнорируя всех ботов, ждал появления босса и убивал его как по тутору...",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "Sun, 06 Dec 2026 06:24:13 GMT",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "automation",
-   "score": 1,
-   "summary_ru": "Заказчик хочет бота для игрового режима «Метро Рояль»: автоматические закупки, запуск матча, обход других игроков и убийство босса. Это читерство в онлайн-игре, которое нарушает правила игры и обходит античит.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": []
-  },
-  "found_at": "2026-12-06T06:29:38+00:00"
- },
- {
-  "id": "flru:5531566",
-  "source": "flru",
-  "url": "https://www.fl.ru/projects/5531566/privlechenie-100-klientov-dlya-crm-sistemyi-b2b-prodaji-it-produkta-voznagrajdenie-1015.html",
-  "title": "Привлечение 100 клиентов для CRM-системы. B2B-продажи IT-продукта. Вознаграждение 10–15%",
-  "description": "Ищем опытного специалиста или команду по привлечению корпоративных клиентов и B2B-продажам для реализации коммерческого проекта в сфере IT.\nЦель проекта — привлечение 100...",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "Sun, 06 Dec 2026 06:08:15 GMT",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "crm"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "crm",
-   "score": 2,
-   "summary_ru": "Заказчик ищет специалиста или команду для привлечения 100 корпоративных клиентов и B2B-продаж IT-продукта (CRM-системы) за вознаграждение 10–15%. Задача связана с продажами и маркетингом, а не с разработкой.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли вам разработка или доработка самой CRM-системы, или требуется только поиск клиентов?",
-    "Какой формат вознаграждения предполагается и на каких условиях выплачивается процент?"
-   ]
-  },
-  "found_at": "2026-12-06T06:29:38+00:00"
- },
- {
-  "id": "freelancer:40852507",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/ecommerce/Solar-Kits-Commerce-Platform",
-  "title": "Solar Kits E-Commerce Platform",
-  "description": "I need a secure, responsive e-commerce website that makes it effortless for commercial buyers to purchase complete solar-energy kits. The storefront must showcase each kit with high-quality images, clear specifications, real-time pricing, and accurate stock levels. Visitors should be able to register accounts, locate products quickly through robust search and filtering, add items to a cart, pay through a PCI-compliant gateway, and follow their shipment via an order-tracking page.\n\nBecause many customers will purchase in volume, the site also has to support bulk ordering and an easy way to request custom quotations. Built-in chat or ticketing for pre-sales and after-sales questions will help us deliver strong support.\n\nAn admin dashboard is required for day-to-day management: adding or editing products, updating inventory, handling customer records, and overseeing the entire order lifecycle. Role-based access, basic analytics, and data export are highly desirable so internal staff can act quickly on sales trends.\n\nSecurity and scalability are critical. All pages must load quickly on mobile and desktop, run fully over HTTPS, and remain stable as the catalogue expands.\n\nDeliverables\n• Fully functional, mobile-responsive website deployed to my hosting \n• Admin dashboard with role management, inventory, customer, and order control \n• Source code and build instructions \n• Short hand-over guide covering routine maintenance, backup, and update procedures \n\nIf you have experience building B2B-focused stores—especially in renewable energy or industrial products—your expertise will be a perfect fit. Let’s create a platform that makes buying solar solutions straightforward for every business customer who lands on the site.",
-  "budget": 1250.0,
-  "budget_min": 750.0,
-  "currency": "INR",
-  "posted_at": "2026-12-06T05:24:19+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "shop",
-   "score": 2,
-   "summary_ru": "Заказчик ищет B2B-магазин солнечных комплектов с каталогом, live-ценами и остатками, фильтрами, оптовыми заказами, запросами КП, трекингом и админ-панелью с ролями и аналитикой. Бюджет (1250 INR) сильно не соответствует объёму работ.",
-   "reply": "You're looking for a B2B storefront for solar kits: a catalogue with live pricing and stock, search and filters, customer accounts, bulk ordering with quote requests, order tracking, and an admin panel with roles, inventory, and analytics. That's a substantial build, and the budget you listed is well below what the full scope needs, so I'd suggest a phased start. Phase one would cover the catalogue, cart, bulk ordering and quote requests, and a basic admin for products, stock, and orders. Chat and analytics could follow in a second phase. Using a modern stack and AI-assisted development, I could deliver phase one in about 2–3 weeks. Portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nWould a phased delivery work for you, and what hosting environment will the site run on?\n\nYakov",
-   "reply_ru": "Вы ищете B2B-магазин солнечных комплектов: каталог с актуальными ценами и остатками, поиск и фильтры, аккаунты клиентов, оптовые заказы с запросами КП, трекинг заказов и админ-панель с ролями, складом и аналитикой. Это серьёзный объём работ, и указанный бюджет заметно ниже того, что нужно для полного scope, поэтому я бы предложил поэтапный старт. Первый этап включал бы каталог, корзину, оптовые заказы и запросы КП, а также базовую админку для товаров, остатков и заказов. Чат и аналитику можно добавить на втором этапе. С современным стеком и разработкой с помощью ИИ-ассистентов я мог бы сдать первый этап примерно за 2–3 недели. Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nПодойдёт ли вам поэтапная сдача и на каком хостинге будет размещён сайт?\n\nYakov",
-   "questions": [
-    "Подойдёт ли поэтапная сдача, где первым этапом будет основной магазин с оптовыми заказами и запросами КП?",
-    "На каком хостинге или в какой среде будет размещён сайт?",
-    "Есть ли уже каталог товаров, фото и остатки в готовом виде (таблица, 1C или другая система)?"
-   ]
-  },
-  "found_at": "2026-12-06T05:33:45+00:00"
  }
 ]
