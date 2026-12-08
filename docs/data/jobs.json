@@ -1,5 +1,247 @@
 [
  {
+  "id": "freelancer:40856267",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/enterprise-architecture/Teach-Architecture-Design-Miro",
+  "title": "Teach C4 Architecture Design in Miro",
+  "description": "Hi,\n\nI'm looking for hands-on training in software architecture using the C4 Model and Miro, from fundamentals to advanced solution architecture design.\n\nI want to learn how to design professional enterprise architectures from scratch, connect different systems, choose integration patterns, and consider scalability, security, reliability, and failure scenarios.\n\nI'd prefer real-world retail scenarios involving Kafka, SAP, Java, microservices, and APIs.\n\nThe goal is to understand the entire design process, from business requirements to the final professional architecture diagram.\n\nCould you please share:\n- A proposed training plan broken down into sessions.\n- The number of sessions, hours per session, and total training hours.\n- A sample architecture diagram as an image to demonstrate what I should be able to design independently after completing the training.\n\nI'm looking for practical, interactive sessions rather than purely theoretical training. Video calls (zoom or google)\n\nam Full stack developer i need to learn Architecture Soluitons and drawing the diagrams . so Practical only and specific sessions.",
+  "budget": 30.0,
+  "budget_min": 8.0,
+  "currency": "EUR",
+  "posted_at": "2026-12-08T10:38:39+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "api_integration",
+   "score": 2,
+   "summary_ru": "Заказчик хочет пройти практическое обучение по архитектуре ПО (модель C4, Miro) на retail-сценариях с Kafka, SAP, Java, микросервисами и API, с видеосессиями и диаграммами. Это запрос на обучение, а не на разработку.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли вам разработка какого-либо программного продукта или интеграции, или требуется только обучение?",
+    "Есть ли у вас конкретная система (Kafka, SAP, микросервисы), архитектуру которой нужно спроектировать или документировать?"
+   ]
+  },
+  "found_at": "2026-12-08T10:59:12+00:00"
+ },
+ {
+  "id": "freelancer:40856266",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/android-app-development/Android-Native-RPC-Stability-PoC",
+  "title": "Android Native RPC Stability PoC",
+  "description": "I need a small Android proof-of-concept app that demonstrates a local RPC connection between two separate apps installed on the same device.\n\nThe implementation should use Android NDK and native C++ for the core communication and demonstrate reliable message exchange between the apps. The PoC must specifically prove that it can handle many messages without crashing or slowing down.\n\nPlease provide the complete source code, build instructions, and a simple way to run and verify the RPC and stability test.\nBonus / Context:\n- Experience with Android runtime instrumentation/hooking (Frida / Xposed / LSPosed) and thread/memory safety is a plus.\n- This PoC is Milestone 1; further scaling or extended features will only be discussed after Milestone 1 passes stability and functional verification.\n\nPlease include in your bid:\n1. How you prevent crashes, memory leaks, and thread blocking under heavy load.\n2. Your fixed price and estimated days for this PoC.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-12-08T10:32:35+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "mvp"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "mvp",
+   "score": 2,
+   "summary_ru": "Заказчик хочет получить MVP-прототип на Android NDK и C++: локальный RPC между двумя приложениями на одном устройстве с проверкой стабильности под большим потоком сообщений. Проект относится к нативной системной разработке, которой нет в списке услуг, и включает упоминание хуков Frida/Xposed/LSPosed.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Есть ли у вас опыт разработки на Android NDK и нативном C++ для межпроцессного взаимодействия?",
+    "Какие сценарии нагрузки и критерии стабильности считаются успешными для Milestone 1?"
+   ]
+  },
+  "found_at": "2026-12-08T10:59:12+00:00"
+ },
+ {
+  "id": "freelancer:40856253",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/payment-gateway-integration/commerce-App-Development",
+  "title": "E-commerce App Development",
+  "description": "I'm looking for an experienced developer to create a robust e-commerce application for selling physical products, like radios. The app should integrate seamlessly with an existing store system for managing products, prices, and orders.\n\nKey Features:\n- User-friendly product browsing and order placement\n- Secure online payment options (card/wallet)\n- Delivery status tracking\n\nIdeal Skills & Experience:\n- Proven experience in mobile app development\n- Strong background in e-commerce solutions\n- Familiarity with integrating apps with existing store systems\n- Expertise in implementing secure payment gateways\n- UI/UX design skills for an intuitive user experience\n\nPlease provide examples of previous work and ensure your bid reflects the budget.",
+  "budget": 12500.0,
+  "budget_min": 1500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-08T10:18:07+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "shop",
+   "score": 5,
+   "summary_ru": "Клиент ищет разработчика мобильного приложения для интернет-магазина радиоприемников с каталогом, оформлением заказов и отслеживанием доставки. Приложение должно интегрироваться с существующей системой управления товарами, ценами и заказами. Бюджет низкий (12 500 INR) для такого объема работ.",
+   "reply": "You want a shopping app for radios that plugs into your existing store system for products, prices and orders, with product browsing, order placement and delivery tracking. I'd build it as a mobile-friendly web app that can be installed on a phone like a native app, on a modern stack. Product, price and order data would sync from your store through its API or an export, so your existing system stays the single source of truth, and delivery statuses would update in the app as they change there. With AI-assisted development I can deliver a working MVP in about 2–3 weeks, then refine it. Portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nTwo questions: which store system do you use, and does it offer an API or webhooks? Is a native iOS/Android build required, or is an installable mobile web app acceptable?\n\nYakov",
+   "reply_ru": "Вам нужно приложение для покупки радиоприемников, которое подключается к вашей существующей системе управления товарами, ценами и заказами, с просмотром каталога, оформлением заказов и отслеживанием доставки. Я бы сделал мобильное веб-приложение, которое можно установить на телефон как обычное приложение, на современном стеке. Данные о товарах, ценах и заказах синхронизировались бы с вашим магазином через его API или выгрузку, чтобы существующая система оставалась единственным источником правды, а статусы доставки обновлялись бы в приложении по мере изменений в системе. С помощью ИИ-ассистентов в разработке я могу выдать рабочий MVP примерно за 2–3 недели, а затем доработать его. Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nДва вопроса: какой системой управления магазином вы пользуетесь и есть ли у нее API или вебхуки? Нужна ли нативная сборка для iOS/Android или подойдет устанавливаемое мобильное веб-приложение?\n\nYakov",
+   "questions": [
+    "Какой системой управления магазином вы пользуетесь и есть ли у нее API или вебхуки для товаров, цен и заказов?",
+    "Нужна ли нативная сборка для iOS/Android или достаточно устанавливаемого мобильного веб-приложения?",
+    "Есть ли у вас уже готовый дизайн или нужно разработать UI/UX с нуля?"
+   ]
+  },
+  "found_at": "2026-12-08T10:59:12+00:00"
+ },
+ {
+  "id": "freelancer:40856248",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/web-design/Build-Luxury-Haircare-Commerce-Store",
+  "title": "Build Luxury Haircare E-Commerce Store",
+  "description": "Hi, I’m looking for a reliable web designer/developer to build and launch a clean, modern, mobile-friendly e-commerce store on my existing Hosting.com account for MK Professional (professional haircare and styling tools, including BONTX Majestic Hair Botox, MK Botox Vials, Biotin Hair Therapy, Platinum Blonde, and titanium hot tools).\nWhat I already have:\n• Active Hosting.com account\n• Product list, descriptions, pricing, and brand photos ready to provide\n• Clear luxury minimalist aesthetic: black, white, cream, champagne, and metallic silver/gold/rose-gold accents\nScope of work:\n1. Set up and design a fast, responsive storefront on Hosting.com (Home, Shop/Products, About, Wholesale Inquiry, Contact)\n2. Upload products and configure cart, checkout, payment gateway, and Australian shipping\n3. Make sure the layout looks sharp on mobile and desktop with clean navigation and basic SEO\n4. Give a quick handover/walkthrough so I can easily update prices, stock, and products myself\nTo be considered, please start your proposal with the word \"HOSTING\" and include:\n• 2–3 live links to e-commerce sites you’ve built\n• Your experience with Hosting.com / WordPress / WooCommerce or similar builders\n• my budget is 100-200 aud and estimated completion timeframe\n\nI can give you everything to write and have uploaded images and some products.",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "AUD",
+  "posted_at": "2026-12-08T10:15:26+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop",
+   "api_integration",
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "shop",
+   "score": 5,
+   "summary_ru": "Заказчик хочет создать адаптивный интернет-магазин премиальной косметики для парикмахеров MK Professional на своём аккаунте Hosting.com: витрина, каталог, корзина, оформление заказа, доставка по Австралии и инструкция по управлению товарами. Бюджет в описании указан как 100–200 AUD, а в поле бюджета стоит 250 AUD.",
+   "reply": "HOSTING — you need a clean, mobile-first storefront for MK Professional with Home, Shop, About, Wholesale Inquiry and Contact pages, product uploads, Australian shipping, and a walkthrough so you can update prices and stock yourself. I'd build it with a modern stack and AI-assisted development, carrying the black, cream and metallic palette through every page and keeping navigation simple on phones. Once you send the product list, photos and copy, I can deliver a working first version in about 1–2 weeks, then refine it and do the handover. Portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nTwo questions: Does your Hosting.com plan include a built-in store builder, or does the shop need to be set up from scratch? And is the budget closer to 200 AUD or 250 AUD, and does it cover the full shipping setup?\n\nYakov",
+   "reply_ru": "HOSTING — вам нужна чистая адаптивная витрина для MK Professional с разделами Home, Shop, About, Wholesale Inquiry и Contact, загрузкой товаров, доставкой по Австралии и инструкцией, чтобы вы могли сами менять цены и остатки. Я бы сделал это на современном стеке с помощью ИИ-ассистентов в разработке, сохранив чёрно-кремовую палитру с металлическими акцентами на всех страницах и простую навигацию на телефонах. Как только вы пришлёте список товаров, фото и тексты, я могу сделать первую рабочую версию примерно за 1–2 недели, затем доработать и провести передачу. Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nДва вопроса: входит ли в ваш тариф Hosting.com встроенный конструктор магазина или магазин нужно создавать с нуля? И ближе ли бюджет к 200 AUD или к 250 AUD, и покрывает ли он настройку доставки целиком?\n\nYakov",
+   "questions": [
+    "Есть ли в тарифе Hosting.com встроенный конструктор магазина или магазин нужно создавать с нуля?",
+    "Какой бюджет актуален: 200 или 250 AUD, и входит ли в него полная настройка доставки по Австралии?"
+   ]
+  },
+  "found_at": "2026-12-08T10:59:12+00:00"
+ },
+ {
+  "id": "freelancer:40856236",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/2d-animation/Professional-Hindi-Animation-Script",
+  "title": "Professional Hindi 2D Animation Script Writer",
+  "description": "WE ARE HIRING!\n\nProfessional Hindi 2D Animation Script Writer\n\nPosition: Story & Screenplay Writer\nIndustry: 2D Animation – Saas-Bahu / Family Drama\nLanguage: Hindi / Modern Hinglish\nExperience: Relevant experience preferred\n\nJob Description\n\nWe are looking for a creative and talented Script Writer for our Hindi 2D Animation YouTube channel. The ideal candidate should have excellent storytelling skills and the ability to create original, engaging and emotionally powerful family drama stories.\n\nKey Responsibilities\n\n- Develop unique and engaging Saas-Bahu and family drama story concepts.\n- Write complete stories with strong openings, engaging story flow and satisfying endings.\n- Create powerful hooks within the first 30 seconds.\n- Develop suspense, unexpected twists, emotional conflicts and dramatic situations.\n- Write natural, impactful and engaging Hindi/Hinglish dialogues.\n- Create interesting characters with unique personalities and motivations.\n- Maintain audience engagement throughout 20–30 minute episodes.\n- Write detailed scene-by-scene screenplays with dialogues and visual descriptions.\n- Develop powerful climaxes and memorable endings.\n- Ensure original and creative storytelling without copying existing content.\n- Research audience preferences and analyze competing animation channels.\n- Improve scripts based on creative feedback.\n\nRequired Skills\n\n- Excellent Hindi storytelling and screenplay writing skills.\n- Strong understanding of Saas-Bahu and Indian family drama.\n- Expertise in suspense, emotional storytelling and plot development.\n- Understanding of audience psychology and YouTube audience retention.\n- Strong character development and dialogue writing skills.\n- Creative thinking and ability to develop fresh story concepts.\n- Basic understanding of 2D animation and visual scene planning.\n- Ability to work with a creative team and meet deadlines.\n\nWhat We Expect\n\nWe are looking for a professional storyteller who can create fresh, original and highly engaging stories that keep audiences entertained and emotionally connected until the end.\n\nSelection Process\n\nShortlisted candidates will be required to submit previous writing samples and complete a practical script-writing assessment.\n\nHow to Apply\n\nInterested candidates can share their resume, previous writing samples and relevant experience while applying.",
+  "budget": 1500.0,
+  "budget_min": 600.0,
+  "currency": "INR",
+  "posted_at": "2026-12-08T10:05:18+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "saas"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "saas",
+   "score": 1,
+   "summary_ru": "Ищут штатного сценариста для YouTube-канала с 2D-анимацией в жанре семейной драмы (saas-bahu) на хинди/хинглише: сюжеты, диалоги и раскадровки. Это творческая работа по написанию сценариев, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Есть ли в этой позиции какая-либо техническая часть, например сайт, бот или автоматизация для публикации роликов?",
+    "Предполагается ли постоянная занятость или разовые заказы?"
+   ]
+  },
+  "found_at": "2026-12-08T10:59:12+00:00"
+ },
+ {
+  "id": "kwork:3277941",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3277941",
+  "title": "Создать сайт, интернет магазин, автозапчасти БУ",
+  "description": "Создать сайт интернет магазин автозапчасти - продаю запчасти БУ, все более подробно в прикрепленном ТЗ.\nбудут загружаться на сайт прайс листы в формате excel cvc общее количество деталей 10 млн\nв прайс листах указано - наименование описание марки модели и ссылки на фото цена, в столбцах\nвот пример как должен выглядеть наш сайт авторазбор рф примерно так это старый наш конкурент , от моего сайта остался только домен, находился в германии они скопировать не дали сказали ни чего личного\nвот такую базу нужно создать как на авторазбор.рф , такой код нужно написать чтоб этот прайс раскидывался по базе по марке модели и группе запчастей , обучить скрипт нужно будет , и мануал написать для самостоятельной выгрузки прайса в базу и настроить автовыгрузку с возможностью наценки , так некоторые поставщики дают ссылки на скачивания товара ,но они все разные по структуре и обычно в csv формате , а остальные которые я парсю в иксмл формате и то же в своей структуре колонки разные где наименование где цена и тд\nпоэтому нужен конструктор чтоб настроить прайс под карточку товара в каталоге\nрегистрацию для клиентов\nдизайн сайта то же нужен но простой ,\nбыл у меня сайт там порядка 500 тыс позиций подгрузили и все он скрипел по несколько минут чтоб что то открыть\nпредпочтение разработчикам с опытом в разработке таких сайтов, более подробно смотрите в прикрепленном ТЗ, ждем ваших предложений. Предпочтение исполнителю с Нижнего Новгорода.",
+  "budget": 150000.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-12-08 13:50:35",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "shop",
+   "automation"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "shop",
+   "score": 5,
+   "summary_ru": "Заказчик хочет создать интернет-магазин б/у автозапчастей на 10 млн позиций с импортом прайсов из Excel, CSV и XML, настраиваемым соответствием колонок, наценкой, автовыгрузкой, регистрацией клиентов и простым дизайном. Главный риск — объём данных и скорость работы каталога при бюджете 150 000 ₽.",
+   "reply": "Вы хотите запустить каталог б/у автозапчастей на 10 млн позиций: импорт прайсов из Excel, CSV и XML с разной структурой, распределение по марке, модели и группам, наценка и автовыгрузка, плюс регистрация клиентов и простой дизайн. Главная техническая задача здесь скорость: если разложить данные по нормализованной базе с индексами по марке, модели и группе, а импорт вынести в фоновую очередь, каталог не будет тормозить даже при таком объёме. Конструктор соответствия колонок сделаю как настройку под каждого поставщика с сохранением шаблона. Ориентировочно: MVP с каталогом, одним форматом импорта и наценкой займёт 3–4 недели, затем добавим остальные форматы и автовыгрузку. Сколько позиций обновляется ежедневно и какие поставщики нужны первыми? Примеры живых демо здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы хотите запустить каталог б/у автозапчастей на 10 млн позиций: импорт прайсов из Excel, CSV и XML с разной структурой, распределение по марке, модели и группам, наценка и автовыгрузка, плюс регистрация клиентов и простой дизайн. Главная техническая задача здесь скорость: если разложить данные по нормализованной базе с индексами по марке, модели и группе, а импорт вынести в фоновую очередь, каталог не будет тормозить даже при таком объёме. Конструктор соответствия колонок сделаю как настройку под каждого поставщика с сохранением шаблона. Ориентировочно: MVP с каталогом, одним форматом импорта и наценкой займёт 3–4 недели, затем добавим остальные форматы и автовыгрузку. Сколько позиций обновляется ежедневно и какие поставщики нужны первыми? Примеры живых демо здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Сколько позиций обновляется ежедневно и сколько поставщиков нужно подключить в первую очередь?",
+    "Нужны ли в первой версии поиск по VIN и фильтры по годам выпуска, или достаточно марки, модели и группы?"
+   ]
+  },
+  "found_at": "2026-12-08T10:59:12+00:00"
+ },
+ {
+  "id": "kwork:3277947",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3277947",
+  "title": "CRM-маркетинг для фармкомпании (HCP/KOL)",
+  "description": "CRM-маркетинг для фармкомпании (HCP/KOL)\nИщу исполнителя для долгосрочного проекта по продвижению продукции фармацевтической компании среди медицинских специалистов и лидеров мнений.\nЗадачи:\nСегментация базы врачей по специальностям, регионам и терапевтическим направлениям.\nРазработка стратегии продвижения.\nСоздание текстового и визуального контента.\nОрганизация персонализированных email-рассылок.\nАнализ эффективности коммуникаций и подготовка отчётности.\nОбязательные требования:\nНаличие собственной действующей базы HCP/KOL с законными основаниями для коммуникаций.\nНаличие CRM-инфраструктуры.\nПодтверждённый опыт работы в фармацевтическом маркетинге.\nРабота дистанционная, до 31.12.2027.\nВ отклике прошу указать размер и структуру базы, используемую CRM, релевантные кейсы и стоимость ежемесячного сопровождения.",
+  "budget": 2000.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-12-08 13:46:29",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "crm"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "crm",
+   "score": 1,
+   "summary_ru": "Долгосрочный маркетинговый проект для фармкомпании: сегментация врачей и KOL, контент, персонализированные email-рассылки и аналитика. Требуются собственная база HCP и подтверждённый опыт в фарма-маркетинге, а это не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": []
+  },
+  "found_at": "2026-12-08T10:59:12+00:00"
+ },
+ {
+  "id": "kwork:3277948",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3277948",
+  "title": "Редизайн сайта",
+  "description": "Сделать адаптивный редизайн сайта втоп.про для мобильной, планшетной, десктопной версии\nЦель - повысить конверсию, доверие\nРезультат подготовить в фигма для верстки",
+  "budget": 5000.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-12-08 13:44:39",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "site_template"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "site_template",
+   "score": 2,
+   "summary_ru": "Заказчик хочет адаптивный редизайн сайта втоп.про для мобильной, планшетной и десктопной версий, чтобы повысить конверсию и доверие. Результатом должен быть макет в Figma для последующей верстки.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли только разработка макетов в Figma или также верстка и подключение сайта?",
+    "Есть ли техническое задание, текущий сайт для анализа и требования к брендбуку?"
+   ]
+  },
+  "found_at": "2026-12-08T10:59:12+00:00"
+ },
+ {
   "id": "freelancer:40856226",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/nextjs/Complete-Next-Supabase-commerce",
@@ -14853,250 +15095,5 @@
    ]
   },
   "found_at": "2026-12-05T12:43:32+00:00"
- },
- {
-  "id": "freelancer:40851690",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/full-stack-development/Build-Multi-Tenant-HRMS-SaaS",
-  "title": "Build Multi-Tenant HRMS SaaS Platform",
-  "description": "# HRMS SaaS Developer – Employee, Attendance & Payroll Management\n\n## Job Description\n\nI am looking for an experienced Full Stack Developer to develop an HRMS (Human Resource Management System) SaaS platform.\n\nThe software should include the following modules:\n\n1. Employee Management\n2. Attendance Management\n3. Leave Management\n4. Payroll Management\n5. Recruitment Management\n6. Reports & Dashboard\n7. Admin and Employee Login\n8. Multi-Company Management\n9. Custom Subscription and All-in-One Subscription\n\n## Required Skills\n- Full Stack Development\n- React.js or Angular\n- Node.js\n- PostgreSQL or MySQL\n- SaaS Application Development\n- Multi-Tenant Architecture\n- API Integration\n- Data Security\n\n## What I am Looking For\n\n- Previous experience in HRMS or ERP development.\n- Experience with Payroll and Attendance systems.\n- Experience building multi-tenant SaaS applications.\n- Ability to provide examples or a live demo of previous work.\n- Clean, secure and scalable development.\n\n## Before Applying\n\nPlease share:\n1. Previous HRMS or ERP projects.\n2. Live demo or portfolio.\n3. Your proposed technology stack.\n4. Estimated development approach and cost.\n\nI am interested in building a long-term working relationship with the right developer.",
-  "budget": 1500.0,
-  "budget_min": 600.0,
-  "currency": "INR",
-  "posted_at": "2026-12-05T11:35:09+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration",
-   "saas"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "saas",
-   "score": 3,
-   "summary_ru": "Клиент ищет разработчика для многопользовательской HRMS SaaS-платформы с модулями учёта сотрудников, посещаемости, отпусков, расчёта зарплаты, рекрутинга, отчётов и подписками. Объём работ очень большой, а бюджет всего 1500 INR, поэтому отклик стоит делать только с чётким предложением по MVP.",
-   "reply": "You're looking for a multi-tenant HRMS platform covering employees, attendance, leave, payroll, recruitment, reporting, and tiered subscriptions. I'd build it in phases: first a tenant-isolated core (companies, roles, login, employee records) on Node.js with PostgreSQL and a React front end, then attendance and leave, and finally payroll and subscriptions. A modern stack and AI-assisted development let me move quickly, so I can deliver a working MVP of the core modules first, with the remaining modules following in later phases. I haven't shipped an HRMS or payroll system before, so I'd like to be upfront about that. Two questions: which modules are must-have for the first release, and is there a target date for the MVP?\n\nYou can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вы ищете многопользовательскую HRMS SaaS-платформу с модулями учёта сотрудников, посещаемости, отпусков, расчёта зарплаты, рекрутинга, отчётов и подписками. Я бы делал её поэтапно: сначала ядро с изоляцией данных между компаниями (компании, роли, вход, карточки сотрудников) на Node.js с PostgreSQL и фронтендом на React, затем посещаемость и отпуска, и в конце расчёт зарплаты и подписки. Современный стек и разработка с помощью ИИ-ассистентов позволяют двигаться быстро, поэтому я могу сначала сдать работающий MVP с базовыми модулями, а остальные добавить в следующих этапах. HRMS или систему расчёта зарплаты я раньше не выпускал, и хочу быть с вами честным в этом. Два вопроса: какие модули обязательны для первого релиза и есть ли целевая дата для MVP?\n\nЖивые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какие модули обязательны для первого релиза MVP, а какие можно вынести в следующие этапы?",
-    "Есть ли целевая дата запуска MVP и ожидаемое количество компаний-клиентов на старте?",
-    "Бюджет в 1500 INR не покрывает весь перечисленный функционал: готовы ли вы обсудить поэтапную разработку с расширением бюджета?"
-   ]
-  },
-  "found_at": "2026-12-05T11:47:10+00:00"
- },
- {
-  "id": "freelancer:40851685",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/administrative-support/Based-Personal-Assistant-for-Properties",
-  "title": "US-Based Personal Assistant for Properties",
-  "description": "I’m looking for a private personal assistant based in the United States only. The role will involve managing my emails, handling correspondence, organizing appointments, and assisting with listing a few properties I currently have available for rent or sale.\n\nResponsibilities will include preparing property listings, responding to inquiries from prospective tenants or buyers, coordinating property viewings, following up with interested parties, and helping me manage day-to-day administrative tasks.\n\nI’m looking for someone who is reliable, professional, trustworthy, discreet, and well-organized.\n\nRequirements:\n\n* Must be based in the United States.\n* Excellent written and verbal communication skills.\n* Good organizational and time-management skills.\n* Ability to manage emails and handle administrative duties.\n* Comfortable assisting with property listings and inquiries.\n\nPayment: Compensation will be paid weekly.\n\nI’m interested in building a professional and reliable working relationship with the right person.",
-  "budget": 1500.0,
-  "budget_min": 750.0,
-  "currency": "USD",
-  "posted_at": "2026-12-05T11:32:49+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "booking"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "booking",
-   "score": 1,
-   "summary_ru": "Клиент ищет личного ассистента в США для управления почтой, переписки, организации встреч и помощи с объявлениями по аренде и продаже недвижимости. Это не разработка, поэтому заявку подавать не стоит.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": []
-  },
-  "found_at": "2026-12-05T11:47:10+00:00"
- },
- {
-  "id": "freelancer:40851682",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/business-consultant/Monetization-Guidance-for-Product-Idea",
-  "title": "Monetization Guidance for Product Idea",
-  "description": "I have a product-based business idea in mind and my main goal is to understand the different ways it can actually generate revenue. I don’t need a broad startup overview or brand-building exercise right now; I specifically want clarity on profit drivers, pricing models, and realistic revenue streams for selling physical (or potentially digital) products. \n\nHere’s what I need from you: \n• A concise breakdown of viable monetization models for this product line (direct sales, subscriptions, bundling, upsells, etc.). \n• An estimate of potential profit margins after typical costs such as manufacturing, packaging, shipping, and basic marketing spend. \n• Practical recommendations on sales channels—online store, third-party marketplaces, wholesale, or a mix—highlighting which paths suit an early-stage seller best. \n• Any quick win tactics to start generating cash flow while the larger strategy is still being built.\n\nI’ll share the product concept and any preliminary numbers I have as soon as we begin. Your deliverable can be a short report or slide deck—whatever format you feel communicates the money-making roadmap most clearly.",
-  "budget": 37500.0,
-  "budget_min": 12500.0,
-  "currency": "INR",
-  "posted_at": "2026-12-05T11:28:07+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 2,
-   "summary_ru": "Клиент хочет получить консалтинговый отчёт по монетизации физического (или цифрового) товара: модели дохода, оценку маржи, рекомендации по каналам продаж и быстрые способы получить первые деньги. Это не задача на разработку, а бизнес-консультация.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Есть ли у вас уже готовый продукт или прототип, или это пока только идея?",
-    "Какие предварительные цифры (себестоимость, цена, объём) у вас уже есть?"
-   ]
-  },
-  "found_at": "2026-12-05T11:47:10+00:00"
- },
- {
-  "id": "freelancer:40851667",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/sales/Sales-Business-Development-Partner-Web",
-  "title": "Sales & Business Development Partner / Web Developer – Long-Term Cooperation",
-  "description": "I'm looking for a proactive and ambitious person to help grow my web development studio. I'm open to working with a Sales Agent, Business Development Specialist, Web Developer, or ideally someone who combines both sales and technical skills.\n\nOur services include:\n- WordPress and WooCommerce development.\n- Custom websites, web applications and SaaS solutions.\n- React, Next.js, Node.js and TypeScript development.\n- E-commerce solutions, integrations and ongoing technical support.\n\nYour responsibilities may include finding clients, contacting businesses, generating project opportunities, managing sales conversations, or contributing directly to development projects.\n\nI'm particularly interested in building a long-term partnership rather than hiring someone for a single task.\n\nHow compensation works:\n- Initially, a small fixed payment for successfully bringing in a qualified project.\n- Once a client and project are secured, additional commission or revenue-sharing arrangements can be agreed individually.\n- For developers, fixed project-based payments can be arranged.\n- As our cooperation grows, we can establish ongoing commissions or a more permanent working relationship.\n\nThe exact terms will depend on the project, your contribution and the results.\n\nUseful links:\n- Revenue Studio: https://adrszl.github.io/revenue-studio/\n- StoreStack – WooCommerce product: https://storestack-woocommerce.storestack.workers.dev/\n\nI'm looking for someone reliable, communicative and interested in growing together. If you have sales experience, technical skills, or preferably both, I'd love to hear from you.\n\nPlease share your experience, relevant projects, preferred role and how you would approach our cooperation.\n\nLet's build something long-term.",
-  "budget": 30.0,
-  "budget_min": 8.0,
-  "currency": "EUR",
-  "posted_at": "2026-12-05T11:13:43+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop",
-   "api_integration",
-   "saas",
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 2,
-   "summary_ru": "Студия ищет долгосрочного партнёра по продажам и бизнес-развитию (или разработчика) с оплатой по комиссии за привлечённые проекты, а не конкретный проект разработки с понятным техническим заданием и бюджетом.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Есть ли конкретный проект разработки с техническим заданием, или речь только о поиске клиентов и партнёрстве?",
-    "Какой фиксированный бюджет предусмотрен за разработку, если я буду работать как исполнитель?"
-   ]
-  },
-  "found_at": "2026-12-05T11:47:10+00:00"
- },
- {
-  "id": "freelancer:40851658",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/selenium/Instagram-Facebook-Cat-Audience-Scraper",
-  "title": "Instagram/Facebook Cat Audience Scraper",
-  "description": "The immediate objective is to capture data from Instagram and Facebook, starting exclusively with cat-influencer and other cat-focused accounts. For every qualifying profile I want the scraper to record the influencer’s username, then drill down and collect the publicly listed email addresses of their audiences or followers—but only when those follower accounts are flagged as Business or Creator. No personal or hidden contact details should be mined.\n\nSpeed and accuracy matter, yet the solution must respect each platform’s rate limits, login requirements, and terms of service. Python with requests, Selenium, or the official Graph API is fine, as long as the final tool runs from a command line or simple GUI on my end and doesn’t depend on paid third-party services.\n\nDeliverables \n• A well-commented script or small app that accepts a list of seed influencer usernames and automatically exports the data. \n• CSV/Excel output containing: influencer_username, follower_username, follower_email. \n• A brief README covering setup, any environment variables, and how to refresh or extend the scrape (e.g., luxury pet brands in the next phase). \n\nI will test against a short list of profiles; once the file structure and data quality check out, the milestone is complete and we can talk about scaling or adding engagement metrics.",
-  "budget": 20.0,
-  "budget_min": 10.0,
-  "currency": "GBP",
-  "posted_at": "2026-12-05T11:06:48+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "automation",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "automation",
-   "score": 1,
-   "summary_ru": "Клиент просит скрепер для Instagram/Facebook, который собирает email подписчиков кошачьих инфлюенсеров (аккаунты Business/Creator) и выгружает их в CSV. Это массовый сбор персональных контактов людей с нарушением правил платформ Meta, поэтому проект не берём.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Можно ли сузить задачу до данных, которые инфлюенсеры сами публикуют и разрешают использовать, например через официальный Graph API с их авторизацией?",
-    "Нужен ли вам анализ аудитории без сбора контактов отдельных людей, например статистика по аккаунтам и вовлечённости?"
-   ]
-  },
-  "found_at": "2026-12-05T11:47:10+00:00"
- },
- {
-  "id": "freelancer:40851646",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/blockchain/Build-Gold-Linked-Polygon-ERC",
-  "title": "Build Gold-Linked Polygon ERC-20 Token",
-  "description": "Project Title: Senior Blockchain Developer – Polygon ERC-20 Digital Currency Development\n\nWe are developing an international gold-price-linked digital currency and are looking for an experienced blockchain developer for a long-term project.\n\nTechnical Requirements:\n\n* Solidity and ERC-20 smart contracts\n* Polygon PoS blockchain\n* OpenZeppelin libraries\n* Chainlink or alternative price oracle integration\n* Controlled token minting and burning\n* Maximum supply enforcement\n* Multisignature administration\n* Smart contract security\n* Hardhat or Foundry\n* Polygon Amoy testnet deployment\n* GitHub and technical documentation\n\nInitial Deliverables:\n\n* ERC-20 token smart contract\n* Gold reference price integration\n* Controlled issuance and redemption prototype\n* Testnet deployment\n* Automated test cases\n* Complete source code and documentation\n\nExperience: Minimum 3 years of blockchain development preferred.\n\nApplicants must provide previous blockchain project references, GitHub profiles and deployed smart contract addresses.\n\nProject duration: 10 - 20 days.\n\nInitial budget: USD 2,000–4,000, payable against approved milestones.\n\nNDA and intellectual property assignment agreements are mandatory.\n\nSuccessful completion may lead to a long-term development partnership.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-12-05T10:51:16+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration",
-   "mvp"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "mvp",
-   "score": 2,
-   "summary_ru": "Заказчик ищет разработчика смart-контрактов для ERC-20 токена, привязанного к цене золота, на Polygon PoS с оракулом Chainlink, контролем эмиссии и сжигания, мультиподписью и тестовым деплоем в Amoy. Нужен опыт в блокчейне от 3 лет и ссылки на развёрнутые контракты; бюджет 2000–4000 USD (в карточке указано 750 USD).",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Какой бюджет действительно закладывается: 750 USD из карточки или 2000–4000 USD из описания?",
-    "Нужны ли разработка и аудит смарт-контрактов как основная часть работ, или достаточно интеграции существующего кода с оракулом и фронтендом?"
-   ]
-  },
-  "found_at": "2026-12-05T11:47:10+00:00"
- },
- {
-  "id": "flru:5531543",
-  "source": "flru",
-  "url": "https://www.fl.ru/projects/5531543/raskrutka-mini-prilojeniya-.html",
-  "title": "Раскрутка мини приложения",
-  "description": "Есть приложение ВК мини апс \nБиржа авто запчастей \nНужно привлечь первых продавцов и покупателей по калининградской области \n\nПлата за результат",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "Sat, 05 Dec 2026 10:57:37 GMT",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "mini_app"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "mini_app",
-   "score": 2,
-   "summary_ru": "Заказчику нужна раскрутка готового мини-приложения ВК для биржи автозапчастей: привлечение первых продавцов и покупателей в Калининградской области, оплата по результату. Это маркетинг и продвижение, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Какие задачи по продвижению уже выполнялись и какие каналы планируется использовать?",
-    "Есть ли у проекта техническая доработка, которую нужно сделать параллельно с продвижением?"
-   ]
-  },
-  "found_at": "2026-12-05T11:47:10+00:00"
- },
- {
-  "id": "kwork:3277428",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3277428",
-  "title": "Написать бота для выдачи доступа по секретному слов",
-  "description": "Ищу исполнителя собрать простого бота: пользователь вводит кодовое слово из поста, бот сверяет его со списком и, если всё верно, выдает закрытую ссылку. Делов на пару часов.\nУ нас стриминг-студия, в потоке много задач по трансляциям и рендеру, поэтому берем людей с хорошим компьютером под дальнейшее сотрудничество.\nВ первом сообщении укажите: Точную модель вашей видеокарты, Скорость домашнего интернета, Сколько вам полных лет.",
-  "budget": 4000.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-12-05 14:45:44",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "tg_bot"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "tg_bot",
-   "score": 4,
-   "summary_ru": "Нужен простой Telegram-бот, который проверяет кодовое слово из поста по списку и выдает закрытую ссылку при совпадении. Задача небольшая, на пару часов работы. В описании также просят указать возраст и характеристики железа, что выглядит необычно для такого заказа.",
-   "reply": "Вы описываете бота, который принимает кодовое слово из поста, сверяет его со списком и после совпадения выдает закрытую ссылку. Задача компактная: я бы сделал это на aiogram (Python) с простым хранением списка кодов и защитой от повторного использования. Ссылку можно выдавать через одноразовую инвайт-ссылку в канал или чат, если нужно. Ориентировочный срок: 1 день, включая тестирование и короткую инструкцию по запуску. Сведения о возрасте и характеристиках компьютера для выполнения этой задачи не нужны, поэтому предоставлять их я не буду. Уточните, пожалуйста: закрытая ссылка ведет в канал или чат, и коды одноразовые или многоразовые? Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\nYakov",
-   "reply_ru": "Вы описываете бота, который принимает кодовое слово из поста, сверяет его со списком и после совпадения выдает закрытую ссылку. Задача компактная: я бы сделал это на aiogram (Python) с простым хранением списка кодов и защитой от повторного использования. Ссылку можно выдавать через одноразовую инвайт-ссылку в канал или чат, если нужно. Ориентировочный срок: 1 день, включая тестирование и короткую инструкцию по запуску. Сведения о возрасте и характеристиках компьютера для выполнения этой задачи не нужны, поэтому предоставлять их я не буду. Уточните, пожалуйста: закрытая ссылка ведет в канал или чат, и коды одноразовые или многоразовые? Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\nYakov",
-   "questions": [
-    "Закрытая ссылка ведет в Telegram-канал или чат, и бот должен быть там администратором?",
-    "Коды одноразовые или многоразовые, и сколько их примерно будет?",
-    "Зачем для этого проекта нужны возраст и характеристики компьютера?"
-   ]
-  },
-  "found_at": "2026-12-05T11:47:10+00:00"
  }
 ]
