@@ -1,5 +1,245 @@
 [
  {
+  "id": "freelancer:40858478",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/postgresql/Launch-FOLIO-iOS-Android",
+  "title": "Launch FOLIO on iOS and Android",
+  "description": "Put FOLIO on the Apple App Store and Google Play. The download price is Free on both.\n\n**What you are getting:** `folio-package.zip`. It is the full source of the website. It does not include `node_modules`. Unzip it, run `npm install`, then `npm run dev`. The app is a Node site (React, TanStack Start, Vite, Tailwind). Sign-in is Better Auth: Google, X, and email. User data (finished folios, likes, star ratings) is Postgres. The production target is a hosted HTTPS site, not a database on the phone.\n\n**What the product is:** FOLIO is a short learning shelf. You open one folio, watch or read, then answer the questions. When you finish, it leaves the shelf and shows on your profile, with your score, likes, and stars. The public feed can be sorted by likes or by ratings.\n\n**Folios already in the shelf:**\n\n- Othello. Text, plus a two-minute voice before the questions.\n- DNA. Full-screen video, then the stills, then the questions.\n- The Planets. Full-screen 9:16 video with voice, then the cards, then the questions. A stills playbook is also on the shelf.\n- The Sopranos, The Godfather, Federico Fellini, The Elite Eight. Video first, then the pictures, then the questions. Godfather and Elite Eight have eight questions. The others vary. Do not hard-code “five questions.”\n- Hebrew Fruit. Eight fruits, a Listen button for each Hebrew word, then a quiz on all eight.\n- Ten Spanish Words. A short video first, then the ten words with pictures and Listen, and only then the quiz.\n\nVideos are 9:16 and embedded in the page. Press play. Sound stays off until the person starts it. The like button and the stars sit at the end of the questions. The like count must update from that tap and must be the number the feed sorts by.\n\n**How to ship it:** Do not try to run the server or the database inside the phone. Publish the site on HTTPS first, with the database and the sign-in keys the host already expects (`DATABASE_URL`, auth secrets). Then wrap that live URL as the app.\n\n- **iPhone:** Apple Developer Program ($99 a year). A Mac with Xcode. A native shell (WKWebView or Capacitor) that opens the published site full screen, named FOLIO, bundle id we will agree (for example `com.ourname.folio`). Archive it and send it to App Store Connect. Price: Free. We need the 1024 icon, the required iPhone screenshots, a privacy-policy URL, and the age-rating form. Apple may reject an app that is only a website. FOLIO has accounts, quizzes, likes, and a profile. Build it so it feels like an app, not a browser tab, and be ready if review pushes back.\n- **Android:** Google Play Console ($25 once). Android Studio. Same idea: a WebView or Capacitor shell on the same HTTPS site, same name, a matching application id. Store listing price Free. Privacy policy, screenshots, content rating, and a signed app bundle (AAB).\n\n**Done means:** both store listings are live and free; sign-in works; a finished folio stays on the profile; likes and stars match the feed; every video plays in the page; Hebrew and Spanish Listen buttons play. Send us the two store links and the live site URL.\n\n**We will supply:** the zip, the Apple and Google developer accounts (or access to them), and the app name FOLIO. Ask us before you change the shelf, the questions, or the sign-in methods.\n\n---",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "USD",
+  "posted_at": "2026-12-09T16:06:30+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "calculator"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "calculator",
+   "score": 4,
+   "summary_ru": "Нужно опубликовать существующий веб-сайт FOLIO (React, TanStack Start, Postgres, Better Auth) как бесплатные приложения в App Store и Google Play через нативную оболочку. Также нужно исправить подсчёт лайков, чтобы он совпадал с сортировкой ленты, и проверить воспроизведение видео и кнопки Listen.",
+   "reply": "You want FOLIO wrapped as native iOS and Android apps, with the live HTTPS site as the backend, both listings free, and likes and stars that match the feed. I would first confirm the site runs on a hosted HTTPS URL with Postgres and sign-in working, then fix the like tap so the count updates the same number the feed sorts by. Next I'd build a Capacitor shell with app-like touches such as a splash screen, safe areas, no browser chrome, and a friendly offline state, which helps with the review. I'd also prepare the icons, screenshots, and privacy policy. Realistically that's about 7 to 10 days, not counting store review time. Could you confirm who hosts the site and provides DATABASE_URL, and whether the Apple Developer and Google Play accounts are already active?\n\nYou can see live demos here: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы хотите обернуть FOLIO в нативные приложения для iOS и Android, с живым HTTPS-сайтом в качестве бэкенда, обе карточки бесплатные, а лайки и звёзды совпадают с лентой. Сначала я бы убедился, что сайт работает на хостинге по HTTPS с Postgres и входом, затем исправил нажатие лайка, чтобы счётчик обновлялся тем же числом, по которому сортируется лента. Далее собрал бы оболочку на Capacitor с элементами приложения: заставка, безопасные зоны, без браузерной панели, понятный экран при отсутствии сети. Также подготовлю иконки, скриншоты и политику конфиденциальности. Примерно это 7–10 дней без учёта времени проверки в магазинах. Подскажите, кто будет хостить сайт и предоставит DATABASE_URL, и активны ли уже аккаунты Apple Developer и Google Play?\n\nЖивые демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Кто будет хостить сайт и предоставит DATABASE_URL и ключи для входа?",
+    "Уже активны ли аккаунты Apple Developer Program и Google Play Console?"
+   ]
+  },
+  "found_at": "2026-12-09T16:10:02+00:00"
+ },
+ {
+  "id": "freelancer:40858475",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/sales/Inside-Sales-for-Chargers",
+  "title": "Inside Sales for EV Chargers",
+  "description": "I need an inside sales team to follow up on leads I provide and sell residential and commercial EV charging equipment across the United States. \n\nAll three customer groups are in scope: apartment and commercial property owners, electrical contractors and installers, and businesses with vehicle fleets. You will engage qualified prospects, understand their charging needs, present suitable charger solutions, answer initial questions, and move opportunities forward toward a sale. \n\nExperience selling EV charging equipment, electrical products, commercial technology solutions, or B2B services in the US market will be valuable. Clear communication, consistent lead follow-up, and strong CRM-based sales discipline are essential.",
+  "budget": 25.0,
+  "budget_min": 15.0,
+  "currency": "USD",
+  "posted_at": "2026-12-09T16:05:00+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "crm"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "crm",
+   "score": 1,
+   "summary_ru": "Клиент ищет команду инсайд-продаж для обзвона лидов и продажи зарядного оборудования для электромобилей в США. Это работа по продажам, а не разработка, поэтому проект не подходит под услуги.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": []
+  },
+  "found_at": "2026-12-09T16:10:02+00:00"
+ },
+ {
+  "id": "freelancer:40858462",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/graphic-design/Home-Based-Fashion-Models-40858462",
+  "title": "Home-Based Fashion Models -- 2",
+  "description": "we need female models to photograph casual everyday dresses from home. we will send the dresses and products directly to you, and you will create clear, appealing photos wearing them.\n\nThe images will be used on online store product pages, so they should present each dress accurately and professionally, with good lighting, clear full-body views, and a clean background. Please be able to receive items, model them at home, and return high-quality final photos digitally.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-12-09T15:56:09+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "shop",
+   "score": 1,
+   "summary_ru": "Клиент ищет девушек-моделей, которые будут фотографировать повседневные платья дома для карточек товаров интернет-магазина. Это работа модели и фотосъёмки, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": []
+  },
+  "found_at": "2026-12-09T16:10:02+00:00"
+ },
+ {
+  "id": "freelancer:40858448",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/ai-chatbot-development/IICS-CAI-Chatbot-Developer",
+  "title": "IICS CAI Chatbot Developer",
+  "description": "I need an experienced IICS CAI developer to connect to external api and send the response back , response will be a list of records",
+  "budget": 1500.0,
+  "budget_min": 600.0,
+  "currency": "INR",
+  "posted_at": "2026-12-09T15:55:33+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "tg_bot",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 3,
+   "summary_ru": "Нужен разработчик для чат-бота на платформе IICS CAI (Informatica Conversational AI), который будет обращаться к внешнему API и возвращать пользователю список записей. Бюджет низкий (1500 INR), а платформа специфическая.",
+   "reply": "You need a chatbot on IICS Conversational AI that calls an external API and returns the results to the user as a list of records. I would handle the API call, authentication, and mapping of the response fields so the bot displays each record in a clean, structured format. I use modern tools and AI-assisted development, so the integration itself can move quickly. I haven't built on IICS CAI before, so I would first check how its API connector and response formatting work. Once I have API access, I expect a first working version within a few days. Could you share the API documentation or a sample response, and tell me which authentication method it uses? Also, how would you like the records shown: as a plain list, a table, or formatted text?\n\nYou can see my live demos here: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен чат-бот на платформе IICS Conversational AI, который будет обращаться к внешнему API и возвращать пользователю список записей. Я бы взялся за вызов API, авторизацию и маппинг полей ответа, чтобы бот выводил каждую запись в аккуратном структурированном виде. Я использую современные инструменты и разработку с ИИ-ассистентами, поэтому интеграция может быть сделана быстро. С IICS CAI я раньше не работал, поэтому сначала проверил бы, как в платформе устроены коннектор к API и форматирование ответов. Когда будет доступ к API, ожидаю первую рабочую версию в течение нескольких дней. Не могли бы вы прислать документацию API или пример ответа и сказать, какой метод авторизации используется? Также подскажите, как лучше показывать записи пользователю: простым списком, таблицей или отформатированным текстом?\n\nПосмотреть мои живые демо можно здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какой внешний API нужно подключить и какой метод авторизации он использует?",
+    "Есть ли документация API или пример ответа с полями записей?",
+    "Как пользователь должен видеть записи: простым списком, таблицей или форматированным текстом?"
+   ]
+  },
+  "found_at": "2026-12-09T16:10:02+00:00"
+ },
+ {
+  "id": "freelancer:40858394",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/web-development/Service-Booking-Website-With-Stripe",
+  "title": "Service Booking Website With Stripe",
+  "description": "I need quotes for a new service-business website with an integrated Stripe payment system.\n\nCustomers should be able to view a calendar that shows available times, choose a suitable appointment time, and pay a deposit during booking. The booking flow should also include automatic confirmation emails and text message reminders.\n\n(Existing Site)\nhttps://reardonsnookerandpool.com/ \n\nPlease provide a clear proposal covering the website build, online booking setup, Stripe deposit payments, and the required customer notifications.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "EUR",
+  "posted_at": "2026-12-09T15:13:06+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "booking",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "booking",
+   "score": 6,
+   "summary_ru": "Нужен новый сайт для бизнеса с записью: календарь свободного времени, онлайн-бронирование, автоматические письма-подтверждения и SMS-напоминания клиентам. Бюджет 750 EUR, существующий сайт уже есть.",
+   "reply": "You need a new booking website for a snooker and pool venue: a calendar showing open times, a booking flow customers can finish in a few clicks, automatic confirmation emails, and SMS reminders before each session. I would build it on a modern stack with a simple admin panel, so you can manage opening hours, tables and time slots yourself. Timeline: about 2–3 weeks for the first version, including testing and the notification setup. Two questions to scope it: do you need bookings per table or one shared schedule, and do you already have an SMS provider in mind? Portfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен новый сайт для записи в клуб снукера и пула: календарь со свободным временем, бронирование в несколько кликов, автоматические письма-подтверждения и SMS-напоминания перед игрой. Я бы сделал это на современном стеке с простой админ-панелью, чтобы вы сами управляли часами работы, столами и слотами. Срок: около 2–3 недель на первую версию, включая тестирование и настройку уведомлений. Два вопроса для уточнения объёма: нужна запись по каждому столу или общее расписание, и есть ли у вас уже выбранный SMS-провайдер? Портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Нужна ли запись по каждому столу отдельно или одно общее расписание для всего зала?",
+    "Есть ли у вас уже выбранный SMS-провайдер или нужна рекомендация?",
+    "Нужно ли переносить контент с существующего сайта или делать полностью новый дизайн?"
+   ]
+  },
+  "found_at": "2026-12-09T16:10:02+00:00"
+ },
+ {
+  "id": "flru:5531981",
+  "source": "flru",
+  "url": "https://www.fl.ru/projects/5531981/nastroyka-kontent-zavoda-akkauntyi-i-avtoposting-.html",
+  "title": "Настройка контент-завода: аккаунты и автопостинг",
+  "description": "Ищу специалиста на срочный проект. Нужно подготовить аккаунты к запуску, настроить публикацию готовых видео по расписанию и проверить, что первые ролики вышли. Подойдет готовый сервис или интеграция.\n\nПлощадки, объем и детали по аккаунтам обсудим до начала работ. В отклике пришлите похожий кейс и напишите, когда сможете подключиться.",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "Wed, 09 Dec 2026 14:59:57 GMT",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 3,
+   "summary_ru": "Клиент ищет специалиста для срочной настройки публикации готовых видео по расписанию на нескольких площадках. Нужно подготовить аккаунты и проверить выход первых роликов, с возможным использованием готового сервиса или интеграции.",
+   "reply": "Вы хотите запустить публикацию готовых видео по расписанию и проверить, что первые ролики вышли. Я бы делал это через официальные API площадок: подключил бы публикацию к вашему хранилищу или таблице с расписанием, добавил очередь и журнал, чтобы было видно, что и когда опубликовано. На настройку одной связки уходит примерно 2–3 дня, ещё день на проверку первых роликов. Чтобы оценить объём, уточните, какие площадки нужны, сколько аккаунтов и принадлежат ли они вам или вашей компании. Когда можете подключиться к задаче? Примеры работ с интеграциями и автоматизацией можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\nYakov",
+   "reply_ru": "Вы хотите запустить публикацию готовых видео по расписанию и проверить, что первые ролики вышли. Я бы делал это через официальные API площадок: подключил бы публикацию к вашему хранилищу или таблице с расписанием, добавил очередь и журнал, чтобы было видно, что и когда опубликовано. На настройку одной связки уходит примерно 2–3 дня, ещё день на проверку первых роликов. Чтобы оценить объём, уточните, какие площадки нужны, сколько аккаунтов и принадлежат ли они вам или вашей компании. Когда можете подключиться к задаче? Примеры работ с интеграциями и автоматизацией можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\nYakov",
+   "questions": [
+    "Какие именно площадки нужны и сколько аккаунтов планируется подключить?",
+    "Аккаунты принадлежат вам или вашей компании, и есть ли доступ к официальным API этих площадок?",
+    "Где хранятся готовые видео и как вы хотите задавать расписание: таблицей, панелью или через сервис?"
+   ]
+  },
+  "found_at": "2026-12-09T16:10:02+00:00"
+ },
+ {
+  "id": "kwork:3278221",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3278221",
+  "title": "Сбор семантического ядра и кластеризация",
+  "description": "Необходимо собрать семантическое ядро и разработать SEO-структуру сайта по вентиляции и кондиционированию квартир, частных домов и коттеджей.\nРегион: Москва и Московская область.\nЗадачи:\n* Анализ сайтов конкурентов.\n* Сбор поисковых запросов и частотности.\n* Очистка семантики от нецелевых запросов.\n* Кластеризация на основе пересечения поисковой выдачи.\n* Разделение коммерческих и информационных запросов.\n* Формирование структуры сайта и списка посадочных страниц.\n* Определение приоритетов продвижения.\nОсновные направления: вентиляция, кондиционирование, увлажнение, очистка воздуха, проектирование и монтаж под ключ.\nРезультат: Excel-таблица с запросами, частотностью, кластерами и рекомендуемыми посадочными страницами.\nОсновной акцент — продажа услуг, а не оборудования.\nВ отклике укажите стоимость, сроки и примеры аналогичных работ.",
+  "budget": 5000.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-12-09 18:29:11",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "landing"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "landing",
+   "score": 1,
+   "summary_ru": "Заказчик ищет SEO-специалиста для сбора семантического ядра, кластеризации запросов и разработки структуры сайта по вентиляции и кондиционированию в Москве и Московской области. Результат — Excel-таблица с запросами и рекомендациями по посадочным страницам, а не разработка сайта.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли только таблица с семантикой и структурой, или также разработка самого сайта?",
+    "Есть ли уже сайт, который нужно доработать под новую структуру?"
+   ]
+  },
+  "found_at": "2026-12-09T16:10:02+00:00"
+ },
+ {
+  "id": "telegram:theyseeku/41233",
+  "source": "telegram",
+  "url": "https://t.me/theyseeku/41233",
+  "title": "Помощник / ассистент руководителя",
+  "description": "Помощник / ассистент руководителя\nот 80 000 до 120 000 ₽\nПерилаГлавСнаб\nВарианты названия: «Ассистент руководителя по ИИ-автоматизации (удалённо)» - основной; «Специалист по внедрению ИИ в компании: агенты, боты, Битрикс24»; «Технический бизнес-ассистент / AI-интегратор (удалённо)». Ассистент руководителя по ИИ-автоматиз...\nОткликнуться: \nhttps://finder.work/vacancies/38720583",
+  "budget": null,
+  "budget_min": null,
+  "currency": null,
+  "posted_at": "2026-12-09T16:00:00+00:00",
+  "lang": "ru",
+  "project_type": null,
+  "direct": true,
+  "topics": [
+   "crm",
+   "automation"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "automation",
+   "score": 2,
+   "summary_ru": "Вакансия на удалённую штатную позицию ассистента руководителя с ИИ-автоматизацией и внедрением агентов и ботов в Битрикс24 при зарплате 80 000–120 000 ₽. Это трудоустройство, а не проект на разработку.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Предполагается ли разовый проект по внедрению ИИ-автоматизации или постоянная занятость в штате?",
+    "Какие процессы в Битрикс24 нужно автоматизировать в первую очередь?"
+   ]
+  },
+  "found_at": "2026-12-09T16:10:02+00:00"
+ },
+ {
   "id": "freelancer:40858390",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/wordpress/Fix-WPML-url-issues",
@@ -14923,242 +15163,5 @@
    ]
   },
   "found_at": "2026-12-07T07:10:27+00:00"
- },
- {
-  "id": "kwork:3277676",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3277676",
-  "title": "B2B-продавец: тест 1 500 ₽ и постоянная работа",
-  "description": "AgentFlows — AI-проект для производств и пекарен. Ищем не оператора, а B2B-продавца, который умеет выходить на ЛПР, вести содержательный разговор и фиксировать следующий шаг.\nМы предоставляем проверенную базу компаний класса A/B, собственную CRM, телефонию, скрипты, отраслевые гипотезы и материалы по продукту. Основатель подключается к тёплым контактам.\nПервый оплачиваемый тест: 30 состоявшихся содержательных разговоров — 1 500 ₽ через безопасную сделку Kwork. Недозвоны, автоответчики и мгновенные отказы без разговора не засчитываются. В результате разговора должны быть зафиксированы собеседник и его должность, задача или возражение, итог и следующий шаг.\nДополнительная мотивация: 500 ₽ за квалифицированного заинтересованного ЛПР, 1 000 ₽ за состоявшуюся встречу с основателем, отдельный бонус за закрытую сделку. При хорошем результате — постоянная работа с доходом до 150 000 ₽ и выше без потолка.\nВ отклике напишите: опыт B2B-продаж, ниши, как выходите на ЛПР, сколько содержательных разговоров готовы провести в день и когда можете начать.",
-  "budget": 1500.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-12-07 09:42:25",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "crm",
-   "automation"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "crm",
-   "score": 1,
-   "summary_ru": "Ищут B2B-продавца для обзвона производств и пекарен с оплатой за содержательные разговоры (тест 30 разговоров за 1 500 ₽) и возможной постоянной работой. Это продажи и холодные звонки, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужны ли в этой вакансии какие-либо разработка или интеграции с собственной CRM компании?"
-   ]
-  },
-  "found_at": "2026-12-07T07:10:27+00:00"
- },
- {
-  "id": "telegram:freelancetaverna/4272",
-  "source": "telegram",
-  "url": "https://t.me/freelancetaverna/4272",
-  "title": "Ищут аналитика",
-  "description": "#ищу\n#аналитик\n#вакансии\nИщут аналитика\nПодробнее: \nАналитик IT-рынка на частичную занятость\nРабота с готовыми данными об IT-рынке: анализ, структурирование и подготовка отчётов. Опыт не требуется.\n📎\n Что нужно делать:\n— Анализировать и структурировать предоставленные данные об IT-рынке, включая результаты анкетирования и интервьюирования\n— Оформлять данные в таблицах\n— Готовить отчёты на основе данных\n— Обновлять и дополнять данные по мере их поступления\n🗂\n Условия:\n— Удалённо\n— Частичная занятость\n— Самостоятельный поиск информации не требуется\n— Премия до 8000 ₽\n📌\n Требования:\n— Базовые навыки работы с таблицами (Excel, Google Sheets) и презентациями\n— Умение вести деловую переписку\n— Возраст 19–60 лет\n— Гражданство РФ\n— Опыт в аналитике будет преимуществом, но не обязателен\n🍬\nЗарплата\n: 38 100 ₽ в месяц + премия до 8000 ₽\nОткликнуться\n: \n@soofilmi",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "2026-12-07T07:00:04+00:00",
-  "lang": "ru",
-  "project_type": null,
-  "direct": true,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "automation",
-   "score": 1,
-   "summary_ru": "Вакансия на частичную занятость: удалённый аналитик IT-рынка для обработки анкет и интервью, оформления таблиц и подготовки отчётов. Оплата 38 100 ₽ в месяц плюс премия до 8000 ₽. Это трудоустройство, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Есть ли в этой работе задачи по разработке или автоматизации обработки данных, или это только ручной анализ и оформление таблиц?"
-   ]
-  },
-  "found_at": "2026-12-07T07:10:27+00:00"
- },
- {
-  "id": "freelancer:40854066",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/sales/GST-MSME-Referral-Partner-Opportunity",
-  "title": "GST & MSME Referral Partner Opportunity",
-  "description": "GST & MSME Registration Referral Partners – Commission Based\n\nWe are looking for independent referral partners who can find potential clients for GST Registration and MSME (Udyam) Registration through their own personal or professional networks.\n\nTarget Customers\n\n- New startups and small businesses\n- Shop owners and local businesses\n- Freelancers and independent professionals\n- Online sellers and e-commerce businesses\n- Entrepreneurs and self-employed individuals\n\nResponsibilities\n\n- Find potential clients through your own network and contacts.\n- Connect with business owners who need GST or MSME registration.\n- Coordinate with interested clients.\n- Help collect basic information and required documents.\n- Forward client details and documents to our team.\n\nWhat We Provide\n\n- Registration process guidance.\n- Document checklists.\n- Support from our team.\n- Updates on referral progress.\n\nCommission Structure\n\n- Commission for every successfully completed GST registration.\n- Commission for every successfully completed MSME registration.\n- Commission rates will be mutually agreed upon before starting.\n- Payment will be made for successful registrations only.\n\nWho Can Apply?\n\nFreelancers, digital marketers, business consultants, sales professionals, entrepreneurs and anyone with a good personal or professional network.\n\nWork Type: Independent Referral Partnership\nPayment: Commission Based\nLocation: India (Remote)\n\nIf you have a strong network and can connect us with potential clients, we would love to work with you.",
-  "budget": 750.0,
-  "budget_min": 400.0,
-  "currency": "INR",
-  "posted_at": "2026-12-07T06:06:36+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 1,
-   "summary_ru": "Предложение стать партнёром по рефералам для регистрации GST и MSME (Udyam) в Индии за комиссию с успешных регистраций. Это поиск клиентов через свою сеть, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужно ли в этой роли что-либо разрабатывать, или речь только о поиске клиентов и передаче их данных?"
-   ]
-  },
-  "found_at": "2026-12-07T06:14:17+00:00"
- },
- {
-  "id": "freelancer:40854037",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/tiktok/Shopify-TikTok-Shop-Assistant",
-  "title": "Shopify & TikTok Shop Assistant",
-  "description": "I need ongoing support managing my Shopify and TikTok Shop stores, with a focus on keeping products and orders accurate and up to date.\n\nYou will work from existing Shopify or TikTok Shop listings to add or update product details, prices, photos, and stock levels. You will also process orders, track deliveries, and assist with returns when needed.\n\nExperience with e-commerce operations, Shopify, TikTok Shop, order management, and customer support workflows is important. Accuracy, clear communication, and reliable handling of store data are essential.",
-  "budget": 25.0,
-  "budget_min": 15.0,
-  "currency": "AUD",
-  "posted_at": "2026-12-07T05:52:09+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 2,
-   "summary_ru": "Нужен ассистент для ежедневного ведения магазинов на Shopify и TikTok Shop: обновление товаров, цен, фото и остатков, обработка заказов, отслеживание доставки и помощь с возвратами. Это операционная работа с данными магазина, а не разработка, и бюджет очень низкий (25 AUD).",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли разработка или интеграция, например, автоматизация выгрузки остатков или синхронизация Shopify и TikTok Shop, или только ручное ведение магазинов?",
-    "Сколько часов в неделю требуется и какой объём заказов и товаров нужно обрабатывать?"
-   ]
-  },
-  "found_at": "2026-12-07T06:14:17+00:00"
- },
- {
-  "id": "freelancer:40854020",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/augmented-reality/Enhanced-First-Aid-App-Development",
-  "title": "AR-Enhanced First Aid App Development",
-  "description": "Developer/Development Team Required – REVIVA AI (AI-Powered First-Aid Assistance Platform)\n\nWe are looking for an experienced developer or development team to help refine and enhance reviva ai, an AI-powered first-aid web application designed to assist the general public, schools and training organisations in responding to emergency situations.\n\nThe application aims to make essential first-aid procedures easier to understand and perform through camera-based AR guidance, computer vision, posture detection, voice instructions and real-time feedback.\n 1. Existing Project\n\nA significant portion of REVIVA AI has already been developed, including the initial web application, CPR and choking modules, and parts of the camera-based AR guidance system.\n\nWe are not looking to build the application from scratch.We need a developer to assess our existing codebase, refine the current implementation, resolve technical issues and integrate specific functionalities.\n2. Key Development Requirements\n\nA. CPR AR Guidance and Real-Time Feedback\n\nWe would like to improve the existing CPR guidance system with the following functionalities:\n\n- Detect hand placement and arm/elbow positioning using the camera.\n- Provide colour-coded visual feedback:\n - Green – Correct positioning.\n - Orange – Positioning requires correction, with visual indications of what needs to be adjusted.\n - Red – User or victim is outside the camera frame or cannot be detected reliably.\n- Automatically activate the CPR metronome once the required positioning is detected.\n- Track compression rhythm, consistency and interruptions.\n- Generate a session performance report summarising the user's performance and areas for improvement.\n\nB. Choking Assistance Module\n\nEnhance the existing choking assistance module with:\n\n- Age-appropriate guidance for adults, children and infants.\n- Step-by-step visual demonstrations of appropriate choking-response procedures.\n- Camera-based detection and AR guidance where technically feasible.\n- Voice-guided instructions to make the procedure easier to follow.\n- Clear instructions for different choking situations.\n- Quick access to emergency calling.\nTechnical Expectations\n\nWe are particularly interested in developers with experience in:\n\n- Computer vision and real-time camera processing.\n- MediaPipe or similar pose/hand-tracking technologies.\n- AR-based guidance and interactive visual overlays.\n- AI-powered posture detection and feedback systems.\n- React, JavaScript and modern web development.\n- UI/UX design, particularly for applications intended for people without medical knowledge.\n\nWe do not necessarily require a highly advanced, production-scale AI system for this stage. Our priority is a **functional, stable exhibition-ready prototype** with reliable camera-based detection, meaningful feedback and minimal technical errors.\n\nWe are open to practical approaches using existing libraries and pre-trained models rather than developing custom AI models from scratch.\nTimeline and Deliverables\n\nWe are working with a limited timeframe due to an upcoming exhibition. Therefore, we would appreciate:\n\n- An initial assessment of our existing application and codebase.\n- A realistic estimated development timeline.\n- Identification of the features that can be implemented within the available timeframe.\n- Functional integration of the agreed features.\n- Testing and debugging to ensure the application works reliably during demonstrations.\n- A brief handover explaining how to run and operate the updated application.\n What We Expect From You\n\nPlease share:\n\n- Your relevant experience in AR, computer vision or AI-based applications.\n- Examples of similar projects you have developed.\n- Your proposed technical approach to implementing our requirements.\n- Estimated cost and development timeline.\n- Whether you can work directly with our existing source code.\n\nWe are looking for someone who can collaborate with us, understand our existing work and help transform REVIVA AI into a more functional and innovative first-aid guidance platform.",
-  "budget": 1500.0,
-  "budget_min": 600.0,
-  "currency": "INR",
-  "posted_at": "2026-12-07T05:36:37+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration",
-   "saas",
-   "mvp"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "mvp",
-   "score": 3,
-   "summary_ru": "Клиент просит доработать существующий веб-прототип REVIVA AI: камерное AR-наведение для СЛР с цветовой обратной связью, метроном, отслеживание ритма и отчёт по сессии, а также модуль помощи при удушье с голосовыми инструкциями. Срок жёсткий (выставка), бюджет очень маленький для такого объёма.",
-   "reply": "You want the existing REVIVA AI web app turned into a stable exhibition prototype. The CPR module should give green/orange/red camera feedback on hand and elbow placement, start the metronome once position is correct, track rhythm and interruptions, and produce a session report. The choking module would follow with step-by-step guidance, voice prompts and quick emergency calling. My approach: a short review of your repo first, then MediaPipe Pose and Hands running in the browser, so no backend is needed. I would finish the CPR flow first, then the choking module and report. A first working CPR build would take about a week; the full scope depends on what the review shows.\n\nWhich features must be demo-ready first, and when is the exhibition?\nCan you give me repo access and a list of the modules that currently break?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вы хотите превратить существующее веб-приложение REVIVA AI в стабильный прототип для выставки. Модуль СЛР должен давать цветовую обратную связь с камеры по положению кистей и локтей (зелёный/оранжевый/красный), запускать метроном при правильной позиции, отслеживать ритм и перерывы и формировать отчёт по сессии. Модуль помощи при удушье идёт следом: пошаговые инструкции, голосовые подсказки и быстрый вызов экстренных служб. Мой подход: сначала короткий просмотр вашего репозитория, затем MediaPipe Pose и Hands прямо в браузере, без бэкенда. Сначала доведу поток СЛР, затем модуль удушья и отчёт. Первая рабочая сборка СЛР займёт около недели; полный объём зависит от результатов просмотра кода.\n\nКакие функции должны быть готовы к демонстрации в первую очередь и когда выставка?\nМожете дать доступ к репозиторию и список модулей, которые сейчас не работают?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какие функции должны быть готовы к демонстрации в первую очередь и какая дата выставки?",
-    "Можете предоставить доступ к репозиторию и список модулей, которые сейчас не работают?"
-   ]
-  },
-  "found_at": "2026-12-07T06:14:17+00:00"
- },
- {
-  "id": "freelancer:40854003",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/amazon/Amazon-commerce-Operations-Support",
-  "title": "Amazon E-commerce Operations Support",
-  "description": "I need ongoing support managing Amazon operations for food, health, or personal care products. The work will focus on handling orders, returns, and customer messages promptly and professionally, while keeping product listings, prices, and stock levels accurate and up to date.\n\nYou should be comfortable working within Amazon Seller Central and able to maintain smooth day-to-day store operations. Accuracy, clear customer communication, and attention to inventory details are essential.",
-  "budget": 1250.0,
-  "budget_min": 750.0,
-  "currency": "INR",
-  "posted_at": "2026-12-07T05:32:13+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 2,
-   "summary_ru": "Ищут постоянного ассистента для ежедневного ведения магазина на Amazon: обработка заказов, возвратов и сообщений покупателей, актуальность карточек, цен и остатков в Seller Central. Это операционная работа, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": []
-  },
-  "found_at": "2026-12-07T06:14:17+00:00"
- },
- {
-  "id": "kwork:3277673",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3277673",
-  "title": "Нужно доработать блок отзывов на сайте",
-  "description": "Нужно доработать блок отзывов на сайте\nСайт сделан на Модэкс Рево\nИ также по возможности надо немного блок портфолио укоротить\nТЗ пришлю ссылкой в Миро\nГде все будет отражено и расписано\nРассматриваем кандидатов с опытом и отзывами",
-  "budget": 3000.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-12-07 09:07:27",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "fixes"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "fixes",
-   "score": 5,
-   "summary_ru": "Нужно доработать блок отзывов на сайте на MODX Revo и по возможности сократить блок портфолио. Техническое задание будет в Miro. Бюджет 3000 ₽.",
-   "reply": "Здравствуйте! Правильно понимаю, что нужно переработать блок отзывов на сайте под MODX Revo и сократить блок портфолио? Посмотрю ТЗ в Miro. Обычно такие правки делаю так: сначала разбираю текущую разметку и шаблоны, затем переделываю вывод отзывов (сетка, слайдер или подгрузка из ресурсов) и аккуратно уменьшаю портфолио, не затрагивая остальные страницы. Ориентировочный срок — 2–3 рабочих дня, с проверкой на мобильных. Какие отзывы сейчас выводятся: из ресурсов MODX или вносятся вручную? И сколько карточек портфолио нужно оставить? Примеры моих работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Здравствуйте! Правильно понимаю, что нужно переработать блок отзывов на сайте под MODX Revo и сократить блок портфолио? Посмотрю ТЗ в Miro. Обычно такие правки делаю так: сначала разбираю текущую разметку и шаблоны, затем переделываю вывод отзывов (сетка, слайдер или подгрузка из ресурсов) и аккуратно уменьшаю портфолио, не затрагивая остальные страницы. Ориентировочный срок — 2–3 рабочих дня, с проверкой на мобильных. Какие отзывы сейчас выводятся: из ресурсов MODX или вносятся вручную? И сколько карточек портфолио нужно оставить? Примеры моих работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какие отзывы сейчас выводятся на сайте: из ресурсов MODX или вносятся вручную?",
-    "Сколько карточек портфолио нужно оставить после сокращения?"
-   ]
-  },
-  "found_at": "2026-12-07T06:14:17+00:00"
- },
- {
-  "id": "freelance_ru:17402",
-  "source": "freelance_ru",
-  "url": "https://freelance.ru/task/view/17402",
-  "title": "web-scraping - Скачать метрические книги с сайта архива",
-  "description": "На сайте архива метрические книги предоставлены в электронном читальном зале для просмотра - а мне надо их скачать. Есть программа (адд он для хрома) Ui.vision - это легко но занимает много времени. Надо будет оплатить день доступа к архивам (сберпей 350 руб) открыть все нужные книги и скачивать их....",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "07.12.2026 08:36",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "automation"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "automation",
-   "score": 5,
-   "summary_ru": "Нужно автоматизировать скачивание метрических книг с сайта архива, где они доступны только для просмотра в читальном зале. Сейчас заказчик делает это вручную через расширение Ui.vision, что занимает много времени.",
-   "reply": "You want to automate downloading the metric books that the archive only shows in its e-reading room, since doing it by hand with Ui.vision takes too long. I would write a script (Python with Playwright or Selenium) that opens the books from your list, waits for the pages to load, and saves them as PDF or images with clear file names. First I'd check how the viewer loads its pages, so I can pick the fastest method. Estimate: 1–2 days to build the script and test it on a few books.\n\nHow many books are there, and do you need PDFs or separate images? Do the archive's terms allow saving these scans for personal use?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вы хотите автоматизировать скачивание метрических книг, которые архив показывает только в читальном зале, потому что вручную через Ui.vision это занимает слишком много времени. Я бы написал скрипт (Python с Playwright или Selenium), который открывает книги из вашего списка, дожидается загрузки страниц и сохраняет их в PDF или изображениях с понятными именами. Сначала посмотрю, как работает просмотрщик и как подгружаются страницы, чтобы выбрать самый быстрый способ. Оценка: 1–2 дня на рабочий скрипт и проверку на нескольких книгах.\n\nСколько всего книг и нужны ли вам PDF или отдельные изображения? Разрешают ли правила архива сохранять эти сканы для личного использования?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Сколько всего книг нужно скачать и в каком формате: PDF или отдельные изображения страниц?",
-    "Разрешают ли условия архива сохранять эти сканы для личного использования?"
-   ]
-  },
-  "found_at": "2026-12-07T06:14:17+00:00"
  }
 ]
