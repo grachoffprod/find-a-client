@@ -1,5 +1,71 @@
 [
  {
+  "id": "freelancer:40858829",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/api-integration/Milestones-for-Bidding-the-Development",
+  "title": "Milestones for Bidding on the Development of an MVP-Functional Website with Proven Success Stories",
+  "description": "Bidding Milestones: MVP Website Development with Proven Success Stories\nThis framework is subject to final amounts and dates agreed post-award. M1 should not fall below 5%.\n\nCore logic: API Integration and MVP Website Development are separate, independently verifiable payment phases. Three past project examples and an operational plan are bidding prerequisites, not post-award tasks. Payments are released on deliverable acceptance, not automatically by timeline.\n\n0. Scope & Bidding Prerequisites (with bid; not paid milestones)\nWe already have a central database (member management, top-ups, CRM, finance, daily tasks). Bidders integrate it into MVP websites via APIs — no backend rebuild. Bids must include: (1) 3+ launched MVP sites with links and your specific role; (2) separate price quotes per project, no lump sum; (3) an operational plan framework (detailed version in week 1 post-award); (4) a monthly maintenance fee proposal (basic vs. extended); (5) written confirmation of Section VII. Incomplete bids are disqualified.\n\nI. Payment Structure\nNode Name Ratio Trigger\nM1 Scope freeze & API contract 10% PRD + field mapping + OpenAPI contract signed by us\nM2 Central DB API integration (test env.) 25% Five interface categories connected; forward + exception cases pass\nM3 MVP website development & acceptance 40% One complete MVP site passes acceptance checklist; zero Severity-1/2 defects\nM4 Operational planning & production launch 15% Ops plan delivered + production deployment + source code handover\nM5 Long-term maintenance (first month) 10% First month ends with no unresolved support tickets\nPayments require live, testable deliverables — no screenshots or \"in-development\" status. M2/M3 acceptance requires us to personally run end-to-end workflows with real data.\n\nII. Key Deliverables by Milestone\nM1: Functional PRD itemizing every central-DB interface feature and field ownership; field-level mapping table (MVP field → API field → type → mandatory → exception handling); OpenAPI contracts for member management, top-ups, CRM, EW/ART finance, and daily tasks (request/response examples, error codes, idempotency keys, timeout/retry rules); acceptance test cases (one positive + one exception per category). M2 starts only after our written sign-off.\n\nM2: Integration layer in staging with test accounts; test records for all M1 cases (including invalid member IDs, top-up boundary values, duplicate callbacks, task-status concurrency conflicts); idempotency validation evidence (no duplicate transaction records); logs/observability screenshots. We will run \"registration → top-up → financial changes → daily tasks\" and trigger an exception; dummy-data demos are rejected.\n\nM3: One fully functional responsive MVP site in staging, integrated with M2, self-tested against the PRD checklist (registration/login, top-up, CRM display, EW/ART reconciliation, task sync); zero Severity-1/2 defects, resolution plans for Severity-3 or lower. Note: M3 payment is based on your bid for the case study most similar in complexity — not a fixed percentage. Unexplained bid disparities require clarification before award.\n\nM4: 90-day operational roadmap; daily API monitoring plan (owners, metrics, alert thresholds); daily-task coordination mechanism; one data-driven iteration framework. Production deployment live; 100% source code handover via Git (repo access, deployment scripts, env templates, API docs). We own the code; you may reuse general technical solutions only.\n\nM5: Fixed monthly fee for basic maintenance (API change adaptation, uptime monitoring, security patches, monthly data consistency checks) and optional extended support (new feature integration, iterations). Justify your fee; avoid artificially low trial pricing. Renewal and tier adjustment evaluated after month one based on ticket volume.\n\nIII. Bidder Responsibilities (Confirm in Writing)\nAPI integration scope: You own integration layer development, testing, and stability; we own central DB logic, accuracy, and availability. Central-DB-caused outages must still be reported within the agreed response time, with troubleshooting assistance.\n\nAcceptance rigidity: Payment requires our written confirmation; no bypassing checklist items via \"industry practice.\"\n\nIP: Source code, API docs, and deployment scripts vest in us at M4. No reuse of project-specific logic, field mappings, or data for other clients.\n\nConfidentiality: Member, financial, and CRM data used solely for this project; no retention or copying. Violation is material breach.\n\nCase authenticity: Case links and roles must be genuine and verifiable; fraudulent cases disqualify the bid.\n\nSLA: Severity-1 initial response within [4–8] hours; resolution plan or workaround within [24] hours of initial response.",
+  "budget": 500.0,
+  "budget_min": 100.0,
+  "currency": "USD",
+  "posted_at": "2026-12-09T21:19:56+00:00",
+  "lang": "ro",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "crm",
+   "api_integration",
+   "mvp"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 4,
+   "summary_ru": "Нужно создать MVP-сайт (регистрация, пополнение, отображение CRM, сверка финансов, синхронизация задач), который подключается к существующей центральной базе через API без перестройки бэкенда. Бюджет 500 USD на весь объём при строгих требованиях к этапам, контрактам OpenAPI и предварительным кейсам выглядит занижённым.",
+   "reply": "Am citit cu atenție brief-ul: trebuie să construiți un site MVP (înregistrare, top-up, afișare CRM, reconciliere EW/ART, sincronizare task-uri), conectat la baza centrală existentă prin API-uri, fără rescrierea backend-ului. Aș începe cu PRD-ul și maparea câmpurilor către contractele OpenAPI, apoi aș construi stratul de integrare cu teste pentru cazurile de excepție (ID-uri invalide, callback-uri duplicate, idempotență), iar după aceea site-ul MVP. Stack-ul modern și asistenții AI din dezvoltare îmi permit termene scurte; estimez primul MVP funcțional în 3–4 săptămâni, în funcție de scope. Aș vrea să știu: există documentație API sau un mediu de staging cu conturi de test? Și care dintre cele cinci categorii are prioritate pentru primul site?\n\nPuteți vedea demo-uri live în portofoliul meu: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Внимательно изучил бриф: нужно создать MVP-сайт (регистрация, пополнение, отображение CRM, сверка EW/ART, синхронизация задач), который подключается к существующей центральной базе через API без перестройки бэкенда. Я бы начал с PRD и маппинга полей на контракты OpenAPI, затем разработал слой интеграции с тестами для исключительных случаев (некорректные ID, дублирующие callback-и, идемпотентность), и только после этого сам MVP-сайт. Современный стек и ИИ-ассистенты в разработке позволяют работать быстро; оцениваю первую функциональную версию MVP в 3–4 недели в зависимости от объёма. Хотелось бы уточнить: есть ли документация API или staging-среда с тестовыми аккаунтами? И какая из пяти категорий приоритетна для первого сайта?\n\nЖивые демо-версии моих работ можно посмотреть в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Есть ли у заказчика документация API центральной базы или staging-среда с тестовыми аккаунтами?",
+    "Какая из пяти категорий интеграции (члены, пополнения, CRM, финансы EW/ART, ежедневные задачи) приоритетна для первого сайта?",
+    "Бюджет 500 USD указан на весь проект или только на первый этап? Нужна ли разбивка по этапам с отдельными ценами?"
+   ]
+  },
+  "found_at": "2026-12-09T21:50:00+00:00"
+ },
+ {
+  "id": "freelancer:40858805",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/shopify-site/Build-Wolfie-Shopify-Store",
+  "title": "Build Wolfie Shopify Store",
+  "description": "Hi! I’d like to put together the complete scope of work for the Wolfie store so we’re both clear on everything before getting started.\n\nMy goal is to have a professional, attractive, fully functional Shopify store that is ready to start selling Wolfie merchandise.\n\n.\n\n1. SHOPIFY STORE DESIGN\n\n* Professional, custom-looking storefront.\n* Black, charcoal, white, and red color scheme.\n* Wolfie character and branding featured prominently.\n* Attractive homepage with a professional banner.\n* Featured products and product collections.\n* About Wolfie section telling the brand’s story.\n* Easy-to-use navigation.\n* Professional footer.\n* Fully mobile-friendly design for phones and tablets.\n\n2. WOLFIE LOGO AND BRANDING\n\n* Create a professional Wolfie logo.\n* Use the Wolfie character and branding.\n* Provide high-quality logo files suitable for merchandise and website use.\n* Include revisions if needed.\n\n3. PRINTIFY INTEGRATION\n\n* Connect my existing Printify account to Shopify.\n* Make sure products sync properly.\n* Configure product fulfillment settings.\n* Set up shipping profiles.\n* Ensure orders can flow from Shopify to Printify for fulfillment.\n\n4. INITIAL PRODUCT UPLOADS\n\n* Upload and configure the first 10–15 products, if possible.\n* Create professional product mockups.\n* Add product titles and descriptions.\n* Configure sizes, colors, and variations.\n* Set appropriate retail pricing.\n* Organize products into collections.\n* Make sure everything displays properly on desktop and mobile.\n\n5. EMAIL MARKETING INTEGRATION\nI’d also like to add email marketing capabilities using Omnisend’s free plan.\n\nPlease include:\n\n* Connect Omnisend to Shopify.\n* Add an email signup form to the storefront.\n* Set up a welcome email for new subscribers.\n* Set up abandoned-cart email reminders.\n* Make sure customer email addresses are collected properly.\n* Set up the ability to send future promotional emails about new Wolfie products, sales, and announcements.\n\nI’d like to start with the free Omnisend plan and avoid unnecessary monthly expenses.\n\n6. ESSENTIAL STORE PAGES\nPlease create and configure:\n\n* About Us\n* Contact Us\n* Shipping Policy\n* Returns and Refund Policy\n* Privacy Policy\n* Terms of Service\n\n7. STORE SETTINGS AND FUNCTIONALITY\n\n* Configure payment settings.\n* Configure shipping settings.\n* Make sure checkout is properly configured.\n* Connect the domain if included in the agreed scope.\n* Make sure the store is ready to accept customer orders.\n\n8. TESTING AND FINAL DELIVERY\nBefore considering the project complete:\n\n* Test product pages.\n* Test adding products to the shopping cart.\n* Test the checkout process using Shopify’s test mode where appropriate.\n* Verify the Printify integration.\n* Verify the email signup and automation setup.\n* Check the entire website on mobile and desktop.\n* Make sure everything is working properly.\n\n9. OWNERSHIP\nI will retain full ownership and administrator access to my Shopify store, Printify account, Omnisend account, logo, and completed designs",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "USD",
+  "posted_at": "2026-12-09T20:58:25+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop",
+   "automation",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "shop",
+   "score": 4,
+   "summary_ru": "Клиент хочет запустить готовый Shopify-магазин мерчандайза Wolfie: кастомная тёмно-красная витрина, интеграция с Printify (синхронизация товаров, фулфилмент, доставка), 10–15 товаров с коллекциями, Omnisend для email-рассылок и брошенных корзин, шесть служебных страниц и тестирование. Бюджет 250 USD при таком объёме низкий, а логотип входит в scope отдельно.",
+   "reply": "You need a complete Shopify store for Wolfie: a custom black, charcoal and red storefront, Printify sync with fulfillment and shipping profiles, 10–15 products organized into collections, Omnisend signup and abandoned-cart emails, the six store pages, and full testing on mobile and desktop. I would start with the Printify connection and product structure, since everything else depends on it, then move to the theme customization, Omnisend and the pages. Orders should flow from Shopify to Printify end to end, and I would verify that with test orders before handover. For the store and integrations, I estimate about 5–7 days. The logo is a separate design task, so I would either work with a logo you already have or suggest a designer for it. Could you tell me the logo status and whether the domain is already registered? You can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Нужен полноценный Shopify-магазин для Wolfie: кастомная витрина в чёрном, графитовом и красном цветах, синхронизация с Printify с фулфилментом и профилями доставки, 10–15 товаров с коллекциями, письма Omnisend при подписке и брошенной корзине, шесть служебных страниц и полное тестирование на мобильных и десктопе. Я бы начал с подключения Printify и структуры товаров, так как от этого зависит всё остальное, затем перешёл бы к кастомизации темы, Omnisend и страницам. Заказы должны проходить из Shopify в Printify полностью, и я бы проверил это тестовыми заказами перед передачей. По магазину и интеграциям оцениваю примерно в 5–7 дней. Логотип — отдельная дизайнерская задача, поэтому я могу работать с уже имеющимся логотипом или посоветовать дизайнера. Подскажите, в каком статусе логотип и зарегистрирован ли домен? Живые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Есть ли уже готовый логотип Wolfie или его нужно разрабатывать с нуля?",
+    "Домен уже зарегистрирован, и он входит в объём работ?",
+    "Есть ли уже аккаунты Shopify и Printify, или их нужно создать?"
+   ]
+  },
+  "found_at": "2026-12-09T21:50:00+00:00"
+ },
+ {
   "id": "freelancer:40858796",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/web-design/Shopify-Store-for-Rare-Coins",
@@ -15105,67 +15171,6 @@
     "Какая версия MODX установлена и какие сторонние модули используются на сайте?",
     "Будет ли доступ к админке, файлам и хостингу для первичного аудита?",
     "Какой объём работ входит в 110 часов, а какие задачи (контент, стратегия продвижения) выносятся отдельно?"
-   ]
-  },
-  "found_at": "2026-12-07T11:53:03+00:00"
- },
- {
-  "id": "kwork:3277739",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3277739",
-  "title": "Проверить и доработать административный иск",
-  "description": "Задание на доработку проекта административного искового заявления\nНеобходимо проверить и откорректировать проект административного искового заявления. При оформлении заказа представить перечень ошибок в существующем проекте иска с указанием того, что предлагается исправить по каждому пункту.\nТакже в рамках заказа необходимо найти 3–4 судебных акта Верховного Суда РФ, апелляционной или кассационной инстанции по схожей ситуации за период 2023–2026 гг. и усилить иск с их использованием — но только после того, как я подтвержу, что найденные решения меня полностью устраивают.\nПри поиске судебной практики необходимо подобрать судебные акты, в которых совпадают следующие обстоятельства: проводилось обследование объекта с составлением акта обследования; приказ издан в том же году, что и обследование; впоследствии суд отменил приказ, при этом акты обследования во всех случаях составлены корректно, без ошибок.\nНекоторые данные скрыты специально это не ошибка, если будем работать все скрытые сейчас данные будут открыты.",
-  "budget": 3000.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-12-07 14:07:30",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "fixes"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "fixes",
-   "score": 1,
-   "summary_ru": "Заказчик просит проверить и исправить проект административного искового заявления, составить перечень ошибок и подобрать судебную практику по схожим обстоятельствам. Это юридическая работа, а не разработка, поэтому под услуги Яков не подходит.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли проверка проекта иска именно как юридическая экспертиза, или заказчик ищет исполнителя для разработки цифрового сервиса?",
-    "Есть ли в задании техническая часть, например, сервис для генерации или автоматизации оформления документов?"
-   ]
-  },
-  "found_at": "2026-12-07T11:53:03+00:00"
- },
- {
-  "id": "kwork:3277713",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3277713",
-  "title": "Доработка сайта, юр. документы, формы согласия",
-  "description": "Необходимо выполнить техническую и юридическую доработку действующего сайта интернет-магазина:\nKurkumalotos.ruСайт занимается продажей свежих корней куркумы и лотоса с доставкой по России.\nЧто необходимо сделать: \n1. Подготовить новую публичную оферту именно для дистанционной розничной продажи продуктов питания. Учесть специфику продажи пищевой продукции.\nПроверить корректность всех формулировок с точки зрения законодательства РФ.\n2. Проверить политику обработки персональных данных и порядок получения согласий\nПроверить действующую политику конфиденциальности (не верно оформлена)Выявить ошибки и несоответствия требованиям 152-ФЗ.\nПодготовить корректную редакцию документа.\nПроверить порядок получения и оформления согласий пользователей.\n3. Добавить согласие на обработку \n4. Добавить согласие на рекламную рассылку \n5. Проверить сведения о продавце и реквизиты.\n6. Приведение сайта в соответствие с требованиями законодательства РФ.\n7. Прописать порядок заказа, оплаты, доставки, приёмки товара и возврата\nТребования к исполнителю:\nОпыт работы с требованиями законодательства РФ о персональных данных и дистанционной торговле.\nВажно: юридические документы должны быть подготовлены или проверены специалистом с соответствующей юридической компетенцией, а не просто скачаны из интернета и адаптированы заменой названия сайта.\nВ отклике укажите стоимость, сроки и примеры аналогичных проектов.\nВо вложении данные, которые нужны на сайте",
-  "budget": 5000.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-12-07 14:02:38",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "shop",
-   "fixes"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "fixes",
-   "score": 3,
-   "summary_ru": "Нужно доработать существующий интернет-магазин свежих корней куркумы и лотоса: подготовить оферту для дистанционной продажи продуктов, политику обработки ПДн, согласия и разделы про заказ, доставку и возврат по 152-ФЗ и законодательству о дистанционной торговле. Бюджет 5000 ₽ мал для юридической части, которую заказчик хочет получить от специалиста с юридической подготовкой.",
-   "reply": "Вы хотите привести магазин куркумы и лотоса в соответствие с законом: оферта, политика ПДн, согласия, разделы про доставку и возврат. Юридические тексты нельзя просто скачать и заменить название, поэтому их должен готовить или проверять юрист. Я могу взять техническую часть: чекбоксы согласий с сохранением факта и версии документа, страницы политики и оферты, реквизиты продавца в футере, разделы заказа, доставки и возврата, проверку форм. Ориентировочно 3–5 рабочих дней после получения утвержденных текстов. Примеры работ с живыми демо: https://grachoffprod.github.io/portfolio/ Yakov",
-   "reply_ru": "Вы хотите привести магазин куркумы и лотоса в соответствие с законом: оферта, политика ПДн, согласия, разделы про доставку и возврат. Юридические тексты нельзя просто скачать и заменить название, поэтому их должен готовить или проверять юрист. Я могу взять техническую часть: чекбоксы согласий с сохранением факта и версии документа, страницы политики и оферты, реквизиты продавца в футере, разделы заказа, доставки и возврата, проверку форм. Ориентировочно 3–5 рабочих дней после получения утвержденных текстов. Примеры работ с живыми демо: https://grachoffprod.github.io/portfolio/ Yakov",
-   "questions": [
-    "Есть ли у вас юрист, который подготовит или проверит тексты оферты и политики, или их нужно организовать?",
-    "На какой CMS или стеке работает сайт Kurkumalotos.ru и есть ли доступ к админке и исходникам?"
    ]
   },
   "found_at": "2026-12-07T11:53:03+00:00"
