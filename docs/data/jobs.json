@@ -1,5 +1,125 @@
 [
  {
+  "id": "freelancer:40857234",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/database-management/Dynamic-Website-Monitoring-Scraper",
+  "title": "Dynamic Website Monitoring Scraper",
+  "description": "I need a Python-based web scraping solution to monitor websites for changes or updates. The scraper must work with dynamic content that loads as users scroll or click, using Playwright, python, langraph for reliable browser automation.\n\nPlease use LangGraph where appropriate to structure the scraping and monitoring workflow. The final solution should capture the required updates and store the collected data in a database.\n\nI expect clean, maintainable Python code and clear setup instructions so I can run and manage the monitoring process.\nMust support to overcome cloudflare capcha , crawler time/session issue etc \nInitially 500-1000 websites but it must support n-number of website crawling so we can add any website in the list . if any update happed the. Crawl otherwise to skip it , if update to the update content Postgress db in a required format . \n\nQ1: Are the target websites public, or do they require authentication?\nIt car websites - no auth, public data\nQ2: Should the database store complete page snapshots or only detected changes?\nYes , if new add/delete/update found then add/update/delete to db\nQ3: Do you need notifications when changes are detected, or database storage only?\nDatabse store - will display in dashboard \nQ1 - Can you share one example website and the exact content fields you want monitored?\nCar websites list - check any dealer car websites, only car lists no other pages \nQ2 - How frequently should the 500-1,000 websites be checked?\nIf any changes then add/update/delete everyday .\nQ3 - Do you already have a PostgreSQL database schema or a required output format?\nYes",
+  "budget": 100.0,
+  "budget_min": 20.0,
+  "currency": "USD",
+  "posted_at": "2026-12-09T01:05:57+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "automation",
+   "score": 3,
+   "summary_ru": "Нужен Python-скрипт на Playwright и LangGraph для ежедневного мониторинга 500–1000 сайтов автодилеров: сбор списков машин с динамической подгрузкой, сравнение с предыдущими данными и запись изменений (добавление, обновление, удаление) в PostgreSQL. Бюджет 100 USD, заказчик просит обходить Cloudflare CAPTCHA.",
+   "reply": "You need a daily pipeline that crawls dealer car listing pages, handles content that loads on scroll and click, compares the results with the previous run, and writes only added, updated, or removed cars to PostgreSQL for your dashboard. I would structure it as a LangGraph workflow with separate nodes for fetching (Playwright), extracting listings, diffing, and upserting, plus a simple config file so new websites can be added to the list without code changes. Cloudflare protection varies by site, so I would first test a few dealers to see what is realistically achievable, and I can't promise a CAPTCHA bypass in advance. A working prototype for 5–10 sites would take about 3 days, and scaling to the full list about a week after that. You can see live demos at https://grachoffprod.github.io/portfolio/\n\nCould you share your PostgreSQL schema? And is the $100 budget for the full scope or only the first phase?\n\nYakov",
+   "reply_ru": "Нужен ежедневный конвейер, который обходит страницы со списками машин у автодилеров, обрабатывает контент, подгружаемый при прокрутке и кликах, сравнивает результат с предыдущим запуском и записывает в PostgreSQL для вашего дашборда только добавленные, обновлённые или удалённые машины. Я бы построил это как workflow на LangGraph с отдельными узлами для загрузки (Playwright), извлечения данных, сравнения и записи, а также простым конфигом, чтобы новые сайты добавлялись в список без правок кода. Защита Cloudflare у каждого сайта своя, поэтому сначала я протестирую несколько дилеров, чтобы понять, что реально выполнимо, и заранее не могу обещать обход CAPTCHA. Рабочий прототип для 5–10 сайтов займёт около 3 дней, а масштабирование на полный список — примерно неделю после этого. Живые демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nМожете прислать схему PostgreSQL? И бюджет в 100 USD — это на весь объём или только на первый этап?\n\nYakov",
+   "questions": [
+    "Можете прислать схему PostgreSQL и нужный формат выходных данных?",
+    "Бюджет 100 USD предназначен для всего объёма (500–1000 сайтов с Cloudflare) или только для первого этапа?"
+   ]
+  },
+  "found_at": "2026-12-09T01:06:19+00:00"
+ },
+ {
+  "id": "freelancer:40857257",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/mobile-app-development/Migrate-REAL-Across-Platforms",
+  "title": "Migrate REAL4K GO Across Platforms",
+  "description": "Convert Existing Android IPTV Player to iOS or Multiplatform Application\n\nProject Overview\n\nWe are looking for an experienced software developer or development team to convert our existing Android media player, REAL4K GO, into an iOS application or, preferably, a scalable multiplatform application.\n\nREAL4K GO is an existing, actively developed media player with its own source code, branding, user interface, backend infrastructure and advanced playback functionality.\n\nThis is NOT a white-label, rebranding or template-based project. We want to migrate and improve our existing application while preserving its functionality, design and intellectual property.\n\nCurrent Application\n\nOur current Android application includes:\n\n- Native Android development using Java.\n- AndroidX Media3 / ExoPlayer.\n- Android phone, tablet and TV support.\n- Xtream Codes and M3U integration.\n- Live TV, movies and series.\n- Electronic Program Guide (EPG).\n- Multiple media sources.\n- Advanced buffering and playback recovery.\n- Audio and subtitle track selection.\n- Favorites and watch history.\n- Local database and caching.\n- Account, subscription and license management.\n- Remote configuration and administration.\n- Multilingual interface.\n- TV remote control navigation.\n\nThe complete technical implementation will be made available to the selected developer for further assessment.\n\nMigration Options\n\nWe are open to proposals for two different approaches.\n\nOption A — Native iOS Migration\n\nConvert the existing Android application into a native Apple application supporting:\n\n- iPhone.\n- iPad.\n- Apple TV.\n\nThe Apple version should preserve the existing functionality, appearance and user experience as closely as technically possible.\n\nOption B — Full Multiplatform Migration (Preferred)\n\nRefactor the existing application into a maintainable multiplatform architecture with a shared codebase, supporting:\n\n- Android phones and tablets.\n- Android TV and Google TV.\n- iOS and iPadOS.\n- Apple TV.\n- Amazon Fire TV / Fire OS.\n- Amazon Vega OS, where technically feasible.\n\nThe architecture should also allow future expansion to:\n\n- Samsung Smart TV (Tizen).\n- LG Smart TV (webOS).\n- Windows.\n- macOS.\n- Linux.\n- Web browsers.\n\nWe are open to Kotlin Multiplatform, Flutter, React Native, Rust, C++ or other suitable technologies. The proposed technology must be justified based on performance, compatibility, maintainability and long-term scalability.\n\nMedia Playback Requirements\n\nMedia playback is a critical part of our application.\n\nThe proposed solution must address:\n\n- HLS / M3U8.\n- MPEG-TS.\n- MPEG-DASH.\n- MP4 and MKV.\n- Live and on-demand streaming.\n- Hardware-accelerated decoding.\n- 4K UHD and HDR playback where supported.\n- Multiple audio and subtitle tracks.\n- Timeshift functionality.\n- Advanced buffering.\n- Automatic reconnection and error recovery.\n- Adaptive bitrate streaming.\n- Platform-specific playback capabilities.\n\nWe are open to retaining Media3 on Android while implementing alternative playback engines on other platforms, such as AVPlayer, LibVLC, MPV or FFmpeg-based solutions.\n\nMandatory Requirements\n\n- Preserve existing functionality wherever technically possible.\n- Maintain the existing branding and user experience.\n- Reuse existing source code wherever practical.\n- Do not introduce unnecessary vendor lock-in.\n- Use commercially compatible third-party libraries.\n- Maintain application performance and security.\n- Provide complete, editable source code.\n- Provide documented and reproducible build procedures.\n- Implement a maintainable architecture for future updates.\n- All newly developed intellectual property must be transferred to us.\n- Development must take place within our private Git repository.\n- An NDA must be signed before confidential source code is shared.\n\nExpected Deliverables\n\n1. Technical assessment of the existing Android codebase.\n2. Recommended migration architecture.\n3. Dependency and framework compatibility assessment.\n4. Working proof of concept.\n5. Functional applications for the agreed target platforms.\n6. Complete source code.\n7. Build and deployment documentation.\n8. Functional, performance and security testing.\n9. Documentation for future development and maintenance.\n\nRequired Experience\n\nApplicants should have demonstrable experience with:\n\n- Android and iOS development.\n- Cross-platform application architecture.\n- IPTV, OTT or media streaming applications.\n- Media3, ExoPlayer, AVPlayer, VLC, MPV or FFmpeg.\n- Smart TV application development.\n- Existing application migration and refactoring.\n- App Store and Google Play deployment.\n\nPlease Include in Your Bid\n\n- Your proposed migration approach.\n- Recommended programming languages and frameworks.\n- Which platforms you can support.\n- How you intend to replace or abstract Android-specific dependencies.\n- Estimated percentage of existing code that can be reused, with justification.\n- Any expected limitations or functionality that cannot be migrated.\n- Estimated development timeline.\n- Fixed-price quotation for Option A and/or Option B.\n- Milestone-based payment proposal.\n- Examples of relevant previous projects.\n- Expected third-party licensing and recurring costs.\n- Post-delivery support and maintenance options.\n\nWe are looking for a long-term, technically sound solution rather than a quick conversion.\n\nPlease do not submit generic bids or offer existing white-label IPTV applications. Your proposal must specifically address the migration of our existing application.\n\nWe are open to competitive bids from individual developers and experienced development teams.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "EUR",
+  "posted_at": "2026-12-09T00:45:09+00:00",
+  "lang": "nl",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration",
+   "mvp"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "mvp",
+   "score": 3,
+   "summary_ru": "Клиент хочет перенести существующий Android IPTV-плеер REAL4K GO на iOS или в мультиплатформенное приложение с сохранением функций, дизайна и плеера. Бюджет 750 EUR, задача очень объемная, поэтому начать стоит с аудита кода и proof of concept.",
+   "reply": "Hallo, uit de briefing begrijp ik dat REAL4K GO, de bestaande Android-IPTV-speler met Xtream Codes en M3U-ondersteuning, naar iOS of een gedeelde multiplatform-codebase moet worden overgezet, met behoud van functionaliteit, design en het afspeelgedrag. Het zwaarste deel is de playbacklaag (HLS, MPEG-TS, DASH, timeshift). Mijn voorstel is om eerst de Android-code te analyseren en een architectuuradvies op te stellen, en daarna een werkende proof of concept te bouwen voor de kern: bronnen, live-kanalen en afspelen op iOS. Met een moderne stack en AI-ondersteunde ontwikkeling kan de PoC in ongeveer 2 tot 3 weken klaar zijn. De volledige migratie is binnen dit budget realistisch alleen in fasen. Voorbeelden van mijn werk met live demo's vind je hier: https://grachoffprod.github.io/portfolio/\n\nWelke playbackfuncties hebben jullie als eerste nodig? En op welke Android-versie en Media3-versie draait de huidige codebase?\n\nYakov",
+   "reply_ru": "Здравствуйте, из брифа я понял, что REAL4K GO, существующий Android IPTV-плеер с поддержкой Xtream Codes и M3U, нужно перенести на iOS или в общую мультиплатформенную кодовую базу с сохранением функций, дизайна и поведения плеера. Самая сложная часть — слой воспроизведения (HLS, MPEG-TS, DASH, timeshift). Мое предложение: сначала проанализировать Android-код и подготовить рекомендации по архитектуре, а затем сделать рабочий proof of concept основных функций: источники, live-каналы и воспроизведение на iOS. С современным стеком и разработкой с поддержкой ИИ PoC может быть готов примерно за 2–3 недели. Полная миграция в рамках этого бюджета реалистична только поэтапно. Примеры моих работ с живыми демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nКакие функции воспроизведения нужны вам в первую очередь? И на какой версии Android и Media3 сейчас работает текущая кодовая база?\n\nYakov",
+   "questions": [
+    "Какие функции воспроизведения нужны в первую очередь: live TV, EPG, timeshift или адаптивный битрейт?",
+    "На какой версии Android и Media3 сейчас работает кодовая база?"
+   ]
+  },
+  "found_at": "2026-12-09T01:06:19+00:00"
+ },
+ {
+  "id": "freelancer:40857244",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/web-design/Professional-Service-Showcase-Website",
+  "title": "Professional Service Showcase Website",
+  "description": "I'm looking for a skilled web developer to create a professional website (1 pager ~ I have the name cheap domain and own the company) that showcases my business and services. The site should enable visitors to view my services, prices, and customer reviews, accept payments and allow refunds along with a chatbot that lets me know when a customer is trying to communicate so my staff can respond. \n\nKey Requirements:\n- A clean, modern, and user-friendly design\n- A dedicated section to display services, prices, and customer reviews\n- Mobile responsiveness\n- SEO optimization to enhance visibility\n- Secure and reliable hosting setup\n\nIdeal Skills and Experience:\n- Proven experience in developing service-based websites\n- Strong portfolio demonstrating similar projects\n- Expertise in SEO and mobile-responsive design\n- Proficiency in web hosting and security\n- a way to check website statistics (number of visits / traffic - conversion ratio etc.)\n\nI have all my business materials ready, including logo, photos, and written content. Looking forward to your proposals!",
+  "budget": 12500.0,
+  "budget_min": 1500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-09T00:37:02+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "tg_bot"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "tg_bot",
+   "score": 5,
+   "summary_ru": "Клиент хочет одностраничный сайт-визитку для своей компании с услугами, ценами, отзывами и SEO, адаптивным дизайном и безопасным хостингом на его домене. Также нужен чат-бот, который уведомляет сотрудников, когда клиент пишет. Бюджет небольшой (12 500 INR).",
+   "reply": "You need a one-page company site with services, prices, reviews, mobile layout, SEO, and secure hosting on your own domain, plus a chatbot that alerts your staff when a customer writes. I'd build the site on a modern stack with AI-assisted development, which keeps the layout, responsive design, and SEO setup fast. The chat alerts are the part I'd scope most carefully. Based on the brief, I estimate about 1–2 weeks for the full site and notification flow. Which channel should staff receive alerts in, such as Telegram, email, or a dashboard? Also, should the chat be a widget on the page, or only the notification side? You can see live demos at https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен одностраничный сайт компании с услугами, ценами, отзывами, адаптивной версткой, SEO и безопасным хостингом на вашем домене, а также чат-бот, который уведомляет сотрудников, когда клиент пишет. Я бы сделал сайт на современном стеке с использованием ИИ-ассистентов в разработке, что ускоряет вёрстку, адаптивный дизайн и настройку SEO. Уведомления в чат я бы продумал особенно тщательно. По описанию, на весь сайт и цепочку уведомлений я оцениваю примерно 1–2 недели. В каком канале сотрудники должны получать оповещения: в Telegram, на почту или в панели? И нужен ли чат как виджет на странице или только сама система уведомлений? Живые демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "В каком канале сотрудники должны получать уведомления: в Telegram, на почту или в отдельную панель?",
+    "Нужен ли чат как виджет прямо на сайте или достаточно только системы уведомлений для сотрудников?"
+   ]
+  },
+  "found_at": "2026-12-09T01:06:19+00:00"
+ },
+ {
+  "id": "freelancer:40857236",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/advertisement-design/Full-Marketing-Design-for-Dinner",
+  "title": "Full Marketing Design for Dinner Theatre",
+  "description": "I need a skilled marketing designer to create a complete, cohesive media package that helps promote our dinner theatre across print, digital, and group-sales channels. The work should reflect strong design ability along with current marketing knowledge, with materials that are clear, appealing, and effective at driving bookings.\n\nThe marketing should speak to Tour and travel groups, Church and community groups, Families and local visitors, and Conference space seekers. The primary goal is to encourage audiences to book a group visit or show tickets, while also supporting promotion of our theatre and conference space.\n\nI need full media coverage, including:\n- Printed brochures and flyers\n- Social media and email graphics\n- Ads and group sales packages\n\nPlease create polished, consistent designs that can be used across a variety of media and give our staff the tools needed to promote the theatre effectively. All marketing materials must follow our specific design standards (colors, fonts, logos, spacing, etc.). All marketing materials must stay consistent with our existing website marketing so there is a recognizable connection in all the materials.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-12-09T00:31:12+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "booking"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "booking",
+   "score": 2,
+   "summary_ru": "Заказчик ищет дизайнера для полного маркетингового пакета для театра с ужинами: печатные брошюры и флаеры, графика для соцсетей и email, рекламные макеты и пакеты для групповых продаж, с соблюдением фирменного стиля. Это графический дизайн и маркетинг, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли здесь хоть какая-то веб-часть, например страница бронирования групповых визитов или онлайн-продажа билетов, или проект ограничен только печатной и рекламной графикой?"
+   ]
+  },
+  "found_at": "2026-12-09T01:06:19+00:00"
+ },
+ {
   "id": "freelancer:40857208",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/web-development/dating-website-that-will-take",
@@ -15015,125 +15135,5 @@
    ]
   },
   "found_at": "2026-12-06T14:17:28+00:00"
- },
- {
-  "id": "freelancer:40853015",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/seo/Build-SEO-Friendly-WordPress-Website-40853015",
-  "title": "Build SEO-Friendly WordPress Website from existing design",
-  "description": "I need a complete multi-page static WordPress website built to match the overall look and page layout of an existing website. I will provide the reference website link for you to follow.\n\nThe finished site should be responsive, cleanly built, and easy to manage in WordPress. It must be structured with SEO-friendly page markup and performance in mind so it is suitable for future Google Ads campaigns.",
-  "budget": 12500.0,
-  "budget_min": 1500.0,
-  "currency": "INR",
-  "posted_at": "2026-12-06T12:56:15+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "site_template",
-   "score": 5,
-   "summary_ru": "Заказчик хочет получить многостраничный WordPress-сайт, который повторяет структуру и внешний вид референсного сайта. Сайт должен быть адаптивным, с SEO-разметкой, быстрой загрузкой и подходить для трафика из Google Ads. Бюджет 12 500 INR.",
-   "reply": "You need a multi-page WordPress site that follows the layout of an existing reference site, responsive, with clean markup, SEO-friendly structure, and fast loading for Google Ads traffic. I would start by reviewing the reference and agreeing on the page list, then build a custom theme with editable page templates so content is easy to update from the WordPress admin. I would also set up proper heading structure, meta fields, and image and script optimization. Realistic timeline is about 1–2 weeks, depending on page count. You can see live demos in my portfolio: https://grachoffprod.github.io/portfolio/\n\nTwo questions: how many pages are planned, and is the content ready? Would you prefer a custom theme or a page builder such as Elementor?\n\nYakov",
-   "reply_ru": "Вам нужен многостраничный сайт на WordPress, который повторяет структуру референсного сайта: адаптивный, с чистой разметкой, SEO-friendly структурой и быстрой загрузкой для трафика из Google Ads. Я бы начал с разбора референса и согласования списка страниц, затем собрал бы собственную тему с редактируемыми шаблонами страниц, чтобы контент было легко обновлять из админки WordPress. Также настроил бы правильную структуру заголовков, мета-поля и оптимизацию изображений и скриптов. Ориентировочный срок составляет 1–2 недели в зависимости от количества страниц. Живые демо можно посмотреть в моём портфолио: https://grachoffprod.github.io/portfolio/\n\nДва вопроса: сколько страниц планируется и готов ли контент? Вы предпочитаете собственную тему или конструктор страниц, например Elementor?\n\nYakov",
-   "questions": [
-    "Сколько страниц планируется и есть ли уже готовый текст и изображения?",
-    "Предпочитаете собственную тему или конструктор страниц, например Elementor?"
-   ]
-  },
-  "found_at": "2026-12-06T13:20:30+00:00"
- },
- {
-  "id": "freelancer:40853012",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/instagram-marketing/Generate-Travel-Leads-Through-Instagram",
-  "title": "Generate Travel Leads Through Instagram",
-  "description": "I need a targeted marketing campaign to generate qualified leads for domestic holiday packages. The focus should be on attracting customers interested in family holidays, couples and honeymoon trips, and group tours with friends or colleagues.\n\nUse Instagram marketing as the main channel, along with other suitable marketplaces or platforms that can help reach travel-ready audiences. I want engaging content, audience targeting, and lead-generation strategies that convert enquiries into genuine booking prospects.\n\nPlease clearly outline how you will promote the packages, generate and qualify leads, and report on campaign performance.",
-  "budget": 37500.0,
-  "budget_min": 12500.0,
-  "currency": "INR",
-  "posted_at": "2026-12-06T12:53:39+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "booking"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "booking",
-   "score": 1,
-   "summary_ru": "Заказчик ищет маркетолога для запуска Instagram-кампании по привлечению лидов на внутренние туры (семейные, медовые, групповые). Это маркетинговая услуга, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли вам техническая часть для приёма заявок, например сайт с онлайн-бронированием туров или Telegram-бот для заявок?"
-   ]
-  },
-  "found_at": "2026-12-06T13:20:30+00:00"
- },
- {
-  "id": "freelancer:40853002",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/graphic-design/Twin-Beam-LED-Headlight-Prototype",
-  "title": "Twin Beam LED Headlight Prototype",
-  "description": "Project Title: High-Power Twin Beam LED Headlight System Prototype Development\nI am looking for an experienced Electrical/Electronics Engineer to develop a working prototype of a high-power Twin Beam LED Headlight System.\nProject Requirements:\nElectrical circuit and system design.\nLED driver electronics development.\nPCB design and development.\nLED optical arrangement.\nBeam control logic.\nPrototype assembly and integration.\nPerformance testing and validation.\nProject Scope:\nDevelop a fully functional working prototype.\nEnsure stable electrical performance and reliable operation.\nProvide technical documentation and design files.\nConduct testing to validate prototype performance.\nImportant Notes:\nMechanical housing, mounting arrangements, and fabrication will be handled separately.\nThis project focuses exclusively on prototype development and validation. Mass production and manufacturing setup are not required.\nI am looking for someone with relevant experience in LED lighting systems, electronics engineering, PCB development, and prototype testing.",
-  "budget": 25.0,
-  "budget_min": 15.0,
-  "currency": "USD",
-  "posted_at": "2026-12-06T12:52:30+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "api_integration",
-   "mvp"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "mvp",
-   "score": 1,
-   "summary_ru": "Заказчик ищет инженера-электронщика для разработки прототипа мощной LED-фары с двойным лучом: схема, драйвер, печатная плата, оптика и тестирование. Это аппаратная инженерия, а не разработка программного обеспечения.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужно ли в рамках проекта писать прошивку для микроконтроллера управления лучом, или достаточно схемотехники и платы?"
-   ]
-  },
-  "found_at": "2026-12-06T13:20:30+00:00"
- },
- {
-  "id": "freelancer:40853010",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/web-application/Coin-Scanner-Prototype-Development",
-  "title": "AI Coin Scanner Prototype Development",
-  "description": "AI Coin Scanner – Build a Working Prototype\n\nBudget: €250 maximum – Fixed Price\n\nProject type: AI / Web Development / Image Recognition\n\n1. Project Overview\n\nI want to build an AI-powered coin identification platform.\n\nThe main idea is simple:\n\nA user takes a photo of a coin using their smartphone or uploads an image. The AI analyzes the coin and provides information about its identity, country, year, denomination, rarity and estimated market value.\n\nThe long-term vision is to develop a European coin identification platform available as a website and later as iOS and Android applications.\n\nFor this first project, I want a working web prototype to test the concept.\n\n2. Required Features\n\nA. Main Website\n\n* Modern, professional and clean design.\n* Responsive layout (desktop, tablet and mobile).\n* English language.\n* Homepage explaining the service.\n* Main button: “Scan Your Coin”.\n\nB. AI Coin Scanner\n\nThis is the most important feature.\n\nUsers should be able to:\n\n* Upload a coin photograph.\n* Take a photo using their smartphone camera.\n* Upload the front and back of a coin.\n* Submit the images for AI analysis.\n\nThe AI should attempt to identify:\n\n* Country of origin.\n* Year of issue.\n* Coin denomination.\n* Coin type.\n* Currency.\n* Coin description.\n\nInitially, focus on European coins, especially Euro coins (1 cent – 2 euros), including commemorative coins.\n\nC. Coin Value Estimation\n\nAfter identification, display:\n\n* Estimated coin value in EUR.\n* Estimated market value range.\n* Rarity information, if reliable data is available.\n* Basic coin description.\n* Identification confidence level.\n\nImportant: Do not invent coin prices. If reliable market data is unavailable, clearly indicate that the value cannot be verified.\n\nD. Results Page\n\nAfter scanning, users should see a clean results page with:\n\n* Coin photograph.\n* Coin name.\n* Country.\n* Year.\n* Denomination.\n* Estimated value.\n* Rarity.\n* Additional information.\n\nE. Basic Navigation\n\nPlease create a simple navigation structure:\n\n* Home\n* Scan Coin\n* About\n* Contact\n\n3. Technology\n\nI am open to your recommendations.\n\nPreferred technologies:\n\n* React / Next.js\n* Python or Node.js backend\n* OpenAI Vision API or another suitable image recognition API\n* Supabase or another simple database if needed\n\nThe solution should be built in a way that allows future expansion.\n\n4. Design Requirements\n\nI want the website to look like a real technology startup.\n\nDesign inspiration:\n\n* Modern AI applications.\n* Professional coin catalogues.\n* Clean and minimal interface.\n* Premium feeling.\n* Easy to use on smartphones.\n\nPlease avoid generic templates that look unfinished.\n\n5. Deliverables\n\nAt the end of the project, I expect:\n\n1. A working website prototype.\n2. Functional coin image upload.\n3. Working AI image analysis integration.\n4. Coin identification results page.\n5. Responsive mobile design.\n6. Complete source code.\n7. Basic installation and setup instructions.\n8. Deployment to a test URL.\n\nAll source code and project accounts must belong to me.\n\n6. Important Budget Information\n\nMy maximum budget for this initial project is €250 fixed price.\n\nI understand this is an initial prototype, not a complete commercial platform.\n\nPlease do not offer a completely different project or a static design without working functionality.\n\nI want to test the main concept:\n\nUpload a coin photo → AI analyzes it → User receives identification results.\n\nExternal API usage costs and paid services must be disclosed before implementation.\n\n7. Future Development\n\nIf the first prototype works well, I am interested in continuing development.\n\nFuture stages may include:\n\n* Full coin database.\n* More European and international coins.\n* User registration and accounts.\n* Personal coin collections.\n* Subscription plans (Free / Premium / Pro).\n* Stripe and in-app payments.\n* iOS application.\n* Android application.\n* Apple App Store and Google Play publication.\n* Admin dashboard.\n\nI am looking for a reliable freelancer who can potentially become a long-term development partner.\n\n8. When Applying, Please Answer:\n\n1. Have you previously developed AI image recognition applications?\n2. Can you integrate OpenAI Vision or a similar AI model?\n3. Can you deliver a functional prototype within the €250 budget?\n4. Which technologies would you recommend?\n5. How many days would you need?\n6. Please share links to 2–3 previous projects.\n\nPlease provide a fixed-price offer. I am not looking for hourly development.",
-  "budget": 250.0,
-  "budget_min": 30.0,
-  "currency": "EUR",
-  "posted_at": "2026-12-06T12:52:28+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "api_integration",
-   "mvp"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "mvp",
-   "score": 5,
-   "summary_ru": "Заказчик хочет получить рабочий веб-прототип сервиса распознавания монет: пользователь загружает или фотографирует обе стороны монеты, ИИ определяет страну, год, номинал и тип, а на странице результатов выводятся оценка стоимости и уровень уверенности. Бюджет 250 EUR фиксированный, с возможным продолжением проекта.",
-   "reply": "You want a working web prototype where a user uploads or photographs both sides of a coin, and an AI model returns the country, year, denomination, type and confidence level. I'd build it with Next.js on the frontend and a small Node.js or Python API that sends the images to a vision model with a strict output schema, so results are consistent and easy to display. Value estimates would appear only when they come from a verifiable source; otherwise the page clearly says the value can't be verified. Using modern tooling and AI-assisted development, I can deliver the upload flow, analysis, results page, responsive design and a test deployment in about 1–2 weeks.\n\nDo you already have a preferred market-data source for values, or should this version focus on identification with a verification note? Who will own the vision API account, and would you like a per-scan cost cap set before implementation?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен рабочий веб-прототип, где пользователь загружает или фотографирует обе стороны монеты, а ИИ-модель возвращает страну, год, номинал, тип и уровень уверенности. Я бы сделал фронтенд на Next.js и небольшой API на Node.js или Python, который отправляет изображения в vision-модель со строгой схемой ответа, чтобы результаты были стабильными и легко отображались. Оценка стоимости показывалась бы только при наличии проверяемого источника; в остальных случаях страница явно сообщала бы, что стоимость не может быть подтверждена. С современными инструментами и ИИ-ассистентами в разработке я могу сделать загрузку, анализ, страницу результатов, адаптивный дизайн и деплой на тестовый URL примерно за 1–2 недели.\n\nУ вас уже есть предпочтительный источник рыночных данных для стоимости, или в этой версии лучше сосредоточиться на идентификации с пометкой о проверке? Кто будет владеть аккаунтом vision API, и нужно ли установить лимит стоимости одного сканирования до начала работы?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Есть ли у вас предпочтительный источник рыночных данных для оценки стоимости, или в этой версии достаточно идентификации с пометкой о проверке?",
-    "Кто будет владеть аккаунтом vision API и нужно ли установить лимит стоимости одного сканирования до начала работы?"
-   ]
-  },
-  "found_at": "2026-12-06T13:20:30+00:00"
  }
 ]
