@@ -1,5 +1,253 @@
 [
  {
+  "id": "freelancer:40855416",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/ai-app-development/Build-Public-Powered-App",
+  "title": "Build a Public AI-Powered App",
+  "description": "I need an AI-powered website or app designed for customers or the general public. The product should provide a smooth, intuitive user experience while integrating AI functionality reliably and securely.\n\nPlease handle the full development process, including the web application, AI integration, and a responsive interface suitable for public-facing use. I am open to discussing the most suitable architecture, AI tools, and deployment approach based on the product requirements.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-12-09T13:16:29+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration",
+   "saas"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "saas",
+   "score": 5,
+   "summary_ru": "Клиент ищет разработку публичного веб-приложения или сайта с ИИ-функциями: удобный интерфейс, надёжная и безопасная интеграция ИИ, адаптивная вёрстка. Полный цикл разработки, архитектуру и ИИ-инструменты предлагает обсудить. Требования размыты, бюджет 750 USD.",
+   "reply": "You're looking for a public-facing web app with AI features built in: a smooth user flow, reliable and secure AI integration, and a responsive interface. I'd start by agreeing on the core user journey and which AI capabilities matter most, then choose the model provider and architecture. My plan is a server-side layer so API keys stay private, basic rate limiting, and logging for debugging. I'd build a working MVP with a responsive frontend, deploy it, and refine it based on your feedback. For a scope like this, a first version would take roughly 2–3 weeks. What should the AI actually do for users, and do you expect a lot of concurrent traffic?\n\nYou can see live demos of my work here: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужно публичное веб-приложение с встроенными ИИ-функциями: удобный пользовательский сценарий, надёжная и безопасная интеграция ИИ и адаптивный интерфейс. Я бы начал с согласования основного пользовательского сценария и того, какие ИИ-возможности важнее всего, затем выбрал бы провайдера модели и архитектуру. Мой план: серверный слой, чтобы API-ключи оставались приватными, базовое ограничение частоты запросов и логирование для отладки. Я бы сделал рабочий MVP с адаптивным фронтендом, развернул его и доработал по вашей обратной связи. Для проекта такого объёма первая версия займёт примерно 2–3 недели. Что ИИ должен делать для пользователей и ожидаете ли вы большой одновременный трафик?\n\nПримеры моих работ с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какие конкретно ИИ-функции должен выполнять продукт для пользователей (чат, генерация, анализ, рекомендации и т.д.)?",
+    "Ожидается ли большой одновременный трафик и нужны ли регистрация и личные кабинеты пользователей?",
+    "Есть ли предпочтения по ИИ-провайдеру или хостингу, или выбор архитектуры можно оставить за мной?"
+   ]
+  },
+  "found_at": "2026-12-09T13:19:34+00:00"
+ },
+ {
+  "id": "freelancer:40858237",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/html/Add-Housekeeping-Import-Features",
+  "title": "Add Housekeeping and Import Features",
+  "description": "I run a SaaS for mountain resorts (Next.js, NestJS, PostgreSQL with row-level security, GitHub Actions deploy to my Ubuntu VPS, no Docker). The MVP is live. I need two features added to the existing code.\n\n1) Housekeeping\n- Room status: dirty, cleaning, clean, inspected, out of order\n- Checkout sets the room to dirty automatically\n- Housekeeper screen that works well on a phone: list of rooms by building and floor, one tap to change status\n- Reception can't check a guest into a room that isn't clean or inspected\n- Daily housekeeping list: departures, stay-overs, arrivals\n\n2) Import from spreadsheet\n- Upload CSV or Excel for rooms, products (menus and shop) and rental items\n- Preview with errors shown per row before anything is saved\n- Nothing is saved if any row has an error\n\nDone when:\n- Checking out a guest makes the room dirty, and checking a new guest into that room is refused until it's clean\n- Importing a file with one bad row saves nothing and shows the error on that row\n- A valid file of 50 rooms imports in one go\n- Tests cover both features, everything deploys through the existing GitHub Actions pipeline\n\nRules: work in my GitHub repo with pull requests, don't change billing (folio, charges, payments) or tenant isolation, no secrets in code.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "USD",
+  "posted_at": "2026-12-09T13:09:08+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "saas",
+   "mvp"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "saas",
+   "score": 7,
+   "summary_ru": "Нужно добавить в существующую SaaS для горнолыжных курортов модуль housekeeping (статусы номеров, автоматическая смена статуса при выезде, экран горничной для телефона, ежедневный список заездов и выездов, блокировка заселения в грязный номер) и импорт CSV/Excel для номеров, меню, товаров и аренды с предпросмотром ошибок и сохранением только при отсутствии ошибок. Работа ведется через PR в GitHub, с тестами и деплоем через существующий GitHub Actions.",
+   "reply": "You need two additions to your live resort SaaS: a room status flow where checkout marks rooms dirty and reception can't check guests into uncleaned rooms, with a phone-friendly housekeeper screen and a daily departures/stay-overs/arrivals list. Plus a CSV/Excel importer for rooms, menu and shop products, and rental items that validates every row and saves nothing if any row fails.\n\nMy approach: I'd add the room status model and transition rules in NestJS, enforce the check-in block in the service layer, and build the importer as a preview-then-commit flow. All changes go through feature branches and PRs, with tests for both features running in your GitHub Actions pipeline. Billing and tenant isolation stay untouched. I estimate about 10 working days for the full scope, with the housekeeping PR ready in 4–5 days.\n\nTwo questions: do you have sample files for each import type with the expected columns? And is there a staging environment on the VPS where I can check the deploy before production?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужны два дополнения к вашей работающей SaaS для курортов: поток статусов номеров, где выезд переводит номер в грязный и ресепшн не может заселить гостя в неубранный номер, с экраном горничной для телефона и ежедневным списком выездов, продлений и заездов. Плюс импорт CSV/Excel для номеров, товаров меню и магазина и арендного инвентаря, который проверяет каждую строку и не сохраняет ничего, если хотя бы одна строка с ошибкой.\n\nМой подход: добавлю модель статусов номеров и правила переходов в NestJS, блокировку заселения сделаю в сервисном слое, а импорт построю в две фазы: предпросмотр, затем сохранение. Все изменения пойдут через feature-ветки и PR, с тестами обеих функций в вашем конвейере GitHub Actions. Биллинг и изоляция арендаторов не затрагиваются. Оцениваю весь объем примерно в 10 рабочих дней, PR по housekeeping буду готов за 4–5 дней.\n\nДва вопроса: есть ли у вас примеры файлов для каждого типа импорта с нужными колонками? И есть ли на VPS staging-окружение, где можно проверить деплой до продакшена?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Есть ли у вас примеры файлов для каждого типа импорта (номера, меню/магазин, аренда) с нужными колонками?",
+    "Есть ли на VPS staging-окружение, где можно проверить деплой до продакшена?"
+   ]
+  },
+  "found_at": "2026-12-09T13:19:34+00:00"
+ },
+ {
+  "id": "freelancer:40858228",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/ios/Secure-Document-Renewal-Management-App",
+  "title": "Secure Document Renewal Management App",
+  "description": "I need an iOS and Android application for securely managing user details, sensitive documents, renewals, and training institute information.\n\nThe app must support separate login and access levels for users, backend staff, training institutes, and managers. Users should be able to upload personal details and sensitive documents, book renewals, view relevant training institute information, and contact backend staff through the app.\n\nBackend staff should be able to manage users, view user details, guide users on when to book renewals, and access training institute records. Sensitive documents must not be freely accessible: backend staff should only be able to view them for a limited time after obtaining an OTP from the user.\n\nI also need an admin/backend management area with appropriate role-based permissions, secure document handling, OTP verification for time-limited document access, user management, renewal booking support, and training institute access. The final deliverable should include fully functional iOS and Android apps with the required backend/admin functionality.",
+  "budget": 37500.0,
+  "budget_min": 12500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-09T13:02:15+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "booking"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "booking",
+   "score": 3,
+   "summary_ru": "Заказчик хочет получить мобильное приложение для iOS и Android с бэкендом и админ-панелью для хранения личных данных и документов, управления продлениями и доступа по ролям. Доступ сотрудников к документам должен открываться только на ограниченное время после подтверждения по OTP. Бюджет небольшой для такого объёма.",
+   "reply": "You need a mobile app for users plus a backend and admin panel that keep personal documents locked down. Access should be split by role (users, backend staff, training institutes, managers), and staff should only see sensitive files for a limited time after an OTP from the user. I'd build the backend and admin area first, covering role-based permissions, encrypted document storage, the OTP flow, and renewal booking, then add one cross-platform mobile codebase for iOS and Android instead of two native apps to keep the scope realistic. For the backend, admin, and core user flows, I'd estimate about 3–4 weeks. Could you tell me whether the budget covers the full iOS and Android release or a first MVP phase? Also, do you have a preferred hosting or storage provider for the documents? You can see my work with live demos at https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужно мобильное приложение для пользователей плюс бэкенд и админ-панель, которые надёжно защищают личные документы. Доступ нужно разделить по ролям (пользователи, сотрудники бэкенда, учебные центры, менеджеры), а сотрудники должны видеть чувствительные файлы только ограниченное время после подтверждения OTP от пользователя. Я бы сначала сделал бэкенд и админ-панель: разграничение прав по ролям, зашифрованное хранение документов, OTP-процесс и бронирование продлений, а затем добавил бы одну кроссплатформенную кодовую базу для iOS и Android вместо двух нативных приложений, чтобы объём оставался реалистичным. На бэкенд, админ-панель и основные пользовательские сценарии я оцениваю примерно 3–4 недели. Подскажите, пожалуйста, бюджет покрывает полный релиз для iOS и Android или первый этап (MVP)? И есть ли у вас предпочтительный хостинг или сервис для хранения документов? С моими работами и живыми демо можно ознакомиться здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Бюджет 37 500 INR покрывает полный релиз для iOS и Android или только первый этап (MVP)?",
+    "Есть ли предпочтительный хостинг или сервис для хранения зашифрованных документов?"
+   ]
+  },
+  "found_at": "2026-12-09T13:19:34+00:00"
+ },
+ {
+  "id": "freelancer:40858217",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/frontend-development/Optimize-Criclive-Performance-SEO",
+  "title": "Optimize Criclive.in Performance and SEO",
+  "description": "Project Title: Frontend, Backend, and SEO Optimization for Criclive.in\nProject Overview:\nWe are looking for an experienced full-stack web developer and SEO specialist to upgrade and optimize Criclive.in (criclive.in), a live cricket and sports platform. The goal is to improve page speed, mobile usability, backend stability and data handling, and search engine visibility across live scores, match pages, series, news, and community sections.\nKey Deliverables:\n * Frontend Optimization\n * Refine UI/UX, navigation, and responsive layouts across mobile, tablet, and desktop viewports.\n * Improve layout and readability for live scorecards, match schedules, squads, news articles, and timeline/community pages.\n * Optimize asset delivery, image sizing and compression, layout stability, and Core Web Vitals for fast page loads during high-traffic match hours.\n * Backend & Performance Optimization\n * Audit and optimize backend scripts, database queries, caching, and API/data feed handling so live updates and dynamic pages run smoothly under heavy traffic.\n * Improve error handling, security hygiene, and server response times across existing modules and admin workflows.\n * Technical & On-Page SEO\n * Audit and improve crawlability, indexation, clean URL routing, canonical tags, XML sitemaps, and robots.txt configuration.\n * Implement dynamic meta titles, meta descriptions, heading hierarchy (H1–H3), internal linking, and relevant JSON-LD structured data (schema markup) for sports/news/event pages.\n * Provide a clear summary of changes made and verify indexing and performance improvements.\nWhat to Include in Your Proposal:\n * Brief overview of your relevant experience with high-traffic websites, live data/APIs, performance tuning, and technical SEO.\n * Examples or links to past work.\n * Estimated turnaround time and fixed/milestone pricing.\nShort Bullet Points (For Quick Briefs or Requirements Box)\n * Optimize frontend UI/UX, mobile responsiveness, and page speed (Core Web Vitals) for Criclive.in.\n * Improve live score, match, schedule, squad, and news page layouts for fast mobile and desktop browsing.\n * Optimize backend code, database queries, caching, and data/API handling to stay fast during peak match traffic.\n * Fix technical SEO issues including clean URLs, canonicals, XML sitemaps, meta tags, internal linking, and schema markup.\n * Deliver clean, well-tested updates with clear documentation and post-optimization checks.",
+  "budget": 1000000.0,
+  "budget_min": 500000.0,
+  "currency": "INR",
+  "posted_at": "2026-12-09T12:55:06+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 6,
+   "summary_ru": "Нужно оптимизировать фронтенд, бэкенд и техническое SEO сайта Criclive.in, живого спортивного портала с трансляцией счётов. Основные задачи: скорость загрузки и Core Web Vitals, кэширование и запросы к данным, а также индексация, мета-теги и JSON-LD. Бюджет около 1 000 000 INR.",
+   "reply": "You need Criclive.in's front end, live-data backend and technical SEO tightened up before the next peak match hours, and that's a good fit for me. I'd start with a baseline audit: Core Web Vitals and Lighthouse on the live score, match and news templates, a review of the feed queries and caching, and a crawl to check canonicals, sitemaps, robots.txt and indexation. Then I'd fix the highest-impact issues first (image sizing, layout shifts, cache headers, slow queries), add dynamic meta tags and JSON-LD for match and news pages, and document each change with before/after numbers. Rough estimate: 3–4 weeks, depending on the stack and codebase size. Could you share the current stack (framework, database, hosting) and whether I'd get staging access? Live demos and examples are at https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужно привести в порядок фронтенд, бэкенд с живыми данными и техническое SEO Criclive.in до следующих пиковых часов матчей, и это хорошо подходит под мою работу. Я бы начал с базового аудита: Core Web Vitals и Lighthouse для шаблонов живого счёта, матчей и новостей, проверки запросов к данным и кэширования, а также краулинга для проверки canonical, sitemap, robots.txt и индексации. Затем я исправил бы самые влиятельные проблемы в первую очередь (размеры изображений, сдвиги вёрстки, заголовки кэширования, медленные запросы), добавил динамические мета-теги и JSON-LD для страниц матчей и новостей и задокументировал каждое изменение с цифрами до и после. Ориентировочная оценка: 3–4 недели, в зависимости от стека и объёма кодовой базы. Не могли бы вы рассказать о текущем стеке (фреймворк, база данных, хостинг) и будет ли у меня доступ к staging-среде? Живые демо и примеры работ: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какой текущий стек используется (фреймворк, база данных, хостинг, способ получения данных о матчах)?",
+    "Будет ли у меня доступ к staging-среде и к аналитике (Search Console, метрики посещаемости)?",
+    "Какие пиковые нагрузки сейчас наблюдаются и какие страницы в первую очередь нужно ускорить?"
+   ]
+  },
+  "found_at": "2026-12-09T13:19:34+00:00"
+ },
+ {
+  "id": "freelancer:40858216",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/react-js/Build-Modern-Online-Business-Website",
+  "title": "Build Modern Online Business Website",
+  "description": "I need a professional, modern, responsive website that allows customers to buy products or book services online and pay online by card.\n\nThe website should have a clean, attractive design, an intuitive user experience, and smooth functionality across mobile, tablet, and desktop devices. I need the frontend built with React.js, HTML, CSS, and JavaScript, supported by a Node.js backend and MongoDB database integration.\n\nCore functionality should include user registration and login, secure online card payments, fast loading performance, and an SEO-friendly site structure. An admin dashboard may also be required to manage the website, customers, orders, bookings, and content.\n\nThe finished website should be fully responsive, easy to use, professionally designed, and ready for customers to browse, register, purchase, or book services online.",
+  "budget": 37500.0,
+  "budget_min": 12500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-09T12:53:19+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "booking",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "booking",
+   "score": 5,
+   "summary_ru": "Нужен адаптивный сайт для онлайн-продажи товаров и записи на услуги с регистрацией пользователей, стеком React, Node.js и MongoDB, а также админ-панелью для заказов, клиентов и контента. Бюджет небольшой (37 500 INR) при широком объёме работ.",
+   "reply": "You need a responsive website where customers can browse products, register, book services, and check out, built with React on the frontend, Node.js on the backend, and MongoDB for data, plus an admin panel for orders, bookings, and content. I would split the work into phases: first the public catalog, booking flow, user accounts, and responsive design, then the admin dashboard. Using a modern stack and AI-assisted development, I can deliver a first working version in about 3–4 weeks, with the admin panel following in another 1–2 weeks depending on its scope. Two questions: roughly how many products and bookable services will you list, and do you need the admin panel in the first release or can it come in a second phase? You can check my portfolio with live demos here: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен адаптивный сайт, где клиенты смогут просматривать товары, регистрироваться, записываться на услуги и оформлять покупки. Фронтенд — на React, бэкенд — на Node.js, данные — в MongoDB, плюс админ-панель для заказов, записей и контента. Я бы разбил работу на этапы: сначала публичный каталог, поток записи, аккаунты пользователей и адаптивный дизайн, затем админ-панель. С современным стеком и ИИ-ассистентами в разработке я могу выпустить первую рабочую версию примерно за 3–4 недели, а админ-панель добавить ещё за 1–2 недели в зависимости от объёма. Два вопроса: примерно сколько товаров и услуг для записи вы планируете вывести, и нужна ли админ-панель в первом релизе или её можно сделать вторым этапом? Посмотреть мои работы с живыми демо можно здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Примерно сколько товаров и услуг для записи планируется на сайте?",
+    "Нужна ли админ-панель в первом релизе или её можно сделать вторым этапом?"
+   ]
+  },
+  "found_at": "2026-12-09T13:19:34+00:00"
+ },
+ {
+  "id": "freelancer:40858203",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/ios/Build-Cross-Platform-Android-iOS",
+  "title": "Build Cross-Platform Android and iOS Live Cricket App Mirroring Criclive.in",
+  "description": "Project Title: Cross-Platform Android and iOS Live Cricket App Mirroring Criclive.in\nProject Overview:\nWe are looking for an experienced mobile app developer to build Android and iOS applications that mirror and extend the features, data flow, and experience of our website, Criclive.in. The apps should deliver fast live cricket scores, ball-by-ball updates, series and match coverage, news, videos/shorts, community/timeline features, and seamless integration with our existing backend and data feeds.\nCore Requirements:\n * Website Parity and Data Sync: Match the core sections, navigation, and content structure of Criclive.in, pulling live scores, match details, squads, schedules, news, videos, and user content cleanly from our backend/APIs.\n * Live Cricket Experience: Real-time or near-real-time live scorecards, match status, overs, innings breakdowns, ball-by-ball commentary/updates, and series/fixture browsing across international, franchise, and domestic cricket.\n * Content and Community Features: Support news articles, videos/shorts, search, and community/timeline sections as featured on Criclive.in, with clean loading states and smooth mobile performance.\n * Push Notifications: Firebase Cloud Messaging (or equivalent) for match alerts (match start, toss, key wickets, results, or trending updates).\n * Monetization and Analytics: Clean ad placement support (such as AdMob) and analytics/crash reporting without hurting app speed or user experience.\n * Store Readiness: Full source code delivery, build setup, and assistance with Google Play Store and Apple App Store submission guidelines.\nWhat to Include in Your Proposal:\n * Your preferred cross-platform or native stack (e.g., Flutter or React Native vs. native Kotlin/Swift) and why it fits a live-score app.\n * Links to live cricket, sports, news, or high-refresh apps you have built.\n * Estimated timeline, milestones, and fixed or hourly pricing.\n * Any clarifying questions about our current backend, APIs, or authentication flow.\nShort Bullet-Point Version\n * Build Android and iOS apps mirroring Criclive.in features, live cricket scores, scorecards, squads, schedules, and series pages.\n * Connect cleanly with existing backend endpoints and live cricket data feeds for fast score updates and smooth navigation.\n * Include news, videos/shorts, search, and community/timeline sections optimized for mobile screens.\n * Implement push notifications for live match events and updates.\n * Support mobile ad monetization and analytics without slowing down performance.\n * Deliver full source code, documentation, and support for Google Play Store and Apple App Store release.",
+  "budget": 1000000.0,
+  "budget_min": 500000.0,
+  "currency": "INR",
+  "posted_at": "2026-12-09T12:42:19+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 4,
+   "summary_ru": "Заказчик хочет получить нативные или кросс-платформенные приложения для Android и iOS, которые повторяют функции сайта Criclive.in: живой счёт с обновлениями по мячам, серии и расписание, новости, видео, сообщество, push-уведомления, реклама и аналитика. Всё должно работать с их бэкендом и крикетными data feed.",
+   "reply": "You want Android and iOS apps that mirror Criclive.in: live scorecards with ball-by-ball updates, series and fixtures, news, shorts, community feeds, push alerts, and ad and analytics support, all wired to your existing backend and cricket data feeds. I'd build one React Native (Expo) codebase with a thin data layer over your endpoints, so scores refresh via websocket or polling and screens stay responsive with cached data. FCM would handle match alerts, and AdMob and crash reporting would go in last so they don't slow the core screens. Rough estimate: about 2 weeks for architecture and API mapping, then 6 to 8 weeks for the core screens, live data and notifications, plus store preparation. Could you share the API docs, and is the live feed push-based or polling? Do you already have Google Play and Apple Developer accounts?\n\nFor a look at live demos, see https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужны приложения для Android и iOS, которые повторяют Criclive.in: живой счёт с обновлениями по мячам, серии и расписание, новости, шортсы, сообщество, push-уведомления, реклама и аналитика, всё завязано на ваш бэкенд и крикетные data feed. Я бы сделал одну кодовую базу на React Native (Expo) с тонким слоем данных поверх ваших эндпоинтов, чтобы счёт обновлялся через websocket или polling, а экраны оставались отзывчивыми за счёт кэша. Уведомления о матчах пойдут через FCM, а AdMob и отчёты о падениях добавлю в последнюю очередь, чтобы они не замедляли основные экраны. Примерная оценка: около 2 недель на архитектуру и маппинг API, затем 6–8 недель на основные экраны, живые данные и уведомления, плюс подготовка к публикации в сторах. Можно ли посмотреть документацию API и live feed работает через push или polling? Есть ли у вас уже аккаунты Google Play и Apple Developer?\n\nЖивые демо можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Есть ли документация по вашему API и крикетным data feed, и работает ли live-поток через push (websocket) или через polling?",
+    "Есть ли у вас уже аккаунты Google Play и Apple Developer?"
+   ]
+  },
+  "found_at": "2026-12-09T13:19:34+00:00"
+ },
+ {
+  "id": "freelancer:40858177",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/database-management/Loan-Management-System-Development",
+  "title": "Loan Management System Development -- 2",
+  "description": "I'm seeking a developer to create a loan management system tailored for a single user. The primary function of the system is to track loans, payments, and balances efficiently.\n\nKey requirements include:\n- A user-friendly interface for a business owner or manager.\n- Ability to import payments from a bank file.\n\nIdeal skills and experience:\n- Proven experience in developing financial management systems.\n- Strong knowledge of database management and integration with bank file formats.\n- UI/UX design expertise to ensure ease of use.",
+  "budget": 1500.0,
+  "budget_min": 600.0,
+  "currency": "INR",
+  "posted_at": "2026-12-09T12:24:53+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 4,
+   "summary_ru": "Клиент хочет систему учёта кредитов для одного пользователя (владельца или менеджера бизнеса): отслеживание займов, платежей и остатков, с импортом платежей из банковского файла. Бюджет низкий (1500 INR).",
+   "reply": "You need a loan tracker for a single business owner that keeps loans, payments, and balances in sync, with bank-file import that matches incoming payments to the right loan. I would build a simple web app with a clean dashboard, a database for loans, schedules, and payments, and a parser for the bank file format with a review step so matches are confirmed before anything is saved. Since it's single-user, I can keep authentication and infrastructure minimal and focus on the import and balance logic. A first working version with import would take about 1–2 weeks, depending on the feature list. Could you share a sample bank file with sensitive data removed, and tell me whether you need interest calculation and payment schedules or just balance tracking?\n\nLive demos of my work: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен трекер кредитов для одного владельца или менеджера бизнеса, который ведёт займы, платежи и остатки и импортирует платежи из банковского файла, сопоставляя их с нужным займом. Я бы сделал простое веб-приложение с понятным дашбордом, базой данных для займов, графиков и платежей и парсером банковского формата с шагом проверки, чтобы сопоставления подтверждались до сохранения. Так как пользователь один, авторизацию и инфраструктуру можно сделать минимальными, а основное внимание уделить импорту и логике остатков. Первая рабочая версия с импортом займёт примерно 1–2 недели в зависимости от списка функций. Не могли бы вы прислать пример банковского файла с удалёнными конфиденциальными данными и уточнить, нужны ли расчёт процентов и графики платежей или только учёт остатков?\n\nЖивые демо моих работ: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Можете прислать пример банковского файла (с удалёнными конфиденциальными данными) и сказать, из какого банка или в каком формате он приходит?",
+    "Нужны ли расчёт процентов и графики платежей или достаточно учёта остатков и платежей?"
+   ]
+  },
+  "found_at": "2026-12-09T13:19:34+00:00"
+ },
+ {
+  "id": "kwork:3278190",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3278190",
+  "title": "Доработка сервиса программы лояльности",
+  "description": "Техническое задание: Доработка механики выдачи лид-магнитов (воронок) в связке «Tilda + Чат-бот + Программа лояльности»\n1. Суть задачи и текущая проблема\nСейчас у нас работает система лояльности (Samosale / интеграция с Tilda и мессенджером вк, тг, мах), в которой вход по уникальной ссылке срабатывает только один раз. Если новый пользователь переходит по ссылке (или QR-коду) за подарком/чек-листом, он попадает в базу и получает материал. Однако, если этот же клиент уже есть в нашей базе и пытается забрать второй или третий подарок по другой ссылке/QR-коду, система уведомляет что вы уже зарегистрированны в базе и ничего не выдает.\nПродолжение в файле:[:1f447-1f3fc]\nhttps://docs.google.com/document/d/1LCznyU5WgI1LlPGZxlMgK56bus0bY95uzSn5sns9a4U/edit?usp=sharing\nЦену не знаю, жду от вас предложение, условно пропишу в задаче минимальную на нее не ориентируйтесь.",
+  "budget": 10000.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-12-09 16:00:15",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "landing",
+   "tg_bot",
+   "api_integration",
+   "fixes"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "fixes",
+   "score": 6,
+   "summary_ru": "Клиенту нужно доработать связку Tilda, чат-бота и программы лояльности Samosale, чтобы повторные пользователи из базы могли получать новые лид-магниты (чек-листы, подарки) по другим ссылкам и QR-кодам, а не получали отказ.",
+   "reply": "Вы описали ситуацию: лид-магниты выдаются только при первом переходе, а уже зарегистрированный клиент, который приходит за другим чек-листом или подарком, получает отказ. Предлагаю изменить логику так, чтобы система проверяла, какие материалы этот контакт уже получил, и выдавала только новые, с понятным сообщением вместо «вы уже зарегистрированы». Я работаю с Tilda и ботами через API, поэтому смогу встроить эту проверку в существующую интеграцию с Samosale и мессенджерами без переписывания всей системы. Ориентировочный срок: 3–5 рабочих дней после получения доступа к API и документации.\n\nПодскажите, есть ли у вас доступ к API Samosale и тестовый аккаунт для проверки? И нужно ли, чтобы повторные выдачи шли в том же мессенджере, где клиент уже зарегистрирован?\n\nПример работы с интеграциями и ботами есть в портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы описали ситуацию: лид-магниты выдаются только при первом переходе, а уже зарегистрированный клиент, который приходит за другим чек-листом или подарком, получает отказ. Предлагаю изменить логику так, чтобы система проверяла, какие материалы этот контакт уже получил, и выдавала только новые, с понятным сообщением вместо «вы уже зарегистрированы». Я работаю с Tilda и ботами через API, поэтому смогу встроить эту проверку в существующую интеграцию с Samosale и мессенджерами без переписывания всей системы. Ориентировочный срок: 3–5 рабочих дней после получения доступа к API и документации.\n\nПодскажите, есть ли у вас доступ к API Samosale и тестовый аккаунт для проверки? И нужно ли, чтобы повторные выдачи шли в том же мессенджере, где клиент уже зарегистрирован?\n\nПример работы с интеграциями и ботами есть в портфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Есть ли у вас доступ к API Samosale и тестовый аккаунт для проверки изменений?",
+    "Нужно ли, чтобы повторные выдачи шли в том же мессенджере, где клиент уже зарегистрирован?"
+   ]
+  },
+  "found_at": "2026-12-09T13:19:34+00:00"
+ },
+ {
   "id": "freelancer:40858164",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/business-development/Sales-Business-Development-SaaS-Product",
@@ -14900,241 +15148,5 @@
    ]
   },
   "found_at": "2026-12-07T03:25:14+00:00"
- },
- {
-  "id": "freelancer:40853810",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/sales/Sales-Closer-Seller-Commission-Remote",
-  "title": "Sales Closer / Seller — Commission 20%, up to 35% (Remote)",
-  "description": "COMMISSION ONLY — there is no fixed salary and no hourly rate. Please read everything before bidding.\n\nMD Store (Canada) sells web services to local businesses, and we are looking for a remote SALES CLOSER / SELLER to sell and close these services:\n\n- Quote-request portal — $79/month\n- Quote management — $99/month\n- Portal + Management — $149/month\n- Showcase website — $349 (one-time)\n- Startup online store — $749 (one-time)\n\nYOUR COMMISSION:\n- 20% on every service YOU close. Example: a $749 startup store = $149.80 for you; a $149/month plan = $29.80 in the first month.\n- UP TO 35%: if you find the client yourself (your own prospecting, like a representative) AND you close them, you also earn the representative's 15% bonus on top of your 20% seller commission — 15% + 20% = 35% on services. Example: that same $749 store = $262.15 for you.\n\nCONDITIONS:\n- 100% remote, 100% flexible schedule: you work when you want, as many hours as you want, with no obligation.\n- Commission only — no base salary, no hourly rate.\n- You are paid only when the client pays.\n- Full training, ready-made demos and team support are provided.\n- Applications and payments go through Freelancer, as required by the platform.\n\nTO APPLY: place your bid and reply with \"I accept\" + your city and country.",
-  "budget": 30.0,
-  "budget_min": 10.0,
-  "currency": "CAD",
-  "posted_at": "2026-12-07T02:45:15+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop",
-   "saas"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 1,
-   "summary_ru": "Вакансия на удалённую комиссионную продажу веб-услуг (лендинги, магазины, порталы) для местного бизнеса в Канаде. Оплата только в виде комиссии 20–35%, без фиксированной ставки. Это работа продавца, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Есть ли в этой роли какие-либо задачи по разработке или настройке самих сайтов и порталов, или это только продажи?",
-    "Предусмотрена ли какая-либо фиксированная оплата или это полностью комиссионная модель без гарантий?"
-   ]
-  },
-  "found_at": "2026-12-07T03:25:14+00:00"
- },
- {
-  "id": "freelancer:40853784",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/tax-compliance/Hong-Kong-Accounting-Tax-Filing",
-  "title": "Hong Kong Accounting and Tax Filing",
-  "description": "I need a Hong Kong qualified professional accountant to handle bookkeeping, financial statements, and profits tax filing for my Hong Kong limited company, which operates in trading goods or e-commerce. My customers and suppliers are mostly in Hong Kong.\n\nMy records are currently limited, so I also need help organizing the available documents and identifying what is needed to complete the accounts accurately.\n\nThe work should include:\n- Preparing company bookkeeping and financial statements\n- Completing the Hong Kong profits tax return filing\n- Advising on Hong Kong tax compliance and assessing offshore tax exemption eligibility if applicable\n- Preparing relevant supporting documents and communicating with the Hong Kong Inland Revenue Department where required\n\nPlease ensure the accounts and tax filing are properly prepared in line with current Hong Kong requirements.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "AUD",
-  "posted_at": "2026-12-07T02:25:45+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 1,
-   "summary_ru": "Клиент ищет квалифицированного бухгалтера из Гонконга для ведения учета, подготовки финансовой отчетности и декларации по налогу на прибыль для компании в сфере торговли и e-commerce. Это бухгалтерские и налоговые услуги, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": []
-  },
-  "found_at": "2026-12-07T02:29:21+00:00"
- },
- {
-  "id": "freelancer:40853734",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/video-editing/Advertising-Content-Creator-Videos",
-  "title": "Advertising Content Creator — Videos & Visuals for an Online Store (Commission 20%)",
-  "description": "MD Store is a Quebec (Canada) online store and services business for companies. We are looking for ONE advertising content creator to make the short videos and visuals that present our products and services.\n\nWhat you will create\n- Short vertical ad videos (product demos, service presentations, seasonal offers)\n- Visuals and posts for social media and the online store\n- New ideas to improve what already exists\n- Every piece of content is checked before publication: nothing misleading, no false promises\n\nHow the pay works — please read carefully\n- This role is COMMISSION ONLY. There is no fixed salary and no hourly rate.\n- You earn a 20% commission on SERVICES sold through your content and attributed to your name. Real example: a $749 online store package sold through your content = $149.80 for you.\n- On store PRODUCTS, your commission is 15% (every other role gets 10% on products — creators get 15%).\n- The commission is paid only when a sale is made under your name and the client has paid — it is not paid for merely producing content. You create the advertising and present; you do not close the sale.\n- If a seller on our team closes a service sale generated by your content, you BOTH get paid (your 20% and their 15%). Total commissions on one sale never exceed 50%. On store products, one name per sale — no stacking.\n- Commissions are tracked by attribution to your name and paid through Freelancer, twice a month (Tuesdays and Fridays), after the client's payment is received.\n- $0 to invest. House tools and templates are provided, and the team supports you.\n\nSchedule\n- 100% remote, from anywhere.\n- Free schedule: you work when you want, the number of hours you want, no obligation at all.\n\nWho we are looking for\n- Comfortable creating short videos and visuals (phone or computer, whatever you already have)\n- Creative, reliable, able to deliver what you promise\n- Good written English (French is an asset — our store works in both languages)\n\nHow to apply (inside Freelancer only)\n- Send your bid here on Freelancer with: your city and country, a few lines about you, and samples of videos or visuals you have already created (shared inside Freelancer).\n- Please do not share contact details or links to outside platforms — applications and payments stay within Freelancer.\n\nIf this commission model works for you, we would be glad to see your work.\n\n— Mikael Ducas, MD Store (Beauharnois, Quebec, Canada)",
-  "budget": 30.0,
-  "budget_min": 10.0,
-  "currency": "CAD",
-  "posted_at": "2026-12-07T01:59:54+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "shop",
-   "score": 1,
-   "summary_ru": "Заказчик из Квебека ищет одного создателя рекламного контента (короткие вертикальные видео и визуалы) для интернет-магазина и услуг. Оплата только комиссионная: 20% за услуги и 15% за товары после оплаты клиента, без фиксированной ставки. Это не разработка, а маркетинг и видеопроизводство.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужны ли заказчику какие-либо разработки на сайте или в магазине, или речь только о видео и визуалах?"
-   ]
-  },
-  "found_at": "2026-12-07T02:29:21+00:00"
- },
- {
-  "id": "freelancer:40853746",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/content-creation/Multi-Platform-Cigar-Lighter-Store",
-  "title": "Multi-Platform Cigar Lighter Store Setup",
-  "description": "I need to hire a person to help setup online store to sell my Midland Jump Spark Cigar Lighter Reproductions through: Facebook Instagram, Etsy and square. Ideal Candidate Qualifications: Proven track record setting up Square Online, Etsy, and Meta Commerce Manager (Facebook/Instagram Shops). Hands-on experience troubleshooting Meta Commerce catalog approvals and SKU/inventory syncing across multiple platforms. Strong attention to detail, clear communication, and familiarity with handcrafted/specialty goods.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-12-07T01:52:52+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "shop"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "shop",
-   "score": 5,
-   "summary_ru": "Нужно настроить продажу одних и тех же зажигалок-реплик Midland Jump Spark через Square Online, Etsy и Facebook/Instagram Shops с синхронизацией SKU и остатков между площадками. Заказчик ищет специалиста с опытом работы с Meta Commerce, Etsy и Square.",
-   "reply": "You need the same cigar lighter reproductions listed on Square, Etsy and Facebook/Instagram, with one set of SKUs and stock that stays in sync. I'd start by building a single clean product catalog with consistent SKUs, attributes and photos, then connect the channels with Square as the source of truth. Meta catalog approval is where most delays happen, so I'd prepare product data to their listing policies from the beginning. If the native apps can't sync inventory reliably, I can add an API connection or a scheduled script, and I'd test stock changes across all three channels before handover. Realistic timeline is about 1–2 weeks, depending on catalog size.\n\nTwo questions: roughly how many SKUs will you list, and do you already have active Square, Etsy and Meta Business accounts?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужно выставить одни и те же зажигалки-реплики на Square, Etsy и Facebook/Instagram с единым набором SKU и остатками, которые синхронизируются. Я бы начал с создания одного аккуратного каталога товаров с единообразными SKU, атрибутами и фото, а затем подключил бы площадки, сделав Square основным источником данных. Согласование каталога в Meta обычно и становится главной задержкой, поэтому данные о товарах я бы сразу готовил по их правилам. Если нативные приложения не смогут надёжно синхронизировать остатки, добавлю API-подключение или скрипт по расписанию, а перед сдачей протестирую изменения остатков на всех трёх площадках. Ориентировочный срок — 1–2 недели в зависимости от размера каталога.\n\nДва вопроса: примерно сколько SKU вы планируете выставить и есть ли у вас уже активные аккаунты Square, Etsy и Meta Business?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Примерно сколько SKU вы планируете выставить на площадки?",
-    "Есть ли у вас уже активные аккаунты Square, Etsy и Meta Business или их нужно создавать с нуля?"
-   ]
-  },
-  "found_at": "2026-12-07T02:29:21+00:00"
- },
- {
-  "id": "freelancer:40853743",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/ai-agents/Autonomous-Marketing-Agent-Ecosystem",
-  "title": "Autonomous AI Marketing Agent Ecosystem",
-  "description": "Our goal is to build a fully autonomous marketing department, operated by specialized AI agents capable of thinking, analyzing, identifying opportunities, taking initiative, executing tasks, and continuously optimizing their own operations. We are not simply looking to automate tasks or create chatbots. We intend to develop an intelligent ecosystem that functions as a digital team, with the capacity for decision-making, coordination, and autonomous execution.\n\nThe system must be capable of:\n\nContinuously analyzing the market, competition, trends, and consumer behavior. Identifying opportunities for business, marketing, growth, and customer acquisition. Developing strategies, setting objectives, and creating execution plans without relying on constant instructions. Autonomously managing social media, including content planning, creation, and publishing. Creating ad copy, images, designs, videos, and promotional materials. Developing, managing, monitoring, and optimizing paid advertising campaigns. Managing customer service, responding to inquiries, tracking interactions, and escalating complex issues. Monitoring performance indicators, interpreting metrics, and identifying both problems and opportunities. Taking initiative, adjusting strategies, and executing improvement actions based on results. Coordinating various specialized agents, ensuring communication and the continuity of workflows. Producing intelligent reports and presenting strategic decisions relevant to business management.\n\nIntended architecture:\n\nA central intelligence and management agent, responsible for coordinating multiple specialized agents—equipped with memory, data access, reasoning capabilities, tool usage, and the ability to plan and execute tasks.\n\nThe system should operate through continuous cycles of observation, analysis, planning, execution, and evaluation, with the capacity to initiate processes on its own accord.",
-  "budget": 250.0,
-  "budget_min": 100.0,
-  "currency": "EUR",
-  "posted_at": "2026-12-07T01:48:54+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "tg_bot"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "tg_bot",
-   "score": 3,
-   "summary_ru": "Заказчик хочет создать автономную мультиагентную систему для маркетинга: центральный агент-координатор управляет специализированными агентами для контента, рекламы, аналитики и поддержки, с памятью и циклом наблюдение-анализ-планирование-действие-оценка. Бюджет 250 EUR сильно не соответствует объёму задачи.",
-   "reply": "You want a multi-agent system that runs marketing on its own: a central coordinator that delegates to specialized agents for content, ads, analytics, and support, with shared memory and a continuous observe-plan-act-evaluate loop. At 250 EUR the full ecosystem isn't realistic, so I'd suggest a focused first phase: one coordinator, two or three specialists (for example, content planning with social publishing, and ad metrics review), shared memory, and a scheduled cycle that produces a report. I'd build it on a modern stack, using AI assistants to speed up development. A working MVP could take about 2–3 weeks, with the remaining agents added in later phases. For live demos of past work, see https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вы хотите систему из нескольких агентов, которая сама ведёт маркетинг: центральный координатор передаёт задачи специализированным агентам (контент, реклама, аналитика, поддержка), у них общая память и непрерывный цикл «наблюдение → анализ → планирование → действие → оценка». При бюджете 250 EUR полная экосистема нереалистична, поэтому я бы предложил первый этап: один координатор, два-три специалиста (например, планирование контента с публикацией в соцсети и разбор метрик рекламы), общая память и расписание цикла с выводом отчёта. Построю на современном стеке, с использованием ИИ-ассистентов для ускорения разработки. Рабочий MVP может занять около 2–3 недель, остальных агентов добавим на следующих этапах. Живые демо моих работ — в портфолио: https://grachoffprod.github.io/portfolio/\n\nЯков",
-   "questions": [
-    "Какие платформы и рекламные кабинеты нужно подключить в первую очередь?",
-    "Есть ли у вас предпочтительный провайдер LLM и бюджет на использование API?"
-   ]
-  },
-  "found_at": "2026-12-07T02:29:21+00:00"
- },
- {
-  "id": "freelancer:40853716",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/business-consultant/Strategic-Operations-Consultant-for",
-  "title": "Strategic Operations Consultant for Digital Platform",
-  "description": "# Experienced Business Operations and Strategy Consultant Wanted – International Digital Startup\n\nI am seeking an experienced business operations and strategy consultant to assist with structuring, optimizing and preparing an upcoming international online reading, writing and publishing platform for its official launch and subsequent growth.\n\nThe company will initially be managed primarily by its founders, with minimal staffing, outsourced professional services and the strategic integration of artificial intelligence and automation.\n\nI require an experienced professional who can thoroughly examine the business, identify weaknesses, establish efficient operational systems and develop a practical framework that prioritizes profitability, financial sustainability, scalability and effective management.\n\n## Business Strategy and Financial Management\n\n- Conduct a comprehensive assessment of the business model and existing operational structure.\n- Evaluate revenue streams, membership subscriptions, virtual currency, pricing and creator revenue-sharing arrangements.\n- Develop financial projections covering conservative, moderate and high-growth scenarios.\n- Establish operating budgets, break-even analyses, cash flow forecasts and profitability targets.\n- Identify opportunities to increase revenue and reduce unnecessary expenses.\n- Establish financial controls, emergency reserves and expenditure management procedures.\n- Identify potential revenue leakage, fraudulent activity and financial vulnerabilities.\n- Develop procedures for monitoring creator payouts, refunds, chargebacks and payment processing expenses.\n- Conduct competitive analysis and identify opportunities for differentiation and market expansion.\n\n## Business Operations and Management\n\n- Develop a complete and practical business operations framework.\n- Establish daily, weekly, monthly, quarterly and annual management procedures.\n- Define the founder's responsibilities and develop an efficient management schedule.\n- Establish standard operating procedures for all major business functions.\n- Develop procedures for managing freelancers, contractors, employees and third-party service providers.\n- Establish clear reporting structures, accountability measures and administrative responsibilities.\n- Develop customer support, content moderation, creator onboarding and creator retention procedures.\n- Establish business continuity and emergency response procedures.\n- Recommend appropriate tools and systems for centralized business management.\n\n## Automation and Operational Efficiency\n\n- Identify repetitive tasks that can be automated or supported through AI.\n- Recommend cost-effective software, automation systems and operational tools.\n- Determine which responsibilities should be handled directly by the founder, outsourced or automated.\n- Develop an efficient organizational structure with minimal staffing requirements.\n- Establish measurable criteria for when additional employees become financially and operationally necessary.\n- Identify opportunities to reduce the founder's administrative workload without compromising service quality.\n\n## Growth and Scalability\n\n- Develop pre-launch and post-launch business strategies.\n- Establish customer acquisition, retention and monetization strategies.\n- Develop strategies for attracting and retaining writers and paying customers.\n- Establish key performance indicators and business performance monitoring systems.\n- Recommend procedures for managing rapid increases in users, transactions and published content.\n- Develop a scalable operational framework capable of accommodating substantial international growth.\n- Identify opportunities for future business expansion and additional revenue streams.\n\n## Implementation and Oversight\n\nThe successful candidate may be required to collaborate with the website developer, legal professionals, accountants and other contractors to ensure that recommended business procedures, financial controls and operational systems are properly implemented.\n\nThe objective is not simply to produce a generic business plan, but to establish a functional and sustainable management system that allows the founder to operate the company efficiently with minimal personnel.\n\n## Required Deliverables\n\n- Comprehensive business and operational assessment.\n- Complete business operations manual.\n- Financial forecasts, operating budgets and profitability analyses.\n- Standard operating procedures for major business functions.\n- Founder management schedule and executive responsibilities.\n- Automation, staffing and outsourcing strategy.\n- Business risk assessment and contingency plan.\n- Executive dashboard and performance monitoring specifications.\n- Pre-launch readiness assessment.\n- 30-day, 90-day, six-month and 12-month operational roadmaps.\n- Prioritized implementation plan with estimated costs, deadlines and responsibilities.\n\nAll recommendations must be practical, financially justified and tailored to the specific needs of the business.\n\n## Candidate Requirements\n\nApplicants should possess demonstrable experience in business management, startup operations, financial planning, digital marketplaces, subscription-based businesses or international online platforms.\n\nApplicants must provide examples of previous work, relevant business experience and measurable results achieved for previous clients.\n\nConfidentiality is essential. The successful candidate will be required to sign a Non-Disclosure Agreement before receiving access to confidential business information.\n\nThere may be opportunities for an ongoing advisory relationship as the company expands.\n\n## Communication and Consultation Requirements\n\nDue to the nature and complexity of this project, extensive communication, strategic discussions and direct consultation with the founders will be necessary throughout the engagement.\n\nThe successful candidate must be comfortable participating in regular voice or video calls, including lengthy consultation sessions where necessary, to discuss business strategies, financial planning, operational decisions, potential risks and implementation procedures.\n\nCommunication exclusively through text messages will not be sufficient for this project. I require someone who is approachable, articulate, proactive and capable of explaining complex business matters in a clear, practical and understandable manner.\n\nThe consultant must also be willing to challenge existing ideas constructively, identify overlooked opportunities, raise concerns and provide well-reasoned recommendations.\n\nFluency in spoken and written English is mandatory. \n\nI am looking for a collaborative professional who can serve as a trusted business advisor throughout the company's establishment, launch and subsequent growth, rather than someone who simply prepares documents and concludes the assignment.\n\n## Legal, Regulatory and Business Compliance Knowledge\n\nThe successful candidate must possess a strong working knowledge of the legal and regulatory considerations associated with operating international digital platforms, online marketplaces and user-generated content businesses.\n\nThe consultant should be capable of identifying potential legal and regulatory risks associated with business decisions and recommending appropriate operational safeguards.\n\nAreas of knowledge should include:\n\n- Intellectual property, copyright and Webnovel, creative writing and fanfiction-related considerations.\n- User-generated content and platform liability.\n- Digital marketplaces and creator monetization.\n- International business structures and regulatory compliance.\n- Virtual currency, digital transactions and subscription-based services.\n- Creator revenue-sharing arrangements and payout procedures.\n- Consumer protection, refunds and payment disputes.\n- International data protection and user privacy.\n- Independent contractor agreements and business relationships.\n- Corporate governance and owner liability.\n- International taxation and cross-border business operations.\n- Fraud prevention, financial compliance and risk management.\n\nThe consultant should also be capable of evaluating how the company's business structure, policies, revenue streams and operational procedures interact with applicable legal and regulatory requirements.\n\nExperience working alongside attorneys, accountants, compliance specialists and other professional advisors is highly desirable.\n\nWhere matters require specialized legal or tax advice, the consultant will be expected to identify those matters and coordinate with appropriately qualified professionals.",
-  "budget": 750.0,
-  "budget_min": 250.0,
-  "currency": "USD",
-  "posted_at": "2026-12-07T01:20:58+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "automation",
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "automation",
-   "score": 2,
-   "summary_ru": "Заказчик ищет бизнес-консультанта по операционной стратегии для запуска международной платформы для чтения, письма и публикаций: финансовые модели, SOP, распределение ролей и рекомендации по автоматизации. Это консалтинг, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": []
-  },
-  "found_at": "2026-12-07T01:33:20+00:00"
- },
- {
-  "id": "freelancer:40853713",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/web-development/Student-Portfolio-Website-Development",
-  "title": "Student Portfolio Website Development",
-  "description": "I need help developing a website or web app for a student School project or portfolio. The completed work should be suitable for academic presentation and demonstrate solid programming and web development skills.\n\nPlease create a functional, well-organized solution with a clean interface and source code that I can review and use for my project.",
-  "budget": 1250.0,
-  "budget_min": 750.0,
-  "currency": "INR",
-  "posted_at": "2026-12-07T01:20:37+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "saas"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "saas",
-   "score": 3,
-   "summary_ru": "Студент просит разработать сайт или веб-приложение для школьного проекта или портфолио с чистым интерфейсом и исходным кодом, пригодным для академической презентации. Бюджет небольшой (1250 INR).",
-   "reply": "You need a clean, presentable portfolio site for a student project, with working source code you can review and reuse. I would build a responsive multi-page site with sections for About, Projects, Skills, and Contact, plus a simple project showcase and a contact form. I use a modern stack and AI-assisted development, which keeps the work fast, and I'd include a short README explaining the structure so you can present and modify the code confidently. Estimated timeline: 3–5 days for the first version, including one round of revisions. Do you prefer a static site or a small web app with a backend, and what is your presentation deadline?\n\nLive demos of similar work: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен аккуратный и презентабельный сайт-портфолио для студенческого проекта, с рабочим исходным кодом, который можно проверить и использовать. Я бы сделал адаптивный многостраничный сайт с разделами «Обо мне», «Проекты», «Навыки» и «Контакты», а также простой витриной проектов и формой обратной связи. Я использую современный стек и разработку с помощью ИИ-ассистентов, что ускоряет работу, и добавлю короткий README с описанием структуры, чтобы вы уверенно презентовали и дорабатывали код. Оценка по срокам: 3–5 дней на первую версию, включая один раунд правок. Вы предпочитаете статический сайт или небольшое веб-приложение с бэкендом, и когда нужно сдать презентацию?\n\nЖивые демо похожих работ: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Какой вариант вам нужен: статический сайт или небольшое веб-приложение с бэкендом?",
-    "Есть ли у вас предпочтения по технологиям (например, React, Vue или чистый HTML/CSS/JS)?",
-    "Какой срок сдачи проекта или презентации?"
-   ]
-  },
-  "found_at": "2026-12-07T01:33:20+00:00"
- },
- {
-  "id": "freelancer:40853707",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/embedded-systems/IoT-Listening-Prototype-Development",
-  "title": "IoT TV Listening Prototype Development",
-  "description": "Phase 1 prototype in 7 days: a small IoT device on an nRF9151/nRF9160 DK (IR, microphone, OLED, LTE-M, MQTT) plus a TV listening station that recognises channels and ad breaks, tested end to end on a real TV. Open to two freelancers (one hardware/embedded, one software) or one freelancer doing both. The two can live in different countries if they can watch the same TV channel, for example via satellite. Maximum USD 150 per freelancer. Use equipment you already own; anything else is bought only after approval. NDA required; full details shared privately in chat. If you bid on my earlier hardware or software projects, you are welcome to bid here again.",
-  "budget": 250.0,
-  "budget_min": 30.0,
-  "currency": "USD",
-  "posted_at": "2026-12-07T01:10:36+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "mvp"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "mvp",
-   "score": 2,
-   "summary_ru": "Прототип за 7 дней: IoT-устройство на nRF9151/nRF9160 DK (ИК, микрофон, OLED, LTE-M, MQTT) и станция прослушивания ТВ, которая распознаёт каналы и рекламные блоки. Основная часть работы — embedded-разработка и железо, бюджет до 150 USD на исполнителя.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли только программная часть (бэкенд MQTT и распознавание аудио), или заказчик ищет исполнителя по прошивке nRF9160?",
-    "Есть ли у исполнителя свой DK или его нужно будет купить после согласования?"
-   ]
-  },
-  "found_at": "2026-12-07T01:33:20+00:00"
  }
 ]
