@@ -1,5 +1,125 @@
 [
  {
+  "id": "freelancer:40857666",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/web-development/Build-Online-Blood-Test-Platform",
+  "title": "Build Online Blood Test Platform",
+  "description": "I need an online blood test service for patients, doctors, and clinic staff. Patients should be able to request a blood test appointment and wait for confirmation from the clinic.\n\nThe platform must also allow patients to securely view and download their test results online. Doctors and clinic staff should have appropriate access to manage appointment requests, confirmations, and patient results.\n\nPlease build a clear, user-friendly, and secure solution suitable for handling sensitive medical information.",
+  "budget": 2000.0,
+  "budget_min": 500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-09T06:41:01+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "booking"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "booking",
+   "score": 3,
+   "summary_ru": "Клиенту нужна веб-платформа для онлайн-сдачи анализов крови: пациенты отправляют заявку на запись и ждут подтверждения клиники, могут безопасно смотреть и скачивать результаты, а врачи и персонал управляют заявками и результатами. Бюджет очень низкий (2000 INR) для такого объёма с требованиями к безопасности медицинских данных.",
+   "reply": "You need a booking flow where patients request a blood test slot, clinic staff confirm it, and patients can later view and download their results, with separate access for doctors and staff. I would build this as a web app with role-based access, so patients, doctors, and clinic staff each see only what they need. Results would be stored privately and served through authenticated, time-limited download links. The booking part would be a request-and-confirm queue for staff, with email or Telegram notifications on status changes. Given the budget, I would start with a lean first version covering core booking, confirmations, and secure results, which I estimate at about 2 weeks. Two questions: do you already have a lab or clinic system to connect with, or will results be uploaded manually? And do you have specific compliance requirements for medical data in your region?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен процесс бронирования, в котором пациент отправляет заявку на сдачу анализа крови, персонал клиники её подтверждает, а позже пациент может просмотреть и скачать результаты. Врачи и персонал должны иметь отдельный доступ. Я бы сделал веб-приложение с разграничением ролей, чтобы пациенты, врачи и персонал видели только нужные им данные. Результаты хранились бы приватно и выдавались бы по авторизованным ссылкам с ограниченным сроком действия. Для записи — очередь заявок для персонала с подтверждением и уведомлениями по email или в Telegram при смене статуса. С учётом бюджета я бы начал с упрощённой первой версии: базовое бронирование, подтверждения и безопасные результаты. Оцениваю это примерно в 2 недели. Два вопроса: есть ли у вас уже система лаборатории или клиники, с которой нужна интеграция, или результаты будут загружаться вручную? И есть ли особые требования к хранению медицинских данных в вашем регионе?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Есть ли уже система лаборатории или клиники, с которой нужна интеграция, или результаты будут загружаться вручную?",
+    "Есть ли специфические требования к хранению и защите медицинских данных в вашем регионе (например, GDPR или местные законы)?"
+   ]
+  },
+  "found_at": "2026-12-09T06:44:02+00:00"
+ },
+ {
+  "id": "freelancer:40857657",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/web-development/Deploy-Questionnaire-Website-With-Admin",
+  "title": "Deploy Questionnaire Website With Admin Panel",
+  "description": "I have a simple 4–5 page online questionnaire website already designed, including the frontend and backend files. It was built using Plain HTML, CSS and JavaScript, and I need it deployed and made live.\n\nI already have a domain name but need web hosting, so I also need help selecting and setting up suitable hosting for the website. Questionnaire responses must be stored in a database and accessible through an admin login.\n\nThe completed work should include a fully live website on my domain, working questionnaire submission flow, secure database storage, and a functioning admin area where I can view submitted responses.",
+  "budget": 1500.0,
+  "budget_min": 600.0,
+  "currency": "INR",
+  "posted_at": "2026-12-09T06:35:57+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "crm"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "crm",
+   "score": 5,
+   "summary_ru": "Нужно развернуть готовый сайт-опросник (4–5 страниц, HTML/CSS/JS) на уже купленном домене, подобрать хостинг, сохранять ответы в базе данных и дать доступ к просмотру ответов через защищенную админ-панель с логином. Бюджет низкий (1500 INR).",
+   "reply": "You need the existing questionnaire site live on your domain, with responses saved to a database and viewable in a login-protected admin area. I'd start by reviewing your HTML, CSS and JavaScript files, then choose a budget hosting plan that supports the backend and database you need. Next I'd connect the form submission to secure storage, build a simple admin page to list and open responses, enable HTTPS, and test the full flow on your domain before handover. For a project this size I'd estimate 2–3 days. Which language or framework is the existing backend written in, and do you already have a hosting account? You can see live demos of my work here: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужно, чтобы существующий сайт-опросник заработал на вашем домене, ответы сохранялись в базе данных и просматривались в админ-панели с логином. Я начну с проверки ваших файлов HTML, CSS и JavaScript, затем подберу недорогой хостинг, который поддерживает нужный бэкенд и базу данных. Далее подключу отправку формы к защищенному хранилищу, сделаю простую админ-страницу для списка и просмотра ответов, включу HTTPS и протестирую весь сценарий на вашем домене перед сдачей. Для проекта такого размера я оцениваю срок в 2–3 дня. На каком языке или фреймворке написан существующий бэкенд и есть ли у вас уже аккаунт хостинга? Живые демо моих работ здесь: https://grachoffprod.github.io/portfolio/\n\nЯков",
+   "questions": [
+    "На каком языке или фреймворке написан существующий бэкенд (PHP, Node.js, что-то другое)?",
+    "Есть ли у вас уже аккаунт хостинга, или нужно помочь его выбрать и настроить?"
+   ]
+  },
+  "found_at": "2026-12-09T06:44:02+00:00"
+ },
+ {
+  "id": "freelancer:40857631",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/shopify-site/Commerce-Training-From-Scratch",
+  "title": "E-Commerce Training From Scratch",
+  "description": "**Title: Looking for an E-commerce Expert / Personal Trainer**\n\nI am a complete beginner and want to learn how to start and manage an e-commerce business from scratch. I currently have no prior knowledge or experience in e-commerce.\n\nI am looking for an experienced e-commerce professional who can teach me step by step through practical, one-to-one training.\n\n**What I want to learn:**\n\n1. How to start an e-commerce business from zero.\n2. How to create and set up an online store (Shopify / meesho amazon flipkart\n3. How to find profitable products and suppliers.\n4. How to list products and manage inventory.\n5. How to process orders, shipping and returns.\n6. How to set up payment gateways.\n7. How to run Facebook and Instagram ads.\n8. How to manage customers and customer support.\n9. How to calculate profit, expenses and margins.\n10. How to scale an e-commerce business.\n\n**Requirements:**\n\n- Must have practical experience in running an e-commerce business.\n- Should be able to teach a complete beginner.\n- One-to-one guidance and practical training required.\n- Should explain everything in simple language.\n- I am willing to pay for the right trainer.\n\n**Goal:** I want to learn everything from the basics to the advanced level so that I can independently start and operate my own e-commerce business.\n\nIf you have real experience and can teach me practically, please contact me with your experience, training fees and course duration.",
+  "budget": 1500.0,
+  "budget_min": 600.0,
+  "currency": "INR",
+  "posted_at": "2026-12-09T06:18:23+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop",
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "shop",
+   "score": 1,
+   "summary_ru": "Клиент хочет индивидуальное обучение с нуля тому, как запустить и вести интернет-магазин: поиск товаров и поставщиков, реклама, логистика, аналитика. Это коучинг, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли клиенту разработка магазина на Shopify или подобной платформе, или требуется только обучение?"
+   ]
+  },
+  "found_at": "2026-12-09T06:44:02+00:00"
+ },
+ {
+  "id": "kwork:3278097",
+  "source": "kwork",
+  "url": "https://kwork.ru/projects/3278097",
+  "title": "Доработка сервиса с помощью AI-инструментов",
+  "description": "Ищем разработчика для доработки существующего сервиса с опытом вайб-кодинга, разработки с применением ИИ-инструментов.\nВ работе можно использовать ChatGPT/OpenAI, Claude, Cursor, GitHub Copilot, Windsurf и другие инструменты. Важно уметь проверять сгенерированный код, разбираться в существующем проекте и доводить задачи до рабочего результата.\nЕсли у вас есть релевантный опыт, откликайтесь. Пришлите краткий рассказ о себе, примеры проектов и укажите, с какими инструментами работали.",
+  "budget": 5000.0,
+  "budget_min": null,
+  "currency": "RUB",
+  "posted_at": "2026-12-09 09:00:59",
+  "lang": "ru",
+  "project_type": null,
+  "direct": false,
+  "topics": [
+   "fixes"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "fixes",
+   "score": 4,
+   "summary_ru": "Нужен разработчик для доработки существующего сервиса с использованием ИИ-инструментов (ChatGPT, Claude, Cursor и др.). Важно разбираться в чужом проекте, проверять сгенерированный код и доводить задачи до рабочего результата. Бюджет 5000 ₽.",
+   "reply": "Вам нужен разработчик, который разберётся в уже существующем сервисе и доведёт доработки до рабочего состояния, а не просто сгенерирует код. Я бы начал с изучения проекта и текущей архитектуры, затем согласовал список доработок и вносил изменения небольшими итерациями. ИИ-ассистенты использую для ускорения, но каждый фрагмент кода проверяю и тестирую. Ориентировочно для небольшого объёма правок это 3–5 дней, точнее смогу сказать после знакомства с кодом. Какой стек используется в сервисе и есть ли доступ к репозиторию? Что нужно доработать в первую очередь? Примеры моих работ с живыми демо смотрите в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен разработчик, который разберётся в уже существующем сервисе и доведёт доработки до рабочего состояния, а не просто сгенерирует код. Я бы начал с изучения проекта и текущей архитектуры, затем согласовал список доработок и вносил изменения небольшими итерациями. ИИ-ассистенты использую для ускорения, но каждый фрагмент кода проверяю и тестирую. Ориентировочно для небольшого объёма правок это 3–5 дней, точнее смогу сказать после знакомства с кодом. Какой стек используется в сервисе и есть ли доступ к репозиторию? Что нужно доработать в первую очередь? Примеры моих работ с живыми демо смотрите в портфолио: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какой стек используется в сервисе и есть ли доступ к репозиторию?",
+    "Что нужно доработать в первую очередь и есть ли техническое задание?"
+   ]
+  },
+  "found_at": "2026-12-09T06:44:02+00:00"
+ },
+ {
   "id": "freelancer:40857554",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/wordpress-plugin/Fix-WooCommerce-Installation-Critical",
@@ -15021,126 +15141,6 @@
    "questions": [
     "В каком формате вы подготовите мастер-список университетов (CSV или Google Таблица)?",
     "Есть ли у вас уже подтверждённый аккаунт Meta Business и номер WhatsApp для Cloud API?"
-   ]
-  },
-  "found_at": "2026-12-06T16:11:02+00:00"
- },
- {
-  "id": "freelancer:40853194",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/web-development/Build-Nonprofit-Donation-Website",
-  "title": "Build a Nonprofit Donation Website",
-  "description": "I need a WordPress/PHP website for my nonprofit that clearly communicates our mission and makes it easy for visitors to support us.\n\nThe homepage should prominently feature a clear donation message and button, with mission-focused content and impact stories supporting the call to action. The site must include a secure one-time donation option and a straightforward donation flow that works well across desktop and mobile devices.\n\nPlease build a clean, trustworthy, easy-to-manage WordPress site, using PHP where needed for custom functionality. The completed website should be ready for us to update content and accept donations confidently.",
-  "budget": 37500.0,
-  "budget_min": 12500.0,
-  "currency": "INR",
-  "posted_at": "2026-12-06T15:50:20+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "site_template",
-   "score": 6,
-   "summary_ru": "Клиент хочет WordPress-сайт для некоммерческой организации с акцентом на миссию, заметным призывом к пожертвованию на главной, историями о результатах и простым процессом разового пожертвования для desktop и mobile. Бюджет 37 500 INR.",
-   "reply": "You need a WordPress site for your nonprofit that puts the mission front and center, with a clear donation call to action on the homepage, impact stories to back it up, and a one-time donation flow that works smoothly on both mobile and desktop. I would build it on WordPress with a clean custom theme, add small PHP functions where the donation section or impact blocks need custom behavior, and set up the content areas so your team can edit text and images without touching code. I use modern tooling and AI-assisted development, so I can usually deliver a first version in about 7 to 10 days, followed by a round of revisions. Do you already have a domain and WordPress hosting? And do you have sites you like the look of, so I can match the style to your brand?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужен сайт на WordPress для некоммерческой организации, который ставит миссию на первое место: с заметным призывом к пожертвованию на главной, историями о результатах и простым процессом разового пожертвования, который одинаково удобно работает на мобильных и десктопах. Я бы сделал сайт на WordPress с чистой кастомной темой, добавил небольшие PHP-функции там, где блок пожертвования или истории о результатах требуют особой логики, и настроил контент так, чтобы ваша команда могла менять тексты и изображения без работы с кодом. Я использую современный стек и ИИ-ассистенты в разработке, поэтому обычно могу выдать первую версию примерно за 7–10 дней, затем одна итерация правок. Есть ли у вас уже домен и хостинг под WordPress? И есть ли сайты, стиль которых вам нравится, чтобы я мог подстроить дизайн под ваш бренд?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Есть ли у вас уже домен и хостинг под WordPress?",
-    "Есть ли сайты или примеры дизайна, стиль которых вам нравится, чтобы я мог ориентироваться на них?"
-   ]
-  },
-  "found_at": "2026-12-06T16:11:02+00:00"
- },
- {
-  "id": "freelancer:40853192",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/chinese-tutoring/Practical-Mandarin-Speaking-Tutor-Needed",
-  "title": "Practical Mandarin Speaking Tutor Needed",
-  "description": "Looking for a Chinese Language Tutor – Practical Communication & Speaking\n\nI am looking for an experienced Chinese language teacher who can help me improve my Mandarin, with a strong focus on real-life communication rather than just preparing for HSK exams.\n\nI am currently living in China and studying here. My main goal is to become confident communicating with Chinese people in everyday situations.\n\nWhat I am looking for:\n\nPractical daily conversations and speaking practice.\n\nImproving pronunciation and listening comprehension.\n\nLearning how to communicate naturally with native Chinese speakers.\n\nUnderstanding commonly used expressions and vocabulary.\n\nPracticing real-life situations such as shopping, ordering food, making appointments, communicating with colleagues, and handling daily activities in China.\n\nImproving my ability to understand and respond naturally in conversations.\n\nMy expectations:\n\nLessons should be interactive and conversation-based.\n\nA structured learning plan based on my current Chinese level.\n\nCorrections and explanations when I make mistakes.\n\nLess focus on memorizing for exams and more focus on actually using Chinese in daily life.\n\nNative Chinese speakers with teaching experience are preferred.\n\nPlease contact me with your teaching experience, proposed learning approach, availability, and hourly rate.\n\nthe payment is gonna be per week",
-  "budget": 25.0,
-  "budget_min": 15.0,
-  "currency": "USD",
-  "posted_at": "2026-12-06T15:49:37+00:00",
-  "lang": "en",
-  "project_type": "hourly",
-  "direct": false,
-  "topics": [
-   "booking"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "booking",
-   "score": 1,
-   "summary_ru": "Клиент ищет преподавателя китайского языка для разговорной практики в повседневных ситуациях, оплата по неделям. Это уроки, а не разработка, поэтому проект не подходит под услуги.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": []
-  },
-  "found_at": "2026-12-06T16:11:02+00:00"
- },
- {
-  "id": "freelancer:40853188",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/ai-app-development/Build-Review-Copilot-PWA",
-  "title": "Build AI Review Copilot PWA",
-  "description": "Full-Stack AI SaaS Developer– Review Copilot\n\nProject Overview \n\nBuild Review Copilot, a responsive Progressive Web App (PWA) for local\nbusinesses to connect Google Business Profiles, sync reviews every 15 minutes via a job\nqueue, generate AI replies with safety guardrails, and manage subscriptions via Razorpay.\nScope of Work\n● Setup & Ownership: Create all accounts under our email and connect our custom\ndomain with SSL.\n● Public & Legal Pages: Build Home/Landing page (14-day free trial CTA), 1-click Google\nSign-In, Help/FAQ, Contact Support (MAD AI, Secunderabad, Telangana), Terms &\nConditions, Privacy Policy, and Cancellation/Refund Policy.\n● Core App UI (Mobile, Tablet & Desktop PWA): Build \"Add to Home Screen\" PWA\ncovering Loading, Stores/Accounts, Profile (with 1-click self-serve subscription cancel),\nDashboard, Reply View & Approval Queue, Per-Store Brand Voice, Settings, and Activity\nAudit Log.\n● Sync & AI Engine: Integrate Google OAuth 2.0 & Business Profile API, 15-minute\nscheduled Upstash Redis queue, strict duplicate-reply prevention (idempotency),\nmodular LLM interface, star-rating rules, and risk-keyword guardrails.\n● Payments & Alerts: Integrate Razorpay Subscriptions with UPI Autopay and geo-\ndetected country pricing (billing history, webhooks, and email/in-app alerts.\n● Testing & Handover: Complete security (Supabase RLS, encrypted tokens) and\nduplicate-reply testing, deploy live on Vercel, and provide README.md, a walkthrough\nvideo, and 30-day post-launch support.\nTo Apply: Share 1–2 live Next.js/Supabase SaaS examples, your delivery timeline in days.",
-  "budget": 75000.0,
-  "budget_min": 37500.0,
-  "currency": "INR",
-  "posted_at": "2026-12-06T15:48:20+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "landing",
-   "api_integration",
-   "saas"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "saas",
-   "score": 5,
-   "summary_ru": "Нужно сделать мультиарендное PWA для локального бизнеса: подключение Google Business Profile через OAuth, синхронизация отзывов каждые 15 минут через очередь Upstash Redis, AI-ответы с защитными правилами и подписки через Razorpay (UPI Autopay). Объём большой, а бюджет 75 000 INR относительно скромный.",
-   "reply": "You need a multi-tenant PWA that syncs Google Business reviews every 15 minutes through a Redis queue, drafts AI replies with risk-keyword guardrails, and handles Razorpay subscriptions with UPI Autopay. I'd work in phases: Supabase schema with RLS and encrypted tokens, Google OAuth, and the idempotent sync worker first; then the approval queue and brand voice UI; then the Razorpay billing layer and alerts. My rough estimate for the full scope is 4–5 weeks, and the Google API access approval is the main variable. Does the 75,000 INR budget cover the complete list, including the walkthrough video and 30-day support? Do you already have Business Profile API access approved for your Google account?\n\nLive demos of my work: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужно мультиарендное PWA, которое синхронизирует отзывы Google Business каждые 15 минут через очередь Redis, создаёт AI-ответы с проверкой рискованных ключевых слов и принимает подписки Razorpay с UPI Autopay. Я бы работал поэтапно: сначала схема Supabase с RLS и шифрованием токенов, Google OAuth и идемпотентный воркер синхронизации; затем очередь одобрения и интерфейс бренд-голоса; затем платёжный слой Razorpay и уведомления. Моя предварительная оценка полного объёма — 4–5 недель, главный фактор риска — одобрение доступа к Google API. Бюджет 75 000 INR покрывает весь список, включая видео-инструкцию и 30 дней поддержки? И есть ли у вас уже одобренный доступ к Business Profile API для вашего Google-аккаунта?\n\nЖивые демо моих работ: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Покрывает ли бюджет 75 000 INR весь перечисленный объём, включая видео-инструкцию и 30 дней поддержки?",
-    "Есть ли у заказчика уже одобренный доступ к Google Business Profile API?"
-   ]
-  },
-  "found_at": "2026-12-06T16:11:02+00:00"
- },
- {
-  "id": "freelancer:40853187",
-  "source": "freelancer",
-  "url": "https://www.freelancer.com/projects/marketing-strategy/Grow-creative-experience-designer-brand",
-  "title": "Grow My creative experience designer brand",
-  "description": "I am a multidisciplinary artist, musician, fire performer, and sound healing facilitator.\n\nI have an existing WordPress website: vikamalayeva.art.\n\nI am looking for someone who can review my website and services, help me understand how to promote my work, reach the right audience, and attract more paying clients.\n\nI need help with:\n\n* Website review and improvement\n* Personal brand and marketing strategy\n* Market research and target audience\n* Organizing and pricing my services\n* WordPress optimization\n* SEO and Google visibility\n* Attracting clients and increasing bookings\n\nI need someone who can suggest new ideas, develop a clear strategy, and help put it into action.\n\nPlease review my website and share your ideas, experience, and estimated cost.\n\nI am open to long-term collaboration.",
-  "budget": 250.0,
-  "budget_min": 30.0,
-  "currency": "USD",
-  "posted_at": "2026-12-06T15:45:55+00:00",
-  "lang": "en",
-  "project_type": "fixed",
-  "direct": false,
-  "topics": [
-   "booking",
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "site_template",
-   "score": 2,
-   "summary_ru": "Клиентка-мультидисциплинарный артист (музыка, фаерshow, звуковые практики) просит проанализировать её WordPress-сайт и помочь с личным брендом, маркетинговой стратегией, исследованием аудитории, ценообразованием услуг, SEO и привлечением платных клиентов. Основная задача — консалтинг и маркетинг, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли вам техническая доработка сайта (код, верстка, плагины), или основной запрос именно на стратегию и консультации?",
-    "Какой конкретный результат вы ожидаете за первый месяц работы и какой бюджет предполагается на длительное сотрудничество?"
    ]
   },
   "found_at": "2026-12-06T16:11:02+00:00"
