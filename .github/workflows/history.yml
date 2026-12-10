@@ -1,0 +1,24 @@
+name: Brief History
+
+# Запускается, когда меняется brief/history.flag: шлёт в Telegram брифы за даты из файла.
+on:
+  push:
+    branches: [main]
+    paths: ["brief/history.flag"]
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install "httpx>=0.27"
+      - name: Send history
+        env:
+          DASH_TOKEN: ${{ secrets.DASH_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python -m brief.history
