@@ -1,6 +1,8 @@
-"""Утренняя сводка Dash Board: данные из Supabase + погода -> Telegram и карточка в дашборде.
+"""Пересылка утреннего брифа в Telegram.
 
-Без ИИ: всё считается обычным кодом, лимиты Claude не тратятся.
+Бриф собирает облачная задача Claude (около 6:30) и кладёт в дашборд.
+Этот скрипт без ИИ забирает его из базы и шлёт в Telegram, ПК не нужен.
+Если брифа из Claude нет к 7:40, собирает короткую версию сам.
 Секреты: DASH_TOKEN, TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID.
 """
 import os
@@ -16,7 +18,6 @@ SB = "https://nxokrpuhnbcrwfmycygj.supabase.co/rest/v1/rpc"
 KEY = "sb_publishable_ARnnrrUIN_VPWvrBkMR8rw_q1iGB_p8"  # публичный ключ, как в самом сайте
 SITE = "https://dashmyboard.grachoff.workers.dev"
 PLACES = [("Oslo", 59.91, 10.75), ("Drøbak", 59.66, 10.63)]
-EARLIEST = (5, 40)  # раньше этого времени по Осло не отправляем
 
 
 def plural(n, one, few, many):
@@ -150,46 +151,79 @@ def build(data, today, now):
     return head, sections
 
 
-def main():
-    token = os.environ.get("DASH_TOKEN", "")
+DAYS = ["понедельник", "вторник", "среда", "четверг", "пятница", "суббота", "воскресенье"]
+FALLBACK_AFTER = (7, 40)  # если бриф из Claude к этому времени не появился, собираем свой
+
+
+def tg_text(day, headline, sections, note=""):
+    parts = [f"☀️ <b>{DAYS[day.weekday()].capitalize()}, {day.strftime('%d.%m.%Y')}</b>"]
+    if headline:
+        parts.append(escape(headline))
+    for title, ls in sections:
+        if ls:
+            parts.append(f"\n<b>{escape(title)}</b>\n" + "\n".join("• " + escape(str(x)) for x in ls))
+    if note:
+        parts.append(f"\n<i>{escape(note)}</i>")
+    parts.append(f'\n<a href="{SITE}">Открыть Dash Board</a>')
+    return "\n".join(parts)[:4000]
+
+
+def send_tg(c, text):
     tg_token = os.environ.get("TELEGRAM_BOT_TOKEN", "")
     chat = os.environ.get("TELEGRAM_CHAT_ID", "")
+    if not (tg_token and chat):
+        sys.exit("нет TELEGRAM_BOT_TOKEN или TELEGRAM_CHAT_ID")
+    r = c.post(f"https://api.telegram.org/bot{tg_token}/sendMessage",
+               json={"chat_id": chat, "text": text, "parse_mode": "HTML", "disable_web_page_preview": True})
+    print("telegram:", r.status_code)
+    r.raise_for_status()
+
+
+def backfill(c, path):
+    """Отправить брифы из файла по очереди: [{date, headline, sections:[{title,lines}], note?}]"""
+    import json
+    import time
+    items = json.load(open(path, encoding="utf-8"))
+    for it in sorted(items, key=lambda x: x["date"]):
+        day = date.fromisoformat(it["date"])
+        secs = [(s["title"], s["lines"]) for s in it.get("sections", [])]
+        send_tg(c, tg_text(day, it.get("headline", ""), secs, it.get("note", "")))
+        time.sleep(1.5)
+
+
+def main():
+    token = os.environ.get("DASH_TOKEN", "")
     force = os.environ.get("FORCE") == "1"
     now = datetime.now(TZ)
     today = now.date()
-    if not token:
-        sys.exit("нет секрета DASH_TOKEN")
-    if not force and (now.hour, now.minute) < EARLIEST:
-        print("слишком рано:", now.strftime("%H:%M"))
-        return
+    t = today.isoformat()
     with httpx.Client(timeout=30) as c:
-        data = rpc(c, "get_my_brief_input", {"p_token": token})
-        if not data:
-            sys.exit("токен не подошёл")
-        b = data.get("brief") or {}
-        if not force and b.get("date") == today.isoformat() and b.get("auto") is True:
+        if os.environ.get("BACKFILL"):
+            backfill(c, os.environ["BACKFILL"])
+            return
+        if not token:
+            sys.exit("нет секрета DASH_TOKEN")
+        b = rpc(c, "get_brief", {"p_token": token}) or {}
+        if b.get("tg") == t and not force:
             print("уже отправлено сегодня")
             return
-        global weather_lines
-        weather_lines = weather(c)
-        head, sections = build(data, today, now)
-
-        ok = rpc(c, "set_brief", {"p_token": token, "p_data": {
-            "auto": True, "date": today.isoformat(), "time": now.strftime("%H:%M"), "headline": head,
-            "sections": [{"title": t, "lines": ls} for t, ls in sections]}})
-        print("dashboard:", ok)
-
-        if tg_token and chat:
-            days = ["понедельник", "вторник", "среда", "четверг", "пятница", "суббота", "воскресенье"]
-            parts = [f"☀️ <b>Доброе утро! {days[today.weekday()].capitalize()}, {today.strftime('%d.%m')}</b>", escape(head)]
-            for title, ls in sections:
-                parts.append(f"\n<b>{escape(title)}</b>\n" + "\n".join("• " + escape(x) for x in ls))
-            parts.append(f'\n<a href="{SITE}">Открыть Dash Board</a>')
-            text = "\n".join(parts)[:4000]
-            r = c.post(f"https://api.telegram.org/bot{tg_token}/sendMessage",
-                       json={"chat_id": chat, "text": text, "parse_mode": "HTML", "disable_web_page_preview": True})
-            print("telegram:", r.status_code)
-            r.raise_for_status()
+        if b.get("date") == t:
+            # бриф, который собрала облачная задача Claude: пересылаем как есть
+            secs = [(s.get("title", ""), s.get("lines") or []) for s in b.get("sections") or []]
+            send_tg(c, tg_text(today, b.get("headline", ""), secs))
+        elif force or (now.hour, now.minute) >= FALLBACK_AFTER:
+            # Claude не успел или не сработал: собираем сами, без ИИ
+            data = rpc(c, "get_my_brief_input", {"p_token": token})
+            if not data:
+                sys.exit("токен не подошёл")
+            global weather_lines
+            weather_lines = weather(c)
+            head, sections = build(data, today, now)
+            send_tg(c, tg_text(today, head, sections, "Бриф из Claude не пришёл, это короткая версия."))
+        else:
+            print("брифа из Claude пока нет, жду:", now.strftime("%H:%M"))
+            return
+        print("mark:", rpc(c, "mark_brief_tg", {"p_token": token, "p_date": t}))
 
 
 weather_lines = []
