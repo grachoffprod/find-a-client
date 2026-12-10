@@ -1,0 +1,39 @@
+name: Telegram bot setup
+
+# Один раз подключает бота к дашборду: сохраняет токен бота в базе
+# и направляет сообщения бота на сервер дашборда (Supabase Edge Function tg-bot).
+# Запускается, когда меняется bot/setup.flag, или вручную.
+on:
+  push:
+    branches: [main]
+    paths: [bot/setup.flag]
+  workflow_dispatch:
+
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Connect bot
+        env:
+          DASH_TOKEN: ${{ secrets.DASH_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SB_URL: https://nxokrpuhnbcrwfmycygj.supabase.co
+          SB_KEY: sb_publishable_ARnnrrUIN_VPWvrBkMR8rw_q1iGB_p8
+        run: |
+          set -euo pipefail
+          SECRET=$(openssl rand -hex 24)
+          echo "::add-mask::$SECRET"
+          body=$(jq -n --arg t "$DASH_TOKEN" --arg b "$TELEGRAM_BOT_TOKEN" --arg c "$TELEGRAM_CHAT_ID" --arg s "$SECRET" '{p_token:$t,p_bot:$b,p_chat:$c,p_secret:$s}')
+          ok=$(curl -sS -X POST "$SB_URL/rest/v1/rpc/bot_setup" -H "apikey: $SB_KEY" -H "Content-Type: application/json" -d "$body")
+          echo "bot_setup: $ok"
+          [ "$ok" = "true" ] || { echo "setup failed"; exit 1; }
+          api="https://api.telegram.org/bot$TELEGRAM_BOT_TOKEN"
+          curl -sS -X POST "$api/setWebhook" -H "Content-Type: application/json" \
+            -d "$(jq -n --arg u "$SB_URL/functions/v1/tg-bot" --arg s "$SECRET" '{url:$u,secret_token:$s,allowed_updates:["message","callback_query"],drop_pending_updates:true}')" | jq -c '{ok,description}'
+          curl -sS -X POST "$api/setMyCommands" -H "Content-Type: application/json" \
+            -d '{"commands":[{"command":"today","description":"Что на сегодня"},{"command":"habits","description":"Отметить привычки"},{"command":"week","description":"Итоги недели"},{"command":"subs","description":"Подписки"},{"command":"help","description":"Как пользоваться"}]}' | jq -c '{ok}'
+          curl -sS -X POST "$api/getWebhookInfo" | jq -c '.result | {url, pending_update_count, last_error_message}'
+          curl -sS -X POST "$api/sendMessage" -H "Content-Type: application/json" \
+            -d "$(jq -n --arg c "$TELEGRAM_CHAT_ID" '{chat_id:$c,text:"Бот подключён к дашборду ✅\nНапиши /help, чтобы увидеть, что я умею. Или сразу: купить молоко завтра в 18"}')" | jq -c '{ok}'
