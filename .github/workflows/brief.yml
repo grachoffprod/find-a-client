@@ -1,0 +1,32 @@
+name: Morning Brief
+
+# Каждое утро около 6:00 по Осло. GitHub запускает по UTC и иногда с опозданием,
+# поэтому две попытки; скрипт отправляет один раз в день и не раньше 5:40 по Осло.
+on:
+  schedule:
+    - cron: "50 3 * * *"
+    - cron: "50 4 * * *"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Отправить сейчас, даже если уже отправлено"
+        type: boolean
+        default: true
+
+jobs:
+  brief:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install "httpx>=0.27"
+      - name: Send brief
+        env:
+          DASH_TOKEN: ${{ secrets.DASH_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          FORCE: ${{ github.event_name == 'workflow_dispatch' && inputs.force && '1' || '0' }}
+        run: python -m brief.run
