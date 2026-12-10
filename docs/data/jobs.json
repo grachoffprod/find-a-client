@@ -1,5 +1,125 @@
 [
  {
+  "id": "freelancer:40859027",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/api/project-40859027",
+  "title": "업비트 공식 실시간 공지 데이터 연동 및 기술 지원 (장기 협업)",
+  "description": "안녕하세요.\n\n업비트(Upbit) 공식 API 및 실시간 데이터 처리 경험이 있는 한국 개발자 또는 전문가를 찾고 있습니다.\n\n## 1. 프로젝트 목적\n\n- 업비트 공식 신규 상장 및 입출금 관련 공지의 실시간 수신\n- 공식적으로 허용되는 공지 데이터 접근 방법 확인\n- 안정적인 저지연 공지 데이터 수신 환경 구축\n\n## 2. 요청 사항\n\n- 업비트 공식 Announcement WebSocket API 기술 검토\n- 공식적으로 허용되는 데이터 연동 방법 제안\n- 실시간 공지 수신 및 전송 테스트\n- 데이터 수신 지연 시간 및 연결 안정성 측정\n- 지속적인 기술 지원 및 유지보수\n\n## 3. 협업 조건\n\n- 한국에 거주하는 개발자 또는 전문가\n- 업비트 공식 API 사용 경험\n- WebSocket 및 실시간 데이터 처리 경험\n- 공식 이용약관 및 관련 규정 준수\n\n본 프로젝트는 공식 공지 데이터 수신만을 목적으로 합니다. 타인의 신원이나 개인정보를 이용하지 않으며, 계정 공유, API 키 전달, 주문, 입금 및 출금은 필요하지 않습니다.\n\n## 4. 진행 방식\n\n- 초기 기술 검토 및 확인: 1~2일\n- 시험 운영: 2주\n- 테스트 결과가 만족스러우면 장기 월 단위 유료 협업\n\n## 5. 서비스 비용\n\n초기 기술 검토 비용과 월 유지보수 비용을 제안해 주세요.\n\n모든 계약, 의사소통 및 결제는 Freelancer.com을 통해 진행합니다.\n\n감사합니다.",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "USD",
+  "posted_at": "2026-12-10T00:37:04+00:00",
+  "lang": "ko",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "api_integration",
+   "score": 5,
+   "summary_ru": "Заказчик ищет разработчика из Кореи для технической проверки и интеграции официального канала объявлений Upbit (новые листинги и информация о вводе/выводе) по WebSocket, с измерением задержек, тестовым периодом 2 недели и последующей ежемесячной поддержкой. Бюджет 250 USD небольшой для долгосрочной работы, а требование «официального доступа» к данным нужно уточнить.",
+   "reply": "안녕하세요. 업비트 신규 상장 및 입출금 공지를 실시간으로 수신하고, 이용 규정에 맞는 방식으로 연동하는 기술 검토와 구현이 필요하신 것으로 이해했습니다. 먼저 업비트가 공식적으로 제공하는 공지 채널과 이용약관상 허용 범위를 확인하고, 가능한 연동 방식을 1–2일 안에 정리해 드리겠습니다. 이후 WebSocket 연결을 구성해 수신 지연 시간과 연결 안정성을 측정하고, 재연결과 모니터링 로직을 갖추겠습니다. 예상 일정은 초기 검토 2일, 구현과 테스트 약 1주입니다. 실제 작동 예시는 https://grachoffprod.github.io/portfolio/ 에서 확인하실 수 있습니다.\n\n질문 두 가지만 여쭤보겠습니다. 수신한 공지를 어디로 전달해야 하나요(텔레그램, 웹훅, 내부 시스템 등)? 목표 지연 시간 기준이 있으신가요?\n\nYakov",
+   "reply_ru": "Здравствуйте. Я понял, что вам нужно получать объявления Upbit о новых листингах и вводе/выводе в реальном времени и подключить их способом, соответствующим правилам сервиса. Сначала я проверю официальные каналы публикации объявлений и допустимые условия использования и за 1–2 дня подготовлю варианты подключения. Затем настрою WebSocket-соединение, измерю задержку получения и стабильность связи, а также добавлю переподключение и мониторинг. Ориентировочный срок: 2 дня на проверку и около недели на реализацию и тестирование. Примеры работ можно посмотреть здесь: https://grachoffprod.github.io/portfolio/\n\nДва вопроса: куда нужно передавать полученные объявления (Telegram, webhook, внутренняя система)? Есть ли целевой порог задержки?\n\nYakov",
+   "questions": [
+    "Куда нужно передавать полученные объявления: в Telegram, на webhook или во внутреннюю систему?",
+    "Есть ли целевой порог задержки получения данных (например, в секундах)?",
+    "Какой официальный источник объявлений вы имеете в виду и есть ли у вас документация Upbit, которую нужно учесть?"
+   ]
+  },
+  "found_at": "2026-12-10T00:38:05+00:00"
+ },
+ {
+  "id": "freelancer:40859022",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/troubleshooting/Weekly-Salesforce-Shopify-Support",
+  "title": "Weekly Salesforce and Shopify Support",
+  "description": "I need ongoing weekly support to troubleshoot and resolve issues across both Salesforce and Shopify.\n\nThe work will focus on fixing error messages, broken features, and problems with data syncing between Salesforce and Shopify. I also need help resolving Shopify website issues affecting checkout, orders, and customer accounts.\n\nPlease investigate the root cause of each issue, apply reliable fixes, and clearly communicate what was resolved and any recommended next steps.",
+  "budget": 750.0,
+  "budget_min": 250.0,
+  "currency": "AUD",
+  "posted_at": "2026-12-10T00:27:31+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "shop"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "shop",
+   "score": 5,
+   "summary_ru": "Нужна еженедельная поддержка: исправление ошибок и сбоев в Salesforce и Shopify, проблем синхронизации данных между ними, а также неполадок с оформлением заказа, заказами и аккаунтами клиентов в магазине Shopify. Бюджет 750 AUD.",
+   "reply": "You need a weekly retainer to fix error messages, sync issues between Salesforce and Shopify, and checkout, order, and customer account problems on the store. I'd start by reviewing the error logs and the current integration setup to find the root causes, then fix issues in priority order and report what changed and what to watch next. I'd expect the first week to go to triage and a list of known issues, with fixes and a short written update each week after that.\n\nTwo questions: which Salesforce objects and Shopify apps are involved in the sync, and do you have a current list of issues, or should I begin with an audit?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужна еженедельная поддержка: исправление ошибок, проблем синхронизации между Salesforce и Shopify, а также неполадок с оформлением заказа, заказами и аккаунтами клиентов в магазине. Я бы начал с просмотра логов ошибок и текущей настройки интеграции, чтобы найти первопричины, затем исправлял бы проблемы по приоритету и каждую неделю присылал отчёт о том, что изменено и на что обратить внимание. Ожидаю, что первая неделя уйдёт на диагностику и список известных проблем, а дальше — исправления и короткий письменный отчёт каждую неделю.\n\nДва вопроса: какие объекты Salesforce и приложения Shopify участвуют в синхронизации, и есть ли у вас актуальный список проблем или лучше начать с аудита?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какие объекты Salesforce и приложения Shopify участвуют в синхронизации?",
+    "Есть ли у вас актуальный список проблем или начинать с аудита?"
+   ]
+  },
+  "found_at": "2026-12-10T00:38:05+00:00"
+ },
+ {
+  "id": "freelancer:40858990",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/ecommerce/Experienced-eBay-Dropshipping-Manager",
+  "title": "Experienced eBay UK Dropshipping Manager: High-Ticket Products (£100+ Net Profit Per Sale)",
+  "description": "Oakridge Retail is a UK-based business launching a new general store on eBay UK. We need an experienced eBay dropshipping manager to identify profitable high-ticket products with a target net profit of £100+ per sale, then build the store from launch and run it day to day.\n\nProduct focus\n\n• Home and garden\n• Tools and vehicle accessories\n• Electronics and appliances\n\nMain deliverable\n\nA well-researched selection of profitable products, each supported by:\n\n• Clear sourcing information (supplier, stock reliability, fulfilment method)\n• Expected selling price\n• eBay fees, promoted listing costs and shipping costs\n• Competition analysis on eBay UK\n• Estimated net profit per sale\n• Delivery times and eBay UK suitability\n\nProducts must be suitable for compliant eBay dropshipping and have realistic sales potential.\n\nResponsibilities\n\n• Research high-ticket, unbranded products with strong demand on eBay UK, targeting £100+ net profit per sale after all costs\n• Source reliable, legitimate suppliers. We're open to a mix of UK and international suppliers, but fast, dependable delivery and eBay UK suitability are essential\n• Verify product quality, supplier reliability and margin before listing, as high-value items carry higher risk of returns, disputes and non-delivery\n• Create optimised listings, including titles, descriptions, item specifics, photos and pricing\n• Process orders with suppliers and upload tracking promptly\n• Handle buyer messages, returns, cases and high-value disputes professionally\n• Keep stock levels and pricing up to date so listings stay accurate\n• Maintain strong seller performance metrics\n\nAccount growth\n\nThe account is new, so eBay's selling limits will apply at first, on both item quantity and total sales value. With high-ticket items, a small number of sales could use up our limits quickly. We want steady, sustainable growth that keeps the account in good standing, so experience growing new accounts safely is essential.\n\nProduct and supplier rules\n\n• All products must come from legitimate suppliers\n• Branded or trademarked items are not permitted\n• Stock bought from other retailers is not permitted\n• Products must meet UK safety and compliance requirements (especially electronics and appliances)\n\nPayment\n\nCommission only, at 30% of net profit per month. Net profit is the sale price minus product cost, delivery, eBay fees, promoted listing costs, refunds and returns. Commission is paid monthly through Freelancer.com, based on the store's sales reports.\n\nRequirements\n\n• Proven experience managing eBay dropshipping stores, ideally on eBay UK\n• A track record of selling higher-value items (£100+ profit per sale) profitably\n• Strong knowledge of eBay policies, selling limits and performance standards\n• Experience with listing and order automation tools\n• Clear communication and regular progress updates\n\nWhen applying, please include:\n\n1. Evidence of eBay stores you have managed, including sales screenshots\n2. Examples of high-ticket products you have sold and the net profit per sale\n3. The UK and international suppliers you would use, and how you manage delivery times\n4. Your estimated net profit per sale, with a cost breakdown\n5. How you would manage the risks of high-value orders, such as returns, damage in transit and buyer disputes\n6. Your plan for growing a new account over the first three months within eBay's selling limits\n\nOnly applicants with verifiable eBay results will be considered.",
+  "budget": 250.0,
+  "budget_min": 20.0,
+  "currency": "GBP",
+  "posted_at": "2026-12-10T00:03:01+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "automation"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "automation",
+   "score": 1,
+   "summary_ru": "Заказчик ищет менеджера по дропшиппингу на eBay UK для ведения магазина: подбор товаров с высокой маржой, поиск поставщиков, листинги, обработка заказов и споров. Оплата только комиссией 30% от чистой прибыли, и нужны подтверждённые результаты на eBay. Это операционная работа по управлению магазином, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли здесь только разработка автоматизации (например, инструментов для листингов и заказов), или заказчик ожидает полное ведение магазина?",
+    "Возможна ли оплата фиксированной суммой за разработку, а не только комиссия от прибыли?"
+   ]
+  },
+  "found_at": "2026-12-10T00:38:05+00:00"
+ },
+ {
+  "id": "freelancer:40858951",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/customs-brokerage/Buy-Ship-GameStop-Helmets-Australia",
+  "title": "Buy and Ship GameStop Helmets Australia",
+  "description": "AUSTRALIA — two GameStop-exclusive helmets, bought in the US and landed at your door.\n\nI am in Los Angeles, so I can walk into a GameStop and buy both in one trip rather than fight the forwarder block. Two things in your brief decide whether you overpay, and neither is the shipping.\n\n1) THE DECLARATION, not the carrier. A parcel arriving in Australia is assessed on what the customs entry says the goods are. \"Star Wars costume helmet\" is not a customs description. These are plastic fancy-dress helmets, and that lands in one of two places depending on how they are described: 9503.00 (toys, reduced-size models, no playing value question) or 9505.90 (festive/carnival articles) — and if you happen to describe them as headgear you get 6506, which is a different rate again. Same two boxes, same freight, three possible rates. I write the entry description you should ask the courier to use, and the reasoning behind it, so the broker is not improvising at 6 a.m.\n\n2) GST AND THE LOW-VALUE THRESHOLD. Australia collects GST on imported goods from the first dollar for most consumer imports, but the *mechanism* changes with value, and the courier's clearance fee gets added on top when the entry is done at the border rather than collected at sale. For two helmets this typically means the difference between \"no extra charge at the door\" and \"a tax + handling invoice from the courier before delivery\". I will tell you which side of the line you are on, in AUD, before you commit.\n\nWHAT I DO, concretely: buy both helmets in-store in Los Angeles (you get the receipt, photographed, same day); repack each in its own protective carton as you asked; ship them to your Australian address with tracking; and give you a one-page sheet — the code each helmet should be entered under with the reasoning, the duty line, the GST line, the courier-fee line, and the total landed cost in AUD, so you can check the courier's invoice instead of paying it blind.\n\nFEE: AUD 250 fixed for the above — the in-store purchase handling, the repacking, the export paperwork and the classification sheet. The helmets themselves and the freight are at actual cost against receipts (my estimate: roughly AUD 300-420 combined for two helmets plus tracked air freight, so the whole job usually lands near AUD 550-670, inside your budget). If you want only the classification and landed-cost sheet and would rather ship through your own forwarder, tell me and I will re-quote that on its own.\n\nTIMING: I can buy both within 24 hours of you accepting, and ship the same day or the next business day. You get the purchase receipt and the tracking number the day they ship.\n\nONE CAVEAT, stated up front: this is a defensible working classification with the basis written down, not a binding ruling — a binding one is free from Australian Border Force and binds only the applicant. What you get from me is a page your broker and your courier are both looking at, instead of one of them guessing.",
+  "budget": 25.0,
+  "budget_min": 15.0,
+  "currency": "USD",
+  "posted_at": "2026-12-09T23:44:10+00:00",
+  "lang": "en",
+  "project_type": "hourly",
+  "direct": false,
+  "topics": [
+   "landing"
+  ],
+  "analysis": {
+   "relevant": false,
+   "topic": "landing",
+   "score": 1,
+   "summary_ru": "Заказчик просит купить в магазинах GameStop в Лос-Анджелесе два шлема, отправить их в Австралию и подготовить таможенную классификацию с расчётом пошлин и GST. Это закупка и логистика, а не разработка.",
+   "reply": "",
+   "reply_ru": "",
+   "questions": [
+    "Нужна ли в этом заказе какая-либо разработка ПО или сайта, или задача полностью связана с закупкой и доставкой?"
+   ]
+  },
+  "found_at": "2026-12-10T00:38:05+00:00"
+ },
+ {
   "id": "freelancer:40858962",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/frontend-development/Modern-Italian-Restaurant-Website",
@@ -15049,120 +15169,6 @@
    "reply_ru": "",
    "questions": [
     "Нужны ли вам проверки на конкретные баги или только общее впечатление от демо?"
-   ]
-  },
-  "found_at": "2026-12-07T12:50:10+00:00"
- },
- {
-  "id": "kwork:3277758",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/3277758",
-  "title": "СЕО-оптимизация сайта для вывода в ТОП",
-  "description": "Здравствуйте!\nТематика нашего сайта: производство и продажа туристического снаряжения, всесезонных палаток, походных печей, мобильных бань, мебели и аксессуаров.\nГеография: РФ\n1. Цели проекта\n- Повышение видимости сайта в поисковых системах.\n- Увеличение целевого органического трафика.\n- Рост количества запросов в ТОП-3, ТОП-5 и ТОП-10.\n- Устранение технических ошибок, препятствующих продвижению сайта.\n- Повышение качества и конверсионности посадочных страниц.\n2. Первичный SEO-аудит и фиксация текущих показателей\n3. Пересборка семантического ядра\nНеобходимо полностью актуализировать и расширить семантическое ядро сайта с учётом ассортимента, поискового спроса, конкурентной среды и региональных особенностей.4. Региональное продвижение и мониторинг позиций\nНеобходимо организовать мониторинг поисковых позиций сайта по 7–10 приоритетным городам России.\n5. Переработка структуры и SEO-оптимизация сайта.\n6. Комплексный технический SEO-аудит.\n7. Анализ посадочных страниц с точки зрения UX/UI.\n8. Контентный аудит и рекомендации.\n9. Анализ внешней оптимизации.\n10. Проверка систем аналитики.\n11. Контроль результатов и оценка эффективности.",
-  "budget": 50000.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-12-07 15:27:59",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "landing"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "landing",
-   "score": 2,
-   "summary_ru": "Заказчик просит провести комплексное SEO-продвижение сайта туристического снаряжения в РФ: аудит, пересборку семантического ядра, мониторинг позиций по городам, контентный и аналитический аудит. Основная часть работ относится к продвижению и маркетингу, а не к разработке.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужна ли вам техническая доработка сайта по итогам аудита или только рекомендации?",
-    "На каком движке или конструкторе работает сайт и есть ли доступ к админке и аналитике?"
-   ]
-  },
-  "found_at": "2026-12-07T12:50:10+00:00"
- },
- {
-  "id": "kwork:2986488",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/2986488",
-  "title": "Привлечение клиентов на банковские гарантии",
-  "description": "Исходящие звонки по базе участников и победителей гос. закупок (базы предоставляем, самостоятельно клиентов искать не нужно); \nРаботать с холодным привлечением (у меня есть рабочая crmс 6.000+ контактами ЛПР); \n- Привлечение юридических лиц, активно участвующих в государственных закупках по (44 ФЗ, 223 ФЗ, 185 ФЗ/615ПП, коммерческим контрактам \nЗнания продукта! обязательно! \nс опытом! \n- выполнение плана продаж; \n- ведение CRM. \nТребования: \nумение звонить, продавать и выявлять потребности клиентов; \nобладание навыками переговорщика и умение поддерживать длительные отношения с клиентом. \nУмение грамотно строить диалог и выявлять потребность клиента; \nЖелание и умение работать \nУсловия: \nРабота удаленно по составленному лично Вами графику * План минимум 100 звонков в день по базе CRM ; \n•система вознаграждения: 30% от сделки. Фиксированный оклад не предусмотрен - ваш доход зависит только от вашей активности; \n- Скрип предоставляется.",
-  "budget": 25000.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-12-07 15:11:05",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "crm"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "crm",
-   "score": 1,
-   "summary_ru": "Вакансия на удалённые исходящие продажи банковских гарантий: звонки по базе CRM (минимум 100 в день), оплата только в виде 30% от сделки без фиксированного оклада. Это не разработка, а работа по продажам.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": []
-  },
-  "found_at": "2026-12-07T12:50:10+00:00"
- },
- {
-  "id": "freelance_ru:17427",
-  "source": "freelance_ru",
-  "url": "https://freelance.ru/task/view/17427",
-  "title": "Отвечать на входящие заявки",
-  "description": "В уютный женский проект для мам (создание красивых 3D-мультиков, новогодних открыток с телефона и обучение удалёнке) требуется внимательная, душевная помощница для живого общения с подписчицами.Важно: чат-боты, агентства и программисты НЕ нужны! Ищу именно живую девушку или маму с гр...",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "07.12.2026 15:22",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "tg_bot"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "tg_bot",
-   "score": 1,
-   "summary_ru": "Нужна живая помощница для общения с подписчицами женского проекта (3D-мультики, новогодние открытки, обучение удалёнке). Заказчик прямо указывает, что боты и программисты не нужны, то есть задача не про разработку.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": []
-  },
-  "found_at": "2026-12-07T12:50:10+00:00"
- },
- {
-  "id": "freelance_ru:17424",
-  "source": "freelance_ru",
-  "url": "https://freelance.ru/task/view/17424",
-  "title": "Консультация по Ansys, GeomAi, SymAi",
-  "description": "Нужна консультация по Ansys, GeomAi, SymAi.Хотим оценить перспективы интеграции с нашим корпоративным ИИ агентом. Для этого нужно чтобы кто-нибудь продемонстрировал работу в программе на примере какого-нибудь простого процесса типа прохождения потока жидкости через цилиндр. Хотим увидеть ин...",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "07.12.2026 15:07",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "api_integration"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "api_integration",
-   "score": 2,
-   "summary_ru": "Заказчик ищет консультанта по Ansys, GeomAi и SymAi: нужно показать работу в этих CAE-программах на простом примере (например, обтекание потоком жидкости цилиндра) и оценить возможность интеграции с их корпоративным ИИ-агентом. Основная часть задачи связана с инженерным моделированием, а не с разработкой по нашим услугам.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Какой объём интеграции с корпоративным ИИ-агентом подразумевается: через API, с какими системами и данными?",
-    "Нужна ли демонстрация именно расчётов в Ansys, или основная задача — проверить, как ИИ-агент может работать с результатами моделирования?"
    ]
   },
   "found_at": "2026-12-07T12:50:10+00:00"
