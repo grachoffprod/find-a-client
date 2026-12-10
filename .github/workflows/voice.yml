@@ -1,0 +1,50 @@
+name: Telegram voice
+
+# Распознаёт голосовые сообщения боту (Vosk, бесплатно, без ИИ-сервисов)
+# и отдаёт текст серверу дашборда, который добавляет задачу.
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: voice
+  cancel-in-progress: false
+
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      DASH_TOKEN: ${{ secrets.DASH_TOKEN }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      SB_URL: https://nxokrpuhnbcrwfmycygj.supabase.co
+      SB_KEY: sb_publishable_ARnnrrUIN_VPWvrBkMR8rw_q1iGB_p8
+    steps:
+      - name: Any voice messages?
+        id: q
+        run: |
+          n=$(curl -sS -X POST "$SB_URL/rest/v1/rpc/bot_voice_pending" -H "apikey: $SB_KEY" -H "Content-Type: application/json" -d "$(jq -n --arg t "$DASH_TOKEN" '{p_token:$t}')" | jq 'length // 0')
+          echo "pending=$n"; echo "n=$n" >> "$GITHUB_OUTPUT"
+      - if: steps.q.outputs.n != '0'
+        uses: actions/checkout@v4
+      - if: steps.q.outputs.n != '0'
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - if: steps.q.outputs.n != '0'
+        uses: actions/cache@v4
+        with:
+          path: ~/vosk-model
+          key: vosk-small-ru-0.22
+      - if: steps.q.outputs.n != '0'
+        name: Transcribe
+        run: |
+          set -e
+          if [ ! -d ~/vosk-model/am ]; then
+            curl -sSL -o /tmp/m.zip https://alphacephei.com/vosk/models/vosk-model-small-ru-0.22.zip
+            unzip -q /tmp/m.zip -d /tmp/m && rm -rf ~/vosk-model && mv /tmp/m/vosk-model-small-ru-0.22 ~/vosk-model
+          fi
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          pip install -q vosk==0.3.45 "httpx>=0.27"
+          python -m bot.voice
