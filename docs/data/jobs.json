@@ -1,5 +1,69 @@
 [
  {
+  "id": "freelancer:40859084",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/automation/Claude-Business-Automation-Setup",
+  "title": "n8n Claude Business Automation Setup",
+  "description": "I need an n8n and Claude automation workflow to streamline business tasks and communications.\n\nThe automation should handle:\n- Sending and replying to emails or messages\n- Moving data between forms, spreadsheets, and CRM tools\n- Creating summaries, reports, and follow-up tasks\n\nPlease connect the workflow first with Gmail, Outlook, or WhatsApp, along with Google Sheets, Excel, or Google Forms. The final setup should be reliable, easy to manage, and include clear workflow documentation so I can understand how the automation operates.\n\nIndore, MP, India location preffered",
+  "budget": 75000.0,
+  "budget_min": 37500.0,
+  "currency": "INR",
+  "posted_at": "2026-12-10T01:33:34+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "crm",
+   "automation"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "automation",
+   "score": 7,
+   "summary_ru": "Нужна автоматизация в n8n с использованием Claude: ответы на письма и сообщения, перенос данных между формами, таблицами и CRM, а также создание сводок, отчётов и задач на фоллоу-ап. Важны надёжность и понятная документация.",
+   "reply": "You need an n8n workflow powered by Claude that handles email and messaging replies, moves data between forms, spreadsheets and your CRM, and produces summaries, reports and follow-up tasks, with clear documentation so you can manage it yourself. I would start by mapping your current process and choosing the channels (Gmail or Outlook, WhatsApp, Google Sheets or Excel, Google Forms). Then I would build the core flow in n8n, use Claude for drafting replies and summarizing, add error handling and logging, and write a short guide covering each step. A first working version with Gmail and Google Sheets could be ready in about 5–7 days, with the remaining integrations following within another week.\n\nWhich CRM are you using, and do you want replies sent automatically or drafted for your approval first?\n\nPortfolio with live demos: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вам нужен workflow в n8n с Claude, который будет отвечать на письма и сообщения, переносить данные между формами, таблицами и CRM, а также создавать сводки, отчёты и задачи на фоллоу-ап. Вы сможете управлять им сами, благодаря понятной документации. Я бы начал с разбора вашего текущего процесса и выбора каналов (Gmail или Outlook, WhatsApp, Google Sheets или Excel, Google Forms). Затем собрал бы основной сценарий в n8n, использовал Claude для черновиков ответов и сводок, добавил обработку ошибок и логирование и написал короткое руководство по каждому шагу. Первая рабочая версия с Gmail и Google Sheets может быть готова примерно за 5–7 дней, а остальные интеграции добавятся в течение ещё недели.\n\nКакой CRM вы используете и хотите, чтобы ответы отправлялись автоматически или сначала создавались как черновики на одобрение?\n\nПортфолио с живыми демо: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Какой CRM вы используете и есть ли у него API?",
+    "Ответы должны отправляться автоматически или сначала проверяться вами?",
+    "Какие именно формы и таблицы нужно связать в первую очередь?"
+   ]
+  },
+  "found_at": "2026-12-10T01:33:55+00:00"
+ },
+ {
+  "id": "freelancer:40859050",
+  "source": "freelancer",
+  "url": "https://www.freelancer.com/projects/cad-cam/Driven-Mining-CAD-Software-Development",
+  "title": "AI-Driven Mining CAD Software Development",
+  "description": "I'm seeking a skilled software engineer to develop an AI-powered CAD tool for the mining and exploration industry. The first version of the software should allow users to digitize 2D maps, points, drill holes, and attributes, as well as perform basic modeling and CAD functions.\n\nKey Features:\n- Import and edit drill-hole logs and assay results\n- Import data from existing geology databases\n- Support for CSV, DXF, shapefiles, and KML\n\nIdeal Skills and Experience:\n- Strong background in CAD software development\n- Experience with AI integration\n- Familiarity with geology and mining data\n- Proficiency in data import/export formats\n\nThis is a contract position, and I'm looking for someone who can also provide ongoing edits and upgrades.",
+  "budget": 250.0,
+  "budget_min": 30.0,
+  "currency": "AUD",
+  "posted_at": "2026-12-10T00:57:00+00:00",
+  "lang": "en",
+  "project_type": "fixed",
+  "direct": false,
+  "topics": [
+   "api_integration",
+   "mvp"
+  ],
+  "analysis": {
+   "relevant": true,
+   "topic": "mvp",
+   "score": 3,
+   "summary_ru": "Нужен первый MVP AI-CAD инструмента для горнодобывающей отрасли: оцифровка 2D-карт и точек, редактирование логов скважин и результатов анализов, импорт и экспорт CSV, DXF, shapefile и KML, а также поддержка дальнейших доработок. Бюджет 250 AUD заметно ниже объёма работ.",
+   "reply": "You're describing a first version of a mining CAD tool: digitizing 2D maps and points, editing drill-hole logs and assay results, and importing CSV, DXF, shapefiles and KML. I'd start with the core data model and the import/export pipeline, since everything else depends on it, then add the drill-hole editor and a basic 2D viewer. I'd treat the AI component as a later stage, scoped once we agree on what it should do. For an MVP with these features, I'd estimate roughly 3–4 weeks, with ongoing edits handled separately. Is the 250 AUD budget meant for this first version only, and which AI feature matters most to you? Live demos of my work are at https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "reply_ru": "Вы описываете первую версию инструмента CAD для горной отрасли: оцифровка 2D-карт и точек, редактирование логов скважин и результатов анализов, импорт CSV, DXF, shapefile и KML. Я бы начал с модели данных и конвейера импорта и экспорта, потому что от них зависит всё остальное, а затем добавил редактор скважин и простой 2D-просмотрщик. AI-компонент я бы вынес на следующий этап, когда мы согласуем, что он должен делать. Для MVP с такими функциями я оцениваю примерно 3–4 недели, а дальнейшие правки можно вести отдельно. Бюджет 250 AUD предназначен только для первой версии и какая AI-функция для вас важнее всего? Живые демо моих работ: https://grachoffprod.github.io/portfolio/\n\nYakov",
+   "questions": [
+    "Бюджет 250 AUD относится только к первой версии или к дальнейшим доработкам тоже?",
+    "Какая AI-функция для вас важнее всего на первом этапе?",
+    "Какого размера наборы данных по скважинам и из какой геологической базы нужно импортировать данные?"
+   ]
+  },
+  "found_at": "2026-12-10T01:33:55+00:00"
+ },
+ {
   "id": "freelancer:40859027",
   "source": "freelancer",
   "url": "https://www.freelancer.com/projects/api/project-40859027",
@@ -15109,66 +15173,6 @@
    "questions": [
     "Какой текст ошибки и при каких действиях она появляется? Есть ли доступ к логам сервера?",
     "На каком стеке написаны игра и сервер (движок, язык, база данных)?"
-   ]
-  },
-  "found_at": "2026-12-07T12:50:10+00:00"
- },
- {
-  "id": "flru:5531726",
-  "source": "flru",
-  "url": "https://www.fl.ru/projects/5531726/neobhodimo-vyipolnit-verstku-iz-figma.html",
-  "title": "Необходимо выполнить верстку из figma",
-  "description": "В figma есть дизайн интернет-магазина, дизайн простой , нужно сделать чистую верстку для дальнейшей натяжки - главная страница и еще одна страница.\nВ дизайне ничего сложного,...",
-  "budget": null,
-  "budget_min": null,
-  "currency": null,
-  "posted_at": "Mon, 07 Dec 2026 11:11:40 GMT",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "shop",
-   "site_template"
-  ],
-  "analysis": {
-   "relevant": true,
-   "topic": "shop",
-   "score": 6,
-   "summary_ru": "Нужно сделать чистую HTML/CSS-верстку по макету интернет-магазина из Figma: главная страница и ещё одна страница, с последующей интеграцией логики.",
-   "reply": "Вам нужна чистая верстка главной страницы интернет-магазина и ещё одной страницы по макету из Figma, чтобы потом подключить логику. Сделаю семантичный HTML и аккуратный CSS без лишних зависимостей, с понятной структурой и повторно используемыми блоками, чтобы дальнейшая натяжка прошла без переделок. Отступы, шрифты и сетку буду сверять с макетом. По срокам на две страницы вижу примерно 2–3 дня. Подскажите, нужна ли адаптивная версия для мобильных и есть ли в макете отдельные состояния, например hover или мобильное меню?\n\nЖивые демо моих работ: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "reply_ru": "Вам нужна чистая верстка главной страницы интернет-магазина и ещё одной страницы по макету из Figma, чтобы потом подключить логику. Сделаю семантичный HTML и аккуратный CSS без лишних зависимостей, с понятной структурой и повторно используемыми блоками, чтобы дальнейшая натяжка прошла без переделок. Отступы, шрифты и сетку буду сверять с макетом. По срокам на две страницы вижу примерно 2–3 дня. Подскажите, нужна ли адаптивная версия для мобильных и есть ли в макете отдельные состояния, например hover или мобильное меню?\n\nЖивые демо моих работ: https://grachoffprod.github.io/portfolio/\n\nYakov",
-   "questions": [
-    "Нужна ли адаптивная версия для мобильных устройств или только десктоп?",
-    "Есть ли в макете отдельные состояния (hover, мобильное меню, попапы), которые нужно верстать?"
-   ]
-  },
-  "found_at": "2026-12-07T12:50:10+00:00"
- },
- {
-  "id": "kwork:2857621",
-  "source": "kwork",
-  "url": "https://kwork.ru/projects/2857621",
-  "title": "Тест игры в Steam",
-  "description": "Нужно поиграть в demo нашей игры в Steam не менее 1 часа, сделать несколько скриншотов игрового процесса и оставить свои впечатления об игре в отдельном документе. Если найдете какие-то баги и сможете о них сообщить - будет супер. \nОплата: \n— 500 рублей за выполненное задание \n— Выплата после предоставления скриншотов и подтверждения времени в игре (скриншотом в Стиме) \nЧто нужно сделать: \n1) Установить игру из Steam \n2) Поиграть не менее 1 часа \n3) Сделать 2-3 скриншота во время игры \n4) Написать краткое мнение об игре в свободной форме (не на Стиме, а в личных сообщениях в Гугл Документе) \n5) Добавить игру в вишлист \nТребования: \nВозраст от 18 лет, \nSteam-аккаунт от 5 уровня, \nСкинуть ссылку на Стим акк",
-  "budget": 500.0,
-  "budget_min": null,
-  "currency": "RUB",
-  "posted_at": "2026-12-07 15:41:18",
-  "lang": "ru",
-  "project_type": null,
-  "direct": false,
-  "topics": [
-   "fixes"
-  ],
-  "analysis": {
-   "relevant": false,
-   "topic": "fixes",
-   "score": 1,
-   "summary_ru": "Заказчик ищет тестировщика, который поиграет в демо-версию игры в Steam не менее часа, сделает скриншоты, оставит отзыв и добавит игру в вишлист за 500 рублей. Это тестирование игры, а не разработка.",
-   "reply": "",
-   "reply_ru": "",
-   "questions": [
-    "Нужны ли вам проверки на конкретные баги или только общее впечатление от демо?"
    ]
   },
   "found_at": "2026-12-07T12:50:10+00:00"
