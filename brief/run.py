@@ -6,6 +6,7 @@
 Секреты: DASH_TOKEN, TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID.
 """
 import os
+import re
 import sys
 from datetime import date, datetime, timedelta
 from html import escape
@@ -191,6 +192,34 @@ def backfill(c, path):
         time.sleep(1.5)
 
 
+TASK_SEC = re.compile(r"сегодня|просроч|напомин|ближайш|задач", re.I)
+
+
+def fresh_tasks(c, token, today, now, secs):
+    """Бриф Claude собран в ~6:30. Перед отправкой заменяем разделы с задачами
+    свежими (только невыполненные), чтобы в Telegram не попадали уже сделанные."""
+    try:
+        data = rpc(c, "get_my_brief_input", {"p_token": token})
+        if not data:
+            return secs
+        _, live = build(data, today, now)
+    except Exception as e:
+        print("свежие задачи не получены:", e)
+        return secs
+    live_tasks = [(t, ls) for t, ls in live if TASK_SEC.search(t)]
+    out, placed = [], False
+    for t, ls in secs:
+        if TASK_SEC.search(t):
+            if not placed:
+                out.extend(live_tasks)
+                placed = True
+            continue
+        out.append((t, ls))
+    if not placed:
+        out[1:1] = live_tasks
+    return out
+
+
 def main():
     token = os.environ.get("DASH_TOKEN", "")
     force = os.environ.get("FORCE") == "1"
@@ -210,6 +239,7 @@ def main():
         if b.get("date") == t:
             # бриф, который собрала облачная задача Claude: пересылаем как есть
             secs = [(s.get("title", ""), s.get("lines") or []) for s in b.get("sections") or []]
+            secs = fresh_tasks(c, token, today, now, secs)
             send_tg(c, tg_text(today, b.get("headline", ""), secs))
         elif force or (now.hour, now.minute) >= FALLBACK_AFTER:
             # Claude не успел или не сработал: собираем сами, без ИИ
