@@ -220,6 +220,154 @@ def fresh_tasks(c, token, today, now, secs):
     return out
 
 
+# ---------- Красивое короткое утреннее сообщение ----------
+
+MONTHS = ["января", "февраля", "марта", "апреля", "мая", "июня", "июля", "августа",
+          "сентября", "октября", "ноября", "декабря"]
+SKIP_SEC = re.compile(r"погод|цел|привыч|сегодня|просроч|напомин|ближайш|задач", re.I)
+
+
+def wx_icon(c):
+    if c == 0: return "☀️"
+    if c <= 2: return "🌤"
+    if c == 3: return "☁️"
+    if c <= 48: return "🌫"
+    if c <= 67: return "🌧"
+    if c <= 77 or 85 <= c <= 86: return "🌨"
+    if c <= 82: return "🌦"
+    return "⛈"
+
+
+def weather_short(client):
+    """Одна строка: 🌨 Осло −6…1° · Дрёбак −6…0°, снег"""
+    lat = ",".join(str(p[1]) for p in PLACES)
+    lon = ",".join(str(p[2]) for p in PLACES)
+    url = ("https://api.open-meteo.com/v1/forecast?latitude=" + lat + "&longitude=" + lon +
+           "&daily=temperature_2m_min,temperature_2m_max,weather_code,wind_speed_10m_max"
+           "&wind_speed_unit=ms&timezone=Europe%2FOslo&forecast_days=1")
+    names = {"Oslo": "Осло", "Drøbak": "Дрёбак"}
+    try:
+        data = client.get(url, timeout=20).json()
+        data = data if isinstance(data, list) else [data]
+        f = lambda v: str(round(v)).replace("-", "−")
+        parts, code, wind = [], 0, 0
+        for (name, *_), d in zip(PLACES, data):
+            d = d["daily"]
+            code = max(code, d["weather_code"][0])
+            wind = max(wind, d["wind_speed_10m_max"][0])
+            parts.append(f"{names.get(name, name)} {f(d['temperature_2m_min'][0])}…{f(d['temperature_2m_max'][0])}°")
+        s = f"{wx_icon(code)} " + " · ".join(parts) + f", {wmo(code)}"
+        if wind > 10:
+            s += f", ветер {round(wind)} м/с"
+        return s
+    except Exception as e:  # noqa: BLE001
+        print("weather failed:", e, file=sys.stderr)
+        return ""
+
+
+def bar(p, n=8):
+    k = max(0, min(n, round(p / 100 * n)))
+    return "▰" * k + "▱" * (n - k)
+
+
+def short(s, n=34):
+    s = str(s).strip()
+    return s if len(s) <= n else s[: n - 1].rstrip() + "…"
+
+
+def pretty(data, today, wx="", extra=()):
+    """Короткое утреннее сообщение. Выполненные задачи, цели (100%) и привычки,
+    отмеченные сегодня, не показываются."""
+    e = escape
+    cats = {c["id"]: c for c in data.get("categories") or []}
+    dated = {i for i, c in cats.items() if c.get("dated")}
+    accent = {i for i, c in cats.items() if c.get("accent")}
+    t = today.isoformat()
+    week = (today + timedelta(days=7)).isoformat()
+    tasks = [x for x in data.get("tasks") or [] if not x.get("done")]
+    key = lambda x: ((x.get("due") or "9999"), (x.get("time") or "99"))
+    dd = lambda d: f"{d[8:10]}.{d[5:7]}"
+
+    today_t = sorted([x for x in tasks if x.get("category") in dated and x.get("due") == t], key=key)
+    over = sorted([x for x in tasks if x.get("category") in dated and x.get("due") and x["due"] < t], key=key)
+    soon = sorted([x for x in tasks if x.get("category") in dated and x.get("due") and t < x["due"] <= week], key=key)
+    remind = [x for x in tasks if x.get("category") in accent and not x.get("due")]
+
+    out = [f"☀️ <b>{DAYS[today.weekday()].capitalize()}</b> · {today.day} {MONTHS[today.month - 1]}"]
+    if wx:
+        out.append(e(wx))
+
+    if today_t or over:
+        out.append("")
+        out.append(f"📌 <b>Сегодня</b>" + (f" · {len(today_t)}" if len(today_t) > 1 else ""))
+        for x in today_t:
+            out.append(f"▸ " + (f"<code>{x['time'][:5]}</code> " if x.get("time") else "") + e(short(x["title"], 40)))
+        for x in over[:5]:
+            out.append(f"⚠️ {e(short(x['title'], 34))} <i>с {dd(x['due'])}</i>")
+        if len(over) > 5:
+            out.append(f"<i>…и ещё {len(over) - 5} просрочено</i>")
+    else:
+        out.append("")
+        out.append("✨ <i>Дел на сегодня нет</i>")
+
+    if soon:
+        out.append("")
+        out.append("🗓 <b>Скоро</b>")
+        for x in soon[:4]:
+            out.append(f"▸ <code>{dd(x['due'])}</code> {e(short(x['title'], 34))}")
+        if len(soon) > 4:
+            out.append(f"<i>…и ещё {len(soon) - 4}</i>")
+    if remind:
+        out.append("")
+        out.append("🔔 " + " · ".join(e(short(x["title"], 26)) for x in remind[:4])
+                   + (f" <i>+{len(remind) - 4}</i>" if len(remind) > 4 else ""))
+
+    gl = []
+    for g in data.get("goals") or []:
+        p = goal_pct(g)
+        if p >= 100 or g.get("done"):
+            continue
+        s = f"{bar(p)} <b>{p}%</b> {e(short(g['title'], 28))}"
+        if g.get("due"):
+            left = (date.fromisoformat(g["due"]) - today).days
+            if left < 0:
+                s += " <i>срок прошёл</i>"
+            elif left <= 14:
+                s += f" <i>⏳{left} дн.</i>"
+        gl.append((p, s))
+    if gl:
+        out.append("")
+        out.append("🎯 <b>Цели</b>")
+        out += [s for _, s in sorted(gl, key=lambda v: -v[0])[:5]]
+
+    hl = []
+    for h in data.get("habits") or []:
+        if (h.get("log") or {}).get(t):
+            continue  # уже отмечена сегодня
+        n = streak(h, today)
+        hl.append((n, f"🔥{n} {e(short(h['title'], 30))}" if n else f"○ {e(short(h['title'], 30))}"))
+    if hl:
+        out.append("")
+        out.append("💪 <b>Привычки</b>")
+        out += [s for _, s in sorted(hl, key=lambda v: -v[0])]
+
+    for title, ls in extra:
+        ls = [str(x) for x in ls if str(x).strip()]
+        if not ls or (len(ls) == 1 and re.search(r"\bнет\b", ls[0], re.I)):
+            continue  # «писем нет» и подобное не показываем
+        icon = "✉️" if re.search(r"пис|почт|mail", title, re.I) else "•"
+        out.append("")
+        if len(ls) == 1:
+            out.append(f"{icon} {e(ls[0])}")
+        else:
+            out.append(f"{icon} <b>{e(title)}</b>")
+            out += ["▸ " + e(x) for x in ls[:4]]
+
+    out.append("")
+    out.append(f'<a href="{SITE}">Открыть Dash Board →</a>')
+    return "\n".join(out)[:4000]
+
+
 def main():
     token = os.environ.get("DASH_TOKEN", "")
     force = os.environ.get("FORCE") == "1"
@@ -236,23 +384,24 @@ def main():
         if b.get("tg") == t and not force:
             print("уже отправлено сегодня")
             return
+        data = rpc(c, "get_my_brief_input", {"p_token": token})
+        if not data:
+            sys.exit("токен не подошёл")
         if b.get("date") == t:
-            # бриф, который собрала облачная задача Claude: пересылаем как есть
-            secs = [(s.get("title", ""), s.get("lines") or []) for s in b.get("sections") or []]
-            secs = fresh_tasks(c, token, today, now, secs)
-            send_tg(c, tg_text(today, b.get("headline", ""), secs))
+            # бриф от Claude есть: задачи, цели, привычки и погоду берём свежие,
+            # из брифа оставляем только остальное (например, письма)
+            extra = [(s.get("title", ""), s.get("lines") or []) for s in b.get("sections") or []
+                     if not SKIP_SEC.search(s.get("title", ""))]
         elif force or (now.hour, now.minute) >= FALLBACK_AFTER:
-            # Claude не успел или не сработал: собираем сами, без ИИ
-            data = rpc(c, "get_my_brief_input", {"p_token": token})
-            if not data:
-                sys.exit("токен не подошёл")
-            global weather_lines
-            weather_lines = weather(c)
-            head, sections = build(data, today, now)
-            send_tg(c, tg_text(today, head, sections, "Бриф из Claude не пришёл, это короткая версия."))
+            extra = []  # Claude не успел: шлём без его разделов
         else:
             print("брифа из Claude пока нет, жду:", now.strftime("%H:%M"))
             return
+        wx = weather_short(c)
+        if not wx:
+            wx = next((str((s.get("lines") or [""])[0]) for s in b.get("sections") or []
+                       if b.get("date") == t and re.search(r"погод", s.get("title", ""), re.I)), "")
+        send_tg(c, pretty(data, today, wx, extra))
         print("mark:", rpc(c, "mark_brief_tg", {"p_token": token, "p_date": t}))
 
 
